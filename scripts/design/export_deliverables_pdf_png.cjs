@@ -295,36 +295,10 @@ async function main() {
     });
     console.log(`Exported Figma PDF: ${FIGMA_PDF} (${(fs.statSync(FIGMA_PDF).size / 1048576).toFixed(2)} MB)`);
 
-    // 3. Export Handbook v1.1 & Case Library v1.2 to publication-grade A4 PDFs
-    const docs = [
-      {
-        md: path.join(SUB_DIR, "人机共驾设计指导手册_v1.1.md"),
-        pdf: path.join(SUB_DIR, "人机共驾设计指导手册_v1.1.pdf"),
-        title: "人机共驾设计指导手册 v1.1",
-        sub: "《人机共驾设计指导手册》v1.1 · 配套提交文档",
-      },
-      {
-        md: path.join(SUB_DIR, "边界情形与接管案例库_v1.2.md"),
-        pdf: path.join(SUB_DIR, "边界情形与接管案例库_v1.2.pdf"),
-        title: "边界情形与接管案例库 v1.2",
-        sub: "《边界情形与接管案例库》v1.2 · 配套提交文档",
-      },
-    ];
-    for (const d of docs) {
-      const mdContent = fs.readFileSync(d.md, "utf8");
-      const html = wrapDocHtml(d.title, d.sub, mdToHtml(mdContent));
-      await pPage.setContent(html, { waitUntil: "networkidle" });
-      await pPage.pdf({
-        path: d.pdf,
-        format: "A4",
-        printBackground: true,
-        displayHeaderFooter: true,
-        headerTemplate: "<div></div>",
-        footerTemplate: `<div style="width:100%;font-size:8pt;color:#697583;text-align:center;font-family:'Microsoft YaHei',sans-serif;">${esc(d.title)} · 第 <span class="pageNumber"></span> / <span class="totalPages"></span> 页</div>`,
-        margin: { top: "18mm", right: "16mm", bottom: "18mm", left: "16mm" },
-      });
-      console.log(`Exported Doc PDF: ${path.basename(d.pdf)} (${(fs.statSync(d.pdf).size / 1048576).toFixed(2)} MB)`);
-    }
+    // 3. NOTE: 人机共驾设计指导手册_v1.1.pdf & 边界情形与接管案例库_v1.2.pdf are exported
+    // directly from their authoritative .docx files via Windows Microsoft Word COM
+    // (preserving all original Word formatting, hyperlinks, and 5+2 embedded PNG diagrams).
+    // Do not overwrite them from .md here.
     await pCtx.close();
   } finally {
     await browser.close();
