@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>周会待办核对 · Demo2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafbfc;color:#20262d;font:16px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}header{background:white;border-bottom:1px solid #d5dce2}header>div,main{max-width:900px;margin:auto;padding:18px 32px}header>div{display:flex;align-items:center;gap:12px}header svg{color:#1a58b5;flex:none}header small{margin-left:auto;color:#56636e}main{padding-top:36px}nav{display:flex;gap:5px;color:#586770;font-size:14px;align-items:center}.track{display:flex;height:4px;gap:4px;margin:12px 0 28px}.track i{background:#d8e0e6;flex:1}.track .on{background:#205eb4}h1{font-size:30px;line-height:1.3;margin:5px 0}h2{font-size:18px;margin:0 0 5px}.meta{color:#485967;margin:0 0 24px}ul{padding:0;margin:0;border-top:1px solid #cbd5df;list-style:none}li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px;padding:17px 0;border-bottom:1px solid #d6dfe5}li span{color:#175738;font-weight:650;font-size:14px}li span.muted{color:#68747b}li p{margin:0;color:#3c4852;overflow-wrap:anywhere}.foot{margin:16px 0 24px;color:#475559;font-size:14px}.links{display:flex;gap:10px;flex-wrap:wrap}a{color:#174e9e;text-underline-offset:3px;padding:8px 12px}a:first-child{background:#1c53a0;color:white;border-radius:4px;text-decoration:none}a:focus-visible{outline:3px solid #bb6a0d;outline-offset:2px}
+@media(max-width:600px){main,header>div{padding:16px}main{padding-top:26px}h1{font-size:24px}li{grid-template-columns:55px minmax(0,1fr)}header small{font-size:12px}.links{gap:5px}}
+.lane{border-top:1px solid #cbd5df;padding:17px 0}.lane h2{margin-bottom:8px}.steps{display:flex;align-items:stretch;gap:8px}.step{flex:1;min-width:0;padding:8px 10px;border-radius:4px;background:#e9eef2;color:#263a43}.step b,.step small{display:block}.step.done{background:#dcf2e2}.step.wait{background:#fff0bd}.step.blocked,.step.bad{background:#fadfd9}.lane a{display:inline-block;padding:5px 0}.lane+ul:empty{display:none}@media(max-width:520px){.steps{gap:4px}.step{padding:6px;font-size:14px}}
+</style>
+<header><div><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m6 9 1.5 1.5L10 7.5m2 1.5h6M6 15h3m3 0h6"/></svg><b>周会待办核对</b><small>Demo2 · 只读回放</small></div></header>
+<main id="main" tabindex="-1"></main>
+<script type="application/json" id="data">{"title":"周会待办核对","run":"harness:10c2e26f1b4c43fbb84e472f2fdbd984","version":13,"boards":[{"id":"candidates","section":"确认范围","title":"周会候选待办","meta":"模型拆分 · 3 项候选","rows":[["01","整理招聘岗位要求","外卖商户 BD 岗位的学历与沟通要求；保留原文中的放宽条件。"],["02","核对财务往来","只核对指定科目，不推断核销或风险。"],["03","整理入职安排","只摘录指定员工的日期、岗位和特殊备注。"]],"foot":"确认前，启动请求为 0。","links":[["查看本次选择","selection"]]},{"id":"selection","section":"确认范围","title":"本次只办理招聘项","meta":"1 项纳入 · 2 项未纳入","rows":[["纳入","最终确认的指令","从《外卖商户BD岗位JD.docx》整理岗位学历和沟通要求，保留优秀者可放宽的条件，附原文，不评价候选人。"],["未选","财务往来","未发送启动请求。"],["未选","入职安排","未发送启动请求。"]],"foot":"启动请求只带最终指令，不附整份纪要。","links":[["查看运行回执","receipt"],["返回候选","candidates"]]},{"id":"receipt","section":"执行结果","title":"招聘待办已完成","meta":"1 / 1 项完成 · 单主控执行","rows":[["结果","学历要求","学历要求为大专及以上学历，优秀者可放宽。"],["结果","沟通要求","沟通要求为具备极强的沟通表达能力和谈判技巧，能说服老板，也能“接地气”地解决问题。"]],"foot":"2 条发现均有来源定位；不等于已经人工验收。","links":[["查看分工依据","route"],["核对两条原文","anchors"],["返回本次选择","selection"]]},{"id":"route","section":"执行结果","title":"为什么没有委派？","meta":"服务端路线 · 单主控","rows":[["输入","1 个工作单元，1 份来源材料","已校验 1 个工作单元，涉及 1 份来源材料。"],["准入","不满足独立分支门槛","独立分支少于 2 条，保持单 Controller 以避免伪造并行度。"],["用量","3 次调用，不是 3 个 Agent","调用预算记模型工作，不代表另有三名执行者。"]],"foot":"这是该次运行的准入理由，不是节时或净收益预测。","links":[["返回运行回执","receipt"]]},{"id":"anchors","section":"执行结果","title":"核对岗位原文","meta":"外卖商户BD岗位JD.docx","rows":[["第 10 行","学历背景","学历背景： 大专及以上学历（优秀者可放宽）。"],["第 11 行","核心素质","核心素质： 具备极强的沟通表达能力和谈判技巧，能说服老板，也能“接地气”地解决问题。"]],"foot":"行号是安全预览的位置，不是 Word 页码。","links":[["返回运行回执","receipt"]]}]}</script>
+<script>
+const spec=JSON.parse(document.querySelector('#data').textContent),{boards}=spec,root=document.querySelector('main');document.querySelector('header b').textContent=spec.title;
+function el(parent,tag,t){const n=document.createElement(tag);if(t!=null)n.textContent=t;parent.append(n);return n}
+function show(){const b=boards.find(b=>b.id===location.hash.slice(1))||boards[0];root.replaceChildren();
+ const nav=el(root,'nav','评审记录 / '+b.section);nav.setAttribute('aria-label','当前章节');
+ if(!spec.start){const track=el(root,'div');track.className='track';track.setAttribute('aria-hidden','true');
+ for(const phase of ['candidates','selection','receipt'])el(track,'i').className=(phase===b.id||(phase==='receipt'&&['route','anchors'].includes(b.id)))?'on':'';
+ }el(root,'h1',b.title);el(root,'p',b.meta).className='meta';
+ for(const lane of b.lanes||[]){const section=el(root,'section');section.className='lane';el(section,'h2',lane.title);
+   const steps=el(section,'div');steps.className='steps';
+   for(const [label,state,tone] of lane.steps){const step=el(steps,'div');step.className='step '+tone;el(step,'b',label);el(step,'small',state)}
+   el(section,'a',lane.cta).href='#'+lane.to;}
+ const list=el(root,'ul');
+ for(const [status,title,body] of b.rows){const li=el(list,'li'),mark=el(li,'span',status);if(status==='未选')mark.className='muted';const group=el(li,'div');el(group,'h2',title);el(group,'p',body)}
+ el(root,'p',b.foot).className='foot';const links=el(root,'div');links.className='links';
+ for(const [label,target] of b.links)el(links,'a',label).href='#'+target;
+ document.title=b.title+' · '+spec.title;}
+show();window.addEventListener('hashchange',()=>{show();root.focus({preventScroll:true});window.scrollTo(0,0)});
+</script></html>

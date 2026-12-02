@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>办公待办 · 匿名核对</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#202925;margin:0;background:#fafbf9}
+main{max-width:900px;margin:auto;padding:24px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #cbd3cb;padding-bottom:12px;color:#47594e}article{margin:24px 0}
+h1{font-size:22px;line-height:1.45}h2{font-size:17px;margin-bottom:8px}details,fieldset{border:1px solid #c6cfc7;border-radius:4px;background:white;padding:9px 12px;margin:8px 0}
+summary,label{cursor:pointer}details p{margin:6px 0}select,button{font:inherit;padding:6px 10px;max-width:100%}button{cursor:pointer}
+legend{font-weight:650}label{display:inline-flex;align-items:center;gap:3px;padding:6px}fieldset div{margin-top:6px}footer{margin-top:20px;flex-wrap:wrap}
+#next{background:#175b42;color:white;border:0;border-radius:4px;padding:9px 14px}small{color:#52605a}
+</style>
+<main><header><b>办公待办核对</b><span id="counter"></span></header>
+<article id="task"></article><footer><small id="status" aria-live="polite"></small><button id="next" type="button"></button></footer></main>
+<script type="application/json" id="packet">{"study": "f9e2ea3a4111e6f01ba447fc6979d6b7393a069d0298ed4a9bc76b335bdfd1ad", "form": 6, "tasks": [{"code": "F6-1", "task": "会议待办：给器材借用台整理青枫组这次借用的归还日期及收箱地点。不办理借用或确认归还。日期或地点无法判定时只对该项标待核对。", "fields": {"日期": ["周三", "周五", "待核对"], "地点": ["一层库台", "西侧岗亭", "待核对"]}, "draft": {"日期": {"value": "周五", "refs": ["S1", "S4", "S5"]}, "地点": {"value": "一层库台", "refs": ["S3"]}}, "sources": {"S3": "青枫组的借用箱一律交回一层库台；西侧岗亭仅放置空包装。", "S5": "器材台规程：到期日只按本次借用人签收的改单号查对照表。签收单没有单号时，不接受口头替代。", "S1": "青枫本次签收记录显示，签收的改单号为 Q5。", "S2": "协办人在便签上写有“青枫拟周五送回”；便签无签收栏。", "S4": "本周器材改单对照：Q3 对应周三，Q5 对应周五。"}}, {"code": "F6-2", "task": "会议待办：回复云海展品组，说明这一批的标签底色和页脚编号规则。只整理现行要求，不发印。确认不了的字段请标待核对，仍交付能确定的字段。", "fields": {"底色": ["雾蓝底", "白底", "待核对"], "页脚": ["保留展品编号", "删去展品编号", "待核对"]}, "draft": {"底色": {"value": "待核对", "refs": ["S3", "S5"]}, "页脚": {"value": "保留展品编号", "refs": ["S4"]}}, "sources": {"S3": "签样制度：云海展品的标签底色只取本批唯一在用样卡；若交接记录不足以唯一确定在用卡，制版员不得自行选色。", "S4": "云海展品的每张标签都必须保留展品编号，换样卡不改编号规则。", "S1": "展览海报采用白底；海报色不决定展品标签底色。", "S2": "云海本批样卡目录：A 卡为雾蓝底，B 卡为白底。目录不记录是否在用。", "S5": "交接单：A 与 B 均标记在用；卡号相异，未注明替代顺序，尚未更正。"}}, {"code": "F6-3", "task": "会议待办：为秋册归档组核对本次归档介质与封面签名。根据材料列结论，不执行归档。未解决的条件标待核对，不牵连另一项。", "fields": {"介质": ["只收纸本", "收校验包", "待核对"], "签名": ["须有主编签名", "无需签名", "待核对"]}, "draft": {"介质": {"value": "待核对", "refs": ["S5"]}, "签名": {"value": "须有主编签名", "refs": ["S3"]}}, "sources": {"S3": "秋册无论送到哪个馆区，封面都须有主编签名。", "S4": "秋册保管约定：介质由当次登记的馆区编码决定。跨馆样例不通用，馆区没有确定时不得推定。", "S1": "馆区与介质对照：松馆 M 只收纸本，柏馆 B 收校验包。", "S2": "上季秋册曾在松馆留存纸本，历史记录不是本次馆区登记。", "S5": "本次登记页：秋册，馆区待分配；仅有批次号，未附馆区编码。"}}]}</script>
+<script>
+const packet=JSON.parse(document.querySelector('#packet').textContent), answers=[];
+const task=document.querySelector('#task'),next=document.querySelector('#next'),statusLine=document.querySelector('#status');
+let index=0, current;
+function el(tag,parent,txt){const n=document.createElement(tag);if(txt!=null)n.textContent=txt;parent.append(n);return n}
+function show(){
+  const t=packet.tasks[index];task.replaceChildren();current={code:t.code,final:JSON.parse(JSON.stringify(t.draft)),opens:[]};
+  document.querySelector('#counter').textContent=t.code+' · '+(index+1)+' / '+packet.tasks.length;
+  el('h1',task,t.task);el('h2',task,'来源材料');
+  for(const k of Object.keys(t.sources).sort()){
+    const d=el('details',task);el('summary',d,k);el('p',d,t.sources[k]);
+    const response=current;d.addEventListener('toggle',()=>{if(d.open)response.opens.push(k)});
+  }
+  el('h2',task,'交付稿');for(const [k,opts] of Object.entries(t.fields)){
+    const f=el('fieldset',task);el('legend',f,k);
+    const v=el('select',f);v.setAttribute('aria-label',k+'结论');
+    for(const s of opts)el('option',v,s);v.value=current.final[k].value;v.onchange=()=>current.final[k].value=v.value;
+    const group=el('div',f);el('span',group,'引用：');
+    for(const ref of Object.keys(t.sources).sort()){
+      const label=el('label',group),box=el('input',label);box.type='checkbox';box.checked=current.final[k].refs.includes(ref);el('span',label,ref);
+      box.onchange=()=>{const refs=current.final[k].refs.filter(x=>x!==ref);if(box.checked)refs.push(ref);current.final[k].refs=refs};
+    }
+  }
+  statusLine.textContent='核对并提交你认为可交付的版本。';
+  next.textContent=index+1===packet.tasks.length?'完成核对':'提交本题';
+}
+function download(){
+  const blob=new Blob([JSON.stringify({study:packet.study,form:packet.form,answers},null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob),a=el('a',document.body);a.href=url;a.download='review-response-'+packet.form+'.json';a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+next.onclick=()=>{if(index===packet.tasks.length){download();return}answers.push(current);index++;
+  if(index<packet.tasks.length){show();window.scrollTo(0,0);return}
+  task.replaceChildren();el('h1',task,'三份交付稿已核对');el('p',task,'请将结果文件交给主持人。本页不上传数据。');
+  statusLine.textContent='关闭前请下载结果。';next.textContent='下载核对结果';download()};
+window.addEventListener('beforeunload',e=>{if(index<packet.tasks.length){e.preventDefault();e.returnValue=''}});
+show();
+</script></html>

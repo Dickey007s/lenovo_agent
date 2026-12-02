@@ -1,0 +1,40 @@
+{
+  "source": "demo2-mixed-meeting-2026-11-21T174456111Z",
+  "source_seconds": 60.28,
+  "clock_offset_seconds": -3.868850800000004,
+  "alignment": "visually inspected source frames",
+  "film_seconds_planned": 25.119999999999997,
+  "intervals": [
+    {
+      "title": "01   会议纪要",
+      "source_begin": 0.36,
+      "source_end": 5.8,
+      "film_begin": 0.0
+    },
+    {
+      "title": "02   候选与原句",
+      "source_begin": 12.72,
+      "source_end": 17.4,
+      "film_begin": 5.4399999999999995
+    },
+    {
+      "title": "03   确认执行",
+      "source_begin": 17.4,
+      "source_end": 24.0,
+      "film_begin": 10.119999999999997
+    },
+    {
+      "title": "04   查看交付",
+      "source_begin": 51.6,
+      "source_end": 54.0,
+      "film_begin": 16.72
+    },
+    {
+      "title": "05   为什么不委派",
+      "source_begin": 54.0,
+      "source_end": 60.0,
+      "film_begin": 19.119999999999997
+    }
+  ],
+  "playback": "original speed, waiting cut, silent with burned-in captions"
+}
