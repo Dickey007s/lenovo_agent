@@ -38,12 +38,21 @@
           ],
           "selectedTask": 0,
           "heading": "这次，需要完成什么？",
-          "subtitle": "支持单任务证据停点核对（Demo 1）、纪要拆待办与 C-MAV 自适应路由（Demo 2）、或动作风险共驾分级（Demo 3）。",
+          "subtitle": "基于只读原件库精准核验，每一步结论均可溯源至原文位置（支持 Demo 1 证据停点 / Demo 2 C-MAV 自适应路由 / Demo 3 风险共驾）。",
           "prompt": "核对《入职交接清单.xlsx》中王小明的软件开通与生产数据库只读权限申请，对照《部门权限管理规范_v2.docx》，如有与试用期规定冲突处停下由我裁决，其余无冲突项先行整理入职交接单草稿。",
+          "attachments": [
+            { "name": "入职交接清单.xlsx", "ext": "xlsx", "tone": "green" },
+            { "name": "部门权限管理规范_v2.docx", "ext": "docx", "tone": "blue" }
+          ],
           "presets": [
-            { "tag": "规则冲突", "tone": "amber", "title": "入职权限冲突核对", "desc": "交接备注与部门规范冲突 → L3 停点待裁决" },
-            { "tag": "缺材料", "tone": "red", "title": "往来账缺银行回单", "desc": "台账金额缺少回单佐证 → 缺事实暂停" },
-            { "tag": "依据充分", "tone": "green", "title": "外卖 BD 岗位要求摘录", "desc": "JD 第 10–11 行依据充分 → 直接交付" }
+            { "tag": "规则冲突", "tone": "amber", "icon": "shield", "title": "入职权限冲突核对", "desc": "交接备注与部门规范冲突 → L3 停点待裁决" },
+            { "tag": "缺材料", "tone": "red", "icon": "doc", "title": "往来账缺银行回单", "desc": "台账金额缺少回单佐证 → 缺事实暂停" },
+            { "tag": "依据充分", "tone": "green", "icon": "check", "title": "外卖 BD 岗位要求摘录", "desc": "JD 第 10–11 行依据充分 → 直接交付" }
+          ],
+          "trustPillars": [
+            "证据逐字定位 · 零臆测",
+            "零超参不变量门控 · 按需升级",
+            "L0–L5 人机共驾 · 离开不等于同意"
           ],
           "links": [
             { "label": "启动 Control Loop →", "to": "fig5_stop", "variant": "primary" },
@@ -419,6 +428,7 @@
           "statusTone": "amber",
           "statusText": "L4 · 强确认（第 1 版）· AL2",
           "heading": "向外部供应商 wang-supplier@vendor-partner.cn 发送配置采购需求",
+          "riskSpectrum": "L4",
           "factors": [
             { "driver": true, "factor": "状态变化", "val": "外部通信发出 [决定等级]", "basis": "对外发出不可回收的正式采购询价内容", "floor": "L4" },
             { "driver": true, "factor": "影响范围", "val": "外部合作方（1 家供应商）[决定等级]", "basis": "接收方含外部邮箱 wang-supplier@vendor-partner.cn", "floor": "L4" },
@@ -448,6 +458,7 @@
           "statusTone": "green",
           "statusText": "第 2 版已重判：L4 → L3",
           "heading": "案例 C06：对象歧义触发“不明按高 L4”，澄清为内部同事后自动重判为 L3",
+          "riskSpectrum": "L3",
           "columns": [
             { "tone": "amber", "title": "澄清前 · 第 1 版 · L4（“把配置草稿交给王工”）", "body": "• 不明按高：通讯录匹配到 3 位“王工”，含 1 位外部供应商，影响范围先判 L4。\n• 一次只问一件事：此刻只询问“请指定哪位王工”，同时提示“后续还需：强确认”。\n• 已选定：研发组王工（内部同事）" },
             { "tone": "green", "title": "澄清后 · 第 2 版 · L3（研发组王工 · 内部）", "body": "• 变化即重判：版本号升至第 2 版，旧版确认失效；影响范围收敛为“内部 1 人”，等级由 L4 降至 L3。\n• 澄清不是发送：降至 L3 普通确认后，仍需用户明确点击确认按钮后才执行登记。" }
@@ -472,8 +483,8 @@
               "title": "① 状态与完整正文（不折叠）",
               "blocks": [
                 { "tone": "neutral", "title": "收件对象完整展示", "body": "wang-supplier@vendor-partner.cn（外部供应商 · 不可撤回）" },
-                { "tone": "neutral", "title": "正文与附件完整保留", "body": "拟发送 4 台推理服务器配置需求单（第 1 版），包含 CPU/内存规格与交付周期，不含价格与付款承诺。" },
-                { "tone": "blue", "title": "R13 移动规范", "body": "手机端不为版面省略地址、数量或关键版本信息。" }
+                { "tone": "neutral", "title": "正文与附件完整保留", "body": "拟发送 4 台推理服务器配置需求单（第 1 版），包含 CPU/内存规格与交付周期，不含价格与付款承诺。", "attachment": "4台推理服务器规格询价单_v1.pdf" },
+                { "tone": "blue", "title": "R13 移动规范", "body": "手机端不为版面省略地址、数量或关键版本信息。", "shield": true }
               ]
             },
             {

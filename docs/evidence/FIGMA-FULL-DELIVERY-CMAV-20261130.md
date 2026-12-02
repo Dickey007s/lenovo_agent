@@ -75,3 +75,14 @@
   1. **方案 A 云端 Figma**：3 页 15 张高保真桌面/移动界面与 38 条 Prototype 连线已生成并通过 `use_figma` 回读及渲染截图核验（`0` 整页贴图、`100%` `Noto Sans SC` 字体、`0` 文本塌缩/溢出）；Page 1/2 已完成真实 UI 术语同步，Page 3 在 Starter 限额前保留初版可用图层。
   2. **方案 B 本地生成包**：`node docs/设计方案/figma/office-agent-v21-local/build_local_figma.cjs --verify` 在 Node `vm` 模拟 Figma Plugin API 下验证通过（3 页、15 个画板、幂等防覆盖）；`code.js` 与 `refresh_demo2_design_screenshots.cjs` 均通过语法与 `--help` 检查。
 - **未代签事项**：本交付未修改 `apps/web/` 与 `services/api/`（避让另一并发对话的界面样式修改）；未覆盖原 `docs/设计方案/screenshots/` 截图（待最终样式定稿后由用户执行 `--apply`）；真实用户理解测试、Figma 桌面端实机 `.fig` 导出及合同“个人出行”范围变更书面签认仍各自单列。
+
+---
+
+## 6. 2026-12-02 v4.0 旗舰视觉升级与导出复核
+
+- **视觉概念探索**：调用内置高清图像生成子代理（非外部 `gpt-image2.5`）生成 4 张旗舰级 UI 视觉参考稿（Demo 1 三栏工作台、Demo 2 `C-MAV v2.1` 3-Agent 并行拓扑、Demo 3 Risk Lens 安全驾驶舱、Demo 3 iPhone 16 Pro 移动端三连屏），仅作视觉设计语言参考，未向 Figma 贴入任何整页截图。
+- **本地零额度旗舰包升级（`docs/设计方案/figma/office-agent-v21-local/`）**：
+  - 全部 16 屏升级至 v4.0 旗舰视觉体系（瓷白画布 `#F4F6FB`、多层柔和投影、蓝紫渐变 CTA、SVG 图标、3-Agent 异质并行渐变卡 + SVG 双分支贝塞尔合流曲线 + 迷你幻灯片差分缩略图、Risk Lens `L0–L5` 风险光谱条与 5 点严重度指示器、iPhone 16 Pro 灵动岛移动端三连屏）。
+  - `node docs/设计方案/figma/office-agent-v21-local/build_local_figma.cjs --verify` 验证通过（3 页、16 屏、幂等防覆盖），`code.js` 语法检查通过。
+  - 重新导出 16 张高清 PNG（`exports/png/01_fig4_entry.png` – `16_fig_guide.png`）与 16 页高清 PDF（`exports/办公Agent_Figma高保真交互原型_v3.0.pdf`），已完成 6 张核心屏目视复核并修复两处微瑕（`10_fig12a_fastpath.png` 双勾选符号与左侧栏底部沙箱标签单字换行）。
+- **云端 Figma MCP 状态（透明记录）**：对云端文件 `6MqWYuOMFMAuOBmaHMyIDm` 发起 `create_session`（`f05904ec-c746-491c-8f73-df01c0b9c132`）后执行并行 `use_figma` 重建时，Figma Starter 账号触发套餐 MCP 调用次数上限（`You've reached the Figma MCP tool call limit on the Starter plan`）；已按零额度方案 B 完整交付 `code.js`（可在 Figma 桌面端零额度一键生成全部 16 屏原生可编辑矢量图层并保存 `.fig`）、交互预览 `review.html` 及全套高清 PDF/PNG。
