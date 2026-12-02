@@ -348,6 +348,17 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus
 .file-meta b, .file-meta span { padding: 5px 7px; color: var(--ink-soft); background: #eef2f5; font-size: 11px; white-space: nowrap; }
 .file-meta b { color: var(--green); background: var(--green-soft); }
 .table-preview { max-height: 510px; overflow: auto; background: #fff; }
+.anchored-row-fields { padding: 10px 14px; border-block-end: 1px solid #dbe3e6; color: #24333a; }
+.anchored-row-fields summary { font-weight: 600; cursor: pointer; }
+.anchored-row-fields fieldset { display: flex; flex-wrap: wrap; gap: 4px 16px; min-width: 0; border: 0; margin: 12px 0 0; padding: 0; }
+.anchored-row-fields legend { color: #52616a; padding: 0 0 4px; }
+.anchored-row-fields label { display: inline-flex; align-items: baseline; gap: 6px; padding: 5px 0; overflow-wrap: anywhere; }
+.anchored-row-fields input { flex: none; }
+.anchored-row-fields dl { margin: 8px 0 0; }
+.anchored-row-fields dl div { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.4fr); gap: 10px; padding: 6px 0; border-top: 1px solid #e3e9e8; }
+.anchored-row-fields dt, .anchored-row-fields dd { margin: 0; overflow-wrap: anywhere; }
+.anchored-row-fields dd { font-weight: 600; white-space: pre-wrap; font-variant-numeric: tabular-nums; }
+.anchored-row-fields em { font-weight: 400; color: #52616a; font-style: normal; }
 .table-preview table { min-width: 900px; width: max-content; border-collapse: separate; border-spacing: 0; }
 .table-preview th, .table-preview td { max-width: 280px; padding: 9px 11px; border-right: 1px solid #ebedf0; border-bottom: 1px solid #ebedf0; text-align: left; font-size: 13px; line-height: 1.45; white-space: nowrap; }
 .table-preview thead th { position: sticky; top: 0; z-index: 2; color: #46515d; background: #f3f5f7; font-weight: 700; }

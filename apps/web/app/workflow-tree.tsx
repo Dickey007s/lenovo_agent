@@ -17,6 +17,7 @@ export type WorkflowNode = {
   node_id: string; label: string; kind: string; status: WorkflowStatus; status_label: string;
   actor: "agent" | "human" | "system"; actor_label: string; summary: string;
   facts: string[]; sources: string[]; depends_on: string[]; assessment: WorkflowAssessment;
+  source_coverage?: { label: string; status: "planned" | "covered" | "outstanding" }[];
   ref_id: string | null; ref_kind: "judgment" | "source_choice" | "missing" | "start" | null;
   // 上一轮留下、这一轮还没处理的待办
   carried: boolean;
@@ -30,6 +31,11 @@ export type WorkflowGraph = {
   state: { status: "running" | "waiting_human" | "done" | "failed" | "stopped"; label: string; can_interrupt: boolean; agent_count: number; delegated_count: number };
   swarm: boolean; waves: WorkflowWave[];
 };
+
+export const isPendingJudgment = (node: WorkflowNode) => node.kind === "human_gate"
+  && node.status === "waiting_human" && node.actor === "human" && node.ref_kind === "judgment" && Boolean(node.ref_id);
+
+export type JudgmentJump = { nodeId: string; trigger: HTMLButtonElement };
 
 const STATUSES: WorkflowStatus[] = ["pending", "running", "done", "waiting_human", "failed", "stopped"];
 const text = (value: unknown, fallback = "") => typeof value === "string" ? value : fallback;
@@ -49,6 +55,11 @@ export function normalizeWorkflow(value: unknown): WorkflowGraph | null {
       node_id: text(node.node_id), label: text(node.label), kind: text(node.kind), status: node.status as WorkflowStatus,
       status_label: text(node.status_label), actor: node.actor === "human" || node.actor === "system" ? node.actor : "agent",
       actor_label: text(node.actor_label), summary: text(node.summary), facts: list(node.facts), sources: list(node.sources), depends_on: list(node.depends_on),
+      source_coverage: Array.isArray(node.source_coverage) ? node.source_coverage.flatMap(s => {
+        if (!s || typeof s.label !== "string" || !s.label) return [];
+        const status = s.status === "covered" || s.status === "outstanding" ? s.status : "planned";
+        return [{ label: s.label, status }];
+      }) : undefined,
       ref_id: typeof node.ref_id === "string" ? node.ref_id : null,
       carried: node.carried === true,
       run_sequence: typeof node.run_sequence === "number" ? node.run_sequence : 1,
@@ -113,20 +124,59 @@ function layout(graph: WorkflowGraph) {
 
 const STATE_CLASS: Record<WorkflowGraph["state"]["status"], string> = { running: "is-running", waiting_human: "is-waiting", done: "is-done", failed: "is-failed", stopped: "is-failed" };
 
-export function WorkflowTree({ graph, onInterrupt, interruptBusy = false, compact = false, title = "任务流程", focusId = null }: {
+function NodeRecords({ node }: { node: WorkflowNode }) {
+  const unit = node.kind === "work_unit";
+  const facts = unit ? node.facts.filter(fact => !/^依据：\d+ 份文件$/.test(fact)) : node.facts;
+  const files = node.source_coverage ?? [];
+  const ordered = [...files.filter(s => s.status === "outstanding"), ...files.filter(s => s.status !== "outstanding")];
+  const shown = Math.max(3, files.filter(s => s.status === "outstanding").length);
+  const rows = (items: typeof files) => <ul className="wf-source-status">{items.map((s, i) => <li key={i}><span>{s.label}</span>
+    <b data-coverage={s.status}>{{covered: "已有覆盖记录", outstanding: "仍待核对", planned: "列入计划"}[s.status]}</b></li>)}</ul>;
+  return <>
+    {facts.length > 0 && <><h4>{unit ? "节点记录" : "执行信息"}</h4><ul className="wf-facts">{facts.map((fact, i) => <li key={i}>{fact}</li>)}</ul></>}
+    {unit && files.length > 0 ? <>
+      <h4>来源核对</h4>
+      {rows(ordered.slice(0, shown))}
+      {ordered.length > shown && <details key={node.node_id} className="wf-risk-details"><summary>其余 {ordered.length - shown} 份资料</summary>{rows(ordered.slice(shown))}</details>}
+    </> : node.sources.length > 0 && <><h4>{unit ? "计划使用的资料" : "依据文件"}</h4><ul className="wf-facts">{node.sources.map((item, i) => <li key={i}>{item}</li>)}</ul>
+      {unit && <p className="wf-note">本记录未提供逐份核对状态。</p>}</>}
+  </>;
+}
+
+function RiskDetails({ node }: { node: WorkflowNode }) {
+  return <>
+    <h4>八个维度怎么看这一步</h4>
+    <ul className="wf-dims">{node.assessment.dimensions.map(item => <li key={item.key} className={item.drives_level ? "is-driver" : ""}><b>{item.label}{item.drives_level && <em>决定等级</em>}</b><span>{item.finding}</span></li>)}</ul>
+    {node.assessment.judgement && <><h4>五个因子怎样定级</h4><JudgementPanel judgement={node.assessment.judgement} /></>}
+    <p className="wf-note">{node.assessment.judgement
+      ? "等级由五个判定因子取下限、按合并规则得出；八个维度用于说明这一步。"
+      : "这一步是等待人处理的环节，等级取手册中该介入方式的默认约定。"}{node.assessment.rules.length > 0 && <> 对应规则：{node.assessment.rules.join("、")}。</>}</p>
+  </>;
+}
+
+export function WorkflowTree({ graph: sourceGraph, onInterrupt, interruptBusy = false, compact = false, title = "任务流程", focusId = null, judgmentJump = null, clearJump, endedWithoutDelivery = false }: {
   graph: WorkflowGraph; onInterrupt?: () => void; interruptBusy?: boolean; compact?: boolean; title?: string; focusId?: string | null;
+  judgmentJump?: JudgmentJump | null; clearJump?: () => void; endedWithoutDelivery?: boolean;
 }) {
+  const incompleteDelivery = endedWithoutDelivery && sourceGraph.state.status === "done";
+  const graph = useMemo(() => incompleteDelivery ? {
+    ...sourceGraph,
+    nodes: sourceGraph.nodes.map(node => node.kind === "deliver" && node.status === "done"
+      ? { ...node, label: "汇总核对", status_label: "未完成交付" } : node),
+  } : sourceGraph, [sourceGraph, incompleteDelivery]);
   const { placed, width, height } = useMemo(() => layout(graph), [graph]);
   const byId = useMemo(() => new Map(placed.map(item => [item.node.node_id, item])), [placed]);
   const [hover, setHover] = useState<{ id: string; rect: DOMRect } | null>(null);
   const [pinned, setPinned] = useState<{ id: string; rect: DOMRect } | null>(null);
-  const [detailId, setDetailId] = useState<string | null>(null);
+  const [localDetailId, setLocalDetailId] = useState<string | null>(null);
+  const detailId = judgmentJump?.nodeId ?? localDetailId;
+  const detailRegion = useRef<HTMLElement | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const root = useRef<HTMLElement | null>(null);
   const scroller = useRef<HTMLDivElement | null>(null);
   const cardNode = pinned ?? hover;
-  const card = cardNode ? graph.nodes.find(node => node.node_id === cardNode.id) : undefined;
-  const detail = detailId ? graph.nodes.find(node => node.node_id === detailId) : undefined;
+  const card = !judgmentJump && cardNode ? graph.nodes.find(node => node.node_id === cardNode.id) : undefined;
+  const detail = detailId ? graph.nodes.find(node => node.node_id === detailId && (!judgmentJump || isPendingJudgment(node))) : undefined;
 
   const leave = () => { if (timer.current) clearTimeout(timer.current); timer.current = setTimeout(() => setHover(null), 140); };
   const enter = (id: string, element: HTMLElement) => { if (timer.current) clearTimeout(timer.current); setHover({ id, rect: element.getBoundingClientRect() }); };
@@ -143,11 +193,24 @@ export function WorkflowTree({ graph, onInterrupt, interruptBusy = false, compac
   useEffect(() => {
     const box = scroller.current;
     if (!box || box.scrollWidth <= box.clientWidth + 4) return;
-    const target = placed.find(item => item.node.status === "waiting_human") ?? placed.find(item => item.node.kind === "deliver");
+    const target = placed.find(item => item.node.status === "waiting_human")
+      ?? placed.find(item => item.node.status === "running")
+      ?? placed.find(item => item.node.kind === "deliver");
     if (target) box.scrollTo({ left: Math.max(0, target.x + NODE_W / 2 - box.clientWidth / 2), behavior: "smooth" });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [shape]);
-  useEffect(() => { if (detailId && !graph.nodes.some(node => node.node_id === detailId)) setDetailId(null); }, [graph, detailId]);
+  useEffect(() => { if (localDetailId && !graph.nodes.some(node => node.node_id === localDetailId)) setLocalDetailId(null); }, [graph, localDetailId]);
+  useEffect(() => {
+    if (judgmentJump) {
+      setLocalDetailId(null); setPinned(null); setHover(null);
+      detailRegion.current?.focus();
+    }
+  }, [judgmentJump]);
+  useEffect(() => { if (judgmentJump && !detail) clearJump?.(); }, [judgmentJump, detail, clearJump]);
+  function closeDetail() {
+    setLocalDetailId(null);
+    if (judgmentJump) { clearJump?.(); judgmentJump.trigger.focus(); }
+  }
 
   const cardStyle = cardNode ? (() => {
     const left = Math.min(Math.max(8, cardNode.rect.left + cardNode.rect.width / 2 - 150), (typeof window === "undefined" ? 1200 : window.innerWidth) - 308);
@@ -160,12 +223,12 @@ export function WorkflowTree({ graph, onInterrupt, interruptBusy = false, compac
     <header className="wf-head">
       <h3>{title}</h3>
       <div className="wf-head-right">
-        <span className="wf-agents" title={graph.mode === "office_action" ? "固定规则直接办理，不调用大模型" : graph.swarm ? `1 个主 Agent + ${graph.state.delegated_count} 个子 Agent（演示编排：每个工作项由一个子 Agent 承担）` : `${graph.state.agent_count} 个 Agent（含 ${graph.state.delegated_count} 个委派）`}>
+        <span className="wf-agents" title={graph.mode === "office_action" ? "固定规则直接办理，不调用大模型" : `${graph.state.agent_count} 个 Agent（含 ${graph.state.delegated_count} 个有调用回执的委派）`}>
           {Array.from({ length: Math.min(graph.state.agent_count, 6) }).map((_, index) => <IconRobot key={index} aria-hidden="true" />)}
           {graph.state.agent_count === 0 ? <em>固定规则</em> : <em>×{graph.state.agent_count}</em>}
-          {graph.swarm && <em className="wf-swarm-tag">蜂群 · 演示编排</em>}
+          {graph.swarm && <em className="wf-swarm-tag">依赖波次</em>}
         </span>
-        <span className={`wf-state ${STATE_CLASS[graph.state.status]}`}>任务状态 · {graph.state.label}</span>
+        <span className={`wf-state ${incompleteDelivery ? "" : STATE_CLASS[graph.state.status]}`}>{incompleteDelivery ? "执行已结束 · 尚未完成交付" : `任务状态 · ${graph.state.label}`}</span>
       </div>
     </header>
     <div className="wf-scroll" ref={scroller}>
@@ -186,11 +249,11 @@ export function WorkflowTree({ graph, onInterrupt, interruptBusy = false, compac
         {placed.map(({ node, x, y }) => <div key={node.node_id} className="wf-slot" style={{ left: x, top: y, width: NODE_W, height: NODE_H }}>
           {node.status === "running" && <span className="wf-actor is-agent" title={node.actor_label}><IconRobot aria-hidden="true" /></span>}
           {node.status === "waiting_human" && <span className="wf-actor is-human" title="需要你处理"><IconUser aria-hidden="true" /></span>}
-          <button type="button" className={`wf-node is-${node.status}${focusId === node.node_id ? " is-focus" : ""}`} data-node={node.node_id} aria-label={`${node.label}，${node.status_label}，风险等级 ${node.assessment.risk_level}`}
+          <button type="button" className={`wf-node is-${incompleteDelivery && node.kind === "deliver" && node.status === "done" ? "ended" : node.status}${focusId === node.node_id ? " is-focus" : ""}`} data-node={node.node_id} aria-label={`${node.label}，${node.status_label}，风险等级 ${node.assessment.risk_level}`}
             aria-expanded={detailId === node.node_id}
             onMouseEnter={event => enter(node.node_id, event.currentTarget)} onMouseLeave={leave}
             onFocus={event => enter(node.node_id, event.currentTarget)} onBlur={leave}
-            onClick={event => { const rect = event.currentTarget.getBoundingClientRect(); setPinned(current => current?.id === node.node_id ? null : { id: node.node_id, rect }); }}>
+            onClick={event => { if (judgmentJump) clearJump?.(); const rect = event.currentTarget.getBoundingClientRect(); setPinned(current => current?.id === node.node_id ? null : { id: node.node_id, rect }); }}>
             <b className={`wf-risk level-${node.assessment.risk_level}`}>{node.assessment.risk_level}</b>
             <span className="wf-label">{node.label}</span>
             <small>{graph.swarm && node.kind === "work_unit" ? `${node.actor_label} · ${node.status_label}` : node.status_label}</small>
@@ -203,28 +266,25 @@ export function WorkflowTree({ graph, onInterrupt, interruptBusy = false, compac
       <div className="wf-card-top"><strong>{card.label}</strong><span className={`wf-chip is-${card.status}`}>{card.status_label}</span></div>
       <div className="wf-card-risk"><b className={`wf-risk level-${card.assessment.risk_level}`}>{card.assessment.risk_level}</b><span>{card.assessment.risk_title} · {card.assessment.autonomy_level} {card.assessment.autonomy_title}</span></div>
       <p>{card.summary || card.assessment.collaboration}</p>
-      <button type="button" onClick={() => { setDetailId(card.node_id); setPinned(null); setHover(null); }}>查看详情</button>
+      <button type="button" onClick={() => { setLocalDetailId(card.node_id); setPinned(null); setHover(null); }}>查看详情</button>
     </div>}
-    {detail && <section className="wf-detail" aria-label={`${detail.label} 详情`}>
+    {detail && <section ref={detailRegion} tabIndex={-1} className="wf-detail" aria-label={`${detail.label} 详情`}>
       <header>
         <div><strong>{detail.label}</strong><span className={`wf-chip is-${detail.status}`}>{detail.status_label}</span></div>
-        <button type="button" aria-label="关闭详情" onClick={() => setDetailId(null)}><IconX aria-hidden="true" /></button>
+        <button type="button" aria-label="关闭详情" onClick={closeDetail}><IconX aria-hidden="true" /></button>
       </header>
       <p className="wf-detail-level"><b className={`wf-risk level-${detail.assessment.risk_level}`}>{detail.assessment.risk_level}</b>{detail.assessment.risk_title}<span>自主程度 {detail.assessment.autonomy_level} · {detail.assessment.autonomy_title}</span></p>
-      {detail.summary && <p>{detail.summary}</p>}
+      {detail.summary && <>{detail.kind === "work_unit" && <h4>本步目标</h4>}<p>{detail.summary}</p></>}
+      {detail.kind === "work_unit" && <NodeRecords node={detail}/>}
       <dl className="wf-collab">
         <div><dt>默认协作方式</dt><dd>{detail.assessment.collaboration}</dd></div>
         <div><dt>你接管的时点</dt><dd>{detail.assessment.takeover_point}</dd></div>
         <div><dt>设计重点</dt><dd>{detail.assessment.design_focus}</dd></div>
       </dl>
-      <h4>八个维度怎么看这一步</h4>
-      <ul className="wf-dims">{detail.assessment.dimensions.map(item => <li key={item.key} className={item.drives_level ? "is-driver" : ""}><b>{item.label}{item.drives_level && <em>决定等级</em>}</b><span>{item.finding}</span></li>)}</ul>
-      {detail.facts.length > 0 && <><h4>执行信息</h4><ul className="wf-facts">{detail.facts.map((item, index) => <li key={index}>{item}</li>)}</ul></>}
-      {detail.sources.length > 0 && <><h4>依据文件</h4><ul className="wf-facts">{detail.sources.map((item, index) => <li key={index}>{item}</li>)}</ul></>}
-      {detail.assessment.judgement && <><h4>五个因子怎样定级</h4><JudgementPanel judgement={detail.assessment.judgement} /></>}
-      <p className="wf-note">{detail.assessment.judgement
-        ? "等级由五个判定因子取下限、按合并规则得出；八个维度用于说明这一步。"
-        : "这一步是等待人处理的环节，等级取手册中该介入方式的默认约定。"}{detail.assessment.rules.length > 0 && <> 对应规则：{detail.assessment.rules.join("、")}。</>}</p>
+      {detail.kind !== "work_unit" && <NodeRecords node={detail}/>}
+      {compact && detail.kind === "work_unit"
+        ? <details key={detail.node_id} className="wf-risk-details"><summary>风险判定依据</summary><RiskDetails node={detail}/></details>
+        : <RiskDetails node={detail}/>}
     </section>}
   </section>;
 }

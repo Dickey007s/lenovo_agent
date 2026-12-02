@@ -45,6 +45,11 @@
 .office-actions-unified :is(.office-action-review, .office-decision) legend { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
 .office-actions.office-actions-unified label.office-check { min-height: 36px; padding: 5px 0; margin: 7px 0; font-size: 14px; }
 .office-actions-unified :is(.office-check, .office-choice) input { width: 18px; height: 18px; accent-color: #2460ed; }
+.office-actions.office-actions-unified .office-check-facts { margin: 0 0 12px; }
+.office-check-fact { border-bottom: 1px solid #e2e6e9; padding: 10px 0 3px; min-width: 0; }
+.office-check-fact > strong { color: #52606c; font-size: 13px; }
+.office-check-value { margin: 3px 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 15px; line-height: 1.55; }
+.office-actions.office-actions-unified .office-check-fact label.office-check { width: fit-content; max-width: 100%; min-height: 44px; margin: 0; align-items: center; cursor: pointer; }
 .office-actions-unified .office-comparison article { padding: 0; border: 0; border-radius: 0; }
 .office-actions-unified .office-comparison article + article { border-left: 1px solid #e5e8ee; padding-left: 18px; }
 .office-actions.office-actions-unified label.office-choice { display: inline-flex; width: auto; margin-right: 12px; padding: 10px 14px; border-radius: 5px; min-height: 40px; }
@@ -68,6 +73,9 @@
 .office-level-case small { color: #66758a; font-size: 12px; }
 .office-example-boundary { flex-direction: column; align-items: flex-start; gap: 4px; }
 .office-example-boundary p { margin: 0; color: #4a5b73; font-size: 13px; line-height: 1.6; }
+.office-composer .office-case-sketch { display: block; width: min(100%, 350px); height: auto; margin-block: 4px 8px; }
+.office-example-boundary details { max-width: 100%; }
+.office-example-boundary summary { cursor: pointer; }
 details.office-legacy-examples { margin: 10px 0 0; }
 @media (max-width: 700px) {
   .office-actions-unified .office-action-form-heading { grid-template-columns: minmax(0, 1fr); gap: 0; }

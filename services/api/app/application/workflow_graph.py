@@ -41,6 +41,11 @@ _TERMINAL = {"completed", "failed", "stopped", "budget_exhausted", "user_stopped
 _HUMAN_WAIT = {"waiting_input", "ready_to_execute", "awaiting_confirmation"}
 
 
+class WorkflowSourceCoverage(BaseModel):
+    label: str
+    status: Literal["planned", "covered", "outstanding"]
+
+
 class WorkflowNode(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -54,6 +59,7 @@ class WorkflowNode(BaseModel):
     summary: str = Field(default="", max_length=400)
     facts: list[str] = Field(default_factory=list, max_length=8)
     sources: list[str] = Field(default_factory=list, max_length=12)
+    source_coverage: list[WorkflowSourceCoverage] = Field(default_factory=list, max_length=100)
     depends_on: list[str] = Field(default_factory=list, max_length=12)
     branch_id: str | None = None
     # human_gate nodes: which finding / request / missing requirement this is
@@ -244,17 +250,25 @@ def build_control_loop_workflow(
     open_decision_branch_ids: set[str],
     allowed_file_count: int,
     human_items: Iterable[HumanItem] = (),
+    readonly_scope_blocked: bool = False,
     swarm: bool = False,
+    added_only_branch_ids: set[str] | None = None,
 ) -> WorkflowGraph:
     state_status, state_label = _run_state(status, control_state)
     terminal_failure = state_status in {"failed", "stopped"}
     by_unit = {branch.unit_id: branch for branch in branches}
     workers = list(worker_runs)
     adaptive = topology_mode == "adaptive_readonly_workers"
-    delegated = len({item.worker_run_id for item in workers}) if adaptive else 0
+    # A primary item can use the Worker ledger without becoming a delegated Agent.
+    # After a single-agent expansion only the actually called additions count.
+    def delegated_branch(branch_id: str | None) -> bool:
+        return adaptive and (added_only_branch_ids is None or branch_id in added_only_branch_ids)
+
+    delegated = len({item.worker_run_id for item in workers if getattr(item, "model_called", False)
+                     and delegated_branch(item.branch_id)})
     gates = list(human_items)
     # Adaptive workers are admitted but not yet started: the first wave waits for the person's go-ahead.
-    await_start = adaptive and status == "waiting_input" and not workers and plan is not None
+    await_start = not readonly_scope_blocked and adaptive and status == "waiting_input" and not workers and plan is not None
     start_units: list[str] = []
 
     nodes: list[WorkflowNode] = []
@@ -302,13 +316,28 @@ def build_control_loop_workflow(
                     node_status, node_label = "waiting_human", "等你处理"
                 if getattr(branch, "requires_human_gate", False) and node_status == "waiting_human":
                     node_label = "等你确认"
+            if readonly_scope_blocked and node_status in {"pending", "running"}:
+                node_status, node_label = "pending", "本轮未启动"
             sources = [ref_to_label.get(ref, "公开办公文件") for ref in unit.input_file_refs][:12]
-            facts = [f"工具：{TOOL_LABELS.get(unit.tool, unit.tool)}", f"依据：{len(unit.input_file_refs)} 份文件"]
-            if branch is not None and branch.missing_file_refs:
-                facts.append(f"{len(branch.missing_file_refs)} 份文件尚未核对")
+            verified = set(getattr(branch, "verified_file_refs", ()))
+            missing = set(getattr(branch, "missing_file_refs", ()))
+            coverage = [
+                WorkflowSourceCoverage(label=ref_to_label.get(ref, "公开办公文件"),
+                    status="outstanding" if ref in missing else "covered" if ref in verified else "planned")
+                for ref in unit.input_file_refs
+            ]
+            facts = [f"计划工具：{TOOL_LABELS.get(unit.tool, unit.tool)}"]
+            if readonly_scope_blocked and node_status == "pending":
+                facts.append("本轮计划含人工判断或写入要求，未启动自动分析。")
+            if branch is not None:
+                receipts = {w.worker_run_id: w for w in workers if getattr(w, "branch_id", None) == branch.branch_id}
+                if receipts:
+                    adopted = sum(getattr(w, "outcome", None) == "adopted" and
+                                  getattr(w, "output_used", False) for w in receipts.values())
+                    facts.append(f"本步执行回执：{len(receipts)} 条，已采用结果 {adopted} 条")
             if node_label == "等待前序":
                 facts.append("前序工作完成后才会开始")
-            agent_label = f"子 Agent {len(unit_ids) + 1}" if swarm else "只读 Worker" if adaptive else "主 Agent"
+            agent_label = "只读 Worker" if delegated_branch(branch.branch_id if branch else None) else "主 Agent"
             nodes.append(
                 WorkflowNode(
                     node_id=unit.unit_id,
@@ -321,6 +350,7 @@ def build_control_loop_workflow(
                     summary=_short(unit.objective, 200),
                     facts=facts,
                     sources=sources,
+                    source_coverage=coverage,
                     depends_on=list(unit.depends_on),
                     branch_id=branch.branch_id if branch is not None else None,
                     assessment=assess_analysis_unit(
@@ -424,7 +454,9 @@ def build_control_loop_workflow(
             for parent in parents:
                 edges.append(WorkflowEdge(source=parent, target=node_id))
                 leaves.discard(parent)
-    if start_gate:
+    if readonly_scope_blocked:
+        state_label = "超出只读范围"
+    elif start_gate:
         state_label = _GATE_LABEL["start"]
         if state_status in {"done", "running"}:
             state_status = "waiting_human"
@@ -466,8 +498,8 @@ def build_control_loop_workflow(
         edges.append(WorkflowEdge(source=source, target="deliver"))
 
     waves: list[WorkflowWave] = []
-    if swarm and unit_nodes:
-        # Each work unit is one sub-agent; units with no unfinished dependency go out together.
+    if swarm and len(unit_nodes) > 1:
+        # Waves describe planned dependencies, not concurrency or executed workers.
         depth: dict[str, int] = {}
         by_id = {node.node_id: node for node in unit_nodes}
 
@@ -494,12 +526,11 @@ def build_control_loop_workflow(
             waves.append(
                 WorkflowWave(
                     index=index + 1,
-                    label=f"第 {index + 1} 波 · {len(members)} 个子 Agent 并行",
+                    label=f"第 {index + 1} 波 · {len(members)} 项工作",
                     status=wave_status,
                     node_ids=[node.node_id for node in members],
                 )
             )
-        delegated = len(unit_nodes)
 
     return WorkflowGraph(
         mode="control_loop",
@@ -702,7 +733,7 @@ def merge_task_tree(
         )
     for index, wave in enumerate(waves, start=1):
         wave.index = index
-        wave.label = f"第 {index} 波 · {len(wave.node_ids)} 个子 Agent 并行"
+        wave.label = f"第 {index} 波 · {len(wave.node_ids)} 项工作"
     state = current.state.model_copy(
         update={
             "agent_count": max(current.state.agent_count, prior.state.agent_count),

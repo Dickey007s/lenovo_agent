@@ -1,0 +1,45 @@
+FROM officeval-lab:noble-v1
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    SAL_DISABLEGL=1 \
+    SAL_DISABLESKIA=1 \
+    SAL_SKIA=raster \
+    SAL_DISABLE_OPENCL=1
+
+RUN apt-get update -qq \
+    && apt-get install -y --no-install-recommends \
+        python3-pip \
+        fonts-liberation2 \
+        fonts-noto-core \
+        qpdf \
+        ripgrep \
+        unzip \
+        zip \
+    && rm -rf /var/lib/apt/lists/* \
+    && fc-cache -f
+
+RUN python3 -m pip install --break-system-packages --no-cache-dir \
+        -i https://pypi.tuna.tsinghua.edu.cn/simple \
+        --timeout 120 --retries 5 \
+        PyMuPDF \
+        pdfplumber \
+        pypdf \
+        XlsxWriter \
+        numpy \
+        pandas \
+        matplotlib \
+        scipy \
+        opencv-python-headless \
+        onnxruntime \
+        pyclipper \
+        shapely \
+        PyYAML \
+        six \
+        tqdm \
+    && python3 -m pip install --break-system-packages --no-cache-dir \
+        -i https://pypi.tuna.tsinghua.edu.cn/simple \
+        --no-deps \
+        rapidocr-onnxruntime \
+    && python3 -c "import docx, openpyxl, pptx, lxml, PIL, reportlab, fitz, pdfplumber, pypdf, xlsxwriter, numpy, pandas, matplotlib, scipy, cv2, rapidocr_onnxruntime; print('OFFICEVAL_V2_READY')"

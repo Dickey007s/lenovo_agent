@@ -82,7 +82,7 @@ export function UnifiedWorkbench({ space, onSpace, run, runs, loading, locked, h
       <button className="unified-new" onClick={onNew} disabled={locked}><IconPlus aria-hidden="true"/>新建任务</button>
       <p className="unified-label">工作区</p>
       <nav aria-label="演示工作区">{WORKBENCH_SPACES.map(item => <button key={item.id} aria-current={space === item.id ? "page" : undefined} disabled={locked} onClick={() => { onSpace(item.id); setNavigationOpen(false); }}><IconFolder aria-hidden="true"/><span>{item.label}</span></button>)}</nav>
-      <label className={`unified-sim${simulated ? " is-on" : ""}`} title="打开后，新提交的任务用本地规则模拟拆分与分析，不调用模型，几秒内出结果；内容只是按关键词摘出原文，不是真实分析。">
+      <label className={`unified-sim${simulated ? " is-on" : ""}`} title="新任务使用本地规则演示拆分与分析">
         <input type="checkbox" role="switch" checked={simulated} disabled={locked} onChange={event => setSimulated(event.target.checked)}/>
         <span><strong>演示模式</strong><small>{simulated ? "已开启 · 不调用模型" : "关闭 · 调用真实模型"}</small></span>
       </label>

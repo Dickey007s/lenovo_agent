@@ -1,5 +1,17 @@
 # Office Agent V0.2 architecture
 
+Explicit listed meeting actions go through a deterministic text intake before the existing split paths. Only selected instructions enter the existing read-only Run path. Import provenance is client-local and is not a Run evidence anchor. [DR-0127](decisions/DR-0127-import-listed-meeting-actions.md).
+
+The provider HTTP client policy can be selected explicitly per API process with `LLM_TRUST_ENV`. It defaults to honoring HTTPX environment configuration; it does not change TLS verification, authorization, evidence checks or retry budgets. [DR-0126](decisions/DR-0126-opt-in-model-transport-policy.md).
+
+For the exact two-workbook feature extraction contract, Analyst receives server-bound rows and requested columns. The candidate's file, unit and value must match; published text and evidence labels are rebuilt from the approved cells. [DR-0124](decisions/DR-0124-bind-feature-extract-to-source-cells.md).
+
+The intake parser links an explicitly owned tracking row to at most one complete matching decision entry before nomination. It does not cluster by owner or decide worker topology. [DR-0123](decisions/DR-0123-bind-repeated-handoff-to-tracking-row.md).
+
+For supported structured minutes, the model nominates source rows. The server owns their topic, source text and conditional timing. Future checks are not Task inputs or scheduled work. [DR-0122](decisions/DR-0122-topic-and-trigger-bound-intake.md).
+
+[交付单位绑定](decisions/DR-0116-bind-delivery-units-before-dispatch.md)在只读候选层完成，先于用户确认与 Topology Admission。交付物包含三个事实不等于计划有三个独立分支。
+
 ## DR-0098 Prepared Action Inputs
 
 Twelve synthetic example inputs use the original OfficeActionWorkbench form and fixed server policy. The browser catalog carries presenter/test metadata separately from ActionInput; only input is submitted. No new runtime, policy, permission, model or workspace import. See [DR-0098](decisions/DR-0098-demo3-ready-boundary-examples.md).
@@ -27,7 +39,7 @@ The browser groups actual WorkUnits by dependency depth, resolving work_unit_id/
 
 ## DR-0089 Todo Outcome Projection
 
-Todo summaries reuse the responsibility projection; admission, active work, called receipts and adopted analysis remain separate. Work-package output joins the latest Contribution by ID, Branch and current attempt. The browser keeps its batch composer mounted across detail/space navigation, not across refresh. No Runtime, admission policy, store or permission change. See DR-0089/Evidence.
+Todo summaries reuse the responsibility projection; admission and execution receipts are separate fields in each row. Pre-reserved work is not counted as running; a primary Worker receipt is not a second Agent. Work-package output joins the latest Contribution by ID, Branch and current attempt. The browser keeps its batch composer mounted across detail/space navigation, not across refresh. No Runtime, admission policy, store or permission change. See DR-0089 and [DR-0125](decisions/DR-0125-separate-todo-route-and-execution-receipt.md).
 
 ## DR-0088 Evidence-Based Responsibility Projection
 

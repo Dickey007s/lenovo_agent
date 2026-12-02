@@ -206,6 +206,12 @@
 .todo-batch > header { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; }
 .todo-batch > header > div > span { color: #647187; font-size: 12px; }
 .todo-total { margin-left: auto; white-space: nowrap; }
+.todo-decisions { margin-top: 14px; padding: 6px 12px; border-left: 3px solid #bf790e; background: #fffaf0; font-size: 14px; }
+.todo-decisions > strong { color: #724b14; font-weight: 600; }
+.todo-decisions ul { list-style: none; margin: 2px 0 0; padding: 0; }
+.todo-decisions button { display: flex; align-items: center; gap: 8px; max-width: 100%; padding: 7px 0; border: 0; background: transparent; color: #244985; text-align: left; font: inherit; overflow-wrap: anywhere; cursor: pointer; }
+.todo-decisions button > span, .todo-decisions button > svg { flex: none; }
+.todo-decisions button > svg { width: 16px; height: 16px; }
 .todo-batch header > span { color: #647187; font-size: 13px; }
 .todo-batch h1 { font-size: 24px; margin: 8px 0; font-weight: 600; }
 .todo-batch header p, .todo-batch footer p { color: #647187; font-size: 13px; line-height: 1.7; }
@@ -214,6 +220,12 @@
 .todo-number { width: 30px; height: 30px; display: grid; place-items: center; background: #edf3ff; color: #2154c8; border-radius: 50%; font-size: 14px; }
 .todo-number svg { width: 18px; }
 .todo-body label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 10px; }
+.todo-body label.todo-include { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 6px; color: #384942; font-size: 13px; font-weight: 500; }
+.todo-include input { width: 16px; height: 16px; accent-color: #2154c8; }
+.todo-unlisted { margin: 4px 0; color: #795412; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.todo-source-lines { max-height: 240px; overflow: auto; margin: 6px 0; padding: 6px 10px; border: 1px solid #dce2ec; }
+.todo-body .todo-source-lines label { display: flex; gap: 8px; align-items: baseline; margin: 2px 0; padding: 4px 0; font-size: 13px; font-weight: 400; overflow-wrap: anywhere; }
+.todo-source-lines input { flex: none; }
 .todo-body h2 { font-size: 17px; font-weight: 600; margin: 2px 0 8px; overflow-wrap: anywhere; }
 .todo-preset { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 13px; color: #647187; flex-basis: 100%; }
 .todo-preset select { padding: 6px 10px; border: 1px solid #dce2ec; border-radius: 4px; color: #202936; background: #fff; }
@@ -234,9 +246,16 @@
 .todo-return { margin: 16px 32px 0; }
 .todo-body textarea { width: 100%; min-height: 88px; resize: vertical; padding: 12px 14px; font: inherit; font-size: 14px; line-height: 1.8; border: 1px solid #dce2ec; border-radius: 6px; background: #fff; color: #202936; box-sizing: border-box; }
 .todo-body textarea:disabled { color: #39475c; background: #fafbfd; opacity: 1; }
-.todo-receipt { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 12px; color: #647187; margin-top: 10px; }
-.todo-receipt .is-complete { color: #138453; }
-.todo-receipt .is-waiting { color: #ac6200; }
+.todo-receipt { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: #475569; margin-top: 10px; }
+.todo-pill { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 500; border: 1px solid #e2e8f0; background: #f8fafc; color: #334155; }
+.todo-pill.is-complete { background: #e8f8ef; border-color: #b7e4cb; color: #0f7648; }
+.todo-pill.is-waiting, .todo-pill.is-escalate { background: #fff5e6; border-color: #fcd39d; color: #b45309; }
+.todo-pill.is-running { background: #eff6ff; border-color: #bfdbfe; color: #1d4ed8; }
+.todo-view-tabs { display: inline-flex; background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 9px; padding: 3px; gap: 2px; }
+.todo-view-tabs button { border: none; background: transparent; padding: 5px 12px; border-radius: 6px; font-size: 13px; font-weight: 600; color: #475569; cursor: pointer; }
+.todo-view-tabs button[aria-selected="true"] { background: #ffffff; color: #0f172a; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08); }
+.todo-receipt .is-complete { color: #0f7648; }
+.todo-receipt .is-waiting { color: #b45309; }
 .todo-receipt button { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; border: 0; background: transparent; color: #2154c8; cursor: pointer; }
 .todo-receipt button svg { width: 16px; height: 16px; }
 .todo-body details, .unified-topology-reasons { font-size: 13px; color: #647187; margin-top: 12px; line-height: 1.8; }
@@ -395,6 +414,17 @@
 .todo-seed-note svg { flex: none; width: 16px; height: 16px; margin-top: 3px; }
 .todo-source { margin: 0 0 6px; font-size: 12.5px; color: #667085; }
 .todo-source summary { cursor: pointer; }
+.todo-source-position { display: flex; align-items: center; gap: 8px; }
+.todo-source-position button { display: inline-grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 1px solid #dce2ec; border-radius: 4px; background: white; color: #375780; cursor: pointer; }
+.todo-source-position button:hover { background: #eef3f9; }
+.todo-member-quotes { margin: 6px 0 8px; padding-inline-start: 24px; color: #475467; line-height: 1.65; overflow-wrap: anywhere; }
+.todo-member-quotes li + li { margin-top: 4px; }
+.todo-human-notes { margin: 0 0 16px; padding: 8px 0; border-bottom: 1px solid #dce2ec; overflow-wrap: anywhere; }
+.todo-human-notes h2 { margin: 0; font-size: 15px; }
+.manual-followup-picker { margin: 8px 0; min-width: 0; overflow-wrap: anywhere; }
+.manual-followup-picker select { display: block; width: 100%; margin: 4px 0 8px; padding: 6px; }
+.manual-followup-picker button { display: inline-flex; align-items: center; gap: 4px; }
+.todo-human-notes p { margin: 4px 0 8px; font-size: 13px; color: #475467; }
 .todo-source blockquote { margin: 6px 0 0; padding: 6px 10px; border-left: 3px solid #b7d0ff; background: #f7f9fc; color: #475467; line-height: 1.6; }
 
 .unified-sim { margin: 10px 16px 0; padding: 9px 11px; display: flex; align-items: center; gap: 10px; border: 1px solid #e0e4ec; border-radius: 10px; background: #fafbfd; cursor: pointer; }

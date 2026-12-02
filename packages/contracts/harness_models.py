@@ -13,6 +13,7 @@ from typing import Any, Literal
 from pydantic import Field, ValidationInfo, field_validator, model_validator
 
 from .models import StrictModel
+from .risk_judgement import AutonomyLevel, RiskLevel
 
 
 BenchmarkFileRole = Literal["input", "task_instruction"]
@@ -176,6 +177,11 @@ class BenchmarkWorkspaceFolder(StrictModel):
     files: list[BenchmarkDisplayFile] = Field(default_factory=list, max_length=100)
 
 
+class WorkspaceStatusReadPolicy(StrictModel):
+    risk_level: RiskLevel
+    autonomy_level: AutonomyLevel
+
+
 class BenchmarkPublicWorkspace(StrictModel):
     workspace_id: Literal["forte-public-office"] = "forte-public-office"
     title: str = Field(min_length=1, max_length=200)
@@ -187,6 +193,7 @@ class BenchmarkPublicWorkspace(StrictModel):
     file_count: int = Field(ge=1)
     folder_count: int = Field(ge=1)
     previewable_file_count: int = Field(ge=0)
+    status_read_policy: WorkspaceStatusReadPolicy | None = None
     folders: list[BenchmarkWorkspaceFolder] = Field(min_length=1, max_length=100)
 
 

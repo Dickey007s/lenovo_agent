@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { IconDownload, IconLoader2, IconRefresh, IconSend } from "@tabler/icons-react";
 import "./office-action-unified.css";
@@ -21,6 +21,7 @@ type ActionExample = {
 };
 // Five headline cases, one per risk level L1-L5 (quiet -> strong confirmation), tied to real library files.
 const ACTION_EXAMPLES = exampleData as unknown as ActionExample[];
+const supplierExample = ACTION_EXAMPLES.find(item => item.id === "level-4-review" && item.input.operation === "send_message");
 // The earlier twelve boundary cases stay available, folded away from the main path.
 const LEGACY_EXAMPLES = legacyExampleData as unknown as ActionExample[];
 const ALL_EXAMPLES = [...ACTION_EXAMPLES, ...LEGACY_EXAMPLES];
@@ -67,8 +68,27 @@ const EXTERNAL_CONTACTS = new Set(["wang-supplier", "client-review"]);
 const CHECK_LABELS: Record<string, string> = {
   target: "已核对完整收件对象", content: "已核对这份正文", impact: "已了解本次提交范围与撤回限制",
 };
+function MessageCheckFacts({ action, checks, onToggle }: {
+  action: OfficeAction; checks: string[]; onToggle: (item: string, checked: boolean) => void;
+}) {
+  const id = useId();
+  const facts: Record<string, [string, string]> = {
+    target: ["收件对象", action.target_label], content: ["本版正文", action.preview],
+    impact: ["提交范围与撤回限制", [action.impact, action.reversibility].join("\n")],
+  };
+  return <div className="office-action-preview office-check-facts">{action.required_checks.map(item => {
+    const [title, value] = facts[item];
+    const factId = `${id}-${item}`;
+    return <div className="office-check-fact" key={item}>
+      <strong>{title}</strong><div className="office-check-value" id={factId}>{value}</div>
+      <label className="office-check"><input type="checkbox" aria-describedby={factId} checked={checks.includes(item)}
+        onChange={event => onToggle(item, event.target.checked)}/>{CHECK_LABELS[item]}</label>
+    </div>;
+  })}</div>;
+}
 const OPEN = new Set(["needs_input", "awaiting_confirmation", "deferred", "stale", "awaiting_decision"]);
 type FormatStyle = "spaced" | "compact";
+const formatLabels: Record<FormatStyle, string> = { spaced: "段落间空一行", compact: "紧凑排列" };
 function readFormatPreference(key: string): FormatStyle | null {
   try {
     const value = window.localStorage.getItem(key);
@@ -86,7 +106,8 @@ function initial(): ActionInput {
   return { operation, title, content, target, due_date, source_ref };
 }
 
-export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot, onOpenSource, blocked, sessionGeneration, isSessionCurrent, readOnly = false, onNavigationLockChange, composerHost = null, onAnother }: {
+export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot, onOpenSource, blocked, sessionGeneration, isSessionCurrent, readOnly = false, onNavigationLockChange, composerHost = null, onAnother, quietStatus }: {
+  quietStatus?: { files: number; previewable: number };
   run: { run_id: string; version: number; office_action: OfficeAction | null } | null;
   files: { file_ref: string; display_label: string; display_path: string }[];
   apiBase: string; headers: Record<string, string>;
@@ -103,6 +124,7 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
   const [newItem, setNewItem] = useState(false);
   const [exampleId, setExampleId] = useState("");
   const [manualOpen, setManualOpen] = useState(false);
+  const [studyEntry, setStudyEntry] = useState(false);
   const [checks, setChecks] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -118,6 +140,8 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
   const [listRefresh, setListRefresh] = useState(0);
   const [recentFilter, setRecentFilter] = useState("all");
   const [savedFormat, setSavedFormat] = useState<FormatStyle | null>(null);
+  const currentFormat = draft.format_style ?? "spaced";
+  const remembersCurrentFormat = savedFormat === currentFormat;
   const [preferenceError, setPreferenceError] = useState("");
   const [restoreFrom, setRestoreFrom] = useState<number | null>(null);
   const editorRef = useRef<HTMLTextAreaElement>(null);
@@ -129,7 +153,7 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
       if (style) window.localStorage.setItem(preferenceKey, style);
       else window.localStorage.removeItem(preferenceKey);
       setSavedFormat(style); setPreferenceError("");
-    } catch { setPreferenceError("浏览器未能保存偏好；本次选择仍可使用，请稍后重试。"); }
+    } catch { setPreferenceError(style ? "浏览器未能保存偏好；本次选择仍可使用，请稍后重试。" : "浏览器未能清除偏好；原偏好仍保留，请稍后重试。"); }
   }
   const pending = useRef<{ url: string; body: string } | null>(null);
   const busyRef = useRef(false);
@@ -149,6 +173,7 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
     setChecks([]); setChoice(""); setRationale("");
     setEditing(false); setDraftEditing(false); setRestoreFrom(null); setNewItem(false);
     setExampleId(""); setManualOpen(false);
+    setStudyEntry(new URLSearchParams(window.location.search).get("l4Entry") === "direct");
     if (!action) { setDraft(freshDraft()); setEditedText(""); setRecentOpen(false); }
   }, [sessionGeneration]);
   useEffect(() => {
@@ -177,6 +202,7 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
   const shown = newItem ? null : action;
   const selectedExample = ALL_EXAMPLES.find(item => item.id === exampleId);
   function applyExample(example: ActionExample) {
+    setStudyEntry(false);
     // Real-library cases resolve their file_ref at runtime from the display path, never from a hard-coded hash.
     const source = example.sourcePath ? files.find(file => file.display_path === example.sourcePath) : undefined;
     setExampleId(example.id);
@@ -186,6 +212,11 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
   const editable = !shown || editing || shown.status === "needs_input" || shown.status === "stale"
     || (shown.status === "deferred" && shown.missing_fields.length > 0);
   const open = !!shown && OPEN.has(shown.status);
+  const inlineMessageChecks = open && !unknown && !editable && shown?.input.operation === "send_message"
+    && shown.risk_level === "L4" && !shown.input.due_date && shown.required_checks.length === 3
+    && ["target", "content", "impact"].every(item => shown.required_checks.includes(item));
+  const toggleCheck = (item: string, checked: boolean) => setChecks(current =>
+    checked ? [...new Set([...current, item])] : current.filter(value => value !== item));
   const canLeave = !open || shown?.status === "deferred";
   const pendingCount = recent.filter(item => OPEN.has(item.action.status)).length;
   const visibleRecent = recentFilter === "pending" ? recent.filter(item => OPEN.has(item.action.status)) : recent;
@@ -248,10 +279,10 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
       setNewItem(false);
     } catch (caught) { if (readId === readRef.current && sessionCurrent()) setError(caught instanceof Error ? caught.message : "读取失败，请稍后重试。"); }
   }
-  function submit() {
+  function submit(input = draft) {
     void send(`${apiBase}/v1/harness/runs`, {
-      instruction: `办理事项：${draft.title}`, idempotency_key: `action-${crypto.randomUUID()}`,
-      action: draft,
+      instruction: `办理事项：${input.title}`, idempotency_key: `action-${crypto.randomUUID()}`,
+      action: input,
     });
   }
   function control(command: string) {
@@ -309,13 +340,13 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
             alternative_content: option.value === "compare_materials" ? "会议记录：评审材料于周五提交，是否替代原邮件尚未确认。" : "" });
         }}>{OPERATIONS.map(item => <option key={item.value} value={item.value}>{item.label}</option>)}</select></label>
         <label>标题<input aria-label="事项标题" value={draft.title} maxLength={120} required onChange={event => setDraft({ ...draft, title: event.target.value })} /></label></div>
-        {draft.operation === "format_text" && <details className="office-format-preference"><summary>整理偏好 · {(draft.format_style ?? "spaced") === "compact" ? "紧凑排列" : "段落间空一行"}{savedFormat ? " · 已记住" : ""}</summary>
-          <label>整理方式<select aria-label="整理方式" value={draft.format_style ?? "spaced"} onChange={event => {
+        {draft.operation === "format_text" && <details className="office-format-preference"><summary>整理偏好 · {formatLabels[currentFormat]}{remembersCurrentFormat ? " · 已记住" : savedFormat ? ` · 已记住：${formatLabels[savedFormat]}` : ""}</summary>
+          <label>整理方式<select aria-label="整理方式" value={currentFormat} onChange={event => {
             const style = event.target.value as FormatStyle;
             setDraft({ ...draft, format_style: style });
-            if (savedFormat) saveFormatPreference(style);
+            if (remembersCurrentFormat) saveFormatPreference(style);
           }}><option value="spaced">段落间空一行</option><option value="compact">紧凑排列</option></select></label>
-          <label className="office-check"><input type="checkbox" checked={savedFormat !== null} onChange={event => saveFormatPreference(event.target.checked ? draft.format_style ?? "spaced" : null)} />记住个人文本整理方式</label>
+          <label className="office-check"><input type="checkbox" checked={remembersCurrentFormat} onChange={event => saveFormatPreference(event.target.checked ? currentFormat : null)} />记住个人文本整理方式</label>
           {savedFormat && <button type="button" onClick={() => saveFormatPreference(null)}>清除整理偏好</button>}
           <p>仅记住此浏览器的整理方式，不保存正文或联系人，不代替确认。清除后下次使用默认方式，本次内容不变。</p>
           {preferenceError && <p role="alert">{preferenceError}</p>}
@@ -330,12 +361,22 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
       <textarea aria-label="办理指令" readOnly rows={6} value={selectedExample ? (selectedExample.request ?? `${selectedExample.input.title}\n${selectedExample.input.content}`) : ""} placeholder="例如：从下方示例里选一个 L1–L5 办公任务，指令会自动填入；本演示由固定规则直接给出结果，不调用大模型" />
       <details className="office-division-examples office-demo-cases" open>
         <summary>办公任务与人机分工示例</summary>
+        {quietStatus && <details className="office-legacy-examples">
+          <summary>L0 · 查看资料库状态</summary>
+          <p>目录有 {quietStatus.files} 份文件，{quietStatus.previewable} 份可预览。AL5 · 静默只读</p>
+          <img className="office-case-sketch" src="/level-sketches/L0.svg" alt="L0 案例示意：目录数量只读展示，无需确认" width={350} height={136} />
+        </details>}
         <div className="office-task-examples office-level-cases" role="group" aria-label="选择演示案例">{ACTION_EXAMPLES.map(item => <button type="button" key={item.id} aria-pressed={exampleId === item.id} className={`office-level-case level-${item.level}${exampleId === item.id ? " is-selected" : ""}`} onClick={() => applyExample(item)}>
           <b>{item.level}</b><span><strong>{item.input.title}</strong><small>{item.levelLabel} · {item.autonomy}</small></span>
         </button>)}</div>
+        {studyEntry && supplierExample && !run && !exampleId && !manualOpen && !readOnly &&
+          <button type="button" data-study-entry="direct" onClick={() => submit(supplierExample.input)}>开始核对供应商测试发件</button>}
         {selectedExample && <div className="office-example-boundary"><strong>{selectedExample.boundary}</strong>
-          {selectedExample.why && <p>为什么是这一档：{selectedExample.why}</p>}
-          {selectedExample.sources?.length ? <p>结合资料库文件：{selectedExample.sources.join("、")}</p> : null}
+          {ACTION_EXAMPLES.includes(selectedExample) && <img className="office-case-sketch" src={`/level-sketches/${selectedExample.level}.svg`} alt={`${selectedExample.level} 案例示意：${selectedExample.division}`} width={350} height={136} />}
+          {selectedExample.why && <details><summary>为什么是这一档</summary>
+            <p>{selectedExample.why}</p>
+            {selectedExample.sources?.length ? <p>结合资料库文件：{selectedExample.sources.join("、")}</p> : null}
+          </details>}
           <span>预设演示材料 · 点击“启动 Control Loop”后直接给出结果，不调用大模型</span></div>}
         <details className="office-legacy-examples">
           <summary>更多边界案例 · {LEGACY_EXAMPLES.length} 个（缺信息、改内容重核、材料冲突等）</summary>
@@ -350,11 +391,15 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
     const manualForm = editable ? <form onSubmit={event => { event.preventDefault(); shown ? control("revise") : submit(); }}>
       <fieldset disabled={busy || unknown || blocked}>
         {composer}
-        {shown ? fields : <details className="office-manual" open={manualOpen} onToggle={event => setManualOpen(event.currentTarget.open)}><summary>调整办理参数（可选）</summary>{fields}</details>}
+        {shown ? fields : <details className="office-manual" open={manualOpen} onToggle={event => {
+          setManualOpen(event.currentTarget.open);
+          if (event.currentTarget.open) setStudyEntry(false);
+        }}><summary>调整办理参数（可选）</summary>{fields}</details>}
         {shown ? <div className="office-action-buttons"><button className="primary" type="submit">{busy ? "正在处理" : "更新内容并重新核对"}</button>{editing && <button type="button" onClick={() => { setEditing(false); setDraft(shown.input); }}>放弃修改</button>}</div>
           : <footer className="office-launch"><button className="primary" type="submit" disabled={!exampleId && !manualOpen}>{busy ? <IconLoader2 aria-hidden="true" /> : <IconSend aria-hidden="true" />}{busy ? "正在启动" : "启动 Control Loop"}</button></footer>}
       </fieldset>
     </form> : null;
+  const riskLens = shown && <details className="office-risk-lens" open={shown.risk_level === "L4" || shown.risk_level === "L5"}><summary>影响与处理依据</summary><dl><dt>处理原因</dt><dd>{shown.reason}</dd><dt>将影响什么</dt><dd>{shown.impact}</dd><dt>恢复方式</dt><dd>{shown.reversibility}</dd><dt>处理权限</dt><dd>{shown.autonomy_level} · 第 {shown.revision} 版</dd></dl>{shown.judgement && <JudgementPanel judgement={shown.judgement} />}</details>;
   return <section className="office-actions office-actions-unified" aria-label="单步事项">
     <header className="office-action-heading"><div><h2 ref={titleRef} tabIndex={-1} hidden={!shown}>{shown ? shown.input.title : "这次需要做什么？"}</h2></div>
     </header>
@@ -377,7 +422,7 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
         <article><h3>材料 A · 用户提供</h3><pre>{shown.input.content}</pre></article>
         <article><h3>材料 B · 用户提供</h3><pre>{shown.input.alternative_content}</pre></article>
       </div> : <div className={shown.status === "draft_ready" ? "office-draft-review" : undefined}>
-        <div className="office-action-preview"><h3>{shown.status === "draft_ready" ? revisedDraft ? "人工修订草稿" : "摘录草稿" : "本次内容"}</h3><p>{shown.target_label}</p>{shown.input.due_date && <p>截止日期：{shown.input.due_date}</p>}<pre>{shown.preview}</pre></div>
+        {!inlineMessageChecks && <div className="office-action-preview"><h3>{shown.status === "draft_ready" ? revisedDraft ? "人工修订草稿" : "摘录草稿" : "本次内容"}</h3><p>{shown.target_label}</p>{shown.input.due_date && <p>截止日期：{shown.input.due_date}</p>}<pre>{shown.preview}</pre></div>}
         {shown.status === "draft_ready" && shown.source_excerpt && <details className="office-source-review" open>
           <summary>核对来源：{shown.source_label ?? "用户填写内容"}</summary>
           <pre>{shown.source_excerpt}</pre>
@@ -393,7 +438,7 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
         </form> : <button disabled={busy || unknown} onClick={() => { setRestoreFrom(null); setEditedText(shown.preview); setDraftEditing(true); }}>编辑这份草稿</button>}
       </div>}
       {shown.input.operation === "format_text" && <details><summary>查看整理前的内容</summary><pre>{shown.before}</pre></details>}
-      <details className="office-risk-lens" open={shown.risk_level === "L4" || shown.risk_level === "L5"}><summary>影响与处理依据</summary><dl><dt>处理原因</dt><dd>{shown.reason}</dd><dt>将影响什么</dt><dd>{shown.impact}</dd><dt>恢复方式</dt><dd>{shown.reversibility}</dd><dt>处理权限</dt><dd>{shown.autonomy_level} · 第 {shown.revision} 版</dd></dl>{shown.judgement && <JudgementPanel judgement={shown.judgement} />}</details>
+      {!inlineMessageChecks && riskLens}
       {shown.source_excerpt && shown.status !== "draft_ready" && <details><summary>核对来源：{shown.source_label ?? "用户填写内容"}</summary><pre>{shown.source_excerpt}</pre>{shown.input.source_ref && <button onClick={() => onOpenSource(shown.input.source_ref!)}>打开资料预览</button>}</details>}
       {changes.length > 0 && open && <p className="office-recheck-notice" role="status">内容已变更：{changes.map(([label]) => label).join("、")}。旧核对已失效，请重新核对第 {shown.revision} 版。</p>}
       {changes.length > 0 && <details className="office-version-changes" open={open || undefined}><summary>第 {shown.revision} 版修改了什么（{changes.length} 项）</summary>
@@ -410,9 +455,12 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
         <label>判断理由<textarea aria-label="判断理由" value={rationale} maxLength={1000} rows={3} onChange={event => setRationale(event.target.value)} /></label>
         <div className="office-action-buttons"><button className="primary" type="submit" disabled={!choice || !rationale.trim()}>记录这次判断</button><button type="button" onClick={() => { setEditing(true); setChecks([]); }}>修改内容</button><button type="button" onClick={() => control("defer")}>暂时无法判断，稍后处理</button><button type="button" onClick={() => control("cancel")}>取消本次事项</button></div>
         </fieldset></form>}
-      {open && !unknown && shown.input.operation !== "compare_materials" && <div className="office-action-review"><fieldset disabled={busy}><legend>{shown.risk_level === "L4" ? "请逐项核对当前内容" : shown.input.operation === "create_task" ? "是否按以上内容创建测试任务？" : "是否按以上内容登记这条内部消息？"}</legend>{shown.required_checks.map(item => <label className="office-check" key={item}><input type="checkbox" checked={checks.includes(item)} onChange={event => setChecks(current => event.target.checked ? [...current, item] : current.filter(value => value !== item))} />{CHECK_LABELS[item]}</label>)}
+      {open && !unknown && shown.input.operation !== "compare_materials" && <div className="office-action-review"><fieldset disabled={busy}><legend>{inlineMessageChecks ? `逐项核对 · 第 ${shown.revision} 版` : shown.risk_level === "L4" ? "请逐项核对当前内容" : shown.input.operation === "create_task" ? "是否按以上内容创建测试任务？" : "是否按以上内容登记这条内部消息？"}</legend>{inlineMessageChecks
+        ? <MessageCheckFacts action={shown} checks={checks} onToggle={toggleCheck}/>
+        : shown.required_checks.map(item => <label className="office-check" key={item}><input type="checkbox" checked={checks.includes(item)} onChange={event => toggleCheck(item, event.target.checked)} />{CHECK_LABELS[item]}</label>)}
         <div className="office-action-buttons"><button type="button" className="primary" disabled={shown.required_checks.some(item => !checks.includes(item))} onClick={() => control("confirm")}>{shown.input.operation === "create_task" ? "确认创建测试任务" : "确认登记测试发件"}</button><button type="button" onClick={() => { setEditing(true); setChecks([]); }}>修改内容</button><button type="button" onClick={() => control("defer")}>稍后处理</button><button type="button" onClick={() => control("cancel")}>取消本次事项</button></div>
       </fieldset></div>}
+      {inlineMessageChecks && riskLens}
     </>}
     {shown && editable && open && <button disabled={busy || unknown} onClick={() => control("cancel")}>取消本次事项</button>}
     {shown?.decision && <div className="office-decision-result"><h3>你的判断已记录</h3><p>采用材料 {shown.decision.option === "first" ? "A" : "B"}</p><p>判断理由：{shown.decision.rationale}</p><p>这项记录没有修改原材料，也不是业务审批，不会自动继续其他任务。</p></div>}

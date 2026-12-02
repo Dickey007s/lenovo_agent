@@ -228,6 +228,7 @@ type HarnessWorkspace = {
   file_count: number;
   folder_count: number;
   previewable_file_count: number;
+  quietStatus?: { files: number; previewable: number };
   folders: HarnessFolder[];
 };
 
@@ -1218,6 +1219,7 @@ export type HarnessRun = {
   validation_errors: string[];
   events: HarnessActivityItem[];
   topology_admission: TopologyAdmission | null;
+  post_risk_assessment?: PostRiskAssessment | null;
   worker_runs: WorkerRunReceipt[];
   shared_artifacts: SharedArtifactReceipt[];
   work_units: WorkUnitReceipt[];
@@ -1242,6 +1244,7 @@ type TaskPointer = {
 
 type TopologyAdmission = {
   mode: "single_controller" | "fixed_workflow" | "adaptive_readonly_workers";
+  rule_trail: { code: string; label: string }[];
   work_unit_breadth: number;
   independent_branch_count: number;
   dependency_parallelism: number;
@@ -1251,6 +1254,26 @@ type TopologyAdmission = {
   external_action: "none";
   reasons: string[];
   user_confirmation_required: boolean;
+};
+
+type InvariantCheck = {
+  code: string;
+  label: string;
+  passed: boolean;
+  detail: string;
+};
+
+type PostRiskAssessment = {
+  gate_version: string;
+  checked_count: number;
+  violation_count: number;
+  decision: "single_fast_path" | "escalate_multi_agent";
+  decision_label: string;
+  summary: string;
+  checks: InvariantCheck[];
+  violated_checks: InvariantCheck[];
+  evidence_basis: string;
+  calibration_ref: string;
 };
 
 type OutputPreference = "auto" | "analysis_only" | "workspace_files_allowed";
@@ -1373,6 +1396,7 @@ const NAMED_EVENTS = [
   "ready_to_execute",
   "analysis_started",
   "analysis_completed",
+  "analysis_no_response",
   "analysis_structure_rejected",
   "analysis_numeric_rejected",
   "analysis_validation_rejected",
@@ -1760,7 +1784,14 @@ function normalizeWorkspace(value: unknown): HarnessWorkspace | null {
       files,
     }];
   });
+  const policy = raw.status_read_policy && typeof raw.status_read_policy === "object"
+    ? raw.status_read_policy as Record<string, unknown> : null;
+  const countsValid = typeof raw.file_count === "number" && Number.isSafeInteger(raw.file_count) && raw.file_count >= 0
+    && typeof raw.previewable_file_count === "number" && Number.isSafeInteger(raw.previewable_file_count)
+    && raw.previewable_file_count >= 0 && raw.previewable_file_count <= raw.file_count;
   return {
+    quietStatus: policy?.risk_level === "L0" && policy.autonomy_level === "AL5" && countsValid
+      ? { files: raw.file_count as number, previewable: raw.previewable_file_count as number } : undefined,
     workspace_id: "forte-public-office",
     title: asText(raw.title, "FORTE 公开办公资料库"),
     dataset_label: asText(raw.dataset_label, "FORTE 公开办公基准数据"),
@@ -1780,6 +1811,10 @@ function normalizePreview(value: unknown): HarnessPreview | null {
   const raw = value as Record<string, unknown>;
   const kind = asText(raw.kind);
   if (!asText(raw.file_ref) || !["table", "document", "pdf", "text", "unavailable"].includes(kind)) return null;
+  // Filtering a malformed cell would slide its neighbours into the wrong columns.
+  if (kind === "table" && (!Array.isArray(raw.columns) || !raw.columns.every(c => typeof c === "string")
+    || !Array.isArray(raw.rows) || !raw.rows.every(r => r && Number.isSafeInteger(r.row_number)
+      && r.row_number >= 1 && Array.isArray(r.values) && r.values.every((v: unknown) => typeof v === "string")))) return null;
   const rows = Array.isArray(raw.rows) ? raw.rows.flatMap((item) => {
     if (!item || typeof item !== "object") return [];
     const row = item as Record<string, unknown>;
@@ -1787,6 +1822,7 @@ function normalizePreview(value: unknown): HarnessPreview | null {
       ? [{ row_number: row.row_number, values: asStrings(row.values) }]
       : [];
   }) : [];
+  if (kind === "table" && new Set(rows.map(r => r.row_number)).size !== rows.length) return null;
   const securityRaw = raw.security && typeof raw.security === "object"
     ? raw.security as Record<string, unknown>
     : {};
@@ -2259,7 +2295,8 @@ function activityItem(event: HarnessServerEvent): HarnessActivityItem {
     plan_validation: "服务端校验工作计划",
     ready_to_execute: "工作计划已准备",
     analysis_started: "分析模型开始读取内容",
-    analysis_completed: "分析模型返回初步结果",
+    analysis_completed: "分析调用已结束",
+    analysis_no_response: "分析服务没有返回可用响应",
     analysis_structure_rejected: "分析格式未通过，正在受控重试",
     analysis_numeric_rejected: "数字与批准来源不一致，未采用",
     analysis_validation_rejected: "原文位置未通过，正在受控重试",
@@ -2295,7 +2332,7 @@ function activityItem(event: HarnessServerEvent): HarnessActivityItem {
     loop_stopped: "已按你的要求停止",
     harness_failed: "本轮已安全停止",
   };
-  const tone = event.event_name === "harness_failed" || event.event_name === "plan_validation_rejected" || event.event_name === "analysis_structure_rejected" || event.event_name === "analysis_numeric_rejected" || event.event_name === "analysis_validation_rejected" || event.event_name === "analysis_recovery_required" || event.event_name === "evidence_disambiguation_required" || event.event_name === "scenario_effect_failed" || event.event_name === "scenario_effect_bounded" || event.event_name === "narrative_reconciliation_rejected" || event.event_name.includes("stopped") ? "warning"
+  const tone = event.event_name === "harness_failed" || event.event_name === "plan_validation_rejected" || event.event_name === "analysis_no_response" || event.event_name === "analysis_structure_rejected" || event.event_name === "analysis_numeric_rejected" || event.event_name === "analysis_validation_rejected" || event.event_name === "analysis_recovery_required" || event.event_name === "evidence_disambiguation_required" || event.event_name === "scenario_effect_failed" || event.event_name === "scenario_effect_bounded" || event.event_name === "narrative_reconciliation_rejected" || event.event_name.includes("stopped") ? "warning"
     : ["analysis_scope_filtered", "decision_gate_suppressed"].includes(event.event_name) ? "success"
       : event.event_name.includes("planning") || event.event_name.includes("analysis") ? "model"
       : event.event_name.includes("validation") || TERMINAL_EVENTS.has(event.event_name) ? "success" : "neutral";
@@ -3416,6 +3453,9 @@ function normalizeRun(value: unknown): HarnessRun | null {
   const topologyAdmission: TopologyAdmission | null = admissionRaw && ["single_controller", "fixed_workflow", "adaptive_readonly_workers"].includes(admissionMode)
     ? {
         mode: admissionMode as TopologyAdmission["mode"],
+        rule_trail: Array.isArray(admissionRaw.rule_trail) ? admissionRaw.rule_trail.flatMap(hit =>
+          hit && typeof hit.code === "string" && /^T\d{2}$/.test(hit.code) && typeof hit.label === "string" && hit.label.trim()
+            ? [{ code: hit.code, label: hit.label }] : []) : [],
         work_unit_breadth: asNumber(admissionRaw.work_unit_breadth),
         independent_branch_count: asNumber(admissionRaw.independent_branch_count),
         dependency_parallelism: asNumber(admissionRaw.dependency_parallelism),
@@ -3425,6 +3465,40 @@ function normalizeRun(value: unknown): HarnessRun | null {
         external_action: "none",
         reasons: asStrings(admissionRaw.reasons),
         user_confirmation_required: admissionRaw.user_confirmation_required !== false,
+      }
+    : null;
+  const postRiskRaw = raw.post_risk_assessment && typeof raw.post_risk_assessment === "object"
+    ? raw.post_risk_assessment as Record<string, unknown>
+    : null;
+  const postRiskDecision = asText(postRiskRaw?.decision);
+  const postRiskAssessment: PostRiskAssessment | null = postRiskRaw && (postRiskDecision === "single_fast_path" || postRiskDecision === "escalate_multi_agent")
+    ? {
+        gate_version: asText(postRiskRaw.gate_version, "invariant-gate.v1"),
+        checked_count: asNumber(postRiskRaw.checked_count, 0),
+        violation_count: asNumber(postRiskRaw.violation_count, 0),
+        decision: postRiskDecision,
+        decision_label: asText(postRiskRaw.decision_label),
+        summary: asText(postRiskRaw.summary),
+        checks: Array.isArray(postRiskRaw.checks)
+          ? postRiskRaw.checks.flatMap((sig) => {
+              if (!sig || typeof sig !== "object") return [];
+              const s = sig as Record<string, unknown>;
+              const code = asText(s.code);
+              const label = asText(s.label);
+              return code && label ? [{ code, label, passed: s.passed === true, detail: asText(s.detail) }] : [];
+            })
+          : [],
+        violated_checks: Array.isArray(postRiskRaw.violated_checks)
+          ? postRiskRaw.violated_checks.flatMap((sig) => {
+              if (!sig || typeof sig !== "object") return [];
+              const s = sig as Record<string, unknown>;
+              const code = asText(s.code);
+              const label = asText(s.label);
+              return code && label ? [{ code, label, passed: s.passed === true, detail: asText(s.detail) }] : [];
+            })
+          : [],
+        evidence_basis: asText(postRiskRaw.evidence_basis, "server_facts"),
+        calibration_ref: asText(postRiskRaw.calibration_ref),
       }
     : null;
   const workerRuns = Array.isArray(raw.worker_runs) ? raw.worker_runs.flatMap((item): WorkerRunReceipt[] => {
@@ -3552,6 +3626,7 @@ function normalizeRun(value: unknown): HarnessRun | null {
     validation_errors: asStrings(raw.validation_errors),
     events: serverEvents.map(activityItem).sort((a, b) => a.sequence - b.sequence),
     topology_admission: topologyAdmission,
+    post_risk_assessment: postRiskAssessment,
     worker_runs: workerRuns,
     shared_artifacts: sharedArtifacts,
     work_units: workUnits,
@@ -4288,6 +4363,7 @@ export function HarnessWorkbench({ onActivityChange, capabilitiesOnly = false, a
   const taskFetchKeyRef = useRef<string | null>(null);
 
   const allFiles = useMemo(() => workspace?.folders.flatMap((folder) => folder.files) ?? [], [workspace]);
+  const completeCatalog = workspaceStatus === "online" && workspace?.file_count === allFiles.length ? allFiles : undefined;
   const activeFile = allFiles.find((file) => file.file_ref === activeFileRef) ?? null;
   const availableFileTypes = useMemo(() => {
     return Array.from(new Set(allFiles.map((file) => file.extension))).sort((left, right) => left.localeCompare(right));
@@ -4363,9 +4439,16 @@ export function HarnessWorkbench({ onActivityChange, capabilitiesOnly = false, a
     setView(next === "copilot" ? "actions" : "loop");
   }
 
+  function openMinutesBatch(seed: Omit<MinutesSeed, "id">) {
+    setBatchGeneration(value => value + 1);
+    setBatchHasTasks(false);
+    setMinutesSeed({ ...seed, id: Date.now() });
+    selectSpace("team");
+  }
+
   function newSpaceTask() {
     if (actionNavigationLocked) return;
-    if (space === "team") { setBatchGeneration(value => value + 1); setBatchHasTasks(false); }
+    if (space === "team") { setBatchGeneration(value => value + 1); setBatchHasTasks(false); setMinutesSeed(null); }
     beginNewTask();
     setView(space === "copilot" ? "actions" : "loop");
   }
@@ -5183,7 +5266,7 @@ export function HarnessWorkbench({ onActivityChange, capabilitiesOnly = false, a
     {selectedRunCurrent === false && run && <p className="read-only-banner" role="status"><IconEye aria-hidden="true" />历史运行，只读查看。<button onClick={() => void openCurrentTask()}>打开当前任务</button></p>}
     {newTaskDraft && space !== "team" && <p className="unified-draft-notice" role="status">新任务草稿 · 之前的任务保留在历史记录中</p>}
     {space === "team" && run && batchHasTasks && <button className="result-return todo-return" disabled={batchNavigationLocked || starting || continuationUnknown || controlBusy !== null} onClick={beginNewTask}><IconArrowLeft aria-hidden="true"/>返回本次待办</button>}
-    <div hidden={space !== "team" || Boolean(run)}><TodoBatch key={batchGeneration} apiBase={API_BASE} headers={HEADERS} normalize={normalizeRun} runs={sessionRuns} onLock={setBatchNavigationLocked} onSwitchSolo={() => selectSpace("solo")} seed={minutesSeed} onOpen={snapshot => { void openSessionRun(snapshot); }} onCreated={snapshot => { setBatchHasTasks(true); setSessionRuns(current => [snapshot, ...current.filter(item => item.run_id !== snapshot.run_id)]); }}/></div>
+    <div hidden={space !== "team" || Boolean(run)}><TodoBatch key={batchGeneration} apiBase={API_BASE} headers={HEADERS} normalize={normalizeRun} runs={sessionRuns} catalogFiles={completeCatalog} onLock={setBatchNavigationLocked} onSwitchSolo={() => selectSpace("solo")} seed={minutesSeed} minutesIntake={space === "team" && !run ? <MinutesIntake apiBase={API_BASE} headers={HEADERS} onList={openMinutesBatch}/> : null} onOpen={snapshot => { void openSessionRun(snapshot); }} onCreated={snapshot => { setBatchHasTasks(true); setSessionRuns(current => [snapshot, ...current.filter(item => item.run_id !== snapshot.run_id)]); }}/></div>
       <section className="data-task-surface" hidden={space === "team" && !run}>
         {run?.office_action && <header className="workspace-current-task unified-action-heading"><div><span>{run?.office_action ? `第 ${run.office_action.revision} 版` : "新建事项"}</span><h1>{run?.office_action?.input.title ?? "这次，需要完成什么？"}</h1></div></header>}
         {run && !run.office_action && <header className="workspace-current-task"><div><span>{run.run_sequence === 1 ? "初始处理" : `同一任务 · 已追加 ${run.run_sequence - 1} 次`}</span><h1 title={taskPointer?.goal || run.instruction}>{officeTaskTitle(taskPointer?.goal || run.instruction)}</h1></div><b>{statusLabel(run.status)}</b></header>}
@@ -5208,7 +5291,7 @@ export function HarnessWorkbench({ onActivityChange, capabilitiesOnly = false, a
           </details>
           {!run && space === "solo" && <MinutesIntake apiBase={API_BASE} headers={HEADERS} disabled={runActive || starting}
             onSingle={text => { setInstruction(text); setOutputPreference("analysis_only"); }}
-            onMulti={seed => { setBatchGeneration(value => value + 1); setBatchHasTasks(false); setMinutesSeed({ ...seed, id: Date.now() }); selectSpace("team"); }} />}
+            onList={openMinutesBatch} />}
           {!run && <details className="office-division-examples"><summary>办公任务与人机分工示例</summary><div className="office-task-examples">{OFFICE_EXAMPLES.map(example => <button type="button" key={example.title} disabled={runActive || starting} onClick={() => { setInstruction(example.instruction); setOutputPreference("analysis_only"); }}><IconFileDescription/><span>{example.title}</span></button>)}</div></details>}
           <footer>
             <button type="button" onClick={() => void startTask()} disabled={runActive || starting || instruction.trim().length < 3}>{starting ? <IconLoader2 aria-hidden="true" /> : <IconSend aria-hidden="true" />}{starting ? "正在启动" : runActive ? "当前 Loop 运行中" : "启动 Control Loop"}</button>
@@ -5227,12 +5310,18 @@ export function HarnessWorkbench({ onActivityChange, capabilitiesOnly = false, a
             <WorkflowTree graph={run.workflow} title="办理流程（固定规则）" focusId={focusNode} />
             <TaskBoard run={run} graph={run.workflow} onFocus={setFocusNode} onFinding={() => undefined} onEvidence={() => setView("data")} onConfirm={() => officeActionRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })} />
           </>}
-          <div ref={officeActionRef} hidden={view !== "actions"}><OfficeActionWorkbench composerHost={actionHost} onAnother={newSpaceTask} onNavigationLockChange={setActionNavigationLocked} sessionGeneration={generationRef.current} isSessionCurrent={(generation) => generation === generationRef.current} run={run} files={allFiles} apiBase={API_BASE} headers={HEADERS} onSnapshot={acceptActionSnapshot} onOpenSource={(ref) => { const file = allFiles.find(item => item.file_ref === ref); if (file) openFile(file); }} blocked={runActive && !run?.office_action} readOnly={Boolean(run?.office_action) && isReadOnlyRun} /></div>
+          <div ref={officeActionRef} hidden={view !== "actions"}><OfficeActionWorkbench
+            quietStatus={workspaceStatus === "online" ? workspace?.quietStatus : undefined}
+            composerHost={actionHost} onAnother={newSpaceTask} onNavigationLockChange={setActionNavigationLocked} sessionGeneration={generationRef.current} isSessionCurrent={(generation) => generation === generationRef.current} run={run} files={allFiles} apiBase={API_BASE} headers={HEADERS} onSnapshot={acceptActionSnapshot} onOpenSource={(ref) => { const file = allFiles.find(item => item.file_ref === ref); if (file) openFile(file); }} blocked={runActive && !run?.office_action} readOnly={Boolean(run?.office_action) && isReadOnlyRun} /></div>
           {view === "data" && <><TaskEvidence run={run} files={allFiles} onReview={setReviewRequest} onWorkers={() => setAdaptiveWorkbenchOpen(true)} onOpenFile={openFile}/>{activeFile && previewRequested && <div ref={previewSurfaceRef} tabIndex={-1} className="task-file-preview"><FilePreview key={activeFile.file_ref} preview={preview} file={activeFile} loading={previewLoading} error={previewError} anchor={previewAnchor?.file_ref === activeFile.file_ref ? previewAnchor : null} /></div>}</>}
           {view === "loop" && run && !run.office_action && run.workflow && <>
             <TaskSteer disabled={isReadOnlyRun} running={runActive} files={allFiles} request={steerRequest} canSupply={!starting} queued={queuedSupplies.filter(item => item.taskId === run.task_id).map(item => item.label)} onSupply={(instruction, subject, label) => supplyToTask(run, instruction, subject, label)} />
             <WorkflowTree graph={run.workflow} title={run.workflow.swarm ? "任务流程 · 蜂群调度" : "任务流程"} focusId={focusNode} interruptBusy={controlBusy !== null || starting} onInterrupt={isReadOnlyRun ? undefined : () => void controlLoop("stop")} />
-            <TaskBoard run={run} graph={run.workflow} onFocus={setFocusNode} onEvidence={() => setView("data")} busy={starting} onStart={isReadOnlyRun ? undefined : () => void executeWorkers()} queued={queuedSupplies.filter(item => item.taskId === run.task_id).map(item => item.subject)} onSupply={isReadOnlyRun ? undefined : node => setSteerRequest({ nonce: Date.now(), subject: node.label.replace(/^缺少来源：/, "").replace(/…$/, ""), mode: node.ref_kind === "missing" ? "supply" : "reply" })} onFinding={finding => {
+            <TaskBoard run={run} graph={run.workflow} onFocus={setFocusNode} onEvidence={() => setView("data")} busy={starting} onStart={isReadOnlyRun ? undefined : () => void executeWorkers()} queued={queuedSupplies.filter(item => item.taskId === run.task_id).map(item => item.subject)} onSupply={isReadOnlyRun ? undefined : node => setSteerRequest({ nonce: Date.now(), subject: node.label.replace(/^缺少来源：/, "").replace(/…$/, ""), mode: node.ref_kind === "missing" ? "supply" : "reply" })} onRecovery={branchId => {
+              const round = run.rounds.at(-1);
+              const branch = run.branches.find(item => item.branch_id === branchId);
+              if (round && branch) setReviewRequest(branchReviewRequest(branch, round.evidence_gaps, round, run));
+            }} onFinding={finding => {
               const findings = run.result?.findings ?? run.artifact_versions.at(-1)?.findings ?? [];
               const artifact = run.artifact_versions.find(item => item.findings.some(saved => saved.finding_id && saved.finding_id === finding.finding_id));
               setReviewRequest(findingReviewRequest(finding, Math.max(0, findings.indexOf(finding)), artifact?.round_number ?? run.current_round, run.decision_records, run.decision_requests));
@@ -5356,6 +5445,28 @@ function TaskEvidence({ run, files, onReview, onOpenFile, onWorkers }: { run: Ha
   </section>;
 }
 
+function AnchoredRowFields({preview, anchor}: {preview: HarnessPreview; anchor: EvidenceAnchor}) {
+  const [selected, setSelected] = useState<number[]>([]);
+  const matches = preview.rows.filter(row => row.row_number === anchor.start);
+  if (anchor.locator_kind !== "table_rows" || anchor.start !== anchor.end || anchor.file_ref !== preview.file_ref) return null;
+  if (!preview.security.integrity_verified || !preview.security.read_only || matches.length !== 1
+    || !preview.columns.length || matches[0].values.length !== preview.columns.length) {
+    return <p className="unified-list-note">当前预览无法核实这一行的完整列值。</p>;
+  }
+  const row = matches[0];
+  return <details className="anchored-row-fields">
+    <summary>按列核对第 {row.row_number} 行</summary>
+    <fieldset><legend>要核对的列</legend>{preview.columns.map((name, i) =>
+      <label key={i}><input type="checkbox" checked={selected.includes(i)} onChange={() => setSelected(
+        prev => prev.includes(i) ? prev.filter(n => n !== i) : [...prev, i]
+      )}/><span>第 {i + 1} 列 · {name || "无表头"}</span></label>
+    )}</fieldset>
+    {selected.length > 0 && <dl aria-label="选中列的预览值">{preview.columns.map((name,i) => selected.includes(i) &&
+      <div key={i}><dt>第 {i+1} 列 · {name || "无表头"}</dt><dd>{row.values[i] === "" ? <em>（空白）</em> : row.values[i]}</dd></div>
+    )}</dl>}
+  </details>;
+}
+
 function FilePreview({ preview, file, loading, error, anchor = null }: { preview: HarnessPreview | null; file: HarnessFile | null; loading: boolean; error: string; anchor?: EvidenceAnchor | null }) {
   const focusNodeRef = useRef<HTMLElement | null>(null);
   useEffect(() => {
@@ -5372,12 +5483,13 @@ function FilePreview({ preview, file, loading, error, anchor = null }: { preview
   }, [anchor, preview]);
   if (!file) return <div className="file-preview-empty"><IconFile aria-hidden="true" /><h2>从文件列表打开一份资料</h2><p>浏览文件不会限制 Agent 的检索范围；任务启动后由 Agent 自己选择相关证据。</p></div>;
   if (loading) return <div className="file-preview-empty"><IconLoader2 aria-hidden="true" /><h2>正在安全读取</h2><p>服务端正在核对完整性并生成只读预览。</p></div>;
-  if (error || !preview) return <div className="file-preview-empty is-error"><IconAlertTriangle aria-hidden="true" /><h2>文件预览不可用</h2><p>{error || "没有收到可用的预览。"}</p></div>;
+  if (error || !preview || preview.file_ref !== file.file_ref) return <div className="file-preview-empty is-error"><IconAlertTriangle aria-hidden="true" /><h2>文件预览不可用</h2><p>{error || "没有收到匹配的文件预览。"}</p></div>;
   const activeAnchor = anchor?.file_ref === preview.file_ref ? anchor : null;
   const textLines = (preview.text || "此文件没有可提取的文本层。").split("\n");
   return <article className="file-preview">
     <header><div><span>办公资料库</span><h2>{preview.display_label}</h2><p>{preview.display_path}</p></div><div className="file-meta"><b>{file.extension}</b><span>{formatSize(preview.size)}</span>{preview.page_count !== null && <span>{preview.page_count} 页</span>}{preview.total_rows !== null && <span>{preview.total_rows} 行</span>}</div></header>
     {activeAnchor && <div className="evidence-preview-locator" role="status"><IconEye aria-hidden="true" /><span><b>正在核对：{activeAnchor.label}</b><small>{evidenceLocationLabel(activeAnchor, file)} · 服务端已匹配原文</small></span></div>}
+    {preview.kind === "table" && activeAnchor && <AnchoredRowFields key={JSON.stringify([preview.file_ref,preview.sheet_name,activeAnchor.start,activeAnchor.end,preview.columns])} preview={preview} anchor={activeAnchor}/>}
     {preview.kind === "table" ? <div className="table-preview"><table><thead><tr><th className="row-number">#</th>{preview.columns.map((column, index) => <th key={`${column}:${index}`}>{column || `列 ${index + 1}`}</th>)}</tr></thead><tbody>{preview.rows.map((row) => { const focused = activeAnchor?.locator_kind === "table_rows" && row.row_number >= activeAnchor.start && row.row_number <= activeAnchor.end; return <tr key={row.row_number} className={focused ? "is-evidence-focus" : ""} data-evidence-focus={focused ? "true" : undefined} ref={focused && row.row_number === activeAnchor?.start ? (node) => { focusNodeRef.current = node; } : undefined}><td className="row-number">{row.row_number}</td>{preview.columns.map((_, index) => <td key={index}>{row.values[index] ?? ""}</td>)}</tr>; })}</tbody></table></div> : activeAnchor?.locator_kind === "text_lines" ? <div className="document-preview is-annotated" role="document">{textLines.map((line, index) => { const lineNumber = index + 1; const focused = lineNumber >= activeAnchor.start && lineNumber <= activeAnchor.end; return <div key={lineNumber} className={`document-line${focused ? " is-evidence-focus" : ""}`} data-evidence-focus={focused ? "true" : undefined} ref={focused && lineNumber === activeAnchor.start ? (node) => { focusNodeRef.current = node; } : undefined}><span>{lineNumber}</span><code>{line || " "}</code>{focused && lineNumber === activeAnchor.start && <b>{EVIDENCE_ROLE_LABELS[activeAnchor.role]}</b>}</div>; })}</div> : <pre className="document-preview">{preview.text || "此文件没有可提取的文本层。"}</pre>}
     <footer className="preview-security"><IconShieldCheck aria-hidden="true" /><div><strong>安全预览</strong><span>{preview.security.notes.join(" · ")}</span>{preview.truncated && <span>当前仅显示部分内容</span>}</div></footer>
   </article>;
@@ -5496,7 +5608,7 @@ function AdaptiveSwarmWorkbench({
           {canExecuteWorkerWave && admission?.mode === "adaptive_readonly_workers" ? <><div><h3>下一批已就绪，等待你确认</h3><p>{runnableWorkerBranches.map((branch) => branch.title).join("、")}</p><small>准入时剩余 {admission.remaining_model_calls} 次模型调用；确认后才会派发。</small></div><button type="button" className="adaptive-confirm" onClick={() => void onExecuteWorkers()} disabled={readOnly || starting}><IconPlayerPlay aria-hidden="true" />{starting ? "正在启动" : run.worker_runs.length ? "继续下一波" : "确认并开始协作"}</button></> : <div><h3>{run.branches.some((branch) => ["waiting_input", "blocked", "failed"].includes(branch.status)) ? "部分工作尚未完成，已有成果保留" : run.branches.length && run.branches.every((branch) => branch.status === "completed") ? "本次工作已完成，结论仍需复核" : "当前没有待确认的协作批次"}</h3>{run.branches.some((branch) => branch.status === "waiting_input") && <p>等待项见下方分工与回执。{!inline && <button type="button" className="adaptive-return" onClick={onClose}>返回执行进展<IconArrowRight aria-hidden="true" /></button>}</p>}</div>}
         </section>
         {run.work_units.length > 0 ? <TaskExecutionGraph run={run}/> : <section className="adaptive-panel adaptive-work-plan"><header><h3>工作分工与依赖</h3><small>计划中的工作，尚无执行台账</small></header><ol className="adaptive-branch-grid">{run.branches.length ? run.branches.map((branch) => <li key={branch.branch_id} className={branch.status === "blocked" ? "is-blocked" : ""}><div><b>{branch.title}</b><strong>{statusText(readyBranches.has(branch.branch_id) ? "ready" : branch.status)}</strong></div><small>{branch.depends_on.length ? `依赖：${branch.depends_on.map((id) => run.branches.find((parent) => parent.branch_id === id)?.title ?? "前置工作").join("、")}` : "无前置依赖"}</small><details><summary>任务与来源</summary><p>{branch.objective}</p><p>{branch.input_file_refs.map(fileLabel).join("、")}</p></details></li>) : <li>尚未形成工作包。</li>}</ol></section>}
-<details className="adaptive-disclosure"><summary>路线与来源<IconChevronDown aria-hidden="true" /></summary><section className="adaptive-summary" aria-label="服务端路线摘要"><div><strong>{route}</strong><p>{admission?.reasons.at(-1) ?? "本次没有可显示的路线说明。"}</p></div><div className="adaptive-summary-facts"><b>{admission?.work_unit_breadth ?? run.branches.length}<small>工作包</small></b><b>{admission?.source_span ?? sourceRefs.length}<small>准入来源</small></b><b>{admission?.independent_branch_count ?? 0}<small>独立分支</small></b></div></section><div className="adaptive-source-list"><b>本次批准的 {sourceRefs.length} 份资料</b>{sourceRefs.length ? sourceRefs.map((ref) => <span key={ref}>{fileLabel(ref)}</span>) : <span>尚未形成来源列表</span>}</div></details>
+<details className="adaptive-disclosure"><summary>路线与来源<IconChevronDown aria-hidden="true" /></summary><section className="adaptive-summary" aria-label="服务端路线摘要"><div><strong>{route}</strong><p>{admission?.reasons.at(-1) ?? "本次没有可显示的路线说明。"}</p>{run.post_risk_assessment && <small data-testid="adaptive-post-risk">零参数不变量门控：{run.post_risk_assessment.decision_label}（违背 {run.post_risk_assessment.violation_count} / {run.post_risk_assessment.checked_count} 项）</small>}</div><div className="adaptive-summary-facts"><b>{admission?.work_unit_breadth ?? run.branches.length}<small>工作包</small></b><b>{admission?.source_span ?? sourceRefs.length}<small>准入来源</small></b><b>{admission?.independent_branch_count ?? 0}<small>独立分支</small></b></div></section><div className="adaptive-source-list"><b>本次批准的 {sourceRefs.length} 份资料</b>{sourceRefs.length ? sourceRefs.map((ref) => <span key={ref}>{fileLabel(ref)}</span>) : <span>尚未形成来源列表</span>}</div></details>
         {run.work_units.length > 0 && <details className="adaptive-disclosure adaptive-workunits" aria-label="工作包台账"><summary>尝试与采用记录<IconChevronDown aria-hidden="true" /></summary><div className="adaptive-workunit-list">{run.work_units.map((unit) => { const branch = run.branches.find((item) => item.branch_id === unit.branch_id); const contribution = run.contributions.slice().reverse().find((item) => item.work_unit_id === unit.work_unit_id); return <article key={unit.work_unit_id}><b>{branch?.title || "工作包"}</b><span>{statusText(unit.state)} · {unit.attempt} 次尝试</span><small>{unit.depends_on.length ? `依赖 ${unit.depends_on.length} 个前序工作包` : "无前置依赖"}{contribution ? ` · 成果${contributionText(contribution.gate_status)} · 耗时 ${contribution.model_receipt.elapsed_ms} ms` : " · 尚无成果回执"}</small></article>; })}</div></details>}
         <section className="adaptive-panel adaptive-receipts-panel">
           <header><h3>执行回执与采用结果</h3><small>{run.worker_runs.length ? `${run.worker_runs.length} 条执行回执` : "尚无执行回执"}</small></header>
@@ -6344,6 +6456,7 @@ function LoopView({
       <header><div><span>协作安排</span><h3>{run.topology_admission.mode === "adaptive_readonly_workers" ? "由多个 Agent 分工处理" : run.topology_admission.mode === "fixed_workflow" ? "本次采用固定流程" : "由一个 Agent 处理"}</h3></div></header>
       <p>{compact ? assignmentSummary(run) : run.topology_admission.reasons[run.topology_admission.reasons.length - 1] || "依据已校验计划选择执行方式。"}</p>
       {!compact && <div className="loop-topology-facts"><span><b>{run.topology_admission.work_unit_breadth}</b> 工作包</span><span><b>{run.topology_admission.source_span}</b> 份来源</span><span><b>{run.topology_admission.remaining_model_calls}</b> 次剩余调用</span><span><b>{run.topology_admission.remaining_time_seconds}</b> 秒剩余时间</span><span>外部动作：<b>未发生</b></span></div>}
+      {!compact && run.post_risk_assessment && <details className="loop-worker-details" data-testid="post-risk-gate"><summary>零参数不变量门控 · {run.post_risk_assessment.decision_label}（违背 {run.post_risk_assessment.violation_count} / {run.post_risk_assessment.checked_count} 项）</summary><div className="loop-worker-receipts"><p>{run.post_risk_assessment.summary}</p>{run.post_risk_assessment.checks.map((chk) => <div key={chk.code}><b>{chk.passed ? "通过" : "违背"} · {chk.label}</b><span>{chk.detail}</span></div>)}<small>依据：服务端零 LLM 布尔不变量 · 标定：{run.post_risk_assessment.calibration_ref}</small></div></details>}
       {run.topology_admission.mode === "adaptive_readonly_workers" && run.status === "waiting_input" && canExecuteWorkerWave && <div className="loop-worker-confirmation">
         <small>{run.worker_runs.length === 0 ? "执行与准入分开；只有你明确确认后才会调用最多 3 个只读执行器。当前不会自动调用分析模型。" : "上一批结果已保留；仅对依赖已完成的下一批可执行分支继续调用。"}</small>
         <div>
@@ -6971,14 +7084,14 @@ function NarrativeReconciliationPanel({ reconciliation }: { reconciliation: Narr
     : isSupplemental
       ? "当前结论来自服务端复算，模型说明仅作补充"
       : modelOnly
-        ? "当前结论仅来自模型，仍需人工复核"
+        ? "模型草稿，待人工复核"
         : "模型说明已与服务端事实对账";
   const detail = isRejected
-    ? "模型已返回，但与当前结构化成果存在冲突。页面只展示服务端全量复算的当前结论，错误发现和后续建议不会进入成果。"
+    ? "模型说明与复算结果冲突。当前展示复算结果。"
     : isSupplemental
-      ? "数值核对不证明整段解释正确。模型说明仅保留为待复核草稿，不能覆盖已核验文件；具体文件范围以检查回执为准。"
+      ? "数值以已核验文件为准；补充说明待复核。"
       : modelOnly
-        ? "本任务没有可比的服务端确定性成果。模型说明不是已验证事实，仍需结合来源和人工判断。"
+        ? "核对原文后确认结论。"
         : "模型说明中的可比数字和优先级已与当前服务端复算结果对齐；服务端成果仍是事实权威。";
   return <section className={`narrative-reconciliation is-${reconciliation.model_disposition}`} aria-label="模型说明与服务端事实对账">
     <header>
@@ -6993,7 +7106,6 @@ function NarrativeReconciliationPanel({ reconciliation }: { reconciliation: Narr
         <dl><div><dt>服务端事实</dt><dd>{conflict.expected}</dd></div><div><dt>模型说法</dt><dd>{conflict.observed}</dd></div></dl>
       </li>)}</ol>
     </details>}
-    <footer><IconShieldCheck aria-hidden="true" /><span>这份回执只核对模型叙事与当前结构化事实是否一致，不证明方案有效或体验已经改善。</span></footer>
   </section>;
 }
 

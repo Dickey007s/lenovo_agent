@@ -1,5 +1,43 @@
 # Office Agent V0.2 API
 
+明确列出现成待办的纪要可由 `/v1/harness/minutes/split` 返回 `listed_actions=true`、`listed_transcript` 和 `listed_review: [{source_quote, reason}]`。该路径无模型；支持最多 60,000 字的归一化文本，旧拆分仍为 6,000 字。`listed_review` 不计入 `is_multi` 或 `/runs`。见 [DR-0127](decisions/DR-0127-import-listed-meeting-actions.md)。
+
+`LLM_TRUST_ENV` is server configuration, not an API field. Transport failures can be reported as `provider_transport`; `called` still records an attempted call, not a returned result. [Validation evidence](evidence/DEMO1-STOP-TRANSPORT-20261122.md).
+
+No new endpoint or request shape for exact feature extraction. A Run can record `analysis_target_bound` before Analyst. Missing or non-unique feature bindings use existing recovery state and do not produce an adopted finding. [DR-0124](decisions/DR-0124-bind-feature-extract-to-source-cells.md).
+
+For supported agenda tracking tables, one `human_followups[].quotes` array may contain the original decision entry and the entire tracking row. Both are display-only. A table-only response may use `method=rules` without a model request. [DR-0123](decisions/DR-0123-bind-repeated-handoff-to-tracking-row.md).
+
+`POST /v1/harness/minutes/split` optionally returns `deferred_checks: [{topic_quote, source_quote, trigger_quote}]` (default empty). Only `todos` count towards `is_multi`. A split with only deferred checks is successful but non-executable. A recognized but unsupported agenda layout can return 422 in either mode. [DR-0122](decisions/DR-0122-topic-and-trigger-bound-intake.md).
+
+阶段报告中，已知背景段混入明确分工时，纪要拆分返回 422 要求单列；不返回部分待办。不变更请求或回包结构。[场景与范围](decisions/DR-0121-report-outline-before-task-extraction.md)
+
+兼容字段 `topology_admission.dependency_parallelism` 是“无前置单元数减有前置单元数，最低为零”。它不表示依赖图宽度、同时运行人数或委派收益。历史 Snapshot 不重写。[同结构四次回放](evidence/DEMO2-PLAN-LAYERS-20261122.md)。
+
+纪要拆分的人工线索上限为 32，独立于可执行候选上限 8。超出有效人工线索上限时返回 422，不返回部分清单。[复验](evidence/DEMO2-ROLE-NOTES-20261122.md)。
+
+显式计数合交且唯一余项明确另交时，漏掉该独立对应的候选返回 422，即使合交项本身完全有效。唯一余项也可只在人工跟进中独立出现，不会自动生成可执行指令。响应形状不变。[范围及例外](decisions/DR-0116-bind-delivery-units-before-dispatch.md)
+
+人工线索仍只返回原句数组。若服务端发现模型使用非空的旧式人工分组而不能按承诺核清，拆分返回 422，无启动事实。这不是对已有前端响应改名。[依据](evidence/DEMO2-COMMITMENT-UNITS-20261122.md)。
+
+拆分时的合交成员原话用于构造 `instruction`，并通过可选 `todos[].member_quotes` 按原顺序显示在确认页。独立项为空数组，旧响应缺省按无成员处理；不是 /runs 入参。可辨认的合交范围无法核清时，`POST /v1/harness/minutes/split` 返回 422，不把成员当成若干可启动候选。见 [DR-0116](decisions/DR-0116-bind-delivery-units-before-dispatch.md) 与 [DR-0117](decisions/DR-0117-show-bound-members-before-confirmation.md)。
+
+纪要拆分响应的可选扩展 `human_followups: [{quotes: string[]}]` 默认为空。只读候选数和 `is_multi` 仍只计算 `todos`，故 `todos=[]` 可以与非空人工线索共存。人工原话仅供核对，不是 /runs 输入。[DR-0115](decisions/DR-0115-minutes-human-followups-are-not-work-orders.md)。
+
+Demo2 的 TopologyAdmission 可含 `rule_trail: [{code, label}]`；旧记录缺省为空。编号表示当前计划的一次准入或改判，不表示执行回执或收益。见 [DR-0114](decisions/DR-0114-auditable-topology-rule-trail.md)。
+
+公开 workflow 节点增加向后兼容字段 source_coverage（安全文件名 label、status：planned / covered / outstanding）。它是已有分支覆盖记录的投影，不是 Evidence Anchor 或新的 API 操作。[DR-0109](decisions/DR-0109-workflow-source-coverage.md)。
+
+`POST /v1/harness/minutes/split` 的成功结果允许 `todos=[]`、`is_multi=false`。合法空模型输出保持 `method=model`；失败后经规则处理则为 `rules`。该端点不启动 Run。见 [DR-0108](decisions/DR-0108-current-agenda-and-empty-split.md)。
+
+候选的 `candidate_kind` 为 `task` 或 `proposal`，旧响应缺失时按 task 展示。建议不默认采纳；有界的明确准备清单可直接返回 rules，不代表模型已调用。[DR-0112](decisions/DR-0112-distinguish-minutes-proposals-and-meeting-preparation.md)。
+
+明确的末行编号更正随成功响应返回可空的 `correction_quote`；含该标记但不能唯一判定的返回 422。此字段不属于 Run 启动请求。见 [DR-0110](decisions/DR-0110-minutes-final-numbered-correction.md)。
+
+## DR-0103 Workspace Status
+
+`GET /v1/harness/workspace` adds optional `status_read_policy` containing `risk_level` and `autonomy_level` for viewing the public directory counts only. It does not cover file previews or grant action permissions. No new operation or Run; see [DR-0103](decisions/DR-0103-workspace-status-silent-read.md).
+
 ## DR-0098 No Protocol Change
 
 Demo3 presets submit only the existing ActionInput through POST /runs. Catalog expected_status, principle IDs and presenter steps are never request fields. Actual state, checks and receipts remain server-owned; no new endpoint or authorization. See [DR-0098](decisions/DR-0098-demo3-ready-boundary-examples.md).

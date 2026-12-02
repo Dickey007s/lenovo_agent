@@ -68,11 +68,14 @@ def judge_action(
         details["business_judgment"] = "两份材料由你选定口径"
     elif operation == "create_task":
         state, recover, form = "internal_record", "partial", "implement"
-        if not known or external:
+        if not known:
             # Unknown assignee: the directory also contains external people (rule 3).
             scope = "external"
             unknown.add("scope")
             basis["scope"] = "负责人尚未确定唯一对象，候选中含外部联系人，按外部判定。"
+        elif external:
+            scope = "external"
+            basis["scope"] = "已选负责人是外部联系人；此协作任务只支持内部成员。"
         else:
             scope = "internal_small"
             basis["scope"] = "指派给 1 位内部同事。"

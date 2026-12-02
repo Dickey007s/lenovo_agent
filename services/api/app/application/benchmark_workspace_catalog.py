@@ -29,11 +29,13 @@ from packages.contracts.harness_models import (
     BenchmarkPreviewSecurity,
     BenchmarkPublicSuiteTask,
     BenchmarkPublicWorkspace,
+    WorkspaceStatusReadPolicy,
 )
 from services.api.app.application.benchmark_scenario_catalog import (
     BenchmarkScenarioCatalog,
     BenchmarkScenarioError,
 )
+from services.api.app.application.risk_judgement import ActionFactors, judge
 
 
 @dataclass(frozen=True)
@@ -173,7 +175,11 @@ class BenchmarkWorkspaceCatalog(BenchmarkScenarioCatalog):
                     "files": files,
                 }
             )
+        # The policy covers viewing the public catalog counts, not opening files or synchronizing them.
+        policy = judge(ActionFactors(state_change="read_only", scope="none", recoverability="full",
+                                     sensitivity="routine", authority="own", action_form="maintenance"))
         return BenchmarkPublicWorkspace(
+            status_read_policy=WorkspaceStatusReadPolicy(risk_level=policy.risk_level, autonomy_level=policy.autonomy_level),
             title="FORTE 公开办公资料库",
             dataset_label="公开办公基准数据 · FORTE",
             dataset_version=f"固定版本 · {manifest.source_commit[:7]}",

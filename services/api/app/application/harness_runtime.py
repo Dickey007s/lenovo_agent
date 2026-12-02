@@ -64,6 +64,9 @@ from services.api.app.application.narrative_reconciliation import (
     reconcile_narrative,
 )
 from services.api.app.application.model_input_coverage import model_input_coverage
+from services.api.app.application.readonly_feature_extract import (
+    FeatureBindingError, FeatureCard, bind_feature, requested_feature,
+)
 from services.api.app.application.readonly_source_facts import (
     ReadonlySourceFactsError, readonly_numeric_error, readonly_source_context,
 )
@@ -80,7 +83,11 @@ from services.api.app.application.workflow_graph import (
     merge_task_tree,
     build_office_action_workflow,
 )
-from services.api.app.application.topology_admission import TopologyAdmission
+from services.api.app.application.topology_admission import TopologyAdmission, rule_hit
+from services.api.app.application.post_risk_gate import (
+    PostRiskAssessment,
+    evaluate_run_post_risk,
+)
 from services.api.app.application.execution_approach import ExecutionApproach, SkillId, skill_catalog, load_skills
 from services.api.app.application.adaptive_review import (
     AdaptiveReviewProposal, AdaptiveReviewRecord, validate_additions,
@@ -145,7 +152,7 @@ class HarnessModelError(HarnessError):
         *,
         called: bool = False,
         elapsed_ms: int = 0,
-        model: str = "deepseek-v4-pro",
+        model: str = "deepseek-v4.1-flash",
         failure_kind: str = "model_error",
     ) -> None:
         super().__init__(message)
@@ -550,6 +557,8 @@ class HarnessRunSnapshot(BaseModel):
     # Demo 2 is projected into the same unified Run cockpit.  Admission is a
     # server fact; worker execution remains explicitly confirmed and bounded.
     topology_admission: TopologyAdmission | None = None
+    escalation_gate: Literal["legacy_review", "invariant_gate"] = "legacy_review"
+    post_risk_assessment: PostRiskAssessment | None = None
     worker_runs: list[ReadonlyWorkerContribution] = Field(default_factory=list, max_length=36)
     shared_artifacts: list[SharedArtifactMerge] = Field(default_factory=list, max_length=24)
     worker_idempotency: dict[str, str] = Field(default_factory=dict, max_length=12)
@@ -571,6 +580,7 @@ class HarnessRunStart(BaseModel):
     action: ActionInput | None = None
     output_preference: OutputPreference = "auto"
     execution_policy: Literal["manual", "automatic_readonly"] = "manual"
+    escalation_gate: Literal["legacy_review", "invariant_gate"] = "legacy_review"
     # Demo mode: plan and analyse with the offline simulator instead of the model.
     simulated: bool = False
 
@@ -589,6 +599,8 @@ class HarnessRunStart(BaseModel):
             payload.pop("output_preference", None)
         if self.execution_policy == "manual":
             payload.pop("execution_policy", None)
+        if self.escalation_gate == "legacy_review":
+            payload.pop("escalation_gate", None)
         if not self.simulated:
             payload.pop("simulated", None)
         return payload
@@ -729,6 +741,8 @@ class PublicHarnessRunSnapshot(BaseModel):
     events: list[HarnessEvent]
     office_action: OfficeAction | None = None
     topology_admission: TopologyAdmission | None = None
+    escalation_gate: Literal["legacy_review", "invariant_gate"] = "legacy_review"
+    post_risk_assessment: PostRiskAssessment | None = None
     worker_runs: list[ReadonlyWorkerContribution] = Field(default_factory=list, max_length=36)
     shared_artifacts: list[SharedArtifactMerge] = Field(default_factory=list, max_length=24)
     work_units: list[dict[str, Any]] = Field(default_factory=list, max_length=36)
@@ -826,17 +840,20 @@ class HarnessAnalyst(Protocol):
 class OpenAICompatibleHarnessPlanner:
     """Strict JSON planner. It never receives server-owned IDs as writable fields."""
 
-    MODEL = "deepseek-v4-pro"
+    MODEL = "deepseek-v4.1-flash"
+    ALLOWED_MODELS = ("deepseek-v4.1-flash", "deepseek-flash", "deepseek-v4-flash", "deepseek-v4-pro")
 
     def __init__(
-        self, *, base_url: str, api_key: str, model: str = MODEL, timeout: float = 60
+        self, *, base_url: str, api_key: str, model: str = MODEL, timeout: float = 60,
+        trust_env: bool = True,
     ) -> None:
-        if model != self.MODEL:
-            raise ValueError(f"Harness 只允许使用 {self.MODEL}")
+        if model not in self.ALLOWED_MODELS:
+            raise ValueError(f"Harness 只允许使用 {', '.join(self.ALLOWED_MODELS)}")
         self.base_url = base_url.rstrip("/")
         self.api_key = api_key
         self.model = model
         self.timeout = timeout
+        self.trust_env = trust_env
 
     async def plan(
         self, *, scenario: dict[str, Any], files: list[dict[str, Any]]
@@ -900,7 +917,7 @@ class OpenAICompatibleHarnessPlanner:
         started = perf_counter()
         request_started = False
         try:
-            async with httpx.AsyncClient(timeout=self.timeout) as client:
+            async with httpx.AsyncClient(timeout=self.timeout, trust_env=self.trust_env) as client:
                 request_started = True
                 response = await client.post(
                     f"{self.base_url}/chat/completions", json=payload, headers=headers
@@ -924,6 +941,14 @@ class OpenAICompatibleHarnessPlanner:
             if candidate.execution_approach is None:
                 candidate = candidate.model_copy(update={"execution_approach": ExecutionApproach()})
             return candidate
+        except httpx.TransportError as exc:
+            raise HarnessModelError(
+                "规划模型服务连接失败，未收到可用响应",
+                called=request_started,
+                elapsed_ms=round((perf_counter() - started) * 1000),
+                model=self.model,
+                failure_kind="provider_transport",
+            ) from exc
         except (
             httpx.HTTPError,
             KeyError,
@@ -962,7 +987,7 @@ class OpenAICompatibleHarnessPlanner:
         )
         started = perf_counter()
         try:
-            async with httpx.AsyncClient(timeout=self.timeout) as client:
+            async with httpx.AsyncClient(timeout=self.timeout, trust_env=self.trust_env) as client:
                 response = await client.post(f"{self.base_url}/chat/completions",
                     headers={"Authorization": f"Bearer {self.api_key}"}, json={
                         "model": self.model, "messages": [{"role": "system", "content": system},
@@ -980,7 +1005,8 @@ class OpenAICompatibleHarnessPlanner:
 class OpenAICompatibleHarnessAnalyst:
     """Cited read-only analyst over server-projected public file contents."""
 
-    MODEL = "deepseek-v4-pro"
+    MODEL = "deepseek-v4.1-flash"
+    ALLOWED_MODELS = ("deepseek-v4.1-flash", "deepseek-flash", "deepseek-v4-flash", "deepseek-v4-pro")
 
     def __init__(
         self,
@@ -989,13 +1015,15 @@ class OpenAICompatibleHarnessAnalyst:
         api_key: str,
         model: str = MODEL,
         timeout: float = 60,
+        trust_env: bool = True,
     ) -> None:
-        if model != self.MODEL:
-            raise ValueError(f"Harness 只允许使用 {self.MODEL}")
+        if model not in self.ALLOWED_MODELS:
+            raise ValueError(f"Harness 只允许使用 {', '.join(self.ALLOWED_MODELS)}")
         self.base_url = base_url.rstrip("/")
         self.api_key = api_key
         self.model = model
         self.timeout = timeout
+        self.trust_env = trust_env
 
     @staticmethod
     def _parse_model_content(
@@ -1066,6 +1094,9 @@ class OpenAICompatibleHarnessAnalyst:
             "quote 只能取自 files[].text 或 rows[].values，不能引用 total_rows、truncated、row_number、"
             "file_ref 等 JSON 元数据、前序摘要或服务端计算字段；表头和标题行不是业务记录。"
             "必须服从用户目标中的日期、对象、部门、版本和其他筛选条件；筛选范围外的记录不得作为 finding 或人工决策。"
+            "用户列明摘录字段时，以这些字段为回答范围。原文定位可保留必要的行上下文，"
+            "但不能把相邻列的无关信息抄进 summary、finding 的任何正文或 follow_ups。"
+            "即使内容已脱敏也不例外。用户明确要求且在批准范围内的字段，则不要省略。"
             "不要输出 evidence_anchors；位置、行号和展示摘录由服务端验证原文后生成。"
             "只有存在真实业务冲突且必须由人选择口径时才输出 finding.review；其余情况必须省略 review。"
             "若规则已明确给出关键词、优先级或覆盖关系，不得把按规则即可确定的结果升级为人工决策。"
@@ -1075,6 +1106,11 @@ class OpenAICompatibleHarnessAnalyst:
             "validation_feedback 可包含本次职责或失败反馈；只有明确说明上一候选失败时才是修复请求。"
             "若 readonly_context 非空，这是批准来源的固定口径复算，计数以它为准但不能引用其中的元数据作为原文。"
             "它没有生成文件，也不证明语义正确或业务获批。正式规则的分母、可接受结论与其他业务条件须分开。"
+            "若 readonly_context.kind=bound_feature_cells，必须恰好返回两条 findings，"
+            "每条只列对应文件的 file_ref，且按 required_facts 填 plan_unit_id，fact_summary 逐字复制对应 fact。"
+            "不统计全表、不扩大到其他功能、不作上线判断，不增加 review 或 follow_ups。"
+            "每项仍须提供 evidence_quotes，从本项 files 的目标行取原文。"
+            "服务端复核并附对应表头与目标行，不能引用 required_facts 作为原文。"
             "若 verified_effect_context 非空，其中 facts 是服务端从批准原始字节全量复算并通过 Artifact Verifier 的当前权威事实；"
             "files 中 truncated=true 表示只收到片段或部分表格行，不能宣称全文、全部记录或穷尽分析；"
             "summary 必须限定实际资料范围，未提供的内容不得猜测。"
@@ -1130,7 +1166,7 @@ class OpenAICompatibleHarnessAnalyst:
         started = perf_counter()
         request_started = False
         try:
-            async with httpx.AsyncClient(timeout=self.timeout) as client:
+            async with httpx.AsyncClient(timeout=self.timeout, trust_env=self.trust_env) as client:
                 request_started = True
                 response = await client.post(
                     f"{self.base_url}/chat/completions",
@@ -1188,6 +1224,14 @@ class OpenAICompatibleHarnessAnalyst:
                 elapsed_ms=round((perf_counter() - started) * 1000),
                 model=self.model,
                 failure_kind="provider_timeout",
+            ) from exc
+        except httpx.TransportError as exc:
+            raise HarnessModelError(
+                "分析模型服务连接失败，未收到可用响应",
+                called=request_started,
+                elapsed_ms=round((perf_counter() - started) * 1000),
+                model=self.model,
+                failure_kind="provider_transport",
             ) from exc
         except (httpx.HTTPError, KeyError, IndexError, TypeError) as exc:
             raise HarnessModelError(
@@ -1677,7 +1721,10 @@ class HarnessRuntime:
             return
         task = asyncio.create_task(self._run(owner_id, run_id, workspace, instruction))
         self._tasks[run_id] = task
-        task.add_done_callback(lambda done, rid=run_id: self._tasks.pop(rid, None))
+        def forget(done: asyncio.Task) -> None:
+            if self._tasks.get(run_id) is done:
+                self._tasks.pop(run_id)
+        task.add_done_callback(forget)
 
     def get_workspace(self) -> dict[str, Any]:
         try:
@@ -1910,6 +1957,7 @@ class HarnessRuntime:
                 instruction=instruction,
                 instruction_source="user",
                 execution_policy=request.execution_policy,
+                escalation_gate=request.escalation_gate,
                 simulated=bool(getattr(request, "simulated", False) or (parent is not None and parent.simulated)),
                 carried_human_items=self._carry_human_items(parent, instruction, prior_workflow) if parent is not None else [],
                 prior_workflow=prior_workflow,
@@ -2519,6 +2567,7 @@ class HarnessRuntime:
                     updated_by_id[branch.branch_id] = branch
             updated_plan = run.snapshot.plan
             updated_admission = run.snapshot.topology_admission
+            route_expanded = False
             if review is not None:
                 if (run.snapshot.control_state in {"pause_requested", "paused", "stop_requested", "stopped"}
                     or run.snapshot.control_events != snapshot.control_events
@@ -2542,8 +2591,10 @@ class HarnessRuntime:
                             approved_file_refs=branch.input_file_refs, state=WorkUnitState.READY))
                     review = review.model_copy(update={"added_branch_ids": [b.branch_id for b in updated_branches if b.unit_id in added_ids]})
                     if updated_admission is not None and updated_admission.mode == "single_controller":
+                        route_expanded = True
                         updated_admission = updated_admission.model_copy(update={
                             "mode": "adaptive_readonly_workers",
+                            "rule_trail": [*updated_admission.rule_trail, rule_hit("T11")],
                             "work_unit_breadth": len(updated_plan.units),
                             "reasons": [*updated_admission.reasons[:6], "首项分析产生新问题，已批准追加核对；不是同时并行的证明。"],
                             "user_confirmation_required": False,
@@ -2812,6 +2863,7 @@ class HarnessRuntime:
                 completion_events.append(HarnessEvent(sequence=completion_events[-1].sequence + 1,
                     event_name="adaptive_review_completed", occurred_at=now, status=final_status,
                     message=review.reason, details={"review_id": review.review_id,
+                        **({"topology_rule": "T11"} if route_expanded else {}),
                         "added_branch_ids": review.added_branch_ids, "model_called": review.called,
                         "output_used": review.output_used, "external_action": False}))
             previous_clock = (run.active_elapsed_base_ms, run.active_since_perf)
@@ -2935,6 +2987,68 @@ class HarnessRuntime:
                 or budget.elapsed_ms >= budget.deadline_seconds * 1000
                 or len(snapshot.plan.units) >= 12):
                 return None, []
+            gate_verdict = evaluate_run_post_risk(snapshot, extra_contributions=contributions)
+            if snapshot.escalation_gate == "invariant_gate" and gate_verdict is not None:
+                if gate_verdict.decision == "single_fast_path":
+                    now_gate = datetime.now(timezone.utc)
+                    fast_event = HarnessEvent(
+                        sequence=snapshot.last_event_sequence + 1,
+                        event_name="invariant_gate_fast_path",
+                        occurred_at=now_gate,
+                        status=snapshot.status,
+                        message=(
+                            f"零参数不变量体检 {gate_verdict.checked_count}/{gate_verdict.checked_count} 项通过"
+                            "（0 项违背），按单 Agent 快路径放行，跳过额外评审调用。"
+                        ),
+                        details={
+                            "gate_version": gate_verdict.gate_version,
+                            "checked_count": gate_verdict.checked_count,
+                            "violation_count": 0,
+                            "decision": "single_fast_path",
+                            "llm_calls_saved": 1,
+                            "external_action": False,
+                        },
+                    )
+                    run.snapshot = snapshot.model_copy(
+                        update={
+                            "post_risk_assessment": gate_verdict,
+                            "version": snapshot.version + 1,
+                            "updated_at": now_gate,
+                            "events": [*snapshot.events, fast_event],
+                            "last_event_sequence": fast_event.sequence,
+                        }
+                    )
+                    await self._persist_locked(run)
+                    return None, []
+                now_gate = datetime.now(timezone.utc)
+                esc_event = HarnessEvent(
+                    sequence=snapshot.last_event_sequence + 1,
+                    event_name="invariant_gate_escalated",
+                    occurred_at=now_gate,
+                    status="analyzing",
+                    message=(
+                        f"零参数不变量体检命中 {gate_verdict.violation_count} 项违背"
+                        f"（{'、'.join(c.label for c in gate_verdict.violated_checks[:3])}），触发多 Agent 升级核验。"
+                    ),
+                    details={
+                        "gate_version": gate_verdict.gate_version,
+                        "checked_count": gate_verdict.checked_count,
+                        "violation_count": gate_verdict.violation_count,
+                        "violated_codes": [c.code for c in gate_verdict.violated_checks],
+                        "decision": "escalate_multi_agent",
+                        "external_action": False,
+                    },
+                )
+                snapshot = snapshot.model_copy(
+                    update={
+                        "post_risk_assessment": gate_verdict,
+                        "version": snapshot.version + 1,
+                        "updated_at": now_gate,
+                        "events": [*snapshot.events, esc_event],
+                        "last_event_sequence": esc_event.sequence,
+                    }
+                )
+                run.snapshot = snapshot
             review = AdaptiveReviewRecord(review_id=f"adjustment-{len(snapshot.adaptive_reviews) + 1}",
                 status="reviewing", reason="正在根据本批结果检查是否需要补充工作。",
                 origin="single_agent" if self._single_agent_delegation_eligible(snapshot) else "worker_wave",
@@ -2983,6 +3097,10 @@ class HarnessRuntime:
                     "anchors": [{"file_ref": a.file_ref, "excerpt": a.excerpt[:500]} for a in f.evidence_anchors]}
                     for f in findings if f.finding_id not in used_triggers][:96],
                 "remaining_calls": budget.max_model_calls - budget.model_calls_used - 1 - pending,
+                "invariant_violations": [
+                    {"code": c.code, "label": c.label, "detail": c.detail}
+                    for c in (gate_verdict.violated_checks if gate_verdict is not None else ())
+                ],
             }
             review_called = True
             proposal = await reviewer(context=context)
@@ -3466,6 +3584,7 @@ class HarnessRuntime:
                     "control_id": control_id,
                     "branch_id": selected_branch_id,
                     "applied": control_status == "applied",
+                    **({"topology_rule": "T12"} if command == "topology_override" else {}),
                 },
             )
             events = [*snapshot.events, event]
@@ -3510,6 +3629,7 @@ class HarnessRuntime:
                 snapshot_updates["topology_admission"] = snapshot.topology_admission.model_copy(
                     update={
                         "mode": "single_controller",
+                        "rule_trail": [*snapshot.topology_admission.rule_trail, rule_hit("T12")],
                         "user_confirmation_required": False,
                         "reasons": [
                             *snapshot.topology_admission.reasons,
@@ -3544,7 +3664,10 @@ class HarnessRuntime:
                 unit.state in {WorkUnitState.RESERVED, WorkUnitState.RUNNING}
                 for unit in run.snapshot.work_units
             )
-            should_schedule = (command in {"resume", "topology_override"} or idle_stop) and run_id not in self._tasks
+            active_job = self._tasks.get(run_id)
+            should_schedule = (command in {"resume", "topology_override"} or idle_stop) and (
+                active_job is None or active_job.done()
+            )
         async with condition:
             condition.notify_all()
         if should_schedule:
@@ -4325,6 +4448,9 @@ class HarnessRuntime:
         else:
             workflow = build_control_loop_workflow(
                 status=snapshot.status,
+                readonly_scope_blocked=bool(snapshot.execution_policy == "automatic_readonly"
+                    and snapshot.status == "waiting_input" and snapshot.events
+                    and snapshot.events[-1].event_name == "automatic_scope_blocked"),
                 control_state=snapshot.control_state,
                 plan=public_plan,
                 branches=public_branches,
@@ -4348,6 +4474,10 @@ class HarnessRuntime:
                     for item in self._open_human_items(snapshot)
                 ],
                 swarm=snapshot.execution_policy == "automatic_readonly",
+                added_only_branch_ids=(
+                    {bid for review in snapshot.adaptive_reviews for bid in review.added_branch_ids}
+                    if any(review.origin == "single_agent" for review in snapshot.adaptive_reviews) else None
+                ),
             )
             if snapshot.prior_workflow is not None and snapshot.run_sequence > 1:
                 workflow = merge_task_tree(
@@ -4412,6 +4542,8 @@ class HarnessRuntime:
             events=public_events,
             office_action=snapshot.office_action,
             topology_admission=snapshot.topology_admission,
+            escalation_gate=snapshot.escalation_gate,
+            post_risk_assessment=evaluate_run_post_risk(snapshot),
             adaptive_reviews=[item.model_copy(update={
                 "reason": self._project_business_text(item.reason, ref_to_label),
                 "additions": [addition.model_copy(update={
@@ -5084,8 +5216,12 @@ class HarnessRuntime:
                         {"external_action": False},
                     )
                     return
+                # Fixed-scope extraction must not be rewritten as a work-package objective or
+                # expanded by a post-wave model. The actual row/column gate is in _invoke_analyst.
+                exact_feature_request = not admitted_snapshot.simulated and requested_feature(question) is not None
                 if (
                     admitted is not None
+                    and not exact_feature_request
                     and (admitted.mode == "adaptive_readonly_workers"
                          or self._single_agent_delegation_eligible(admitted_snapshot))
                 ):
@@ -5117,6 +5253,13 @@ class HarnessRuntime:
                     )
                     if automatic:
                         await self._execute_automatic_worker_waves(owner_id, run_id)
+                        # A stop can land after the last merge but before this dispatcher returns.
+                        # No later iteration would then reach the ordinary control safe point.
+                        latest = await self.get(owner_id, run_id)
+                        if (latest.status == "waiting_input" and latest.control_state == "stop_requested"
+                                and not any(u.state in {WorkUnitState.RUNNING, WorkUnitState.RESERVED}
+                                            for u in latest.work_units)):
+                            raise HarnessStopped("用户请求停止")
                     return
                 # Deterministic office tools are admitted by the validated task
                 # contract, not by the Analyst's prose.  Persist their files and
@@ -5158,6 +5301,7 @@ class HarnessRuntime:
                 recovery_kind: Literal["source_location", "analysis_output"] = "source_location"
                 analysis_failure_detail: str | None = None
                 analysis_failure_kind: str | None = None
+                analysis_provider_responded = False
                 for analysis_attempt in (1, 2):
                     try:
                         candidate, candidate_receipt = await self._invoke_analyst(
@@ -5175,14 +5319,21 @@ class HarnessRuntime:
                         recovery_kind = "analysis_output"
                         analysis_failure_detail = str(exc)[:240]
                         analysis_failure_kind = exc.failure_kind
+                        no_response = exc.failure_kind in {
+                            "provider_transport", "provider_timeout",
+                        }
+                        analysis_provider_responded |= exc.called and not no_response
                         await self._transition(
                             owner_id,
                             run_id,
                             "analyzing",
-                            ("analysis_numeric_rejected" if exc.failure_kind.startswith("source_numeric")
+                            ("analysis_no_response" if no_response
+                             else "analysis_numeric_rejected" if exc.failure_kind.startswith("source_numeric")
                              else "analysis_structure_rejected"),
                             (
-                                f"{analysis_failure_detail}。候选内容未采用。"
+                                f"{analysis_failure_detail}。"
+                                if no_response
+                                else f"{analysis_failure_detail}。候选内容未采用。"
                                 if exc.failure_kind.startswith("source_numeric")
                                 else f"{analysis_failure_detail}，正在受控重试。"
                                 if analysis_attempt == 1
@@ -5200,7 +5351,14 @@ class HarnessRuntime:
                         if exc.failure_kind.startswith("source_numeric"):
                             break
                         if analysis_attempt == 1:
-                            if exc.failure_kind == "output_truncated":
+                            if no_response:
+                                validation_feedback = None
+                            elif exc.failure_kind == "feature_value_mismatch":
+                                validation_feedback = (
+                                    "上一候选没有按要求提交绑定的单元格值。严格使用 readonly_context.required_facts，"
+                                    "每份文件分别一条 finding，fact_summary 逐字复制对应的 fact。"
+                                )
+                            elif exc.failure_kind == "output_truncated":
                                 validation_feedback = (
                                     "上一候选在完整 JSON 返回前达到输出长度上限。保持所有独立问题，"
                                     "但压缩 summary、detail 和 follow_ups，不重复背景或来源说明；"
@@ -5216,6 +5374,7 @@ class HarnessRuntime:
                                 )
                             continue
                         break
+                    analysis_provider_responded |= candidate_receipt.called
                     await self._safe_point(owner_id, run_id)
                     try:
                         original_unit_ids = [finding.plan_unit_id for finding in candidate.findings]
@@ -5403,11 +5562,12 @@ class HarnessRuntime:
                     decision = "waiting_input" if can_continue else "budget_exhausted"
                     if recovery_kind == "analysis_output":
                         format_reason = analysis_failure_detail or "分析结果未形成服务端可核对结构"
+                        lead = "分析模型已经响应，但" if analysis_provider_responded else "本轮未取得可采用的分析："
                         reason = (
-                            f"分析模型已经响应，但{format_reason}。"
+                            f"{lead}{format_reason}。"
                             "本轮计划、文件范围和调用记录已保留；请缩小到一个分支后继续。"
                             if can_continue
-                            else f"分析模型已经响应，但{format_reason}；当前预算不足以再次核对，"
+                            else f"{lead}{format_reason}；当前预算不足以再次核对，"
                             "系统已保留计划与调用记录并安全停止。"
                         )
                     else:
@@ -7625,9 +7785,28 @@ class HarnessRuntime:
         record_round_receipt: bool = True,
         dependency_context: list[dict[str, Any]] | None = None,
     ) -> tuple[HarnessTaskResult, HarnessModelReceipt]:
+        cards = None
+        feature_units: dict[str, str] = {}
+        target = requested_feature(instruction) if verified_effect_context is None and record_round_receipt else None
+        analysis_started = perf_counter()
+        if target is not None and not self._is_simulated(owner_id, run_id):
+            try:
+                cards = bind_feature(target, files)
+                feature_units = self._feature_units(plan, cards)
+            except FeatureBindingError as exc:
+                receipt = HarnessModelReceipt(called=False, model=self.MODEL, elapsed_ms=0, output_used=False)
+                await self._set_analysis_receipt(owner_id, run_id, receipt)
+                await self._update_round(owner_id, run_id, round_number, phase="act",
+                                         analysis_receipt=receipt.model_dump(mode="json"))
+                raise HarnessModelError(str(exc), called=False, failure_kind="source_numeric_feature_binding") from exc
+        model_files = files if cards is None else [c.projection for c in cards]
         if reserve_model_call:
             await self._reserve_model_call(owner_id, run_id)
-        await self._record_model_input_coverage(owner_id, run_id, round_number, files)
+        await self._record_model_input_coverage(owner_id, run_id, round_number, model_files)
+        if cards is not None and attempt == 1:
+            await self._transition(owner_id, run_id, "analyzing", "analysis_target_bound",
+                "已绑定指定功能行和请求的列；不把其他记录交给分析模型。",
+                {"round_number": round_number, "file_count":len(cards), "external_action":False})
         await self._transition(
             owner_id,
             run_id,
@@ -7645,16 +7824,22 @@ class HarnessRuntime:
                 "external_action": False,
             },
         )
-        analysis_started = perf_counter()
         try:
             try:
-                readonly_context = readonly_source_context(files) if verified_effect_context is None else None
+                if cards is not None:
+                    readonly_context = {
+                        "kind": "bound_feature_cells",
+                        "required_facts": [{"file_ref": c.ref, "fact": c.fact, "plan_unit_id": feature_units[c.ref]}
+                                           for c in cards],
+                    }
+                else:
+                    readonly_context = readonly_source_context(files) if verified_effect_context is None else None
             except ReadonlySourceFactsError as exc:
                 raise HarnessModelError(str(exc), called=False, failure_kind="source_numeric_contract") from exc
             analyze_kwargs: dict[str, Any] = {
                 "instruction": instruction,
                 "plan": plan,
-                "files": files,
+                "files": model_files,
                 "validation_feedback": validation_feedback,
             }
             analyst = self._analyst_for(owner_id, run_id)
@@ -7678,7 +7863,9 @@ class HarnessRuntime:
             result = await analyst.analyze(
                 **analyze_kwargs,
             )
-            numeric_error = readonly_numeric_error(readonly_context, result.model_dump(mode="json"))
+            if cards is not None:
+                result = self._adopt_feature_extraction(result, feature_units, cards, analyst)
+            numeric_error = None if cards is not None else readonly_numeric_error(readonly_context, result.model_dump(mode="json"))
             if numeric_error:
                 raise HarnessModelError(numeric_error, called=True,
                                         model=getattr(analyst, "model", self.MODEL),
@@ -7700,12 +7887,13 @@ class HarnessRuntime:
                     phase="act",
                     analysis_receipt=receipt.model_dump(mode="json"),
                 )
+            no_response = exc.failure_kind in {"provider_transport", "provider_timeout"}
             await self._transition(
                 owner_id,
                 run_id,
                 "analyzing",
                 "analysis_completed",
-                "分析候选未通过校验，未采用。",
+                "分析请求结束，未收到可用响应。" if no_response else "分析候选未通过校验，未采用。",
                 {
                     "round_number": round_number,
                     "attempt": attempt,
@@ -7748,6 +7936,43 @@ class HarnessRuntime:
             },
         )
         return result, receipt
+
+    @staticmethod
+    def _feature_units(plan: HarnessPlan, cards: tuple[FeatureCard, FeatureCard]) -> dict[str, str]:
+        allowed = {c.ref for c in cards}
+        units: dict[str, str] = {}
+        for u in plan.units:
+            if (u.side_effect != "none" or u.requires_human_gate or u.depends_on
+                    or u.artifact_name is not None or u.artifact_type is not None):
+                raise FeatureBindingError("精确摘录计划包含不适用的依赖、人工门或文件动作")
+            for ref in u.input_file_refs:
+                if ref not in allowed or ref in units:
+                    raise FeatureBindingError("两份资料在只读计划中没有唯一归属")
+                units[ref] = u.unit_id
+        if set(units) != allowed:
+            raise FeatureBindingError("两份必需资料未同时纳入只读计划")
+        return units
+
+    def _adopt_feature_extraction(
+        self, candidate: HarnessTaskResult, unit_by_file: dict[str, str],
+        cards: tuple[FeatureCard, FeatureCard], analyst: HarnessAnalyst,
+    ) -> HarnessTaskResult:
+        expected={(c.ref,unit_by_file[c.ref],c.fact) for c in cards}
+        if (len(candidate.findings)!=len(cards) or
+                {(f.file_refs[0],f.plan_unit_id,f.fact_summary) for f in candidate.findings
+                 if len(f.file_refs)==1 and f.review is None}!=expected):
+            raise HarnessModelError(
+                "候选没有逐项保留绑定功能的两份来源和确定单元格值",
+                called=True, model=getattr(analyst,"model",self.MODEL), failure_kind="feature_value_mismatch",
+            )
+        # The model's surrounding prose is not a verified fact. Publish only the bound values.
+        return HarnessTaskResult(summary=" ".join(c.fact for c in cards), findings=[
+            HarnessFinding(plan_unit_id=unit_by_file[c.ref],title=c.title,detail=c.fact,fact_summary=c.fact,
+                file_refs=[c.ref],evidence_quotes=[
+                    HarnessEvidenceQuote(file_ref=c.ref,role=role,label=label,quote=quote)
+                    for role,label,quote in c.quotes
+                ]) for c in cards
+        ])
 
     @staticmethod
     def _planner_workspace(
@@ -8833,6 +9058,7 @@ class HarnessRuntime:
             "服务端已根据已校验计划选择执行拓扑；准入与实际执行分开。",
             {
                 "mode": admission.mode,
+                "topology_rule": admission.rule_trail[-1].code,
                 "independent_branch_count": admission.independent_branch_count,
                 "external_action": False,
                 "user_confirmation_required": admission.user_confirmation_required,
@@ -9024,7 +9250,7 @@ class HarnessRuntime:
             raise HarnessNotFoundError("Harness run 不存在")
         return run
 
-    MODEL = "deepseek-v4-pro"
+    MODEL = "deepseek-v4.1-flash"
 
 
 def build_harness_runtime(settings: Any | None = None) -> HarnessRuntime:
@@ -9063,12 +9289,14 @@ def build_harness_runtime(settings: Any | None = None) -> HarnessRuntime:
             api_key=settings.llm_api_key,
             model=settings.llm_model,
             timeout=settings.llm_timeout_seconds,
+            trust_env=getattr(settings, "llm_trust_env", True),
         ),
         OpenAICompatibleHarnessAnalyst(
             base_url=settings.llm_base_url,
             api_key=settings.llm_api_key,
             model=settings.llm_model,
             timeout=analysis_timeout,
+            trust_env=getattr(settings, "llm_trust_env", True),
         ),
         state_store,
         ScenarioEffectEngine(),

@@ -1,5 +1,26 @@
 # Office Agent V0.2
 
+Demo 2 可把现成纪要的明确待办段直接导入确认页，不生成摘要。用户核对原句、勾选后才启动只读任务。[验证与范围](docs/evidence/DEMO2-LISTED-MINUTES-INTAKE-20261123.md)。
+
+Demo 2 待办卡直接区分分工与执行回执，并说明明确的只读阻断及局部校验停点。[浏览器实测](docs/evidence/DEMO2-RECEIPTS-READBACK-20261122.md)
+
+Demo 2 的指定功能两表摘录现绑定目标行与两层环境表头，不把全表汇总交作单项结果。[范围与复验](docs/evidence/DEMO2-BOUND-FEATURE-20261122.md)。
+
+Demo 2 能把支持版式中在正文与跟进表重复记录的人工交付列为一条，并保留两处原文。[验证和边界](docs/evidence/DEMO2-HANDOFF-TABLE-20261122.md)。
+
+Demo 2 现可将显式编号议题的当期材料和“届时核对”分开确认；后者不会启动或预约 Agent。[已测范围与跨社区失败案例](docs/evidence/DEMO2-AGENDA-INTAKE-20261122.md)。
+
+Demo2 的纪要拆分先辨认谁验收几份交付。合交摘要不等于一定要委派；[合交、分交复验](docs/evidence/DEMO2-DELIVERY-REPAIR-20261122.md)将两项事实分开记录。
+在“前 N 项合交、最后一项另交”的限定清单里，模型漏掉另交项时会拒绝整份拆分，不把残缺清单交给用户确认。[漏项复验](docs/evidence/DEMO2-SEPARATE-REMAINDER-20261122.md)
+
+Demo2 的纪要确认区已分开“人要跟进的事”和“可以交给 Agent 的只读待办”。前者只显示可核对原话，不生成 Run。[同一份纪要的实跑](docs/evidence/DEMO2-HUMAN-NOTES-20261122.md)。
+
+## 2026-11-19 Demo2 引用复核与评分纠偏
+
+委派实验已另建 v2，保留 v1 历史。用同源材料对照独立任务与真正的规则→台账依赖，4 个任务条件 × 三路线的离线回放 12/12 通过；同一台账只改规则门槛，三个路线的结果均随交接改变。没有调用 Provider，候选标签仍待独立复核，净收益未测。见 [v2 离线验收](docs/evidence/DEMO2-MANIFEST-V2-OFFLINE-20261119.md)。
+
+已对 73 条引用弱项逐条做助手来源复核：70 条原引用不充分、3 条歧义；7 条 unresolved 均在完整 JD 中找到依据。旧 token 命中分数不等于证据精度，历史 strong/medium 比例不能当校准质量指标。本轮没有独立人工标注，也未修改委派阈值或花费 API 重跑。见 [复核 Evidence](docs/evidence/DEMO2-CITATION-ASSISTANT-REVIEW-20261119.md)。
+
 本次系统源码同步的包含范围、运行入口与验证限制见 [2026-10-26 同步记录](docs/evidence/SYSTEM-SOURCE-SYNC-20261026.md)。截图、录屏、PPT 和渲染报告属于本地交付材料，本次不随源码上传；历史文档中的这些链接在仅克隆源码时可能不可用。
 
 ## 2026-11-15 Demo3 五因子定级与交互设计方案 v2.0
@@ -40,6 +61,32 @@
 | Demo2 纪要拆 3 项待办 | 4 步 | 34 秒 |
 | Demo2 6 项分两波执行 | — | 约 56 秒 |
 | Demo3 | — | 约 3 秒出判定 |
+
+## 2026-11-16 Demo2 委派收益与会议纪要路由研究
+
+Demo2 现在明确分成两步：先把会议纪要拆成带原句依据的待办，再决定由单 Agent、固定流程还是受限只读多 Agent 执行。多条待办不等于多个 Agent；只有并行深度、上下文隔离或独立复核带来的预期价值大于协调、资源、认知和失败成本时，才进入委派候选。当前结论仍是研究提案，不改变 `TopologyAdmission` 的阈值，也不证明多 Agent 已经比单 Agent 更快或更好。见 [Demo2 研究报告](docs/research/DEMO2-MINUTES-TODOS-AND-AGENT-ROUTING-20261116.md)、[DR-0101](docs/decisions/DR-0101-demo2-minutes-to-todos-and-agent-routing.md) 与 [验收台账 DB-040 至 DB-049](docs/todos/DELEGATION-BENEFIT-DEFINITION-ACCEPTANCE-20261113.md)。
+
+2026-11-16 又完成了一轮真实 Provider 的路由特征试验：7 个 Demo2 结构案例各重复 2 次。当前建议的 CBDR（硬门 + 收益向量 + 后验学习）在“是否允许进入多 Agent 候选”分类上达到 1.0 accuracy；模型自报路线精确匹配为 0.3571。该结果只说明服务端不能直接采信模型的委派理由，不能证明多 Agent 的质量、时延或成本收益。见 [算法与试验报告](docs/research/DEMO2-DELEGATION-ROUTER-ALGORITHM-AND-PILOT-20261116.md) 与 [DR-0102](docs/decisions/DR-0102-constrained-bayesian-delegation-router.md)。
+
+同日的小型真实资料对照中，单 Agent 与受限多 Agent 的结构化检查得分均为 0.7778；单 Agent 平均 4632 ms/1 次调用，多 Agent 平均 7704 ms/4 次调用。Worker 并发阶段较短，但汇总成本抵消了收益，说明 Demo2 不能只按来源数量决定委派。
+
+随后完成三路线小样本对照：单主控、固定流程、受限多 Agent 各重复 3 次，结构化检查平均得分均为 0.7778，平均端到端耗时分别为 6187/7233/8023 ms。当前样本中并发阶段较短但汇合成本更高；该结果只支持继续做任务族级对照，不证明通用收益。见 [三路线试验报告](docs/research/DEMO2-DELEGATION-ROUTER-ALGORITHM-AND-PILOT-20261116.md) 第 5.6 节与 [原始结构化结果](outputs/research/demo2-three-route-pilot-20261116.json)。
+
+下一步的 P0/P1/P2 对照清单已冻结为 9 类任务族、3 条路线、每类 5 次重复，包含统一来源、预算、质量和副作用边界；当前只完成结构校验，不代表收益已验证。见 [实验 Manifest](docs/research/DEMO2-THREE-ROUTE-EXPERIMENT-MANIFEST-20261116.md) 与 [DB-061](docs/todos/DELEGATION-BENEFIT-DEFINITION-ACCEPTANCE-20261113.md)。
+
+Manifest 第一轮小规模执行已完成：5 个安全任务族各跑三路线 1 次，12 个结构化结果返回、3 个 JSON 解析失败；人工门、副作用、缺源和局部失败路径均未调用 Provider。结果用于发现输出契约和委派成本问题，不作为路线排名或通用收益证明。见 [试跑 Evidence](docs/evidence/DEMO2-MANIFEST-PILOT-20261116.md) 与 [DB-062](docs/todos/DELEGATION-BENEFIT-DEFINITION-ACCEPTANCE-20261113.md)。
+
+已补齐 `items`、来源引用和依赖字段的严格校验，并按同一份 Manifest 每类重复 5 次：75 条 Provider 路由尝试中 13 条通过严格结构校验，62 条失败，消耗 68 次修复调用；NFKC、空白和常见标点归一化没有产生额外通过项，当前还不能做三路线收益排名。见 [严格 5 次 Evidence](docs/evidence/DEMO2-MANIFEST-STRICT-5X-PILOT-20261116.md)、[结果 JSON](outputs/research/demo2-manifest-provider-pilot-strict-5x-20261116.json) 与 [DB-064](docs/todos/DELEGATION-BENEFIT-DEFINITION-ACCEPTANCE-20261113.md)。
+
+从全局量化口径看，当前试验先证明输出契约稳定性，不证明委派收益。资格层、质量层和收益层必须分开；结构失败要进入分母，Manifest 的 `preferred_route` 只能作为候选先验，不能当运行时答案。见 [全局量化复盘](docs/research/DEMO2-DELEGATION-GLOBAL-QUANTIFICATION-REVIEW-20261117.md)。
+
+随后将复杂任务输出改为“Provider 紧凑事实 + 服务端引用定位”，稳定性预跑达到 15/15；同一 Manifest 每类重复 5 次的 paired baseline 中，74/75 条路由完成。相对单主控，固定流程平均多 2154 ms、受限委派平均多 4402 ms，质量差值均为 -0.0104；这只是第一轮小样本基线，不是最终收益结论。见 [Paired baseline Evidence](docs/evidence/DEMO2-MANIFEST-PAIRED-BASELINE-20261117.md)。
+
+随后改进为 context-window 引用定位器，paired baseline v3 达到 75/75 完成：固定流程质量差值 -0.0400、耗时 +2170 ms；受限委派质量差值 -0.0400、耗时 +3839 ms。当前以 [Paired baseline v3](docs/evidence/DEMO2-MANIFEST-PAIRED-BASELINE-V3-20261117.md) 和 Citation Audit V3 为准。
+
+Citation Audit 已完成：改进 context-window 定位器后的最新 paired baseline 有 259 条引用记录，其中 208 条 context window 均可定位，事实覆盖均值 0.6696，79.33% 达到 strong/medium，66 条为 weak anchor，7 条 unresolved。当前只能说“定位器找到来源”，不能说证据已充分。见 [Citation Audit V3](docs/evidence/DEMO2-CITATION-AUDIT-V3-20261117.md) 与 [DB-066](docs/todos/DELEGATION-BENEFIT-DEFINITION-ACCEPTANCE-20261113.md)。
+
+已将上述 73 条问题记录拆成逐条人工核对队列，初始状态均为 `needs_human`；在核对完成前不计算 `evidence_precision`，也不更新委派阈值。见 [Citation Review Queue](docs/evidence/DEMO2-CITATION-REVIEW-QUEUE-20261117.md) 与 [DB-067](docs/todos/DELEGATION-BENEFIT-DEFINITION-ACCEPTANCE-20261113.md)。
 
 ## 2026-10-26 Demo3 十二个预设边界案例
 

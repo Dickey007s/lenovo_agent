@@ -16,6 +16,8 @@
 .board-col { display: grid; align-content: start; gap: 8px; padding: 12px 14px; border: 1px solid #dce2eb; border-top-width: 3px; border-radius: 8px; background: #fff; }
 .board-human { border-top-color: #e0a800; }
 .board-system { border-top-color: #2f9e6a; }
+.board-recovery { grid-column: 1 / -1; border-top-color: #8294b0; }
+.board-recovery h4 svg { color: #55617a; }
 .board-col h4 { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 13.5px; color: #1f2a3d; }
 .board-col h4 svg { width: 16px; height: 16px; }
 .board-human h4 svg { color: #b58300; }

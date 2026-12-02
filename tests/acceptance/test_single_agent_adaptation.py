@@ -38,6 +38,13 @@ async def test_single_agent_can_delegate_only_valid_result_driven_work(mode):
         assert final.budget.model_calls_used == 1 + expected_count + len(planner.contexts)
         first_admission = next(e for e in final.events if e.event_name == "topology_admission")
         assert first_admission.details["mode"] == "single_controller"
+        assert first_admission.details["topology_rule"] == "T01"
+        assert [hit.code for hit in runtime.public_snapshot(final).topology_admission.rule_trail] == (
+            ["T01", "T11"] if expanded else ["T01"]
+        )
+        assert [e.details["topology_rule"] for e in final.events if e.details.get("topology_rule") == "T11"] == (
+            ["T11"] if expanded else []
+        )
         if expanded:
             assert final.worker_runs[1].input_contribution_ids
             assert final.adaptive_reviews[1].origin == "worker_wave"

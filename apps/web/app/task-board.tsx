@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { IconCheck, IconCornerDownRight, IconFileDescription, IconPlayerPlay, IconSend, IconUser, IconX } from "@tabler/icons-react";
+import { IconAlertCircle, IconCheck, IconCornerDownRight, IconFileDescription, IconPlayerPlay, IconSend, IconUser, IconX } from "@tabler/icons-react";
 import type { HarnessFile, HarnessRun } from "./harness-workbench";
 import { projectTaskResponsibility } from "./task-responsibility";
 import type { WorkflowGraph, WorkflowNode } from "./workflow-tree";
@@ -108,12 +108,21 @@ function findingFor(run: HarnessRun, node: WorkflowNode): Finding | undefined {
 }
 
 // Same two questions on every page: what is waiting for me, and what has the system finished.
-export function TaskBoard({ run, graph, onFocus, onFinding, onEvidence, onConfirm, onStart, onSupply, busy = false, queued = [] }: {
+export function TaskBoard({ run, graph, onFocus, onFinding, onEvidence, onConfirm, onStart, onSupply, onRecovery, busy = false, queued = [] }: {
   run: HarnessRun; graph: WorkflowGraph; queued?: string[];
-  onFocus: (nodeId: string | null) => void; onFinding: (finding: Finding) => void; onEvidence: () => void; onConfirm?: () => void; onStart?: () => void; onSupply?: (node: WorkflowNode) => void; busy?: boolean;
+  onFocus: (nodeId: string | null) => void; onFinding: (finding: Finding) => void; onEvidence: () => void; onConfirm?: () => void; onStart?: () => void; onSupply?: (node: WorkflowNode) => void; onRecovery?: (branchId: string) => void; busy?: boolean;
 }) {
   const office = graph.mode === "office_action";
-  const waiting = graph.nodes.filter(node => node.status === "waiting_human" && (office || node.kind === "human_gate" || node.kind === "work_unit"));
+  const paused = graph.nodes.filter(node => node.status === "waiting_human" && (office || node.kind === "human_gate" || node.kind === "work_unit"));
+  const next = run.rounds.at(-1)?.next_step;
+  const recoveries = !office && run.status === "waiting_input" && next?.recovery_kind === "analysis_output"
+    ? paused.flatMap(node => {
+      if (node.kind !== "work_unit" || node.ref_kind || node.carried || node.run_sequence !== run.run_sequence) return [];
+      const branch = run.branches.find(item => item.unit_id === node.node_id && item.round_number === run.current_round
+        && next.candidate_branch_ids.includes(item.branch_id));
+      return branch ? [{ node, branchId: branch.branch_id }] : [];
+    }) : [];
+  const waiting = paused.filter(node => !recoveries.some(item => item.node === node));
   const handled = office
     ? graph.nodes.filter(node => node.status === "done" || node.status === "failed")
     : [];
@@ -126,6 +135,14 @@ export function TaskBoard({ run, graph, onFocus, onFinding, onEvidence, onConfir
 
   return <section className="board" aria-label="任务看板">
     {run.simulated && <p className="board-sim" role="note"><strong>演示模式</strong>未调用模型。拆分与摘录由本地规则生成，只是按关键词摘出原文，不代表真实分析结论。</p>}
+    {recoveries.length > 0 && <section className="board-col board-recovery" aria-label="尚未完成的分析">
+      <h4><IconAlertCircle aria-hidden="true" />分析结果未通过校验</h4>
+      <ul>{recoveries.map(({ node, branchId }) => <li key={node.node_id}>
+        <strong>{node.label}</strong>
+        <p>已保留计划和来源。不需要你替 Agent 判断业务结论。</p>
+        <div className="board-actions"><button type="button" onClick={() => onRecovery ? onRecovery(branchId) : onEvidence()}>查看恢复方式</button></div>
+      </li>)}</ul>
+    </section>}
     <div className="board-col board-human">
       <h4><IconUser aria-hidden="true" />现在要你做的事<span>{waiting.length} 项</span></h4>
       {waiting.length ? <ul>{waiting.map(node => {
@@ -147,7 +164,7 @@ export function TaskBoard({ run, graph, onFocus, onFinding, onEvidence, onConfir
             <span>{node.assessment.risk_level} · {node.status_label}</span>
           </div>
         </li>;
-      })}</ul> : <p className="board-empty">{active ? "Agent 正在处理，需要你时会在这里提示。" : "目前没有需要你处理的事项。"}</p>}
+      })}</ul> : <p className="board-empty">{recoveries.length ? "目前没有需要你判断的业务问题。" : active ? "Agent 正在处理，需要你时会在这里提示。" : "目前没有需要你处理的事项。"}</p>}
       {!office && waiting.length > 0 && <small>{waiting.some(node => node.ref_kind === "start") ? "确认之前不会调用分析模型，也不会改动任何文件。" : "其余分支不会等你，继续往下推进。"}</small>}
     </div>
     <div className="board-col board-system">

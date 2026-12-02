@@ -120,5 +120,9 @@ async def test_automatic_authorization_does_not_bypass_human_gate():
         assert final.status == "waiting_input"
         assert not analyst.inputs and not final.worker_runs and not final.workspace_artifacts
         assert any(event.event_name == "automatic_scope_blocked" for event in final.events)
+        graph = runtime.public_snapshot(final).workflow
+        assert graph.state.label == "超出只读范围"
+        assert all(n.status == "pending" for n in graph.nodes if n.kind in {"work_unit", "deliver"})
+        assert not any(n.ref_kind in {"judgment", "start"} for n in graph.nodes)
     finally:
         await runtime.close()
