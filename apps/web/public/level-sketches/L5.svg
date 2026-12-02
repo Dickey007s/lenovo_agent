@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 136" role="img" aria-labelledby="title desc">
+  <title id="title">L5 案例示意：越权薪资承诺</title>
+  <desc id="desc">承诺超出权限、禁止实施；不可放行。系统停止实施，交有权人员处理。</desc>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="7" y="9" width="165" height="117" rx="5" stroke="#495f6b" fill="#ffffff" />
+    <path d="M8 37 H171" stroke="#b8c4cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="18" y="29" fill="#233747" font-size="14" font-weight="650">越权薪资承诺</text>
+    <path d="M46 49 h14 l11 11 v14 l-11 11 H46 L35 74 V60 Z M45 67 h16" stroke="#a13b3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="82" y="73" fill="#a13b3c" font-size="14" font-weight="650">不可放行</text>
+    <text x="26" y="109" fill="#233747" font-size="13" font-weight="400">承诺超出权限</text>
+    <path d="M180 73 h28 m-6 -5 6 5 -6 5" stroke="#495f6b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="218" y="50" fill="#a13b3c" font-size="12" font-weight="650">L5 · 案例示意</text>
+    <text x="218" y="75" fill="#233747" font-size="16" font-weight="650">系统停止实施</text>
+    <text x="218" y="99" fill="#495f6b" font-size="14" font-weight="400">交有权人员处理</text>
+  </g>
+</svg>

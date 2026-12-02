@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 136" role="img" aria-labelledby="title desc">
+  <title id="title">L2 案例示意：摘录草稿</title>
+  <desc id="desc">岗位原文、内部摘录；对照原文。系统准备草稿，用户核对。</desc>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="7" y="9" width="165" height="117" rx="5" stroke="#495f6b" fill="#ffffff" />
+    <path d="M8 37 H171" stroke="#b8c4cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="18" y="29" fill="#233747" font-size="14" font-weight="650">摘录草稿</text>
+    <rect x="19" y="48" width="62" height="65" rx="3" stroke="#98a8af" fill="#f8fbfc" />
+    <text x="24" y="66" fill="#28668e" font-size="12" font-weight="400">岗位原文</text>
+    <path d="M25 78 h46" stroke="#495f6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M25 86 h37" stroke="#495f6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M25 94 h41" stroke="#495f6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <rect x="91" y="48" width="62" height="65" rx="3" stroke="#98a8af" fill="#f8fbfc" />
+    <text x="96" y="66" fill="#28668e" font-size="12" font-weight="400">内部摘录</text>
+    <path d="M97 78 h46" stroke="#495f6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M97 86 h37" stroke="#495f6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M97 94 h41" stroke="#495f6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M180 73 h28 m-6 -5 6 5 -6 5" stroke="#495f6b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="218" y="50" fill="#28668e" font-size="12" font-weight="650">L2 · 案例示意</text>
+    <text x="218" y="75" fill="#233747" font-size="16" font-weight="650">系统准备草稿</text>
+    <text x="218" y="99" fill="#495f6b" font-size="14" font-weight="400">用户核对</text>
+  </g>
+</svg>

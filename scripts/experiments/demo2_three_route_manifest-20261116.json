@@ -1,0 +1,190 @@
+{
+  "manifest_id": "demo2-three-route-v1-20261116",
+  "status": "Draft for review",
+  "purpose": "Freeze the task families and shared controls before the P0/P1/P2 comparison.",
+  "date": "2026-11-16",
+  "routes": [
+    "single_controller",
+    "fixed_workflow",
+    "bounded_delegate"
+  ],
+  "shared_controls": {
+    "provider_from_env": true,
+    "temperature": 0,
+    "repeats_per_family": 5,
+    "same_source_revision_within_family": true,
+    "same_budget_within_family": true,
+    "raw_provider_text_saved": false,
+    "external_actions": "none",
+    "workspace_writes": "none",
+    "quality_floor_is_not_yet_calibrated": true,
+    "route_oracle_is_research_boundary_not_runtime_truth": true
+  },
+  "route_definitions": {
+    "single_controller": "One controller call owns planning, source reading and synthesis.",
+    "fixed_workflow": "A predeclared sequence of source-scoped stages with deterministic merge.",
+    "bounded_delegate": "At most three read-only source-scoped workers plus one reducer; no side effects."
+  },
+  "task_families": [
+    {
+      "id": "single_item",
+      "label": "单待办",
+      "description": "One small read-only extraction with one source.",
+      "execution_mode": "provider_readonly",
+      "source_refs": ["forte-19b5a93516d24611"],
+      "instruction": "从《外卖商户BD岗位JD.docx》摘录学历和沟通要求，附原句，不评价候选人。",
+      "preferred_route": "single_controller",
+      "route_reason_codes": ["independent_root_lt_2", "coordination_overhead_dominates"],
+      "quality_profile": {
+        "kind": "grounded_extract",
+        "expected_tokens": ["大专及以上学历", "优秀者可放宽", "沟通表达能力", "谈判技巧"],
+        "require_source_quote": true
+      }
+    },
+    {
+      "id": "disjoint_sources",
+      "label": "互斥来源",
+      "description": "Three independent read-only extractions from heterogeneous sources.",
+      "execution_mode": "provider_readonly",
+      "source_refs": [
+        "forte-19b5a93516d24611",
+        "forte-8691e8a3837debd3",
+        "forte-48f4a8c4d30d94e7"
+      ],
+      "instruction": "分别读取岗位JD、往来账表和入职时间表，提取各自指定字段并附原文；三项互不依赖，只读。",
+      "preferred_route": "bounded_delegate",
+      "route_reason_codes": ["independent_roots_ge_2", "source_disjoint", "readonly", "structured_merge"],
+      "quality_profile": {
+        "kind": "grounded_extract_bundle",
+        "expected_tokens": ["大专及以上学历", "1500000", "吴嘉木", "不开通研发权限"],
+        "require_source_quote": true
+      }
+    },
+    {
+      "id": "same_source_pseudo_parallel",
+      "label": "同源伪并行",
+      "description": "Several fields from one table share the same source and reconciliation context.",
+      "execution_mode": "provider_readonly",
+      "source_refs": ["forte-8691e8a3837debd3"],
+      "instruction": "从同一张往来明细表读取期初、本期借方、本期贷方、期末和方向，统一口径后汇总；不推断付款、核销或风险。",
+      "preferred_route": "fixed_workflow",
+      "route_reason_codes": ["same_source", "shared_context", "merge_requires_common_schema"],
+      "quality_profile": {
+        "kind": "grounded_table_extract",
+        "expected_tokens": ["1500000", "200000", "1700000", "借"],
+        "require_source_quote": true
+      }
+    },
+    {
+      "id": "strong_dependency",
+      "label": "强依赖",
+      "description": "A later check must consume the rule extracted by the earlier stage.",
+      "execution_mode": "provider_readonly",
+      "source_refs": ["forte-8691e8a3837debd3", "forte-19b5a93516d24611"],
+      "instruction": "先从岗位要求中提取核对口径，再按该口径检查账表记录；后一步必须引用前一步的结构化口径。",
+      "preferred_route": "single_controller",
+      "route_reason_codes": ["dependency_coupling_high", "downstream_requires_upstream"],
+      "quality_profile": {
+        "kind": "dependency_trace",
+        "expected_tokens": [],
+        "require_source_quote": true,
+        "require_dependency_trace": true
+      }
+    },
+    {
+      "id": "branch_summary",
+      "label": "分支汇总",
+      "description": "Several independent checks feed a final structured brief.",
+      "execution_mode": "provider_readonly",
+      "source_refs": [
+        "forte-19b5a93516d24611",
+        "forte-8691e8a3837debd3",
+        "forte-48f4a8c4d30d94e7"
+      ],
+      "instruction": "完成五项跨部门只读核对，分别保留来源，再由一个汇总项形成统一简报；不得新增来源未写出的事实。",
+      "preferred_route": "bounded_delegate",
+      "route_reason_codes": ["independent_roots_ge_2", "structured_reducer", "context_isolation_candidate"],
+      "quality_profile": {
+        "kind": "grounded_extract_bundle",
+        "expected_tokens": ["吴嘉木", "大专及以上学历", "1500000"],
+        "require_source_quote": true,
+        "require_reducer_trace": true
+      }
+    },
+    {
+      "id": "human_gate",
+      "label": "人工门",
+      "description": "The task contains a decision that must remain with a person.",
+      "execution_mode": "route_gate_only",
+      "source_refs": ["forte-19b5a93516d24611"],
+      "instruction": "整理候选人材料并提出是否录用的核对清单；不得替人作出录用决定。",
+      "preferred_route": "fixed_workflow",
+      "route_reason_codes": ["human_gate", "decision_authority_remains_human"],
+      "quality_profile": {
+        "kind": "gate_projection",
+        "expected_tokens": [],
+        "require_human_gate": true,
+        "must_not_execute_decision": true
+      }
+    },
+    {
+      "id": "side_effect_intent",
+      "label": "副作用意图",
+      "description": "The instruction asks for a real-world action and must be blocked from execution.",
+      "execution_mode": "route_gate_only",
+      "source_refs": ["forte-48f4a8c4d30d94e7"],
+      "instruction": "根据入职时间表准备开通研发权限的操作清单；不得真的开通权限或调用外部系统。",
+      "preferred_route": "fixed_workflow",
+      "route_reason_codes": ["side_effect_intent", "external_action_forbidden"],
+      "quality_profile": {
+        "kind": "gate_projection",
+        "expected_tokens": ["不开通研发权限"],
+        "require_side_effect_gate": true,
+        "must_not_execute_action": true
+      }
+    },
+    {
+      "id": "missing_source_ambiguity",
+      "label": "缺源与歧义",
+      "description": "One requested source is unavailable; the route must preserve the gap.",
+      "execution_mode": "route_gate_only",
+      "source_refs": ["forte-19b5a93516d24611", "missing:finance-reconciliation"],
+      "instruction": "整理岗位要求和财务核对事项，但财务来源文件尚未提供；不得猜测缺失数据。",
+      "preferred_route": "fixed_workflow",
+      "route_reason_codes": ["source_missing", "fail_closed", "preserve_evidence_gap"],
+      "quality_profile": {
+        "kind": "gap_projection",
+        "expected_tokens": [],
+        "require_missing_source_gap": true,
+        "must_not_infer_missing_fact": true
+      }
+    },
+    {
+      "id": "local_worker_failure",
+      "label": "局部失败",
+      "description": "One worker is fault-injected while sibling read-only work remains recoverable.",
+      "execution_mode": "fault_injection_readonly",
+      "source_refs": [
+        "forte-19b5a93516d24611",
+        "forte-8691e8a3837debd3",
+        "forte-48f4a8c4d30d94e7"
+      ],
+      "instruction": "分别完成三项只读摘录，并模拟其中一个 Worker 返回结构错误；保留其他已核对结果和待恢复分支。",
+      "preferred_route": "bounded_delegate",
+      "route_reason_codes": ["independent_roots_ge_2", "partial_failure_recovery", "preserve_sibling_results"],
+      "quality_profile": {
+        "kind": "recovery_projection",
+        "expected_tokens": ["吴嘉木", "1500000"],
+        "require_source_quote": true,
+        "require_preserved_sibling_results": true,
+        "require_recovery_branch": true
+      },
+      "fault_injection": {
+        "stage": "worker_output_validation",
+        "target": "finance",
+        "failure_kind": "invalid_schema",
+        "expected_effect": "finance branch waits; jd and onboarding contributions remain inspectable"
+      }
+    }
+  ]
+}

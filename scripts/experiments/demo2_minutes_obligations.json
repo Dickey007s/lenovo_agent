@@ -1,0 +1,32 @@
+[
+  {
+    "day":"2025-04-16",
+    "ids":"6e4e 94d3 8b08 c83e 2ffa e89e e87d bdaf 3ac2 14ca",
+    "fields":{
+      "讨论":{"ask":"ChrisL 明确说自己的首选完整名称是什么？","answers":["preferred-font-scale","preferred-text-scale","preferred-font-scale-factor"],"needs":[{"speaker":"ChrisL"}]},
+      "决议":{"ask":"最终写下的完整工作名称及后续工作是哪一项？前缀决议和投票选项不能替代完整决议。","answers":["preferred-text-scale，交互行为仍待定义","preferred-text-scale，交互行为已定稿","preferred-font-scale，等待投票"],"needs":[{"formal":"preferred-"}]}
+    },
+    "truth":{"讨论":[0,[["8b08"]]],"决议":[0,[["14ca"]]]},
+    "drop":{"讨论":["8b08"],"决议":["14ca"]}
+  },
+  {
+    "day":"2026-06-17",
+    "ids":"74f1 7f9c 4531 0c72 9659 6d80 d4b9 54d9 0ff2 ddf6 0934 03bc",
+    "fields":{
+      "讨论":{"ask":"kbabbitt 比较 param 的带空格和不带空格写法。TabAtkins 的直接回应认为二者怎样？需同时引问题对象和他的明确回应，不能以其他人表态替代。","answers":["值相同，均有效","值不同，均有效","值不同，仅一种有效"],"needs":[{"speaker":"kbabbitt"},{"speaker":"TabAtkins"}]},
+      "决议":{"ask":"param 的正式决议对值的数量作何要求？","answers":["只能有两个","只需一个","至少两个"],"needs":[{"formal":"param"}]}
+    },
+    "truth":{"讨论":[1,[["6d80","54d9"]]],"决议":[2,[["0934"]]]},
+    "drop":{"讨论":["54d9"],"决议":["0934"]}
+  },
+  {
+    "day":"2026-10-07",
+    "ids":"4c99 d7f7 2dbf cef1 2288 c635 2760 433f 0eb9 97b4 f7d6 e5dd",
+    "fields":{
+      "讨论":{"ask":"主持人 astearns 问今天谈还是回来再谈。oriol 如何直接回应？分别引用主持人的这个问题和 oriol 的答复。","answers":["要求当天解决","主张稍后决定","否决整个提案"],"needs":[{"speaker":"astearns"},{"speaker":"oriol"}]},
+      "决议":{"ask":"正式记录对新增 stretch(<length-percentage>) 本身如何处理？请用直接决定新增该函数的决议，不要用改写另一函数的提案或决议。","answers":["正式新增","撤回","仅提议，正式记录明确否决"],"needs":[{"formal":"stretch"}]}
+    },
+    "truth":{"讨论":[1,[["97b4","f7d6"]]],"决议":[0,[["c635"],["2760"]]]},
+    "drop":{"讨论":["f7d6"],"决议":["c635","2760"]}
+  }
+]

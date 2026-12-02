@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 136" role="img" aria-labelledby="title desc">
+  <title id="title">L1 案例示意：文本副本</title>
+  <desc id="desc">整理段落、保留原件；可撤销。系统整理副本，用户可撤销。</desc>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="7" y="9" width="165" height="117" rx="5" stroke="#495f6b" fill="#ffffff" />
+    <path d="M8 37 H171" stroke="#b8c4cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="18" y="29" fill="#233747" font-size="14" font-weight="650">文本副本</text>
+    <path d="M20 54 h70" stroke="#495f6b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M20 61 h47" stroke="#495f6b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M20 73 h70" stroke="#495f6b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M20 80 h52" stroke="#495f6b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M35 94 l-8 6 8 5 M28 100 h12 q7 0 7 7" stroke="#237153" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="57" y="107" fill="#237153" font-size="13" font-weight="400">可撤销</text>
+    <path d="M180 73 h28 m-6 -5 6 5 -6 5" stroke="#495f6b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="218" y="50" fill="#237153" font-size="12" font-weight="650">L1 · 案例示意</text>
+    <text x="218" y="75" fill="#233747" font-size="16" font-weight="650">系统整理副本</text>
+    <text x="218" y="99" fill="#495f6b" font-size="14" font-weight="400">用户可撤销</text>
+  </g>
+</svg>

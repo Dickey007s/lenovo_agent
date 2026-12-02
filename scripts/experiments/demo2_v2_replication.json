@@ -1,0 +1,8 @@
+{
+  "id": "demo2-20261121-new-ledgers",
+  "repeats": 3,
+  "materials": [
+    {"id": "c", "minimum": 75, "amounts": [75, 60, 103, 5], "total": 243, "qualified": 178},
+    {"id": "d", "minimum": 220, "amounts": [230, 43, 219, 221, 220, 19], "total": 952, "qualified": 671}
+  ]
+}

@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';connect-src 'none';form-action 'none';base-uri 'none'">
+<title>核对采购排期 · 历史归档</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#202f31;font:16px/1.55 system-ui,"Microsoft YaHei",sans-serif}header,main,footer{max-width:1080px;margin:auto;padding:22px}header{border-bottom:3px solid #277461}small,.muted{color:#58696d}h1{font-size:29px;margin:.2em 0}h2{font-size:20px;margin:0 0 8px}h3{font-size:15px}p{margin:.4em 0}main{display:grid;grid-template-columns:minmax(0,3fr) minmax(230px,1.25fr);gap:32px}
+section{margin:0 0 25px}section>small{font-variant-numeric:tabular-nums}.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:11px 0;border-bottom:1px solid #d9dfdf}.name{min-width:95px}.hint{font-size:12px;color:#813f0a;background:#fff0d5;padding:1px 5px}.value{min-width:150px;flex:1}input,select,button{font:inherit;color:inherit}input[type=date],input[type=datetime-local],select{max-width:100%;border:1px solid #8b999b;border-radius:4px;padding:4px;background:white}
+fieldset{min-width:0;padding:0;margin:0;border:0}legend{font-size:12px;color:#58696d}label{white-space:nowrap;margin-right:5px;font-size:14px}.result{width:100%;color:#245c50;font-size:14px}.result.bad{color:#8e4119}aside{align-self:start;position:sticky;top:12px}details{padding:9px 0;border-top:1px solid #d9dfdf}summary{cursor:pointer;color:#184f65}button{border:1px solid #356b60;border-radius:4px;background:#155c4b;color:white;padding:7px 14px;cursor:pointer}button.secondary{background:white;color:#24534c}footer{border-top:1px solid #d9dfdf}#out{font-weight:600;margin:10px 0}button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid #985717;outline-offset:2px}
+@media(max-width:760px){main{display:flex;flex-direction:column;gap:16px}aside{position:static;order:-1}header,main,footer{padding:16px}.row{gap:6px 10px}.name{width:100%}h1{font-size:24px}}
+</style>
+<header><small>组会材料 / 历史公告归档</small><h1>核对采购排期</h1><p>三份归档共九栏。请按各自的日期和轮次，核对稿里的值与依据。标记只提示核对，不表示有错。</p><small>单人练习。修改只保存在当前页面，不上传、不登记为用户实验。</small></header>
+<main><div id="sheets"></div><aside><h2>归档资料</h2><p class="muted">同一项目编号 · WYUZB2025-002FW。以下为三份历史公告的摘编，不是当前采购安排。</p><div id="sources"></div></aside></main>
+<footer><button id="check">对照归档答案</button> <button class="secondary" id="reset">还原原稿</button><div id="out" role="status"></div></footer>
+<script id="data" type="application/json">NOTICE_PAYLOAD</script>
+<script>
+const d=JSON.parse(document.getElementById('data').textContent), read=new Map(), result=new Map();
+function el(tag,parent,text,cl){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cl)n.className=cl;parent.append(n);return n}
+function checkbox(parent,label,checked){const l=el('label',parent), e=el('input',l);e.type='checkbox';e.checked=checked;l.append(' '+label);return e}
+function grade(value,refs,truth,allowed){return value===truth[0]&&truth[1].every(r=>refs.includes(r))&&refs.every(r=>allowed.includes(r))}
+const names=Object.keys(d.sources);
+for(const [id,s] of Object.entries(d.sources)){const item=el('details',document.querySelector('#sources')),head=el('summary',item,id+' · '+s['发布日期']);el('h3',item,s['标题']);el('p',item,s['内容']);}
+function build(){
+  document.querySelector('#sheets').replaceChildren();read.clear();result.clear();
+  for(const c of d.cases){const group=el('section',document.querySelector('#sheets'));el('small',group,'归档时点 '+c.asof);el('h2',group,c.round+'排期');
+    for(const f of d.fields){const id=c.id+'/'+f,old=c.draft[f],line=el('div',group,undefined,'row'),title=el('span',line,undefined,'name');
+      el('strong',title,f);if(d.hints.includes(id))el('span',title,' 核对提醒','hint');
+      const v=el('div',line,undefined,'value');let get;
+      if(f==='参与方式'){const sel=el('select',v);sel.setAttribute('aria-label',c.asof+f);for(const k of ['远程','现场','待核'])el('option',sel,k).value=k;sel.value=old['值'];get=()=>sel.value}
+      else{const inp=el('input',v);inp.type=f==='开标时间'?'datetime-local':'date';inp.setAttribute('aria-label',c.asof+f);inp.value=old['值']==='待核'?'':old['值'].replace(' ','T');const defer=checkbox(v,'待核',old['值']==='待核');inp.disabled=defer.checked;defer.onchange=()=>{inp.disabled=defer.checked};get=()=>defer.checked?'待核':inp.value.replace('T',' ')}
+      const refs=el('fieldset',line);el('legend',refs,'依据公告');const boxes=names.map(k=>checkbox(refs,k,old['据'].includes(k)));const msg=el('div',line,undefined,'result');msg.hidden=true;
+      result.set(id,msg);read.set(id,()=>[get(),names.filter((k,i)=>boxes[i].checked)]);
+    }
+  }
+}
+function hideResult(){document.querySelector('#out').textContent='';for(const n of result.values())n.hidden=true}
+build();document.querySelector('#sheets').addEventListener('input',hideResult);
+document.querySelector('#check').onclick=()=>{let repaired=0,broken=0,left=0,good=0;for(const c of d.cases)for(const f of d.fields){const k=c.id+'/'+f,t=c.gold[f],initial=c.draft[f];const [v,r]=read.get(k)();const before=grade(initial['值'],initial['据'],t,c.allowed),after=grade(v,r,t,c.allowed);repaired+=!before&&after;broken+=before&&!after;left+=!before&&!after;good+=after;const msg=result.get(k);msg.hidden=false;msg.classList.toggle('bad',!after);msg.textContent=(after?'已核对':'仍需核对')+' · 归档口径：'+t[0]+'；必要依据：'+t[1].join('、');}
+document.querySelector('#out').textContent='目前 '+good+'/9 栏值与依据齐全；修好 '+repaired+' 栏，误改 '+broken+' 栏，原稿问题仍留 '+left+' 栏。';}
+document.querySelector('#reset').onclick=()=>{build();hideResult()};
+</script></html>

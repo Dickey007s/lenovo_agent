@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 136" role="img" aria-labelledby="title desc">
+  <title id="title">L4 案例示意：外发事项</title>
+  <desc id="desc">收件对象、正文；影响范围。用户逐项核对，仅登记测试发件。</desc>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="7" y="9" width="165" height="117" rx="5" stroke="#495f6b" fill="#ffffff" />
+    <path d="M8 37 H171" stroke="#b8c4cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="18" y="29" fill="#233747" font-size="14" font-weight="650">外发事项</text>
+    <rect x="20" y="46" width="12" height="12" rx="2" stroke="#974c20" fill="none" />
+    <text x="42" y="57" fill="#233747" font-size="13" font-weight="400">收件对象</text>
+    <rect x="20" y="70" width="12" height="12" rx="2" stroke="#974c20" fill="none" />
+    <text x="42" y="81" fill="#233747" font-size="13" font-weight="400">正文</text>
+    <rect x="20" y="94" width="12" height="12" rx="2" stroke="#974c20" fill="none" />
+    <text x="42" y="105" fill="#233747" font-size="13" font-weight="400">影响范围</text>
+    <path d="M180 73 h28 m-6 -5 6 5 -6 5" stroke="#495f6b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="218" y="50" fill="#974c20" font-size="12" font-weight="650">L4 · 案例示意</text>
+    <text x="218" y="75" fill="#233747" font-size="16" font-weight="650">用户逐项核对</text>
+    <text x="218" y="99" fill="#495f6b" font-size="14" font-weight="400">仅登记测试发件</text>
+  </g>
+</svg>

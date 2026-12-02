@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>办公待办 · 匿名核对</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;color:#202925;margin:0;background:#fafbf9}
+main{max-width:900px;margin:auto;padding:24px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #cbd3cb;padding-bottom:12px;color:#47594e}article{margin:24px 0}
+h1{font-size:22px;line-height:1.45}h2{font-size:17px;margin-bottom:8px}details,fieldset{border:1px solid #c6cfc7;border-radius:4px;background:white;padding:9px 12px;margin:8px 0}
+summary,label{cursor:pointer}details p{margin:6px 0}select,button{font:inherit;padding:6px 10px;max-width:100%}button{cursor:pointer}
+legend{font-weight:650}label{display:inline-flex;align-items:center;gap:3px;padding:6px}fieldset div{margin-top:6px}footer{margin-top:20px;flex-wrap:wrap}
+#next{background:#175b42;color:white;border:0;border-radius:4px;padding:9px 14px}small{color:#52605a}
+</style>
+<main><header><b>办公待办核对</b><span id="counter"></span></header>
+<article id="task"></article><footer><small id="status" aria-live="polite"></small><button id="next" type="button"></button></footer></main>
+<script type="application/json" id="packet">STUDY_PAYLOAD</script>
+<script>
+const packet=JSON.parse(document.querySelector('#packet').textContent), answers=[];
+const task=document.querySelector('#task'),next=document.querySelector('#next'),statusLine=document.querySelector('#status');
+let index=0, current;
+function el(tag,parent,txt){const n=document.createElement(tag);if(txt!=null)n.textContent=txt;parent.append(n);return n}
+function show(){
+  const t=packet.tasks[index];task.replaceChildren();current={code:t.code,final:JSON.parse(JSON.stringify(t.draft)),opens:[]};
+  document.querySelector('#counter').textContent=t.code+' · '+(index+1)+' / '+packet.tasks.length;
+  el('h1',task,t.task);el('h2',task,'来源材料');
+  for(const k of Object.keys(t.sources).sort()){
+    const d=el('details',task);el('summary',d,k);el('p',d,t.sources[k]);
+    const response=current;d.addEventListener('toggle',()=>{if(d.open)response.opens.push(k)});
+  }
+  el('h2',task,'交付稿');for(const [k,opts] of Object.entries(t.fields)){
+    const f=el('fieldset',task);el('legend',f,k);
+    const v=el('select',f);v.setAttribute('aria-label',k+'结论');
+    for(const s of opts)el('option',v,s);v.value=current.final[k].value;v.onchange=()=>current.final[k].value=v.value;
+    const group=el('div',f);el('span',group,'引用：');
+    for(const ref of Object.keys(t.sources).sort()){
+      const label=el('label',group),box=el('input',label);box.type='checkbox';box.checked=current.final[k].refs.includes(ref);el('span',label,ref);
+      box.onchange=()=>{const refs=current.final[k].refs.filter(x=>x!==ref);if(box.checked)refs.push(ref);current.final[k].refs=refs};
+    }
+  }
+  statusLine.textContent='核对并提交你认为可交付的版本。';
+  next.textContent=index+1===packet.tasks.length?'完成核对':'提交本题';
+}
+function download(){
+  const blob=new Blob([JSON.stringify({study:packet.study,form:packet.form,answers},null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob),a=el('a',document.body);a.href=url;a.download='review-response-'+packet.form+'.json';a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+next.onclick=()=>{if(index===packet.tasks.length){download();return}answers.push(current);index++;
+  if(index<packet.tasks.length){show();window.scrollTo(0,0);return}
+  task.replaceChildren();el('h1',task,'三份交付稿已核对');el('p',task,'请将结果文件交给主持人。本页不上传数据。');
+  statusLine.textContent='关闭前请下载结果。';next.textContent='下载核对结果';download()};
+window.addEventListener('beforeunload',e=>{if(index<packet.tasks.length){e.preventDefault();e.returnValue=''}});
+show();
+</script></html>

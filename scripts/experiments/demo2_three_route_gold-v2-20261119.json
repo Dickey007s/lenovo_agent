@@ -1,0 +1,10 @@
+{
+  "manifest_id": "demo2-three-route-v2-20261119",
+  "label_status": "assistant_authored_pending_independent_review",
+  "cases": {
+    "independent_a": {"minimum_amount": 100, "total_amount": 320},
+    "dependent_a": {"minimum_amount": 100, "qualified_amount": 240},
+    "independent_b": {"minimum_amount": 150, "total_amount": 430},
+    "dependent_b": {"minimum_amount": 150, "qualified_amount": 310}
+  }
+}

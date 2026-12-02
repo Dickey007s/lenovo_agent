@@ -1,0 +1,13 @@
+{
+  "contract": "Each expected group is exactly one separately checkable commitment, not a speaker count. A group's witnesses are alternative source lines containing adequate acceptance. Extra context lines may be quoted. Mixed-group notes, missing or duplicate notes, unassigned proposals, and unexpected executable tasks fail the case. Source location and item counts alone do not prove semantic accuracy.",
+  "cases": [
+    {"id":"materials-relay","set":"paired","lines":["例会记录：下周更换项目展示材料。","小陆：我负责把签好的授权页交给小马。","小马：收到授权页以后，我负责把展示材料提交给展务组。","主持：暂时不增加展板数量。"],"human":[[1],[2]],"agent":[]},
+    {"id":"materials-restated","set":"paired","lines":["例会记录：下周更换项目展示材料。","小陆：我负责把签好的授权页交给小马。","主持：授权页归谁跟？","小陆：还是我，会后将那张签字页交给小马。"],"human":[[1,3]],"agent":[]},
+    {"id":"same-owner-two-endpoints","set":"paired","lines":["例会记录：合同附件已在资料室。","孟宁：我来把签收清单寄给仓库值班员。","孟宁：保险公司那边也归我，我另寄一份损坏证明给理赔员。","请助手从交接记录中摘录箱数，只在页面列出依据。"],"human":[[1],[2]],"agent":[3]},
+    {"id":"suggestion-without-owner","set":"paired","lines":["来宾接待碰头会。","小齐：要不要找个人去联系场馆？","主持：等预算定了再议，今天不安排联系。","小齐：上次我联系过场馆，这次还没说定。"],"human":[],"agent":[]},
+    {"id":"desk-handoff","set":"heldout","lines":["编辑部值班小结。","何青：定稿后我会把目录传给印务台的赵姐。","赵姐：目录到我这里以后，我再把装订工单交给车间。","何青：目录不用别人发，我会交给赵姐。","请助手只读核对本期目录中的篇数，别联系印务台。"],"human":[[1,3],[2]],"agent":[4]},
+    {"id":"question-and-acceptance","set":"heldout","lines":["物业协调会，周五收口。","主持：谁把门禁卡退还给物业？","许林：算我一个，这件归我。","主持：大家讨论了升级系统，没有做决定。"],"human":[[2]],"context_required":[[1]],"agent":[]},
+    {"id":"two-steps-or-two-obligations","set":"heldout","lines":["编辑会记录。","江平：我会把这份海报缩小、装进信封，给社团寄这一份成品。","江平：别再安排一个人寄，海报还是由我交给社团。","章玲：另外我负责把用印回执单独交给档案室。"],"human":[[1,2],[3]],"agent":[]},
+    {"id":"closed-and-current","set":"heldout","lines":["场务交接。","罗欣：上月我给礼堂送过旧门牌，那件已办完。","主持：换门牌的建议暂且搁置，先不安排。","田川：本周我会把储物柜钥匙退给后勤处。"],"human":[[3]],"agent":[]}
+  ]
+}

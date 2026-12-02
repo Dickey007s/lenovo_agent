@@ -1,0 +1,16 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const cp=require('node:child_process');
+const root=path.resolve(__dirname,'../..');
+const stage=path.join(root,'outputs/migration-20261027/OfficeAgent-Migration-20261027');
+const dir=path.join(stage,'project/docs/presentations/copilot-unified-20261026');
+let text=fs.readFileSync(path.join(dir,'speaker-script-primary.md'),'utf8');
+text=text.replace(/^subtitle:.*$/m,'subtitle: 对齐迁移时的 15 页 PPT；原稿第 4 页已移除，其后页码顺延。');
+text=text.replace(/### 第 04 页[\s\S]*?(?=## 二、)/,'');
+text=text.replace(/第 (\d{2}) 页/g,(full,n)=>`第 ${String(Number(n)>4?Number(n)-1:Number(n)).padStart(2,'0')} 页`);
+text=text.replace('正文可以直接照着讲；','**迁移对齐说明：** 页码对应当前 15 页 PPT。图片沿用原修订稿作为讲者参考；第 7 页采用后来的图示美化截图。实际放映画面以当前 PPT 为准。原 16 页逐页稿仍保留。\n\n正文可以直接照着讲；');
+text=text.replace(/validation\/primary-renders\/slide-8\.png/g,'validation/slide-8-image2.png');
+const draft=path.join(dir,'speaker-script-migration.md');
+fs.writeFileSync(draft,text);
+cp.execFileSync(process.execPath,['C:/Users/73811/.codex/skills/answer-me-with-html/scripts/am.mjs','render',draft,'-o',path.join(dir,'speaker-script-migration.html'),'--no-open'],{stdio:'inherit'});
+fs.copyFileSync(path.join(root,'scripts/migration/HANDOFF.md'),path.join(stage,'READ-ME-FIRST.md'));

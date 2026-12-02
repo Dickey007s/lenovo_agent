@@ -1,0 +1,27 @@
+{
+  "decision": "A standalone status cell must carry the referenced content's supporting records as well as its own. First use pointer union without changing values. Buy one blind status review only if the draft has an invalid cell or a pending status has evidence outside the content's referenced records. This is a heuristic uncertainty flag, not proof that other evidence is wrong. Retain the draft if no admissible change. Do not use gold or future review answers for this decision.",
+  "meetings": [
+    {
+      "meeting": "montpelier-2003-04-14",
+      "url": "https://www.montpelier-vt.org/ArchiveCenter/ViewFile/Item/2791",
+      "section": "Approval of Minutes, page 1",
+      "task": "Log the proposed correction to the March minutes about who moved the hearing amendment. State the requested change and whether the supplied record establishes adoption of this correction, not whether a hearing took place.",
+      "choices": ["replace Mitofsky with McCormack", "replace McCormack with Mitofsky", "replace Campbell with Teachout"],
+      "correct_content": "replace McCormack with Mitofsky",
+      "common": {"K": "Campbell proposed approval of the March 24 record; Teachout supported the motion.", "M": "Mitofsky identified a page-five attribution error: he, rather than McCormack, had moved the hearing amendment."},
+      "after": "All seven commissioners voted to approve the earlier minutes with the correction.",
+      "reworded": "The corrected record passed, with seven in favor and none against."
+    },
+    {
+      "meeting": "los-gatos-1982-10-25",
+      "url": "https://weblink.losgatosca.gov/WebLink/0/edoc/1130718/M%2010-25-82.pdf",
+      "section": "Minutes, amendment to October 4 record, page 6 item (c)",
+      "task": "Log the correction to general plan item (c) about parking requirements. Identify the disposition the corrected entry should record, and whether the supplied excerpt establishes adoption of this correction to the minutes.",
+      "choices": ["council rejected mixed uses", "no council action on parking", "council agreed to leave parking requirements unchanged"],
+      "correct_content": "council agreed to leave parking requirements unchanged",
+      "common": {"K": "The correction to neighboring item (b) says the commission favored mixed uses but the council rejected that recommendation.", "M": "Item (c) had indicated inaction. The replacement describes the commission opposing a change to parking requirements and the council agreeing with it."},
+      "after": "Rasmussen proposed adopting the October 4 minutes with the corrections; Cannon seconded, and all voted in favor.",
+      "reworded": "With Cannon supporting Rasmussen's motion, the council voted unanimously for the corrected October 4 record."
+    }
+  ]
+}

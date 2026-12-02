@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 136" role="img" aria-labelledby="title desc">
+  <title id="title">L3 案例示意：内部协作任务</title>
+  <desc id="desc">负责人、截止日期；确认创建。用户普通确认，才建测试任务。</desc>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <rect x="7" y="9" width="165" height="117" rx="5" stroke="#495f6b" fill="#ffffff" />
+    <path d="M8 37 H171" stroke="#b8c4cb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="18" y="29" fill="#233747" font-size="14" font-weight="650">内部协作任务</text>
+    <text x="19" y="59" fill="#233747" font-size="13" font-weight="400">负责人</text>
+    <path d="M90 56 h50" stroke="#495f6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="19" y="80" fill="#233747" font-size="13" font-weight="400">截止日期</text>
+    <path d="M90 77 h50" stroke="#495f6b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <rect x="80" y="89" width="75" height="25" rx="3" stroke="#7d5d16" fill="#fffaf0" />
+    <text x="90" y="106" fill="#7d5d16" font-size="13" font-weight="400">确认创建</text>
+    <path d="M180 73 h28 m-6 -5 6 5 -6 5" stroke="#495f6b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="218" y="50" fill="#7d5d16" font-size="12" font-weight="650">L3 · 案例示意</text>
+    <text x="218" y="75" fill="#233747" font-size="16" font-weight="650">用户普通确认</text>
+    <text x="218" y="99" fill="#495f6b" font-size="14" font-weight="400">才建测试任务</text>
+  </g>
+</svg>

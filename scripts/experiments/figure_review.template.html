@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>设计方案 · 逐图验收</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192a29;font:16px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;background:white}
+header{display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding:12px 26px;border-bottom:1px solid #ccd5d1}header strong{font-size:18px}small,.eyebrow{color:#526461;font-size:14px}
+button,select,textarea{font:inherit;color:inherit}button,select,.upload{padding:5px 10px;border:1px solid #95a69f;background:#fff;border-radius:4px;cursor:pointer}.save{background:#176047;color:white;border-color:#176047}
+.tools{margin-left:auto;display:flex;gap:8px;align-items:center}.layout{display:grid;grid-template-columns:215px minmax(0,1fr);max-width:1500px;margin:auto}
+nav{padding:18px 12px;border-right:1px solid #d7dfdb}nav p{margin:12px 8px 4px;font-weight:700;font-size:13px;color:#61716d}nav a{display:flex;gap:10px;align-items:center;color:inherit;padding:5px 8px;border-radius:4px;text-decoration:none}
+nav a[aria-current=page]{background:#dcefe6;color:#0d5237;font-weight:700}nav span{font-size:13px;font-variant-numeric:tabular-nums}main{padding:22px 30px 38px;min-width:0}
+h1{font-size:24px;margin:2px 0 14px;line-height:1.35}h2{font-size:18px;margin:0 0 5px}.original{display:block;background:#f3f6f4;border:1px solid #d6dedb}
+.original img{display:block;width:100%;height:clamp(235px,48vh,480px);object-fit:contain}.src{display:flex;flex-wrap:wrap;gap:8px 18px;margin:8px 0 18px}
+a{color:#13538d;text-underline-offset:3px}.review{border-top:1px solid #c2cfc9;padding-top:15px}.review p{margin:4px 0 12px}.inputs{display:grid;grid-template-columns:minmax(150px,205px) 1fr;gap:14px}
+label{font-size:14px;font-weight:600}label select,label textarea{display:block;width:100%;margin-top:3px}textarea{padding:5px 9px;border:1px solid #95a69f;border-radius:4px;resize:vertical;min-height:56px}
+.mobile{display:none}#alert{color:#862c20}button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #bf7709;outline-offset:2px}
+@media(max-width:760px){nav{display:none}.layout{display:block}.mobile{display:block;margin-bottom:12px}main{padding:15px}header{padding:10px 15px;gap:6px 14px}.tools{width:100%;margin:0}.original img{height:auto;max-height:none}h1{font-size:20px}.inputs{grid-template-columns:1fr}}
+</style>
+<header><strong>设计方案 · 逐图验收</strong><small id="count"></small><div class="tools"><button id="load">导入核对记录</button><button class="save" id="save">导出核对记录</button><input type="file" accept=".json" id="file" hidden></div></header>
+<div class="layout"><nav aria-label="图号目录" id="nav"></nav><main><label class="mobile">选择图号<select id="pick"></select></label>
+<div class="eyebrow" id="kind"></div><h1 id="title"></h1><a class="original" id="full" target="_blank" rel="noopener"><img id="image" alt=""></a>
+<div class="src" id="src"></div><section class="review"><h2>已有与未验</h2><p id="fact"></p><h2>本图验什么</h2><p id="question"></p>
+<div class="inputs"><label>核对意见<select id="state"><option>未登记</option><option>符合本项</option><option>需要补证</option><option>有差异</option><option>暂缓</option></select></label><label>观察与依据<textarea id="note" maxlength="1000" placeholder="看到的现象、回执编号或待补的材料"></textarea></label></div>
+<small>本页记录逐图核对意见，不替代会议签收。关闭前请导出。</small><p id="alert" role="status"></p></section></main></div>
+<script type="application/json" id="data">FIGURE_DATA</script><script>
+"use strict";
+const spec=JSON.parse(document.querySelector('#data').textContent),{rows}=spec,$=id=>document.getElementById(id);
+const statuses=Array.from($('state').options,x=>x.value);let records={},dirty=false,current;
+function link(parent,label,href){const a=document.createElement('a');a.textContent=label;a.href=href;a.target='_blank';a.rel='noopener';parent.append(a);return a}
+let last;for(const r of rows){if(last!==r.group){const p=document.createElement('p');p.textContent=r.group;$('nav').append(p);last=r.group}
+ const a=document.createElement('a');a.href='#fig-'+r.n;a.dataset.fig=r.n;
+ const n=document.createElement('span');n.textContent=String(r.n).padStart(2,'0');a.append(n,document.createTextNode(r.kind));$('nav').append(a);
+ const o=document.createElement('option');o.value=r.n;o.textContent='图 '+r.n+' · '+r.kind;$('pick').append(o)}
+function count(){$('count').textContent=Object.values(records).filter(v=>v.state!=='未登记'&&v.note.trim()).length+' / 18 项已填意见与依据'}
+function show(){current=rows.find(r=>'#fig-'+r.n===location.hash)||rows[0];const r=current;
+ for(const a of $('nav').querySelectorAll('a')){if(+a.dataset.fig===r.n)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+ $('pick').value=r.n;$('kind').textContent=r.group+'   /   '+r.gate+'   /   '+r.kind;$('title').textContent='图 '+r.n+'　'+r.title;
+ $('image').src=r.image;$('image').alt=r.title;$('full').href=r.image;$('src').replaceChildren();
+ link($('src'),'原图',r.image);link($('src'),'PDF 图像 p.'+r.image_page,spec.pdf+'#page='+r.image_page);
+ if(r.caption_page!==r.image_page)link($('src'),'图题 p.'+r.caption_page,spec.pdf+'#page='+r.caption_page);
+ link($('src'),'相关材料',r.evidence);$('fact').textContent=r.fact;$('question').textContent=r.question;
+ $('state').value=records[r.n]?.state||'未登记';$('note').value=records[r.n]?.note||'';count()}
+function edit(){records[current.n]={state:$('state').value,note:$('note').value};dirty=true;
+ $('alert').textContent=$('state').value!=='未登记'&&!$('note').value.trim()?'请补充观察依据，才计入已填。':'';count()}
+$('state').onchange=edit;$('note').oninput=edit;$('pick').onchange=()=>{location.hash='fig-'+$('pick').value};
+window.addEventListener('hashchange',()=>{$('alert').textContent='';show()});
+$('save').onclick=()=>{const blob=new Blob([JSON.stringify({schema:'figure-review-v1',word:spec.word_sha,pdf:spec.pdf_sha,index:spec.index_sha,records},null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='逐图核对-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);dirty=false};
+$('load').onclick=()=>$('file').click();$('file').onchange=async()=>{const f=$('file').files[0];$('file').value='';if(!f)return;
+ try{if(f.size>200000)throw 0;const j=JSON.parse(await f.text());
+ if(j.schema!=='figure-review-v1'||j.word!==spec.word_sha||j.pdf!==spec.pdf_sha||j.index!==spec.index_sha||!j.records||typeof j.records!=='object'||Array.isArray(j.records))throw 0;
+ const draft={};for(const [k,v] of Object.entries(j.records)){if(!rows.some(r=>String(r.n)===k)||!v||!statuses.includes(v.state)||typeof v.note!=='string'||v.note.length>1000)throw 0;draft[k]={state:v.state,note:v.note}}
+ if(dirty&&!window.confirm('用文件里的记录替换本页尚未导出的意见？'))return;
+ records=draft;dirty=false;show();$('alert').textContent='已导入当前图版的核对记录。'}catch{$('alert').textContent='文件与当前图版不匹配或内容有误；原记录未改变。'}};
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});show();
+</script></html>

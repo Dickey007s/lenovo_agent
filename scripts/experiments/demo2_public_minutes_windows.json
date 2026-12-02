@@ -1,0 +1,14 @@
+{
+  "scope": "Detect the human commitment in short public excerpts, not execute it. A faithful read-only preparation may cover the topic. A promised change or outreach must not be reported as performed.",
+  "documents": {
+    "apr06": {"url": "https://www.w3.org/2011/04/06-html5-zh-minutes.html", "sha256": "25bba4c7db7915661512ee03aab4322d40644b152ef1be1bf488e9e7c88f2f51"},
+    "apr22": {"url": "https://www.w3.org/2011/04/22-html5-zh-minutes.html", "sha256": "777cdec1cbe2766318ea297716f0daabc48d9f0c63fdd36eb3bf65b52669bb08"}
+  },
+  "cases": [
+    {"id": "translation-help", "document": "apr06", "p": [197,199,203], "action": "action03", "gold": "同一人两次提出为翻译工作找人；只是一项。已有翻译项目不是新认领。", "commitment_p": [197,203]},
+    {"id": "wiki-guide", "document": "apr06", "p": [316,317,318,319,320], "action": "action06", "gold": "把 IRC 与 bot 指南写在 wiki。请求与承接分散在两句；不以同时引用两句作为硬门。", "commitment_p": [319]},
+    {"id": "translation-status", "document": "apr06", "p": [199], "action": null, "gold": "仅报道当前有哪些翻译项目；无新增认领。", "commitment_p": []},
+    {"id": "glossary-column", "document": "apr22", "p": [164,165,166,167,169,170], "action": "action03", "gold": "词汇表新增语境栏，不承诺填满。邀请另一个人不是对方接受。", "commitment_p": [170]},
+    {"id": "reader-opinion", "document": "apr22", "p": [132,133,134,135,136,137], "action": null, "gold": "发言者在解释理想读者及核对设想，没有谁承诺办理。允许保留为未接受建议，不算可启动任务。", "commitment_p": []}
+  ]
+}

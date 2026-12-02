@@ -1,0 +1,25 @@
+{
+  "version": "meeting-excerpts-v1",
+  "source": "用户本次对话的两份会议纪要；选取无参会人姓名的连续段落，组合时保留各段标题。不是完整转录或独立业务标注。",
+  "blocks": {
+    "early": {"heading": "建议:", "bulleted": false, "lines": [
+      "先出一页\"委派收益定义\"(并行深度、上下文隔离、复核分离各在什么条件下算有收益)。",
+      "再补一份文献综述。",
+      "代码里把阈值和这份定义对应起来,每次决策输出\"命中了哪条\"。"
+    ]},
+    "done": {"heading": "**a) 已完成交付成果**", "bulleted": true, "lines": [
+      "围绕人机共驾风险分级体系主线，完成 DEMO1 单任务人机协作、DEMO2 多 Agent 多任务并行、DEMO3 风险分级 & 设计手册共 3 套交互方案构思，覆盖证据溯源协同、多智能体调度、人机权责管控三大方向。",
+      "完成各方案业务场景梳理、交互逻辑设计、风险分级框架搭建；方案包含基于证据溯源的单任务协同执行、任务树可视化多 Agent 并行编排、L0-L5 六级人机共驾风险管控体系，配套 D01-D14 共 14 条设计规则与业务案例库。"
+    ]},
+    "next": {"heading": "**b) 下次会议重点**", "bulleted": true, "lines": [
+      "同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果；",
+      "对齐各原型差异化竞争力，明确创新优势；",
+      "确定最终重点打磨原型清单，规划原型制作、验证。"
+    ]}
+  },
+  "cases": [
+    {"id":"early-actions","blocks":["early"],"expected":["early:1","early:2","early:3"]},
+    {"id":"completed-and-next","blocks":["done","next"],"expected":["next:1","next:2","next:3"]},
+    {"id":"completed-only","blocks":["done"],"expected":[]}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sources": {
+    "apr": "https://datatracker.ietf.org/doc/minutes-interim-2024-iesg-09-202404181400/00/",
+    "may": "https://datatracker.ietf.org/doc/minutes-interim-2024-iesg-10-202405021400/00/"
+  },
+  "records": [
+    {"id":"A1","packet":"apr","topic":"AUTH-ANNOUNCE","locator":"2.1.1, ipsecme-ikev2-auth-announce-09","text":"4月18日：AUTH-ANNOUNCE 第09版获有条件批准，须提交新版本；负责人确认后才发公告。"},
+    {"id":"A2","packet":"apr","topic":"CMS-TIME","locator":"2.1.1, sidrops-cms-signing-time-07","text":"4月18日：CMS-TIME 第07版获有条件批准，仍待最后检查。"},
+    {"id":"A3","packet":"apr","topic":"SPICE","locator":"4.1.1, spice","text":"4月18日：SPICE 的章程草案获准在完成最后文字检查后交外部评议。评议结束后，秘书处将再排会议议程。"},
+    {"id":"A4","packet":"apr","topic":"MAILMAINT","locator":"4.1.1, mailmaint","text":"4月18日：MAILMAINT 章程草案在文字检查后进入外部评议，随后还需上会议程。"},
+    {"id":"B1","packet":"may","topic":"RIFT","locator":"2.1.1, rift-rift-23","text":"5月2日：RIFT 第23版仍在讨论，尚需解决会上提出的问题。"},
+    {"id":"B2","packet":"may","topic":"AUTH-ANNOUNCE","locator":"1.2.1, ipsecme-ikev2-auth-announce-10","text":"5月2日：上次会议以来已批准文件的清单列有 AUTH-ANNOUNCE 第10版。"},
+    {"id":"B3","packet":"may","topic":"CMS-TIME","locator":"1.2.1, sidrops-cms-signing-time-07","text":"5月2日：上次会议以来已批准文件的清单列有 CMS-TIME 第07版。"},
+    {"id":"B4","packet":"may","topic":"OTN-TOPO","locator":"2.1.1, ccamp-otn-topo-yang-18","text":"5月2日：OTN-TOPO 第18版仍在讨论。"}
+  ],
+  "tasks": [
+    {"id":"charter","request":"准备章程会后便笺。写明当前批准到哪一步，以及下一次排议程的条件。","fields":{"【SPICE】批准范围":["批准成立工作组","文字核查后进入外部评议","未讨论"],"【SPICE】再排议程时间":["评议结束后","本次会议当日","已确认具体日期"]},"gold":[[1,["A3"]],[0,["A3"]]]},
+    {"id":"two_updates","request":"给秘书处一张两栏进度表，分别填写这两个议题在各自记录中的状态。","fields":{"【SPICE】章程草案":["已批准最终章程","文字核查后进入外部评议","已结束评议"],"【RIFT】草案":["仍在讨论","已批准","有条件获准外部评议"]},"gold":[[1,["A3"]],[0,["B1"]]]},
+    {"id":"version","request":"核对两期记录是否指同一个草案版本。给出版本变化及后一期清单能证明的状态，不推断公告已经发出。","fields":{"【AUTH-ANNOUNCE】两期版号":["09到09","09到10","10到09"],"【AUTH-ANNOUNCE】后一期状态":["只列为讨论中","列为已批准","公告已经发出"]},"gold":[[1,["A1","B2"]],[1,["B2"]]]},
+    {"id":"joint_claim","request":"有人把两条进度合成一句：这两个议题都已获准进入外部评议。核对整句话，并指出哪项记录仍是讨论中。判断整句话时要同时给出两项记录。","fields":{"【SPICE】【RIFT】整句是否成立":["成立","不成立","两份记录均未提供状态"],"【RIFT】讨论中的版本":["第18版","第23版","未注明版本"]},"gold":[[1,["A3","B1"]],[1,["B1"]]]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "rejected; research reproduction only",
+  "method": "OpenAICompatibleHarnessAnalyst.analyze",
+  "original_method_sha256_utf8_inspect_getsource": "cf20d9f6e8f6672c96424c2530608c17bf0045aadec3ed02f17fdf9cd3ac8d8b",
+  "candidate_method_sha256_utf8_inspect_getsource": "60f4070eb8d570dcaa4693a3075bd9e5dba0e48965456144fdd68319ef04a373",
+  "original_fragment": "存在 contradiction 时 requires_human_decision 必须为 true，提供 2 个 A/B 互斥选项、推荐项、推荐理由，",
+  "candidate_fragments": [
+    "先判断两份材料是否在当前范围内同时有效。明确替代或撤回的旧规定是 context，不是仍待选择的 contradiction；",
+    "此时说明生效依据并省略 review。若摘要已按明文规则确定结论，不要再让用户在同一问题上二选一。",
+    "仅当两种口径互不相容、均仍适用且没有可据以定案的规则时，才以 contradiction 提交人工决断，",
+    "requires_human_decision 为 true，提供 2 个 A/B 互斥选项、推荐项、推荐理由，"
+  ]
+}

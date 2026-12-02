@@ -1,0 +1,28 @@
+{
+  "cases": [
+    {
+      "id": "typesetting", "source": "https://www.w3.org/2024/04/24-css-minutes.html",
+      "sections": ["[css-overflow-4] Ellipsizing of text in middle of string", "[css-text-4 / css-overflow-4] Interaction of text-wrap: balance and (-webkit-)line-clamp"],
+      "task": "整理排版工作组的会后决议便笺：给编辑写明中间省略的工作状态，以及截行与平衡的先后次序。按本次会议记载，附依据；草拟便笺，不发布。",
+      "fields": {"中间省略":["开始编写规范","最终规范已发布","暂缓启动"],"排版顺序":["先平衡后截行","先截行后平衡","未决定"]},
+      "groups": {
+        "省略议题":{"S1":"讨论了将字符串中间截短的方案、双向文字和实现兴趣；实现的细节还有问题要解决。","S2":"该议题的会议决定：着手在 CSS Overflow 第四级开展中间省略的规范工作。"},
+        "排版议题":{"S3":"讨论中，有人报告浏览器预览版存在先平衡再截行的现象；与会者也提到动画时的重新布局。","S4":"该议题最终选定的顺序是先截行，再做行间平衡。"}
+      },
+      "units":[{"id":"A","work":"核对中间省略议题","groups":["省略议题"],"needs":[]},{"id":"B","work":"核对截行与平衡议题","groups":["排版议题"],"needs":[]}],
+      "gold":{"values":[0,1],"required":[["S2"],["S4"]],"optional":[["S1"],["S3"]]}
+    },
+    {
+      "id": "wide-review", "source": "https://www.w3.org/2025/11/12-css-minutes.html",
+      "sections":["[css-color-adjust-1] Wide Review"],
+      "task": "给审阅人整理颜色调整议题的决议核对单。以该议题开头提出的事项为范围，逐项填明是否写进本段最终决议，不推断会外办理情况，也不执行发布。",
+      "fields":{"增列编辑":["本段决议已列","本段决议未列"],"发布候选推荐快照":["本段决议未列","本段决议已列"]},
+      "groups":{
+        "开场提案":{"S1":"颜色调整议题开场提出两件事：增加一名编辑，以及发布候选推荐快照。"},
+        "结论记录":{"S2":"会上有人询问是否应先发一版候选推荐草案，得到否定答复。","S3":"本议题的决议行是发布 CSS Color Adjustment 第一级的候选推荐快照，记录随后切换到另一个议题。"}
+      },
+      "units":[{"id":"A","work":"列出开场要求核对的事项","groups":["开场提案"],"needs":[]},{"id":"B","work":"逐项对照决议行","groups":["结论记录"],"needs":["A"]}],
+      "gold":{"values":[1,1],"required":[["S1","S3"],["S3"]],"optional":[[],["S1","S2"]]}
+    }
+  ]
+}

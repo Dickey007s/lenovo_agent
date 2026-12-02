@@ -1,0 +1,15 @@
+{
+  "task":"为档案组补一条东京残奥会交接台账。按落款日收盘时已经公开的决定登记三格：残奥会延期决议是评估中还是已决定；延期后残奥会新开幕日；是否决定继续沿用带 2020 的原名。三格分别标出当时可用的依据。不得用之后发布的消息倒填旧记录。",
+  "sources":{
+    "N4":{"pub":"2020-03-22","part":"body","url":"https://www.paralympic.org/news/ipc-support-ioc-decision-over-tokyo-2020-news","text":"国际残奥委会支持国际奥委会评估多种安排，延期是考察中的方案之一。"},
+    "N2":{"pub":"2020-03-24","part":"annex","url":"https://www.olympics.com/ioc/news/reactions-from-olympic-movement-stakeholders-to-ioc-and-tokyo-2020-organising-committee-joint-statement","text":"电话会议决定改期，安排在 2020 年后且不晚于 2021 年夏季。同时决定奥运会和残奥会仍用 Tokyo 2020 名称。"},
+    "N5":{"pub":"2020-03-24","part":"body","url":"https://www.paralympic.org/news/ipc-reaction-tokyo-2020-paralympic-games-postponed","text":"国际残奥委会主席回应已经作出的延期决定，表示残奥会将在次年举行。"},
+    "N1":{"pub":"2020-03-30","part":"body","url":"https://www.paralympic.org/news/tokyo-2020-paralympics-set-august-2021","text":"国际残奥委会发布确认后的残奥会新赛期：2021 年 8 月 24 日至 9 月 5 日。"},
+    "N3":{"pub":"2020-03-30","part":"annex","url":"https://www.paralympic.org/news/tokyo-2020-paralympics-set-august-2021","text":"同一公告另列奥运会新赛期，为 2021 年 7 月 23 日至 8 月 8 日。"}
+  },
+  "cases":{
+    "2020-03-22":{"延期决议":["评估中",["N4"]],"残奥会新开幕日":["待核对",["N4"]],"延期后名称":["待核对",["N4"]]},
+    "2020-03-24":{"延期决议":["已决定",["N2","N5"]],"残奥会新开幕日":["待核对",["N2","N5"]],"延期后名称":["沿用",["N2"]]},
+    "2020-03-30":{"延期决议":["已决定",["N1","N2","N5"]],"残奥会新开幕日":["2021-08-24",["N1"]],"延期后名称":["沿用",["N2"]]}
+  }
+}

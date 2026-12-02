@@ -1,0 +1,29 @@
+{
+  "manifest_id": "demo2-three-route-v2-20261119",
+  "predecessor": "demo2-three-route-v1-20261116",
+  "status": "assistant_authored_candidate_pending_independent_review",
+  "routes": ["single_controller", "fixed_workflow", "bounded_delegate"],
+  "sources": {
+    "rule_a": {"columns": ["minimum_amount"], "rows": {"2": [100]}},
+    "ledger_a": {"columns": ["amount"], "rows": {"5": [80], "6": [100], "7": [140]}},
+    "rule_b": {"columns": ["minimum_amount"], "rows": {"2": [150]}},
+    "ledger_b": {"columns": ["amount"], "rows": {"5": [160], "6": [120], "7": [150]}}
+  },
+  "cases": [
+    {"id": "independent_a", "family": "disjoint_sources", "rule": "rule_a", "ledger": "ledger_a"},
+    {"id": "dependent_a", "family": "strong_dependency", "rule": "rule_a", "ledger": "ledger_a"},
+    {"id": "independent_b", "family": "disjoint_sources", "rule": "rule_b", "ledger": "ledger_b"},
+    {"id": "dependent_b", "family": "strong_dependency", "rule": "rule_b", "ledger": "ledger_b"}
+  ],
+  "tasks": {
+    "disjoint_sources": "Report the minimum amount in the rule table and the sum of all amounts in the ledger, independently.",
+    "strong_dependency": "Read the minimum amount in the rule table. Report that minimum and the sum of ledger amounts greater than or equal to it."
+  },
+  "controls": {
+    "executor": "deterministic_local_fixture_only",
+    "provider_enabled": false,
+    "external_action": "none",
+    "route_scheduling": "counterfactual_research_only",
+    "gold_visible_to_executor": false
+  }
+}
