@@ -1,5 +1,5 @@
 {
-  "title": "办公 Agent 个人与移动办公交互设计方案 v2.0 (含 C-MAV v2.1)",
+  "title": "办公 Agent 个人与移动办公交互设计方案 v3.0 (含 C-MAV v2.1 多 Agent 并行拓扑)",
   "brand": "办公 Agent",
   "workspaces": [
     "Demo 1 · 单任务协作",
@@ -9,10 +9,10 @@
   "materials": {
     "total": 97,
     "folders": [
-      "▾ 行政办公 (2)：入职交接清单.xlsx",
-      "▾ 制度规范：部门权限管理规范_v2.docx",
+      "▾ 行政办公 (2)：3月20日-4月20日入职时间表.csv",
+      "▾ 制度规范：入职物资权限软件分配.pdf",
       "▾ 算法研发 (7) / 研发交付 (46)：岗位JD.docx",
-      "▾ 财务管理 (4)：往来账台账_Q3.csv"
+      "▾ 财务管理 (4)：2026往来明细.xlsx"
     ]
   },
   "pages": [
@@ -140,10 +140,10 @@
     },
     {
       "id": "page2",
-      "name": "02 Demo 2 · 纪要待办、双停点与 C-MAV v2.1（图 10–11 + 算法增补）",
+      "name": "02 Demo 2 · 纪要待办、双停点与 C-MAV v2.1 多 Agent 并行拓扑（图 10–12B）",
       "flowStart": "fig10_minutes",
-      "flowStarts": ["fig10_minutes", "fig12a_fastpath"],
-      "flowName": "Demo 2 · 纪要拆待办与双停点折叠 (图10→图11)",
+      "flowStarts": ["fig10_minutes", "fig12_tasks"],
+      "flowName": "Demo 2 · 纪要拆待办与 C-MAV v2.1 自适应多 Agent",
       "screens": [
         {
           "id": "fig10_minutes",
@@ -270,54 +270,114 @@
           ]
         },
         {
-          "id": "fig12a_fastpath",
-          "figNo": "增补图 12A",
-          "demo2_cmav_preview": true,
-          "name": "增补图 12A · OmegaUse-OfficeVal 真实文档实战：0/5 违背 · 单 Agent 放行",
+          "id": "fig12_tasks",
+          "figNo": "增补图 12",
+          "name": "增补图 12 · OmegaUse-OfficeVal 真实文档实战：7 任务选型与零 LLM OOXML 指纹",
           "activeWorkspace": 1,
           "demo2Tabs": ["真实文档实战*", "会议待办"],
-          "breadcrumb": "Demo 2 · 自适应执行  >  [真实文档实战 · OmegaUse-OfficeVal]（样式预置稿 · 待定稿同步）",
-          "statusTone": "green",
-          "statusText": "0/5 违背 · 单 Agent 放行 (v(Y_A)=0)",
-          "heading": "OmegaUse-OfficeVal 真实文档实战：零超参不变量门放行单路快路径",
-          "subtitle": "模块说明（对应 todo-batch.tsx & cmav-visualizer.tsx）：本页为 11 月 28 日闭环算法的样式预置稿，最终样式待另一对话确定后可一键替换更新。",
-          "columns": [
-            { "tone": "neutral", "title": "① 输入文档结构画像 (Zero-LLM)", "body": "任务：Q3 财务汇总表按部门口径生成摘要\n格式：XLSX（18 公式 / 2 图表 / 120 行）\n门控：invariant-gate.v1\n模型锁定：deepseek-v4.1-flash" },
-            { "tone": "blue", "title": "② Worker A · Preservation-First", "body": "已完成 · done_flag=true · 0.58x tokens\n保守优先执行策略：严格保留原始公式单元格、工作表命名与图表引用范围。" },
-            { "tone": "green", "title": "③ Zero-LLM 不变量体检 0/5 违背", "body": "✓ 输出文件结构可解析\n✓ 公式零丢失 (18/18)\n✓ 图表与样式未退化\n✓ 段落/表格非空非截断\n✓ 步数未耗尽 (3/14)" }
+          "breadcrumb": "Demo 2 · 自适应执行  >  [真实文档实战 · OmegaUse-OfficeVal]",
+          "statusTone": "blue",
+          "statusText": "锁定模型：DeepSeek-V4.1-Flash · Docker 隔离沙箱 (noble-v2)",
+          "heading": "OmegaUse-OfficeVal 真实文档实战",
+          "subtitle": "选择真实复杂办公文档任务（PPT / Excel / Word），服务端零 LLM 扫描原稿 OOXML 结构指纹并由 C-MAV v2.1 零参数门控决定单路快路径或 3-Agent 异质并行核验。",
+          "taskCards": [
+            { "type": "PPT", "hours": "0.08h", "title": "PPT 第4页图文比例重排", "desc": "极速体验 · 约 1–2 分钟", "selected": true, "to": "fig12a_fastpath" },
+            { "type": "PPT", "hours": "0.38h", "title": "PPT 全局差异化切换动画", "desc": "快路径典型 · 首尾一致 + 每页不同" },
+            { "type": "Excel+PPT", "hours": "0.38h", "title": "跨文件表格嵌入 PPT 第8页", "desc": "跨文件联动 · Excel → PPTX" },
+            { "type": "Excel", "hours": "0.5h", "title": "Excel 多子表总重量与砼体积汇总", "desc": "保真典型 · 公式/多Sheet" },
+            { "type": "PPT", "hours": "0.53h", "title": "PPT 临床假说板块排版防重叠", "desc": "视觉排版自检典型" },
+            { "type": "PPT", "hours": "0.92h", "title": "PPT 图文迁移与比例对齐", "desc": "易触发多 Agent 升级", "to": "fig12b_escalate" },
+            { "type": "Word+PDF", "hours": "3.0h", "title": "PDF 收支记录整理至 Word", "desc": "表格保真告警 · 经典多 Agent 救场", "to": "fig12b_escalate" }
           ],
           "cards": [
-            { "tone": "green", "badge": "single_fast_path", "title": "路由裁决：0/5 违背 · 单 Agent 放行（Worker B 与视觉裁判未唤醒）", "body": "OfficeVal Full-100 实测：仅 31% 触发升级；其余 69% 无告警任务直接走快路径，均分从 Single 39.18 提升至 42.41 (+3.23)，Token 消耗仅为 0.66x。" }
+            { "tone": "blue", "badge": "officeval_060 · PPT · 人工耗时基线 0.08h", "title": "PPT 第4页图文比例重排（输入结构变量：1 份文件 · PPT 5 页 · 媒体 6 个）", "body": "实时执行记录：[PPT 第4页图文比例重排 · 单 Agent 放行 (ovlive-abc0a08bad)] ｜ [PPT 第4页图文比例重排 · 多 Agent 升级 (ovlive-e55bb3ef52)]" }
           ],
           "links": [
-            { "label": "切换查看：违背 2/5 项 · 升级多 Agent (12B) →", "to": "fig12b_escalate", "variant": "primary" },
-            { "label": "← 切换标签：[会议待办] 图 11 总览", "to": "fig11_open", "variant": "secondary" }
+            { "label": "查看实跑：单 Agent 快路径放行 (12A) →", "to": "fig12a_fastpath", "variant": "primary" },
+            { "label": "查看实跑：3-Agent 异质并行升级 (12B) →", "to": "fig12b_escalate", "variant": "subtle" },
+            { "label": "← 切换标签：[会议待办]", "to": "fig10_minutes", "variant": "secondary" }
+          ]
+        },
+        {
+          "id": "fig12a_fastpath",
+          "figNo": "增补图 12A",
+          "name": "增补图 12A · C-MAV v2.1 单 Agent 快路径放行（1/3 Agent · 跳过后续 2 个 Agent）",
+          "activeWorkspace": 1,
+          "demo2Tabs": ["真实文档实战*", "会议待办"],
+          "breadcrumb": "Demo 2 · 自适应执行  >  [真实文档实战]  >  C-MAV v2.1 单路快路径",
+          "statusTone": "green",
+          "statusText": "已收敛：1 / 3 Agent（单路快路径放行）",
+          "heading": "C-MAV v2.1 自适应单/多 Agent 协同架构 · PPT 第4页图文比例重排",
+          "subtitle": "核心策略：先以 1 个保真优先 Agent 低成本试探，再由零参数 OOXML 不变量门控客观决定放行或扩编为 3-Agent 异质并行协同。",
+          "cmavTopology": {
+            "mode": "fastpath",
+            "statusPill": "已收敛：1 / 3 Agent（单路快路径放行 · 跳过 Agent 2 与 Agent 3）",
+            "statusTone": "blue",
+            "stageBadge": "已完成",
+            "topRow": [
+              { "tag": "双契约输入", "status": "已完成", "title": "原稿指纹 & C+ / C- 契约", "desc": "解析 1 份文件 OOXML 结构边界，编译显式目标 C+ 与隐式保真 C-。", "foot": "5 页 PPT" },
+              { "tag": "Agent 1 · 保真优先", "status": "已完成", "title": "Worker A · 原位微创探索", "desc": "在原文件骨架上原地编辑并渲染自检，生成候选稿 Y_A（守护公式/图表/VBA 不退化）。", "foot": "已执行 1 轮" },
+              { "tag": "零 LLM 核心路由", "status": "违背 v = 0", "title": "零参数不变量门控 v(Y_A)", "desc": "零可调超参，纯物理规则校验 3 项硬不变量，客观决定放行还是升级。", "checks": ["✓ F01 交付", "✓ F02 保真", "✓ F03 收敛"] }
+            ],
+            "pathATitle": "路径 A · v(Y_A) = 0 单路快路径（仅 1 个 Agent）",
+            "pathAStatus": "已放行交付",
+            "pathADesc": "直接采用候选稿 Y_A → 最终交付 Y*（0 违背即停：无需启动 Worker B 与裁判，省去后续 2 个 Agent 算力与耗时；Full-100 69% 任务直达）。",
+            "pathBTitle": "路径 B · v(Y_A) ≥ 1 动态升级为 3-Agent 异质协同核验",
+            "pathBStatus": "已跳过（节省 2 个 Agent）",
+            "activeTab": "3. 零参数门控",
+            "tabs": ["1. 双契约输入", "2. Agent 1 (Worker A)", "3. 零参数门控", "4a. 单路快路径", "4b. Agent 2 (Worker B)", "4c. Deep OOXML 差异", "4d. Agent 3 视觉仲裁"],
+            "inspectorTitle": "零参数物理不变量门控（Zero-Hyperparameter Gate）",
+            "inspectorLeft": "区别于容易过拟合的连续权重打分器，门控层不调用 LLM、不含任何人工阈值参数，仅依据 3 条二进制物理不变量计算违背总数 v(Y_A)：若 v = 0 则单路直接放行；若 v ≥ 1 则立即动态扩编 3-Agent 并行协同。",
+            "inspectorRight": [
+              "✓ 交付文件非空且 OOXML 结构有效：已校验 1 份交付文件，结构完整可解析。",
+              "✓ 原有公式/图表/VBA/段落无保真破坏：未检测到公式归零、VBA 丢失、图表减少或段落塌缩。",
+              "✓ 单路执行在轮次上限内主动收敛：首轮单路已在预算内主动声明完成。"
+            ]
+          },
+          "links": [
+            { "label": "切换查看：3-Agent 异质并行升级 (12B) →", "to": "fig12b_escalate", "variant": "primary" },
+            { "label": "← 返回 7 任务选型面板 (12)", "to": "fig12_tasks", "variant": "secondary" }
           ]
         },
         {
           "id": "fig12b_escalate",
           "figNo": "增补图 12B",
-          "demo2_cmav_preview": true,
-          "name": "增补图 12B · OmegaUse-OfficeVal 真实文档实战：违背 2/5 项 · 升级多 Agent",
+          "name": "增补图 12B · C-MAV v2.1 3-Agent 异质并行升级核验（Worker A + Worker B + 视觉仲裁）",
           "activeWorkspace": 1,
           "demo2Tabs": ["真实文档实战*", "会议待办"],
-          "breadcrumb": "Demo 2 · 自适应执行  >  [真实文档实战 · OmegaUse-OfficeVal]  >  C-MAV v2.1 升级",
-          "statusTone": "blue",
-          "statusText": "违背 2/5 项 · 升级多 Agent (v(Y_A)=2)",
-          "heading": "C-MAV v2.1 升级路径：不变量违背触发异构双工与视觉差分裁判",
-          "subtitle": "对应 cmav-visualizer.tsx 升级视图：当 Worker A 候选 Y_A 命中任意不变量告警（v(Y_A)≥1），零超参门自动唤醒 Worker B 并启动 OOXML 语义差分裁判。",
-          "columns": [
-            { "tone": "neutral", "title": "① Worker A（保守优先）", "body": "生成候选 Y_A（存在结构违例）\n未能补全汇总图表与动态公式。" },
-            { "tone": "red", "title": "② 不变量门控 v(Y_A)=2≥1", "body": "✕ 违例 1：4 个 SUM 公式退化为常量\n✕ 违例 2：图表系列减少 1 组\n→ 触发 escalate_multi_agent" },
-            { "tone": "blue", "title": "③ Worker B（完整性优先）", "body": "生成候选 Y_B\nCompleteness-First 策略补全动态公式与图表系列。" },
-            { "tone": "green", "title": "④ OOXML 差分 + 视觉裁判", "body": "裁定胜出：Worker B (Y_B)\nZero-LLM 定位差分区域，引导视觉成对裁判选出完整无损方案。" }
-          ],
-          "cards": [
-            { "tone": "neutral", "badge": "Full-100 同条件基准", "title": "OfficeVal Full-100（100/100 有效 · deepseek-v4.1-flash）", "body": "经典基线：homo_bon 29.28 ｜ plan_exec 31.94 ｜ actor_critic 37.51 ｜ Single v2 39.18\n本方案：0-Param Gate 42.41 (+3.23 @ 0.66x tokens) ｜ C-MAV v2.1 42.83 (+3.65) ｜ UNSEEN80 43.25 / 44.07" }
-          ],
+          "breadcrumb": "Demo 2 · 自适应执行  >  [真实文档实战]  >  3-Agent 异质并行升级",
+          "statusTone": "amber",
+          "statusText": "当前激活：3 / 3 Agent（Agent 1 保真 + Agent 2 完整 + Agent 3 仲裁）",
+          "heading": "C-MAV v2.1 自适应单/多 Agent 协同架构 · 3-Agent 异质并行升级",
+          "subtitle": "对应 cmav-visualizer.tsx 升级视图：不变量门控告警或显式对照时，动态扩编为 3-Agent 异质并行协同，经 Deep OOXML 语义差异与对称视觉仲裁单调择优交付。",
+          "cmavTopology": {
+            "mode": "escalate",
+            "statusPill": "当前激活：3 / 3 Agent（Agent 1 保真 + Agent 2 完整 + Agent 3 仲裁）",
+            "statusTone": "amber",
+            "stageBadge": "已完成",
+            "topRow": [
+              { "tag": "双契约输入", "status": "已完成", "title": "原稿指纹 & C+ / C- 契约", "desc": "解析 1 份文件 OOXML 结构边界，编译显式目标 C+ 与隐式保真 C-。", "foot": "5 页 PPT" },
+              { "tag": "Agent 1 · 保真优先", "status": "已完成", "title": "Worker A · 原位微创探索", "desc": "在原文件骨架上原地编辑并渲染自检，生成候选稿 Y_A（保真基线）。", "foot": "已执行 1 轮" },
+              { "tag": "零 LLM 核心路由", "status": "触发升级", "title": "零参数不变量门控 v(Y_A)", "desc": "命中不变量告警或显式升级核验，按 Fail-Closed 原则动态扩编 3-Agent 协同。", "checks": ["F01 交付", "F02 保真", "F03 收敛"] }
+            ],
+            "pathATitle": "路径 A · v(Y_A) = 0 单路快路径（仅 1 个 Agent）",
+            "pathAStatus": "未放行（已升级）",
+            "pathADesc": "已转入路径 B 进行 3-Agent 异质并行核验，确保不遗漏目标或退化结构。",
+            "pathBTitle": "路径 B · v(Y_A) ≥ 1 动态升级为 3-Agent 异质协同核验",
+            "pathBStatus": "3-Agent 协同中（活跃 3 个）",
+            "activeTab": "4d. Agent 3 视觉仲裁",
+            "tabs": ["1. 双契约输入", "2. Agent 1 (Worker A)", "3. 零参数门控", "4a. 单路快路径", "4b. Agent 2 (Worker B)", "4c. Deep OOXML 差异", "4d. Agent 3 视觉仲裁"],
+            "inspectorTitle": "Agent 3 · Diff-Guided 视觉对称仲裁与单调交付",
+            "inspectorLeft": "仅针对 Deep OOXML Semantic Diff 锁定的靶向变更页渲染前后对比图，由独立仲裁 Agent 对 [原稿] vs [Y_A] vs [Y_B] 进行去位置偏置的对称盲评，结合可验证结构不变量裁定最优版本并单调合入 Y*。",
+            "inspectorRight": [
+              "仲裁胜出方案：Candidate B（Worker B 完整优先补全排版细节）",
+              "Full-100 实测：0-Param Gate 42.41 (+3.23 @ 0.66× Token) ｜ C-MAV v2.1 42.83 (+3.65)",
+              "UNSEEN80 零调参未见集：43.25 / 44.07（全面反超 homo_bon 29.28、plan_exec 31.94、actor_critic 37.51）"
+            ]
+          },
           "links": [
-            { "label": "← 切换查看：0/5 违背 · 单 Agent 放行 (12A)", "to": "fig12a_fastpath", "variant": "secondary" },
-            { "label": "← 返回图 11 会议待办总览", "to": "fig11_open", "variant": "subtle" }
+            { "label": "← 切换查看：单 Agent 快路径放行 (12A)", "to": "fig12a_fastpath", "variant": "secondary" },
+            { "label": "← 返回 7 任务选型面板 (12)", "to": "fig12_tasks", "variant": "subtle" }
           ]
         }
       ]

@@ -130,7 +130,49 @@ function generateReviewHtml(s) {
   .phone { width: 390px; min-height: 820px; border: 6px solid var(--ink); border-radius: 16px; padding: 16px; background: var(--paper); display: flex; flex-direction: column; gap: 12px; }
   .matrix-row { display: grid; grid-template-columns: 140px 84px 330px 1fr; gap: 12px; align-items: center; padding: 12px 14px; background: var(--canvas); border: 1px solid var(--line); border-radius: 10px; font-size: 13px; }
   .foot { margin-top: auto; padding: 12px 26px; border-top: 1px solid var(--line); background: var(--rail); font-size: 12px; color: var(--muted); }
-  @media (max-width: 960px) { .wb, .wb.no-mid { grid-template-columns: 1fr; } .rail, .mid { border-right: 0; border-bottom: 1px solid var(--line); } .grid-2, .grid-3, .grid-4, .factor-row, .matrix-row { grid-template-columns: 1fr; } }
+  .demo-switch { border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; background: var(--paper); display: flex; align-items: center; gap: 9px; font-size: 11px; color: var(--muted); }
+  .demo-switch .sw { width: 30px; height: 17px; border-radius: 99px; background: #d5dce6; position: relative; flex: none; }
+  .demo-switch .sw::after { content: ""; position: absolute; width: 13px; height: 13px; border-radius: 50%; background: #fff; top: 2px; left: 2px; }
+  .demo-switch b { display: block; color: var(--ink); font-size: 12px; }
+  .rail-foot { padding-top: 8px; border-top: 1px solid var(--line); font-size: 12px; color: var(--ink-soft); display: flex; flex-direction: column; gap: 6px; }
+  .ov-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .ov-card { border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; background: var(--paper); text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 5px; }
+  .ov-card.is-sel { border: 2px solid var(--blue); background: var(--blue-soft); }
+  .ov-card .ov-top { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); font-weight: 600; }
+  .ov-card strong { font-size: 13px; color: var(--ink); line-height: 1.35; }
+  .ov-card small { font-size: 11px; color: var(--ink-soft); }
+  .cmav-box { border: 1px solid var(--line); border-radius: 12px; padding: 16px; background: var(--paper); display: flex; flex-direction: column; gap: 12px; }
+  .cmav-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .cmav-row { display: grid; grid-template-columns: 1fr 22px 1fr 22px 1fr; align-items: stretch; gap: 6px; }
+  .cmav-arr { display: flex; align-items: center; justify-content: center; color: #8c9bb0; font-size: 16px; font-weight: 700; }
+  .cmav-node { border: 1.5px solid #2e9e83; border-radius: 10px; padding: 11px 12px; background: #f3fbf8; display: flex; flex-direction: column; gap: 6px; }
+  .cmav-node.is-gate { background: #eef9f4; }
+  .cmav-node .ntop { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 11px; }
+  .cmav-node .ntitle { font-size: 13.5px; font-weight: 700; color: var(--ink); }
+  .cmav-node .ndesc { font-size: 11.5px; color: var(--ink-soft); line-height: 1.5; }
+  .cmav-checks { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
+  .cmav-checks span { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 5px; background: #fff; border: 1px solid #a8d9c7; color: #18734e; }
+  .cmav-branch-pills { display: flex; justify-content: center; gap: 12px; }
+  .cmav-bp { font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); background: var(--canvas); }
+  .cmav-bp.on-green { background: #eaf7f0; border-color: #18734e; color: #18734e; }
+  .cmav-bp.on-amber { background: #fff4e2; border-color: #d97706; color: #98601c; }
+  .cmav-path-a { border: 1.5px solid #18734e; background: #eef9f4; border-radius: 10px; padding: 11px 14px; display: flex; flex-direction: column; gap: 5px; }
+  .cmav-path-a.is-dim { border: 1px dashed #cfd8e3; background: #f8fafc; opacity: 0.65; }
+  .cmav-path-b { border: 1.5px solid #ea580c; background: #fffaf5; border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+  .cmav-path-b.is-dim { border: 1px dashed #e2c7b3; background: #fcfaf8; opacity: 0.52; }
+  .cmav-b-grid { display: grid; grid-template-columns: 1.2fr 24px 1fr 24px 1fr; align-items: center; gap: 6px; }
+  .cmav-stack { display: flex; flex-direction: column; gap: 8px; }
+  .cmav-subcard { border: 1.5px solid #2e9e83; border-radius: 9px; padding: 9px 11px; background: #fff; display: flex; flex-direction: column; gap: 4px; }
+  .cmav-subcard.is-blue { border-color: #3b82c4; background: #f3f8ff; }
+  .cmav-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .cmav-tab { font-size: 11.5px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--paper); color: var(--ink-soft); }
+  .cmav-tab.is-on { background: #18202e; border-color: #18202e; color: #fff; font-weight: 700; }
+  .cmav-inspect { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; background: #f8fafc; display: grid; grid-template-columns: 1.1fr 1fr; gap: 14px; font-size: 12px; line-height: 1.6; }
+  body.export-mode { background: #ffffff; }
+  body.export-mode .toolbar { display: none; }
+  body.export-mode .stage-wrap { padding: 0; }
+  body.export-mode .wb { border-radius: 0; box-shadow: none; }
+  @media (max-width: 960px) { .wb, .wb.no-mid { grid-template-columns: 1fr; } .rail, .mid { border-right: 0; border-bottom: 1px solid var(--line); } .grid-2, .grid-3, .grid-4, .ov-grid, .cmav-row, .cmav-b-grid, .cmav-inspect, .factor-row, .matrix-row { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -150,12 +192,14 @@ function esc(s) {
 }
 function renderToolbar(curId) {
   const links = [];
+  let total = 0;
   for (const p of SPEC.pages) {
     for (const sc of p.screens) {
+      total++;
       links.push('<a href="#' + sc.id + '" class="' + (sc.id === curId ? 'is-active' : '') + '">' + esc(sc.figNo) + '</a>');
     }
   }
-  document.getElementById("toolbar").innerHTML = '<strong>' + esc(SPEC.brand) + ' · 本地高保真原型 (15 屏)</strong>' + links.join("");
+  document.getElementById("toolbar").innerHTML = '<strong>' + esc(SPEC.brand) + ' · 本地高保真原型 (' + total + ' 屏 · v3.0)</strong>' + links.join("");
 }
 function renderScreen(id) {
   const hit = ALL.get(id) || ALL.get("fig4_entry");
@@ -183,9 +227,11 @@ function renderScreen(id) {
   const navTargets = ["fig4_entry", "fig10_minutes", "fig14_entry"];
   const railHtml = '<aside class="rail"><div class="brand"><svg width="24" height="24" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="#2460ed"/><path d="M8 12.5l2.8 2.8L16.5 9" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>' + esc(SPEC.brand) + '</div>' +
     '<a class="new-btn" href="#fig4_entry">+ 新建任务</a>' +
-    '<div class="nav-lbl">协作工作区</div>' +
+    '<div class="nav-lbl">工作区</div>' +
     SPEC.workspaces.map((w, i) => '<a class="nav-item ' + (i===sc.activeWorkspace?'is-active':'') + '" href="#' + navTargets[i] + '">' + esc(w) + '</a>').join("") +
-    '<div class="mat-box"><strong>共享资料库 · ' + SPEC.materials.total + ' 份只读原件</strong>' + SPEC.materials.folders.map(f => '<div>' + esc(f) + '</div>').join("") + '</div></aside>';
+    '<div class="demo-switch"><span class="sw"></span><div><b>演示模式</b><span>关闭 · 调用真实模型</span></div></div>' +
+    '<div class="mat-box"><strong>共享资料库 · ' + SPEC.materials.total + ' 份文件 · 原件只读</strong>' + SPEC.materials.folders.map(f => '<div>' + esc(f) + '</div>').join("") + '</div>' +
+    '<div class="rail-foot"><span>🕒 历史记录</span><span>⚙ 完整能力记录</span></div></aside>';
 
   const midHtml = sc.tasks ? '<section class="mid"><h3>任务列表</h3>' + sc.tasks.map((t, i) =>
     '<a class="task-card ' + (i===sc.selectedTask?'is-sel':'') + '" href="#fig5_stop"><strong>' + esc(t.title) + '</strong>' + pill(t.tone, t.badge) + '</a>'
@@ -196,12 +242,58 @@ function renderScreen(id) {
     bodyHtml += '<div class="tabs">' + sc.demo2Tabs.map(t => {
       const active = t.endsWith("*");
       const lbl = t.replace(/\\*$/, "");
-      const to = lbl.includes("实战") ? "fig12a_fastpath" : "fig10_minutes";
+      const to = lbl.includes("实战") ? "fig12_tasks" : "fig10_minutes";
       return '<a class="tab ' + (active ? 'is-on' : '') + '" href="#' + to + '">' + esc(lbl) + '</a>';
     }).join("") + '</div>';
   }
   bodyHtml += '<h1>' + esc(sc.heading) + '</h1>';
   if (sc.subtitle) bodyHtml += '<p class="sub">' + esc(sc.subtitle) + '</p>';
+  if (sc.taskCards) {
+    bodyHtml += '<div class="ov-grid">' + sc.taskCards.map(tc =>
+      '<a class="ov-card ' + (tc.selected ? 'is-sel' : '') + '" href="#' + (tc.to || sc.id) + '">' +
+      '<div class="ov-top"><span>' + esc(tc.type) + '</span><span>' + esc(tc.hours) + '</span></div>' +
+      '<strong>' + esc(tc.title) + '</strong><small>' + esc(tc.desc) + '</small></a>'
+    ).join("") + '</div>';
+  }
+  if (sc.cmavTopology) {
+    const cm = sc.cmavTopology;
+    const isEsc = cm.mode === "escalate";
+    bodyHtml += '<div class="cmav-box">' +
+      '<div class="cmav-head">' + pill(cm.statusTone, cm.statusPill) + pill("green", cm.stageBadge) + '</div>' +
+      '<div class="cmav-row">' +
+      cm.topRow.map((n, idx) =>
+        (idx > 0 ? '<div class="cmav-arr">→</div>' : '') +
+        '<div class="cmav-node ' + (idx === 2 ? 'is-gate' : '') + '">' +
+        '<div class="ntop">' + pill(idx === 2 ? 'green' : 'blue', n.tag) + pill(idx === 2 && isEsc ? 'amber' : 'green', n.status) + '</div>' +
+        '<div class="ntitle">' + esc(n.title) + '</div>' +
+        '<div class="ndesc">' + esc(n.desc) + '</div>' +
+        (n.checks ? '<div class="cmav-checks">' + n.checks.map(c => '<span>' + esc(c) + '</span>').join("") + '</div>' : '<small style="color:var(--muted);margin-top:auto">' + esc(n.foot || '') + '</small>') +
+        '</div>'
+      ).join("") + '</div>' +
+      '<div class="cmav-branch-pills">' +
+      '<span class="cmav-bp ' + (!isEsc ? 'on-green' : '') + '">↓ 路径 A：v(Y_A) = 0 · 零违背单路直出</span>' +
+      '<span class="cmav-bp ' + (isEsc ? 'on-amber' : '') + '">↓ 路径 B：v(Y_A) ≥ 1 · 动态展开 3-Agent 异质并行核验</span>' +
+      '</div>' +
+      '<div class="cmav-path-a ' + (isEsc ? 'is-dim' : '') + '">' +
+      '<div style="display:flex;justify-content:space-between;align-items:center"><strong style="font-size:13px;color:#18734e">' + esc(cm.pathATitle) + '</strong>' + pill(!isEsc ? 'green' : 'neutral', cm.pathAStatus) + '</div>' +
+      '<div style="font-size:12px;color:var(--ink-soft)">' + esc(cm.pathADesc) + '</div></div>' +
+      '<div class="cmav-path-b ' + (!isEsc ? 'is-dim' : '') + '">' +
+      '<div style="display:flex;justify-content:space-between;align-items:center"><strong style="font-size:13px;color:#9a3412">' + esc(cm.pathBTitle) + '</strong>' + pill(isEsc ? 'amber' : 'neutral', cm.pathBStatus) + '</div>' +
+      '<div class="cmav-b-grid">' +
+      '<div class="cmav-stack">' +
+      '<div class="cmav-subcard is-blue"><div style="display:flex;justify-content:space-between">' + pill('blue', 'Agent 1 候补稿') + '<small>保真基线</small></div><strong style="font-size:12.5px">Y_A（保真方案）</strong><small style="color:var(--ink-soft)">纳入对称盲评池</small></div>' +
+      '<div class="cmav-subcard"><div style="display:flex;justify-content:space-between">' + pill('amber', 'Agent 2 · 完整优先') + pill(isEsc ? 'green' : 'neutral', isEsc ? '已完成' : '已跳过') + '</div><strong style="font-size:12.5px">Worker B（独立重解 Y_B）</strong><small style="color:var(--ink-soft)">独立沙箱补全 C+ 遗漏</small></div>' +
+      '</div>' +
+      '<div class="cmav-arr">⇉</div>' +
+      '<div class="cmav-subcard"><div style="display:flex;justify-content:space-between">' + pill('neutral', '零 LLM 取证') + pill(isEsc ? 'green' : 'neutral', isEsc ? '已完成' : '已跳过') + '</div><strong style="font-size:12.5px">Deep OOXML 差异引擎</strong><small style="color:var(--ink-soft)">对 [原稿, Y_A, Y_B] 定位差异页与公式改动</small></div>' +
+      '<div class="cmav-arr">→</div>' +
+      '<div class="cmav-subcard is-blue"><div style="display:flex;justify-content:space-between">' + pill('blue', 'Agent 3 · 仲裁 Agent') + pill(isEsc ? 'green' : 'neutral', isEsc ? '采纳 B' : '已跳过') + '</div><strong style="font-size:12.5px">Diff-Guided 视觉裁决 → Y*</strong><small style="color:var(--ink-soft)">' + (isEsc ? '胜出：Candidate B · 单调保障' : '靶向渲染对比 + 单调修复交付') + '</small></div>' +
+      '</div></div>' +
+      '<div class="cmav-tabs">' + cm.tabs.map(t => '<span class="cmav-tab ' + (t === cm.activeTab ? 'is-on' : '') + '">' + esc(t) + '</span>').join("") + '</div>' +
+      '<div class="cmav-inspect"><div><strong style="display:block;margin-bottom:4px">' + esc(cm.inspectorTitle) + '</strong>' + esc(cm.inspectorLeft) + '</div>' +
+      '<div>' + cm.inspectorRight.map(line => '<div style="margin-bottom:4px">' + esc(line) + '</div>').join("") + '</div></div>' +
+      '</div>';
+  }
   if (sc.prompt) bodyHtml += '<div class="card bg-blue"><div class="card-body">' + esc(sc.prompt) + '</div></div>';
   if (sc.presets) bodyHtml += '<div class="grid-3">' + sc.presets.map(p => '<div class="card bg-neutral">' + pill(p.tone, p.tag) + '<div class="card-title">' + esc(p.title) + '</div><div class="card-body">' + esc(p.desc) + '</div></div>').join("") + '</div>';
   if (sc.stages) bodyHtml += '<div class="stage-row">' + sc.stages.map(st => '<a class="stage st-' + st.state + '" href="#' + (st.to || sc.id) + '"><div style="display:flex;justify-content:space-between"><strong>' + esc(st.title) + '</strong>' + pill("neutral", st.risk) + '</div><small>' + esc(st.status) + '</small></a>').join("") + '</div>';
@@ -222,6 +314,9 @@ function renderScreen(id) {
     '<div class="body">' + bodyHtml + '</div><footer class="foot">只读沙箱边界：所有外部写操作需人确认 · 模型锁定 deepseek-v4.1-flash</footer></main></div>';
 }
 
+if (new URLSearchParams(location.search).get("export") === "1") {
+  document.body.classList.add("export-mode");
+}
 window.addEventListener("hashchange", () => renderScreen(location.hash.slice(1)));
 renderScreen(location.hash.slice(1) || "fig4_entry");
 </script>
@@ -613,9 +708,14 @@ function generateFigmaPluginCode(s) {
           if (sc.id !== navTargets[wi]) pendingReactions.push([ni, navTargets[wi]]);
         });
 
+        const modeCard = mkCard(rail, "DemoModeSwitch", 202, "color/bg/paper", "color/border/subtle");
+        addText(modeCard, "ModeTitle", "演示模式 · 关闭", 11, "color/text/ink", true);
+        addText(modeCard, "ModeSub", "调用真实模型 (DeepSeek-V4.1-Flash)", 10, "color/text/muted", false);
+
         const mat = mkCard(rail, "MaterialsBox", 202, "color/bg/paper", "color/border/subtle");
-        addText(mat, "MatTitle", "共享资料库 · " + SPEC.materials.total + " 份只读原件", 11, "color/text/ink", true);
+        addText(mat, "MatTitle", "共享资料库 · " + SPEC.materials.total + " 份文件 · 原件只读", 11, "color/text/ink", true);
         for (const fLine of SPEC.materials.folders) addWrap(mat, "FileItem", fLine, 11, "color/text/secondary", false, 174);
+        addText(rail, "RailFoot", "历史记录  ·  完整能力记录", 11, "color/text/muted", false);
 
         if (sc.tasks) {
           const mid = autoFrame(root, "VERTICAL", "TaskListColumn", 10, 12, 18);
@@ -661,12 +761,62 @@ function generateFigmaPluginCode(s) {
             const active = t.endsWith("*");
             const lbl = t.replace(/\\*$/, "");
             const btn = mkBtn(tabRow, active ? "subtle" : "secondary", lbl);
-            pendingReactions.push([btn, lbl.includes("实战") ? "fig12a_fastpath" : "fig10_minutes"]);
+            pendingReactions.push([btn, lbl.includes("实战") ? "fig12_tasks" : "fig10_minutes"]);
           }
         }
 
         addWrap(body, "H1", sc.heading, 21, "color/text/ink", true, innerW);
         if (sc.subtitle) addWrap(body, "Sub", sc.subtitle, 13, "color/text/secondary", false, innerW);
+        if (sc.taskCards) {
+          const row1 = autoFrame(body, "HORIZONTAL", "OfficeValTasksRow1", 10, 0, 0);
+          const row2 = autoFrame(body, "HORIZONTAL", "OfficeValTasksRow2", 10, 0, 0);
+          const cardW = Math.floor((innerW - 30) / 4);
+          sc.taskCards.forEach((tc, idx) => {
+            const targetRow = idx < 4 ? row1 : row2;
+            const c = mkCard(targetRow, tc.title, cardW, tc.selected ? "color/brand/blue-soft" : "color/bg/paper", tc.selected ? "color/brand/blue" : "color/border/subtle");
+            addText(c, "Meta", tc.type + " · " + tc.hours, 11, "color/text/muted", true);
+            addWrap(c, "Title", tc.title, 13, "color/text/ink", true, cardW - 24);
+            addWrap(c, "Desc", tc.desc, 11, "color/text/secondary", false, cardW - 24);
+            if (tc.to) pendingReactions.push([c, tc.to]);
+          });
+        }
+        if (sc.cmavTopology) {
+          const cm = sc.cmavTopology;
+          const isEsc = cm.mode === "escalate";
+          const cbox = mkCard(body, "CmavTopologyPanel", innerW, "color/bg/paper", "color/border/subtle");
+          const chead = autoFrame(cbox, "HORIZONTAL", "CmavHead", 8, 0, 0);
+          mkBadge(chead, cm.statusTone, cm.statusPill);
+          mkBadge(chead, "green", cm.stageBadge);
+          const trow = autoFrame(cbox, "HORIZONTAL", "CmavTopRow", 10, 0, 0);
+          const nw = Math.floor((innerW - 48) / 3);
+          cm.topRow.forEach((nd, ni) => {
+            const nc = mkCard(trow, nd.title, nw, "color/semantic/green-soft", "color/semantic/green");
+            const nh = autoFrame(nc, "HORIZONTAL", "NHead", 6, 0, 0);
+            mkBadge(nh, ni === 2 ? "green" : "blue", nd.tag);
+            mkBadge(nh, ni === 2 && isEsc ? "amber" : "green", nd.status);
+            addWrap(nc, "NTitle", nd.title, 13, "color/text/ink", true, nw - 24);
+            addWrap(nc, "NDesc", nd.desc, 11, "color/text/secondary", false, nw - 24);
+          });
+          const pa = mkCard(cbox, "PathAFastPath", innerW - 28, isEsc ? "color/bg/canvas" : "color/semantic/green-soft", isEsc ? "color/border/subtle" : "color/semantic/green");
+          addWrap(pa, "PATitle", cm.pathATitle + "  [" + cm.pathAStatus + "]", 13, isEsc ? "color/text/muted" : "color/semantic/green", true, innerW - 56);
+          addWrap(pa, "PADesc", cm.pathADesc, 12, "color/text/secondary", false, innerW - 56);
+          const pb = mkCard(cbox, "PathBMultiAgent", innerW - 28, isEsc ? "color/semantic/amber-soft" : "color/bg/canvas", isEsc ? "color/semantic/amber" : "color/border/subtle");
+          addWrap(pb, "PBTitle", cm.pathBTitle + "  [" + cm.pathBStatus + "]", 13, isEsc ? "color/semantic/amber" : "color/text/muted", true, innerW - 56);
+          const pbRow = autoFrame(pb, "HORIZONTAL", "Parallel3Agents", 10, 0, 0);
+          const bw = Math.floor((innerW - 76) / 3);
+          const colA = mkCard(pbRow, "ParallelWorkers", bw, "color/bg/paper", isEsc ? "color/brand/blue" : "color/border/subtle");
+          addWrap(colA, "WA", "Agent 1 候补稿 Y_A（保真方案）", 12, "color/text/ink", true, bw - 24);
+          addWrap(colA, "WB", "Agent 2 完整优先 Worker B（独立重解 Y_B）", 12, "color/semantic/green", true, bw - 24);
+          const colD = mkCard(pbRow, "SemanticDiff", bw, "color/bg/paper", isEsc ? "color/semantic/green" : "color/border/subtle");
+          addWrap(colD, "DT", "零 LLM 取证 · Deep OOXML 差异引擎", 12, "color/text/ink", true, bw - 24);
+          addWrap(colD, "DD", "对 [原稿, Y_A, Y_B] 定位差异页与公式改动", 11, "color/text/secondary", false, bw - 24);
+          const colJ = mkCard(pbRow, "VisualJudge", bw, "color/brand/blue-soft", isEsc ? "color/brand/blue" : "color/border/subtle");
+          addWrap(colJ, "JT", "Agent 3 · Diff-Guided 视觉裁决 → Y*", 12, "color/brand/blue", true, bw - 24);
+          addWrap(colJ, "JD", isEsc ? "胜出：Candidate B · 单调保障" : "已跳过（节省算力）", 11, "color/text/secondary", false, bw - 24);
+          const insp = mkCard(cbox, "ModuleInspector", innerW - 28, "color/bg/canvas", "color/border/subtle");
+          addWrap(insp, "IT", cm.inspectorTitle, 12, "color/text/ink", true, innerW - 56);
+          addWrap(insp, "IB", cm.inspectorLeft + "\\n" + cm.inspectorRight.join("\\n"), 11, "color/text/secondary", false, innerW - 56);
+        }
         if (sc.prompt) {
           const pb = mkCard(body, "PromptBox", innerW, "color/brand/blue-soft", "color/brand/blue");
           addWrap(pb, "PromptText", sc.prompt, 14, "color/text/ink", false, innerW - 28);
@@ -867,7 +1017,7 @@ function runVerify(codeJs, allScreens) {
   return (async () => {
     await vm.runInNewContext(codeJs, { figma });
     assert.equal(pages.length, 3, "Expected 3 pages created");
-    assert.match(msgs[0], /15 个画板/, "Expected 15 screens message, got: " + msgs[0]);
+    assert.match(msgs[0], new RegExp(allScreens.size + " 个画板"), `Expected ${allScreens.size} screens message, got: ` + msgs[0]);
     const totalFrames = pages.flatMap(p => p.children.filter(n => n.type === "FRAME" && !n.name.includes("Master Components"))).length;
     assert.equal(totalFrames, allScreens.size, "Frame count mismatch");
     // Re-run idempotency check on page1
