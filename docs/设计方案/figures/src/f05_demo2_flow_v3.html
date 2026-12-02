@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><link rel="stylesheet" href="fig.css">
+<style>
+body{height:880px}
+.ttl .no{white-space:nowrap}
+.ttl h1{font-size:26px;white-space:nowrap}
+.ttl .sub{font-size:15.5px}
+.board{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:18px 20px}
+.legend{display:grid;grid-template-columns:1.15fr 1fr 1.15fr;gap:14px;margin-top:16px}
+.lcard{background:var(--soft);border:1.5px solid var(--line);border-radius:12px;padding:12px 16px}
+.lcard .big{font-size:17.5px;margin-bottom:4px}
+.lcard .note{font-size:13.8px;line-height:1.55}
+</style></head><body>
+<div class="ttl"><span class="no">图 9</span><h1>Demo 2 用户流程：纪要协同与不变量触发的 C-MAV 自适应执行</h1><span class="sub">默认单 Agent 快路径（69%），零参数不变量告警（31%）才自动升级异构多 Agent</span></div>
+<div class="board">
+<svg width="1472" height="520" viewBox="0 0 1472 520">
+  <!-- Swimlane backgrounds -->
+  <rect x="0" y="0" width="1472" height="114" rx="10" fill="#FFFDFB" stroke="#E8D8CA"/>
+  <rect x="0" y="0" width="128" height="114" rx="10" fill="#E4702B"/>
+  <text x="64" y="52" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">用户</text>
+  <text x="64" y="76" fill="#FFE6D5" font-size="12.5" text-anchor="middle">确认 · 审阅</text>
+
+  <rect x="0" y="126" width="1472" height="122" rx="10" fill="#F9FCFF" stroke="#CAD8E9"/>
+  <rect x="0" y="126" width="128" height="122" rx="10" fill="#124A8C"/>
+  <text x="64" y="182" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">主 Agent</text>
+  <text x="64" y="206" fill="#D2E4F8" font-size="12.5" text-anchor="middle">拆待办 · Worker A</text>
+
+  <rect x="0" y="260" width="1472" height="122" rx="10" fill="#F7F9FC" stroke="#CFD8E3"/>
+  <rect x="0" y="260" width="128" height="122" rx="10" fill="#475970"/>
+  <text x="64" y="316" fill="#fff" font-size="18" font-weight="700" text-anchor="middle">服务端门控</text>
+  <text x="64" y="340" fill="#DCE4EE" font-size="12.5" text-anchor="middle">零 LLM · 确定性</text>
+
+  <rect x="0" y="394" width="1472" height="122" rx="10" fill="#F4F9FE" stroke="#B6D3EF"/>
+  <rect x="0" y="394" width="128" height="122" rx="10" fill="#2B6CB0"/>
+  <text x="64" y="448" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">异构协同</text>
+  <text x="64" y="472" fill="#D7E9FB" font-size="12.5" text-anchor="middle">C-MAV v2.1 / 分波</text>
+
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#3B82C4"/></marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#1d7a63"/></marker>
+    <marker id="arr-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#C8382E"/></marker>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E4702B"/></marker>
+  </defs>
+
+  <!-- Lane 0: User -->
+  <rect x="150" y="22" width="180" height="70" rx="10" fill="#FFF6EF" stroke="#E4702B" stroke-width="1.8"/>
+  <text x="240" y="50" fill="#9E4212" font-size="15.5" font-weight="700" text-anchor="middle">① 双入口输入</text>
+  <text x="240" y="72" fill="#62738A" font-size="12.5" text-anchor="middle">粘贴纪要 / 选真实文档任务</text>
+
+  <rect x="380" y="22" width="175" height="70" rx="10" fill="#FFF6EF" stroke="#E4702B" stroke-width="1.8"/>
+  <text x="467" y="50" fill="#9E4212" font-size="15.5" font-weight="700" text-anchor="middle">② 核对并启动</text>
+  <text x="467" y="72" fill="#62738A" font-size="12.5" text-anchor="middle">看纪要原句或文件指纹</text>
+
+  <rect x="1030" y="22" width="170" height="70" rx="10" fill="#FFF8E4" stroke="#D9A21B" stroke-width="1.8"/>
+  <text x="1115" y="50" fill="#8B6200" font-size="15.5" font-weight="700" text-anchor="middle">人工门（按需）</text>
+  <text x="1115" y="72" fill="#62738A" font-size="12.5" text-anchor="middle">黄灯节点介入 · 其余不停</text>
+
+  <rect x="1265" y="22" width="185" height="70" rx="10" fill="#E9F6F1" stroke="#2E9E83" stroke-width="1.8"/>
+  <text x="1357" y="50" fill="#1d7a63" font-size="15.5" font-weight="700" text-anchor="middle">⑤ 审阅与交付</text>
+  <text x="1357" y="72" fill="#62738A" font-size="12.5" text-anchor="middle">查看不变量徽章 / 前后对比</text>
+
+  <!-- Lane 1: Primary Agent / Worker A -->
+  <rect x="260" y="152" width="170" height="70" rx="10" fill="#EAF2FB" stroke="#3B82C4" stroke-width="1.8"/>
+  <text x="345" y="180" fill="#12396A" font-size="15" font-weight="700" text-anchor="middle">纪要拆解 / 资料补全</text>
+  <text x="345" y="202" fill="#62738A" font-size="12.5" text-anchor="middle">附原句 · 解析 OOXML 指纹</text>
+
+  <rect x="570" y="152" width="215" height="70" rx="10" fill="#EAF2FB" stroke="#124A8C" stroke-width="2"/>
+  <text x="677" y="180" fill="#12396A" font-size="15.5" font-weight="700" text-anchor="middle">③ Worker A 首轮执行</text>
+  <text x="677" y="202" fill="#62738A" font-size="12.5" text-anchor="middle">保真优先（严守原公式/排版）</text>
+
+  <rect x="1030" y="152" width="195" height="70" rx="10" fill="#E9F6F1" stroke="#2E9E83" stroke-width="2"/>
+  <text x="1127" y="180" fill="#1d7a63" font-size="15.5" font-weight="700" text-anchor="middle">单 Agent 快路径放行</text>
+  <text x="1127" y="202" fill="#1d7a63" font-size="12.5" text-anchor="middle">69% 任务直达 · 省 34% 算力</text>
+
+  <!-- Lane 2: Server Gates -->
+  <rect x="440" y="286" width="175" height="70" rx="10" fill="#F3F5F8" stroke="#62738A" stroke-width="1.8"/>
+  <text x="527" y="314" fill="#3d4d63" font-size="15" font-weight="700" text-anchor="middle">前置拓扑准入</text>
+  <text x="527" y="336" fill="#62738A" font-size="12.5" text-anchor="middle">7 条规则拦截伪并行</text>
+
+  <rect x="740" y="280" width="245" height="82" rx="10" fill="#EAF2FB" stroke="#124A8C" stroke-width="2.4"/>
+  <text x="862" y="308" fill="#124A8C" font-size="15.5" font-weight="700" text-anchor="middle">④ 零参数不变量升级门</text>
+  <text x="862" y="330" fill="#3d4d63" font-size="12.5" text-anchor="middle">invariant-gate.v1（零权重 · 零 LLM）</text>
+  <text x="862" y="349" fill="#62738A" font-size="12" text-anchor="middle">检查 I01–I04 运行态 / F01–F03 OOXML</text>
+
+  <rect x="1265" y="286" width="185" height="70" rx="10" fill="#F3F5F8" stroke="#1d7a63" stroke-width="2"/>
+  <text x="1357" y="314" fill="#1d7a63" font-size="15.5" font-weight="700" text-anchor="middle">单调采用与交付门</text>
+  <text x="1357" y="336" fill="#62738A" font-size="12.5" text-anchor="middle">核验来源 · 防覆盖退化</text>
+
+  <!-- Lane 3: C-MAV v2.1 Multi-Agent Escalation -->
+  <rect x="740" y="420" width="210" height="72" rx="10" fill="#EAF2FB" stroke="#2B6CB0" stroke-width="1.8"/>
+  <text x="845" y="448" fill="#12396A" font-size="15" font-weight="700" text-anchor="middle">Worker B 异构重构</text>
+  <text x="845" y="470" fill="#62738A" font-size="12.5" text-anchor="middle">完备优先 · 或跨职能分波并行</text>
+
+  <rect x="985" y="420" width="225" height="72" rx="10" fill="#EAF2FB" stroke="#2B6CB0" stroke-width="1.8"/>
+  <text x="1097" y="448" fill="#12396A" font-size="15" font-weight="700" text-anchor="middle">Zero-LLM OOXML 语义 Diff</text>
+  <text x="1097" y="470" fill="#62738A" font-size="12.5" text-anchor="middle">精准定位 A/B 结构与内容差异</text>
+
+  <rect x="1245" y="420" width="205" height="72" rx="10" fill="#EAF2FB" stroke="#124A8C" stroke-width="2"/>
+  <text x="1347" y="448" fill="#124A8C" font-size="15" font-weight="700" text-anchor="middle">Diff-Guided 视觉评审</text>
+  <text x="1347" y="470" fill="#62738A" font-size="12.5" text-anchor="middle">成对视觉择优 · 救活高难长任务</text>
+
+  <!-- Connecting arrows -->
+  <path d="M 240 92 L 240 187 L 256 187" fill="none" stroke="#3B82C4" stroke-width="2" marker-end="url(#arr-b)"/>
+  <path d="M 345 152 L 345 57 L 376 57" fill="none" stroke="#E4702B" stroke-width="2" marker-end="url(#arr-o)"/>
+  <path d="M 467 92 L 467 282" fill="none" stroke="#3B82C4" stroke-width="2" marker-end="url(#arr-b)"/>
+  <path d="M 527 286 L 527 187 L 566 187" fill="none" stroke="#3B82C4" stroke-width="2" marker-end="url(#arr-b)"/>
+  <path d="M 785 187 L 862 187 L 862 276" fill="none" stroke="#3B82C4" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <!-- v=0 Fast-Path branch -->
+  <path d="M 985 304 L 1010 304 L 1010 187 L 1026 187" fill="none" stroke="#1d7a63" stroke-width="2.4" marker-end="url(#arr-g)"/>
+  <rect x="935" y="218" width="124" height="24" rx="5" fill="#E9F6F1" stroke="#A8D9C7"/>
+  <text x="997" y="235" fill="#1d7a63" font-size="12.5" font-weight="700" text-anchor="middle">v(Y_A)=0 零违背</text>
+
+  <!-- v>=1 Escalate branch -->
+  <path d="M 845 362 L 845 416" fill="none" stroke="#C8382E" stroke-width="2.4" marker-end="url(#arr-r)"/>
+  <rect x="752" y="374" width="186" height="24" rx="5" fill="#FBECEA" stroke="#EDB7B1"/>
+  <text x="845" y="391" fill="#A42E25" font-size="12.5" font-weight="700" text-anchor="middle">v(Y_A)≥1 告警 · 触发升级</text>
+
+  <!-- Multi-agent pipeline -->
+  <path d="M 950 456 L 981 456" fill="none" stroke="#3B82C4" stroke-width="2" marker-end="url(#arr-b)"/>
+  <path d="M 1210 456 L 1241 456" fill="none" stroke="#3B82C4" stroke-width="2" marker-end="url(#arr-b)"/>
+  <path d="M 1357 420 L 1357 360" fill="none" stroke="#1d7a63" stroke-width="2.2" marker-end="url(#arr-g)"/>
+
+  <!-- Fast-path & human gate to delivery -->
+  <path d="M 1225 187 L 1320 187 L 1320 282" fill="none" stroke="#1d7a63" stroke-width="2.2" marker-end="url(#arr-g)"/>
+  <path d="M 1357 286 L 1357 96" fill="none" stroke="#1d7a63" stroke-width="2.2" marker-end="url(#arr-g)"/>
+  <path d="M 1115 152 L 1115 96" fill="none" stroke="#D9A21B" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arr-o)"/>
+  <path d="M 1200 57 L 1261 57" fill="none" stroke="#E4702B" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arr-o)"/>
+</svg>
+</div>
+
+<div class="legend">
+ <div class="lcard"><div class="big">为什么要“零参数不变量触发”？</div><div class="note">Full-100 实测表明，盲目全量多 Agent（BoN / Plan-Exec / Actor-Critic）反而比强单 Agent 退化 <span class="hl">-1.68 至 -9.90 分</span>；仅在客观不变量违背时升级，既守住高分又避免多余开销。</div></div>
+ <div class="lcard"><div class="big">两级门控覆盖双办公子场景</div><div class="note"><span class="hl">会议待办协同</span>：7 条前置拓扑准入 + 运行态不变量 <span class="hl">I01–I04</span><br><span class="hl">真实文档实战</span>：OOXML 物理不变量 <span class="hl">F01–F03</span> + <span class="hl">C-MAV v2.1</span> 异构核验</div></div>
+ <div class="lcard"><div class="big">Full-100 真实评测收益（锁模 Flash）</div><div class="note">单 Agent 快路径放行 <span class="hl">69%</span> 任务，触发升级 <span class="hl">31%</span> 高难任务（触发组平均 <span class="hl">+12.93 分</span>），全集 <span class="hl">42.41 (+3.23) @ 0.66× Tokens</span>；全量 C-MAV 达 <span class="hl">42.83 (+3.65)</span>。</div></div>
+</div>
+</body></html>

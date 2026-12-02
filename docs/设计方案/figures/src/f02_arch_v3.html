@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><link rel="stylesheet" href="fig.css">
+<style>
+body{height:780px}
+.stack{display:grid;grid-template-columns:150px 1fr;gap:10px 14px}
+.lyr{display:flex;align-items:center;justify-content:center;flex-direction:column;border-radius:10px;color:#fff;font-weight:700;font-size:19px;text-align:center;padding:8px}
+.lyr small{font-size:12.5px;font-weight:400;opacity:.85;margin-top:3px}
+.row{display:flex;gap:10px;align-items:stretch}
+.m{flex:1;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:10px 11px}
+.m.hlbox{background:#F5FAFF;border-color:#3B82C4}
+.m b{display:block;font-size:15.5px;color:var(--deep)}
+.m span{display:block;font-size:12.5px;color:var(--gray);margin-top:3px;line-height:1.4}
+.m code{font-family:Consolas,Menlo,monospace;font-size:11px;color:#3B82C4}
+.loop{flex:1;display:flex;align-items:center;gap:0;background:#fff;border:1.5px solid #9cc0e6;border-radius:10px;padding:10px 11px}
+.loop .nd{font-size:13.5px;padding:7px 8px}
+.pr{margin-top:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.p{border-radius:10px;padding:10px 14px;background:var(--soft);border:1.5px solid var(--line)}
+.p .k{font-size:16px;font-weight:700;color:var(--deep)}.p .v{font-size:13px;color:var(--gray);margin-top:2px;line-height:1.45}
+</style></head><body>
+<div class="ttl"><span class="no">图 2</span><h1>技术架构：模型提议，服务端决定（v3.0 含 C-MAV v2.1）</h1><span class="sub">FastAPI + Next.js；锁模 DeepSeek-V4.1-Flash · 零参数不变量门控</span></div>
+<div class="stack">
+ <div class="lyr" style="background:#E4702B">交互层<small>apps/web · Next.js</small></div>
+ <div class="row">
+  <div class="m"><b>统一工作台</b><span>三栏：工作区 / 任务列表 / 详情<br><code>unified-workbench.tsx</code></span></div>
+  <div class="m"><b>问题审查与工作流树</b><span>证据定位 · 防锚定 · 三色节点<br><code>harness-workbench / workflow-tree</code></span></div>
+  <div class="m"><b>会议待办与门控徽章</b><span>纪要拆分 · 逐项确认 · 不变量体检<br><code>minutes-intake / todo-batch</code></span></div>
+  <div class="m hlbox"><b>C-MAV 拓扑与文档实战</b><span>7 节点拓扑 · 快路径/升级对比<br><code>cmav-visualizer / officeval-showcase</code></span></div>
+  <div class="m"><b>Risk Lens 与移动端</b><span>五因子判定 · 三项强确认 · 390px<br><code>office-action-workbench / risk-judgement</code></span></div>
+ </div>
+ <div class="lyr" style="background:#62738A">接口层<small>services/api · FastAPI</small></div>
+ <div class="row">
+  <div class="m"><b>/v1/harness/runs</b><span>启动单任务 / 待办 / 办公动作</span></div>
+  <div class="m"><b>/runs/{id}/continue · controls</b><span>同任务续办 · 决断 / 补资料</span></div>
+  <div class="m"><b>/runs/{id}/action-controls</b><span>强确认 · 改版重核 · 撤销</span></div>
+  <div class="m hlbox"><b>/harness/officeval-live/*</b><span>真实文档实战 · C-MAV 拓扑与交付</span></div>
+  <div class="m"><b>/minutes/split · /workspace</b><span>纪要拆待办 · 只读资料库预览</span></div>
+ </div>
+ <div class="lyr" style="background:#124A8C">Agent 运行层<small>harness + C-MAV v2.1</small></div>
+ <div class="loop">
+  <div class="nd">冻结范围</div><div class="gap"></div>
+  <div class="nd">规划与校验</div><div class="gap"></div>
+  <div class="nd srv">拓扑准入<small>7 条前置规则</small></div><div class="gap"></div>
+  <div class="nd">Worker A<small>保真优先首轮</small></div><div class="gap"></div>
+  <div class="nd srv" style="border-color:#124A8C;background:#EAF2FB;color:#124A8C">零参数不变量门<small>v=0 放行 / v≥1 升级</small></div><div class="gap"></div>
+  <div class="nd">Worker B + Diff<small>完备重构 · 视觉评审</small></div><div class="gap"></div>
+  <div class="nd srv">采用与证据门</div><div class="gap"></div>
+  <div class="nd hu">人工门</div><div class="gap"></div>
+  <div class="nd ok">交付 / 续办</div>
+ </div>
+ <div class="lyr" style="background:#3d4d63">规则与校验层<small>确定性 · 零 LLM 调用</small></div>
+ <div class="row">
+  <div class="m"><b>来源事实定位</b><span>行号 / 单元格 / 页码逐字匹配<br><code>readonly_source_facts.py</code></span></div>
+  <div class="m"><b>前置拓扑准入</b><span>7 条确定性规则防伪并行<br><code>topology_admission.py</code></span></div>
+  <div class="m hlbox"><b>零参数不变量升级门</b><span>I01–I04 运行态 · F01–F03 OOXML<br><code>post_risk_gate.py (invariant-gate.v1)</code></span></div>
+  <div class="m"><b>单调采用与依赖门</b><span>防覆盖退化 · 失败仅重做单项<br><code>collaboration_review.py</code></span></div>
+  <div class="m"><b>五因子与动作策略</b><span>下限→合并→AL · 确认绑定版本<br><code>risk_judgement / office_action_policy</code></span></div>
+ </div>
+ <div class="lyr" style="background:#2E9E83">数据与沙箱层<small>只读资料 + 隔离沙箱</small></div>
+ <div class="row">
+  <div class="m"><b>共享资料库</b><span>97 份企业办公样例 · 原件只读</span></div>
+  <div class="m hlbox"><b>OfficeVal 隔离沙箱</b><span><code>officeval-lab:noble-v2</code> 真实文档读写与渲染</span></div>
+  <div class="m"><b>任务账本</b><span>Task / Run / WorkUnit / Contribution</span></div>
+  <div class="m"><b>状态与实跑归档</b><span>内存 / Postgres · 实跑回执与渲染图</span></div>
+  <div class="m"><b>测试动作隔离记录</b><span>发件 / 建单仅写隔离测试账本</span></div>
+ </div>
+ <div class="lyr" style="background:#9CA3AF">模型层<small>全程锁模</small></div>
+ <div class="row">
+  <div class="m hlbox"><b>唯一锁定模型</b><span><b>DeepSeek-V4.1-Flash</b>（<code>deepseek-v4.1-flash</code>，<code>thinking=enabled</code>）</span></div>
+  <div class="m"><b>异构角色分工</b><span>Worker A 保真优先 · Worker B 完备优先</span></div>
+  <div class="m"><b>差异引导视觉评审</b><span>Zero-LLM OOXML Diff 引导成对视觉择优</span></div>
+  <div class="m"><b>纪要拆解与回退</b><span>模型拆待办附原句，异常退回编号规则</span></div>
+  <div class="m"><b>演示与实跑回放</b><span>离线规则模式与真实落盘运行回放</span></div>
+ </div>
+</div>
+<div class="pr">
+ <div class="p"><div class="k">① 事实归服务端</div><div class="v">文件、行号、OOXML 指纹与权限由服务端确定性产出</div></div>
+ <div class="p"><div class="k">② 零参数不变量门控</div><div class="v">无小数权重、无黑盒路由，v(Y_A)=0 单路放行，v≥1 才升级</div></div>
+ <div class="p"><div class="k">③ 异构互补防负收益</div><div class="v">保真优先 + 完备优先打破同质多 Agent 共模错误</div></div>
+ <div class="p"><div class="k">④ 等级由规则计算</div><div class="v">五因子判定可复查，确认严格绑定版本号防误签</div></div>
+</div>
+</body></html>

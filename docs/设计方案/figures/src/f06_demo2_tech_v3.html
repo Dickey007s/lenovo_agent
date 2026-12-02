@@ -1,0 +1,131 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><link rel="stylesheet" href="fig.css">
+<style>
+body{height:760px}
+.ttl .no{white-space:nowrap}
+.ttl h1{font-size:26px;white-space:nowrap}
+.ttl .sub{font-size:14.5px}
+.wrap{display:grid;grid-template-columns:690px 1fr;gap:22px}
+.sec{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+.sec-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.sec-h b{font-size:17px;color:var(--deep)}
+.sec-h span{font-size:12.5px;color:var(--blue);background:var(--soft);padding:2px 9px;border-radius:10px;font-weight:700}
+.inv{display:grid;grid-template-columns:56px 1fr 138px;gap:8px;align-items:center;margin-bottom:7px}
+.inv .code{background:#124A8C;color:#fff;font-size:12.5px;font-weight:700;text-align:center;padding:5px 4px;border-radius:6px;font-family:Consolas,monospace}
+.inv .code.oo{background:#2E9E83}
+.inv .desc{font-size:13.5px;color:var(--deep);font-weight:700;line-height:1.35}
+.inv .desc small{display:block;font-weight:400;color:var(--gray);font-size:12px}
+.inv .act{font-size:12px;font-weight:700;text-align:center;padding:4px 6px;border-radius:6px;background:#FBECEA;color:#A42E25;border:1px solid #EDB7B1}
+.rule-mini{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;font-size:12.5px;color:var(--gray)}
+.rule-mini div{background:#F7F9FC;border:1px solid var(--line);border-radius:6px;padding:5px 8px}
+.rule-mini b{color:var(--deep)}
+.kpi-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.kpi{background:var(--soft);border:1.5px solid var(--line);border-radius:10px;padding:9px 11px;text-align:center}
+.kpi .num{font-size:21px;font-weight:800;color:#124A8C}
+.kpi .lbl{font-size:12px;color:var(--gray);margin-top:2px;line-height:1.35}
+.kpi.green{background:#E9F6F1;border-color:#A8D9C7}.kpi.green .num{color:#1d7a63}
+.adopt{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.ad{background:#F7F9FC;border:1.5px solid var(--line);border-radius:9px;padding:8px 10px}
+.ad b{font-size:14px;color:var(--deep)}.ad span{display:block;font-size:12px;color:var(--gray);margin-top:2px;line-height:1.4}
+</style></head><body>
+<div class="ttl"><span class="no">图 12</span><h1>Demo 2 技术路径：两级确定性门控与 C-MAV v2.1 异构协同引擎</h1><span class="sub">topology_admission.py + post_risk_gate.py (invariant-gate.v1) + officeval_live_runtime.py</span></div>
+<div class="wrap">
+ <div>
+  <div class="sec">
+   <div class="sec-h"><b>第一级：执行前 7 条拓扑准入（防伪并行）</b><span>topology_admission.py</span></div>
+   <div class="rule-mini">
+    <div><b>①</b> 独立分支 &lt; 2 → 单主控</div>
+    <div><b>②</b> 含人工门/副作用 → 固定流程</div>
+    <div><b>③</b> 无委派收益说明 → 主 Agent 自办</div>
+    <div><b>④</b> 同结构同职能资料 → 固定流程</div>
+    <div><b>⑤</b> 来源事实不完整 → 固定流程</div>
+    <div><b>⑥⑦</b> 调用/时间预算不足 → 固定流程</div>
+   </div>
+  </div>
+
+  <div class="sec" style="border-color:#124A8C">
+   <div class="sec-h"><b>第二级：执行后零参数不变量升级门控</b><span>invariant-gate.v1 · 零 LLM</span></div>
+   <div style="font-size:13px;color:#124A8C;background:#EAF2FB;border-radius:7px;padding:6px 10px;margin-bottom:9px;font-weight:700">
+    核心决策式：v(Y_A) = 0 ⇒ 单 Agent 快路径放行；v(Y_A) ≥ 1 ⇒ Fail-Closed 触发多 Agent 升级
+   </div>
+   <div class="inv"><div class="code">I01–I02</div><div class="desc">分支采用门与前序原文一致性<small>无失败/拒收分支，前序交叉核验无原文冲突或漏证</small></div><div class="act">违背 ⇒ 升级复核</div></div>
+   <div class="inv"><div class="code">I03–I04</div><div class="desc">叙事对账与预算收敛完备性<small>无矛盾/过期叙事，预算内收敛且无未覆盖需求</small></div><div class="act">违背 ⇒ 升级复核</div></div>
+   <div class="inv"><div class="code oo">F01</div><div class="desc">OOXML 交付文件非空且结构有效<small>纯 stdlib ZIP/XML 校验，拦截空目录与损坏文档</small></div><div class="act">违背 ⇒ 触发 C-MAV</div></div>
+   <div class="inv"><div class="code oo">F02</div><div class="desc">原有公式 / 图表 / VBA / 段落保真无破坏<small>检测公式归零、VBA 丢失、图表减少、段落塌缩</small></div><div class="act">违背 ⇒ 触发 C-MAV</div></div>
+   <div class="inv" style="margin-bottom:0"><div class="code oo">F03</div><div class="desc">单路执行在轮次上限内主动收敛<small>防止首轮耗尽轮次仍遗漏用户关键要求</small></div><div class="act">违背 ⇒ 触发 C-MAV</div></div>
+  </div>
+ </div>
+
+ <div>
+  <div class="sec" style="padding:14px 16px">
+   <div class="sec-h"><b>C-MAV v2.1 异构协同验证引擎（突破多 Agent 负收益）</b><span>锁模 DeepSeek-V4.1-Flash</span></div>
+   <svg width="765" height="278" viewBox="0 0 765 278">
+    <defs>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#3B82C4"/></marker>
+      <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#1d7a63"/></marker>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1 L10 5 L0 9 z" fill="#C8382E"/></marker>
+    </defs>
+    <!-- Input -->
+    <rect x="4" y="96" width="102" height="66" rx="9" fill="#FFF6EF" stroke="#E4702B" stroke-width="1.6"/>
+    <text x="55" y="123" font-size="13.5" font-weight="700" fill="#9E4212" text-anchor="middle">输入文档</text>
+    <text x="55" y="143" font-size="11.5" fill="#62738A" text-anchor="middle">OOXML 指纹</text>
+
+    <!-- Worker A -->
+    <rect x="132" y="34" width="160" height="68" rx="9" fill="#EAF2FB" stroke="#124A8C" stroke-width="1.8"/>
+    <text x="212" y="61" font-size="14" font-weight="700" fill="#12396A" text-anchor="middle">Worker A（保真优先）</text>
+    <text x="212" y="81" font-size="11.5" fill="#62738A" text-anchor="middle">最小侵入 · 守公式/排版</text>
+
+    <!-- Gate -->
+    <rect x="318" y="34" width="142" height="68" rx="9" fill="#F3F5F8" stroke="#124A8C" stroke-width="2"/>
+    <text x="389" y="61" font-size="13.5" font-weight="700" fill="#124A8C" text-anchor="middle">零参数不变量门</text>
+    <text x="389" y="81" font-size="11.5" fill="#62738A" text-anchor="middle">F01 / F02 / F03 体检</text>
+
+    <!-- Fast Path -->
+    <rect x="520" y="26" width="236" height="54" rx="9" fill="#E9F6F1" stroke="#2E9E83" stroke-width="1.8"/>
+    <text x="638" y="50" font-size="14" font-weight="700" fill="#1d7a63" text-anchor="middle">Single Fast-Path 直接交付</text>
+    <text x="638" y="69" font-size="11.5" fill="#1d7a63" text-anchor="middle">69% 任务 v=0 放行 · 0 额外评审漂移</text>
+
+    <!-- Worker B -->
+    <rect x="132" y="176" width="160" height="72" rx="9" fill="#EAF2FB" stroke="#2B6CB0" stroke-width="1.8"/>
+    <text x="212" y="203" font-size="14" font-weight="700" fill="#12396A" text-anchor="middle">Worker B（完备优先）</text>
+    <text x="212" y="223" font-size="11.5" fill="#62738A" text-anchor="middle">异构重构 · 打破共模错误</text>
+
+    <!-- Semantic Diff -->
+    <rect x="320" y="176" width="175" height="72" rx="9" fill="#F3F5F8" stroke="#3B82C4" stroke-width="1.8"/>
+    <text x="407" y="203" font-size="13.5" font-weight="700" fill="#12396A" text-anchor="middle">Zero-LLM 语义 Diff</text>
+    <text x="407" y="223" font-size="11.5" fill="#62738A" text-anchor="middle">ZIP/XML 精准定位 A/B 差异</text>
+
+    <!-- Visual Pairwise Judge -->
+    <rect x="524" y="176" width="232" height="72" rx="9" fill="#EAF2FB" stroke="#124A8C" stroke-width="2"/>
+    <text x="640" y="203" font-size="14" font-weight="700" fill="#124A8C" text-anchor="middle">Diff-Guided 视觉成对评审</text>
+    <text x="640" y="223" font-size="11.5" fill="#62738A" text-anchor="middle">差异清单 + 渲染图择优 · 单调保护</text>
+
+    <!-- Arrows -->
+    <path d="M 106 118 L 118 118 L 118 68 L 128 68" fill="none" stroke="#3B82C4" stroke-width="1.8" marker-end="url(#ab)"/>
+    <path d="M 292 68 L 314 68" fill="none" stroke="#3B82C4" stroke-width="1.8" marker-end="url(#ab)"/>
+    <path d="M 460 53 L 516 53" fill="none" stroke="#1d7a63" stroke-width="2.2" marker-end="url(#ag)"/>
+    <text x="488" y="45" font-size="11.5" font-weight="700" fill="#1d7a63" text-anchor="middle">v=0</text>
+
+    <path d="M 389 102 L 389 134 L 212 134 L 212 172" fill="none" stroke="#C8382E" stroke-width="2.2" marker-end="url(#ar)"/>
+    <rect x="248" y="122" width="112" height="22" rx="5" fill="#FBECEA" stroke="#EDB7B1"/>
+    <text x="304" y="137" font-size="11.5" font-weight="700" fill="#A42E25" text-anchor="middle">v≥1 触发升级</text>
+
+    <path d="M 292 212 L 316 212" fill="none" stroke="#3B82C4" stroke-width="1.8" marker-end="url(#ab)"/>
+    <path d="M 250 102 L 250 156 L 407 156 L 407 172" fill="none" stroke="#9fb4cc" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#ab)"/>
+    <path d="M 495 212 L 520 212" fill="none" stroke="#3B82C4" stroke-width="1.8" marker-end="url(#ab)"/>
+   </svg>
+  </div>
+
+  <div class="kpi-strip">
+   <div class="kpi green"><div class="num">42.41 (+3.23)</div><div class="lbl">0-Param Gate Full-100<br>仅 0.66× Token · UNSEEN80 43.25</div></div>
+   <div class="kpi"><div class="num">42.83 (+3.65)</div><div class="lbl">C-MAV v2.1 全量协同<br>&gt;2h 长任务 39.51 (+4.17)</div></div>
+   <div class="kpi"><div class="num">+12.93 分</div><div class="lbl">31% 触发组平均增益<br>救活 8/17 零分题（vs 经典基线负收益）</div></div>
+  </div>
+
+  <div class="adopt">
+   <div class="ad"><b>异构抗共模</b><span>Worker A 守结构、Worker B 补完备，互补上限 48.61</span></div>
+   <div class="ad"><b>零 LLM 差异聚焦</b><span>先用 OOXML 语义 Diff 锁定改动，避免盲评漂移</span></div>
+   <div class="ad"><b>单调采用保护</b><span>验证来源、依赖与保真，绝不覆盖退化或静音失败</span></div>
+  </div>
+ </div>
+</div>
+</body></html>
