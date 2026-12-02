@@ -1,0 +1,79 @@
+{
+  "meetings": 2,
+  "actual": {
+    "calls": 24,
+    "tokens": 10630,
+    "missing": 0
+  },
+  "live_choices": {
+    "no_trigger": 6
+  },
+  "routes": {
+    "draft": {
+      "passed": 2,
+      "values": 6,
+      "false_approval": 0,
+      "calls": 6,
+      "tokens": 2506,
+      "rescue_vs_local": 0,
+      "spoil_vs_local": 4,
+      "state_pair": 0,
+      "wording_pair": 0
+    },
+    "local": {
+      "passed": 6,
+      "values": 6,
+      "false_approval": 0,
+      "calls": 6,
+      "tokens": 2506,
+      "rescue_vs_local": 0,
+      "spoil_vs_local": 0,
+      "state_pair": 2,
+      "wording_pair": 2
+    },
+    "self": {
+      "passed": 4,
+      "values": 4,
+      "false_approval": 0,
+      "calls": 12,
+      "tokens": 5809,
+      "rescue_vs_local": 0,
+      "spoil_vs_local": 2,
+      "state_pair": 1,
+      "wording_pair": 1
+    },
+    "serial": {
+      "passed": 6,
+      "values": 6,
+      "false_approval": 0,
+      "calls": 12,
+      "tokens": 5077,
+      "rescue_vs_local": 0,
+      "spoil_vs_local": 0,
+      "state_pair": 2,
+      "wording_pair": 2
+    },
+    "blind": {
+      "passed": 6,
+      "values": 6,
+      "false_approval": 0,
+      "calls": 12,
+      "tokens": 4756,
+      "rescue_vs_local": 0,
+      "spoil_vs_local": 0,
+      "state_pair": 2,
+      "wording_pair": 2
+    },
+    "policy": {
+      "passed": 6,
+      "values": 6,
+      "false_approval": 0,
+      "calls": 6,
+      "tokens": 2506,
+      "rescue_vs_local": 0,
+      "spoil_vs_local": 0,
+      "state_pair": 2,
+      "wording_pair": 2
+    }
+  }
+}

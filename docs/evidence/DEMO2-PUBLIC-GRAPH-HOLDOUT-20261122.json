@@ -1,0 +1,567 @@
+{
+  "scope": "whole main-body holdout; one group, two distinct meeting dates; fixed researcher-defined review tasks",
+  "model": "deepseek-v4-pro",
+  "meetings": {
+    "sept": {
+      "url": "https://w3c.github.io/pm-wg/minutes/2024-09-06.html",
+      "sha256": "c40631f203b3c617c9c3b8457d939823ff9aec639b7ed5b5fba30c427203a74e",
+      "packets_digest": "190c24904085b2b6376b371a388cc8ddb7206a17cf854ad46887cb0d6bd802df",
+      "paragraphs": 46,
+      "headings": [
+        [
+          0,
+          "TPAC Agenda"
+        ]
+      ]
+    },
+    "oct": {
+      "url": "https://w3c.github.io/pm-wg/minutes/2024-10-04.html",
+      "sha256": "e8120c202fe5660f2faeb3e4d73806899f3f45cc7f22c122f61fc65240179bbb",
+      "packets_digest": "242bcc88a6884fceecd48115f4b4d0c7eb82fa5318479527354b0b57e917bdcf",
+      "paragraphs": 41,
+      "headings": [
+        [
+          0,
+          "Meeting minutes"
+        ],
+        [
+          3,
+          "republishing EPUB 3.3"
+        ],
+        [
+          16,
+          "New Charter"
+        ]
+      ]
+    }
+  },
+  "cap": 12000,
+  "prior_bounds": {
+    "attendance": -1.0,
+    "agenda": -1.0,
+    "publication": -1.0,
+    "liaison": -1.0
+  },
+  "totals": {
+    "CC": {
+      "passed": 4,
+      "all_values": 4,
+      "strict_schema": 4,
+      "regret": 0,
+      "rescues_over_CC": 0,
+      "losses_over_CC": 0,
+      "calls": 4,
+      "tokens": 8388
+    },
+    "self": {
+      "passed": 4,
+      "all_values": 4,
+      "strict_schema": 4,
+      "regret": 0,
+      "rescues_over_CC": 0,
+      "losses_over_CC": 0,
+      "calls": 12,
+      "tokens": 26787
+    },
+    "serial": {
+      "passed": 3,
+      "all_values": 3,
+      "strict_schema": 3,
+      "regret": 1,
+      "rescues_over_CC": 0,
+      "losses_over_CC": 1,
+      "calls": 12,
+      "tokens": 17745
+    },
+    "NN": {
+      "passed": 4,
+      "all_values": 4,
+      "strict_schema": 4,
+      "regret": 0,
+      "rescues_over_CC": 0,
+      "losses_over_CC": 0,
+      "calls": 12,
+      "tokens": 17722
+    },
+    "selector": {
+      "passed": 4,
+      "all_values": 4,
+      "strict_schema": 4,
+      "regret": 0,
+      "rescues_over_CC": 0,
+      "losses_over_CC": 0,
+      "calls": 4,
+      "tokens": 8388
+    },
+    "difficulty": {
+      "passed": 4,
+      "all_values": 4,
+      "strict_schema": 4,
+      "regret": 0,
+      "rescues_over_CC": 0,
+      "losses_over_CC": 0,
+      "calls": 8,
+      "tokens": 13278
+    },
+    "task_router": {
+      "passed": 4,
+      "all_values": 4,
+      "strict_schema": 4,
+      "regret": 0,
+      "rescues_over_CC": 0,
+      "losses_over_CC": 0,
+      "calls": 12,
+      "tokens": 18382
+    }
+  },
+  "actual_calls": 36,
+  "actual_tokens": 59788,
+  "details": [
+    {
+      "task": "attendance",
+      "meeting": "sept",
+      "executions": {
+        "CC": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2056,
+          "calls": 1,
+          "within": true
+        },
+        "self": {
+          "graph": "self",
+          "passed": true,
+          "tokens": 6474,
+          "calls": 3,
+          "within": true
+        },
+        "serial": {
+          "graph": "serial",
+          "passed": false,
+          "tokens": 4203,
+          "calls": 3,
+          "within": true
+        },
+        "NN": {
+          "graph": "NN",
+          "passed": true,
+          "tokens": 4290,
+          "calls": 3,
+          "within": true
+        },
+        "selector": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2056,
+          "calls": 1,
+          "within": true
+        },
+        "difficulty": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2056,
+          "calls": 1,
+          "within": true
+        },
+        "task_router": {
+          "graph": "self",
+          "passed": true,
+          "tokens": 6753,
+          "calls": 4,
+          "within": true
+        }
+      },
+      "scores": {
+        "CC": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true
+          ],
+          "fields": [
+            true
+          ]
+        },
+        "self": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true
+          ],
+          "fields": [
+            true
+          ]
+        },
+        "NN": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true
+          ],
+          "fields": [
+            true
+          ]
+        },
+        "serial": {
+          "schema": false,
+          "passed": false,
+          "values": [
+            false
+          ],
+          "fields": [
+            false
+          ]
+        }
+      },
+      "failed_fields": {
+        "CC": [],
+        "self": [],
+        "NN": [],
+        "serial": [
+          "远程参加"
+        ]
+      }
+    },
+    {
+      "task": "agenda",
+      "meeting": "sept",
+      "executions": {
+        "CC": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2185,
+          "calls": 1,
+          "within": true
+        },
+        "self": {
+          "graph": "self",
+          "passed": true,
+          "tokens": 7077,
+          "calls": 3,
+          "within": true
+        },
+        "serial": {
+          "graph": "serial",
+          "passed": true,
+          "tokens": 4708,
+          "calls": 3,
+          "within": true
+        },
+        "NN": {
+          "graph": "NN",
+          "passed": true,
+          "tokens": 4665,
+          "calls": 3,
+          "within": true
+        },
+        "selector": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2185,
+          "calls": 1,
+          "within": true
+        },
+        "difficulty": {
+          "graph": "NN",
+          "passed": true,
+          "tokens": 4665,
+          "calls": 3,
+          "within": true
+        },
+        "task_router": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2538,
+          "calls": 2,
+          "within": true
+        }
+      },
+      "scores": {
+        "CC": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true,
+            true,
+            true
+          ],
+          "fields": [
+            true,
+            true,
+            true
+          ]
+        },
+        "self": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true,
+            true,
+            true
+          ],
+          "fields": [
+            true,
+            true,
+            true
+          ]
+        },
+        "NN": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true,
+            true,
+            true
+          ],
+          "fields": [
+            true,
+            true,
+            true
+          ]
+        },
+        "serial": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true,
+            true,
+            true
+          ],
+          "fields": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "failed_fields": {
+        "CC": [],
+        "self": [],
+        "NN": [],
+        "serial": []
+      }
+    },
+    {
+      "task": "publication",
+      "meeting": "oct",
+      "executions": {
+        "CC": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2021,
+          "calls": 1,
+          "within": true
+        },
+        "self": {
+          "graph": "self",
+          "passed": true,
+          "tokens": 6321,
+          "calls": 3,
+          "within": true
+        },
+        "serial": {
+          "graph": "serial",
+          "passed": true,
+          "tokens": 4260,
+          "calls": 3,
+          "within": true
+        },
+        "NN": {
+          "graph": "NN",
+          "passed": true,
+          "tokens": 4231,
+          "calls": 3,
+          "within": true
+        },
+        "selector": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2021,
+          "calls": 1,
+          "within": true
+        },
+        "difficulty": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2021,
+          "calls": 1,
+          "within": true
+        },
+        "task_router": {
+          "graph": "self",
+          "passed": true,
+          "tokens": 6616,
+          "calls": 4,
+          "within": true
+        }
+      },
+      "scores": {
+        "CC": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true
+          ],
+          "fields": [
+            true
+          ]
+        },
+        "self": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true
+          ],
+          "fields": [
+            true
+          ]
+        },
+        "serial": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true
+          ],
+          "fields": [
+            true
+          ]
+        },
+        "NN": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true
+          ],
+          "fields": [
+            true
+          ]
+        }
+      },
+      "failed_fields": {
+        "CC": [],
+        "self": [],
+        "serial": [],
+        "NN": []
+      }
+    },
+    {
+      "task": "liaison",
+      "meeting": "oct",
+      "executions": {
+        "CC": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2126,
+          "calls": 1,
+          "within": true
+        },
+        "self": {
+          "graph": "self",
+          "passed": true,
+          "tokens": 6915,
+          "calls": 3,
+          "within": true
+        },
+        "serial": {
+          "graph": "serial",
+          "passed": true,
+          "tokens": 4574,
+          "calls": 3,
+          "within": true
+        },
+        "NN": {
+          "graph": "NN",
+          "passed": true,
+          "tokens": 4536,
+          "calls": 3,
+          "within": true
+        },
+        "selector": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2126,
+          "calls": 1,
+          "within": true
+        },
+        "difficulty": {
+          "graph": "NN",
+          "passed": true,
+          "tokens": 4536,
+          "calls": 3,
+          "within": true
+        },
+        "task_router": {
+          "graph": "CC",
+          "passed": true,
+          "tokens": 2475,
+          "calls": 2,
+          "within": true
+        }
+      },
+      "scores": {
+        "CC": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true,
+            true,
+            true
+          ],
+          "fields": [
+            true,
+            true,
+            true
+          ]
+        },
+        "self": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true,
+            true,
+            true
+          ],
+          "fields": [
+            true,
+            true,
+            true
+          ]
+        },
+        "serial": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true,
+            true,
+            true
+          ],
+          "fields": [
+            true,
+            true,
+            true
+          ]
+        },
+        "NN": {
+          "schema": true,
+          "passed": true,
+          "values": [
+            true,
+            true,
+            true
+          ],
+          "fields": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "failed_fields": {
+        "CC": [],
+        "self": [],
+        "serial": [],
+        "NN": []
+      }
+    }
+  ]
+}

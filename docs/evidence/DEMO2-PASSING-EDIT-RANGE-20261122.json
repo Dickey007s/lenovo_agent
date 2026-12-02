@@ -1,0 +1,198 @@
+{
+  "study": "f9e2ea3a4111e6f01ba447fc6979d6b7393a069d0298ed4a9bc76b335bdfd1ad",
+  "condition": "all 18 final drafts pass; field changes versus original, not editing events",
+  "by_arm": {
+    "full_history": {
+      "minimum": 1,
+      "maximum": 6
+    },
+    "serial": {
+      "minimum": 2,
+      "maximum": 6
+    },
+    "isolated": {
+      "minimum": 3,
+      "maximum": 6
+    }
+  },
+  "isolated_minus_baseline": {
+    "full_history": {
+      "minimum": -3,
+      "maximum": 5
+    },
+    "serial": {
+      "minimum": -3,
+      "maximum": 4
+    }
+  },
+  "rows": [
+    {
+      "case": "labels",
+      "variant": 1,
+      "arm": "full_history",
+      "minimum": 1,
+      "maximum": 1,
+      "optional_on_passing_fields": []
+    },
+    {
+      "case": "loan",
+      "variant": 1,
+      "arm": "serial",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "日期"
+      ]
+    },
+    {
+      "case": "archive",
+      "variant": 1,
+      "arm": "isolated",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "介质"
+      ]
+    },
+    {
+      "case": "loan",
+      "variant": 1,
+      "arm": "isolated",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "日期"
+      ]
+    },
+    {
+      "case": "archive",
+      "variant": 1,
+      "arm": "full_history",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "介质"
+      ]
+    },
+    {
+      "case": "labels",
+      "variant": 1,
+      "arm": "serial",
+      "minimum": 1,
+      "maximum": 1,
+      "optional_on_passing_fields": []
+    },
+    {
+      "case": "archive",
+      "variant": 1,
+      "arm": "serial",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "介质"
+      ]
+    },
+    {
+      "case": "labels",
+      "variant": 1,
+      "arm": "isolated",
+      "minimum": 1,
+      "maximum": 1,
+      "optional_on_passing_fields": []
+    },
+    {
+      "case": "loan",
+      "variant": 1,
+      "arm": "full_history",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "日期"
+      ]
+    },
+    {
+      "case": "archive",
+      "variant": 2,
+      "arm": "isolated",
+      "minimum": 1,
+      "maximum": 1,
+      "optional_on_passing_fields": []
+    },
+    {
+      "case": "loan",
+      "variant": 2,
+      "arm": "serial",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "日期"
+      ]
+    },
+    {
+      "case": "labels",
+      "variant": 2,
+      "arm": "full_history",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "底色"
+      ]
+    },
+    {
+      "case": "labels",
+      "variant": 2,
+      "arm": "serial",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "底色"
+      ]
+    },
+    {
+      "case": "archive",
+      "variant": 2,
+      "arm": "full_history",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "介质"
+      ]
+    },
+    {
+      "case": "loan",
+      "variant": 2,
+      "arm": "isolated",
+      "minimum": 1,
+      "maximum": 1,
+      "optional_on_passing_fields": []
+    },
+    {
+      "case": "loan",
+      "variant": 2,
+      "arm": "full_history",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "日期"
+      ]
+    },
+    {
+      "case": "labels",
+      "variant": 2,
+      "arm": "isolated",
+      "minimum": 0,
+      "maximum": 1,
+      "optional_on_passing_fields": [
+        "底色"
+      ]
+    },
+    {
+      "case": "archive",
+      "variant": 2,
+      "arm": "serial",
+      "minimum": 1,
+      "maximum": 1,
+      "optional_on_passing_fields": []
+    }
+  ]
+}

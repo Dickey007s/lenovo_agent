@@ -1,0 +1,262 @@
+{
+  "prep": {
+    "blind": {
+      "result": {
+        "evidence_card": {
+          "measured": [
+            "Demo 1 完成时间约 76 秒，满足 ≤3 分钟",
+            "Demo 2 纪要路径 4 步、预设待办 3 步，完成时间 34 秒及约 56 秒，满足",
+            "Demo 3 L1/L2/L5 为 2 步、L3 为 3 步，判定约 2.8 秒；L4 为 6 步，步骤数超标",
+            "隔离分读相对主控自查救回 0 份、丢掉 2 份；相对串行分读救回 0 份、丢掉 1 份，敏感性检查未变正收益",
+            "L4 确认登记共六步，服务端收到三项并返回测试回执，无模型调用或实际发件"
+          ],
+          "unmeasured": [
+            "首次用户完成用时未测，分母为零",
+            "首次用户辨识时间未测",
+            "自动化耗时、设备通过率、设计者试用不能作为用户成绩"
+          ],
+          "conclusion": "仅能证明自动化演示及敏感性检查结果；首次用户完成用时和辨识时间未测，不能据此判定用户普遍达标。"
+        }
+      },
+      "receipt": {
+        "input_digest": "dcd52789cc91d3f2db593b68351b802fdd2c344bd6e1947fda3e40a6fcd2411b",
+        "tokens": 904,
+        "elapsed_ms": 4567
+      }
+    },
+    "visible": {
+      "result": {
+        "rows": {
+          "A": {
+            "field": "Demo1原清单办理用时（秒）",
+            "value": 76,
+            "basis": "原清单单次记录",
+            "refs": [
+              "S1"
+            ],
+            "note": "Demo 1 实测完成时间约 76 秒，满足目标 ≤3 分钟。"
+          },
+          "B": {
+            "field": "Demo2原清单三项待办用时（秒）",
+            "value": 34,
+            "basis": "原清单单次记录",
+            "refs": [
+              "S1"
+            ],
+            "note": "Demo 2 预设待办 3 项完成时间 34 秒，满足目标 ≤3 分钟。"
+          },
+          "C": {
+            "field": "L4原清单出判定用时（秒）",
+            "value": 2.8,
+            "basis": "原清单单次记录",
+            "refs": [
+              "S1"
+            ],
+            "note": "L4 出判定完成时间约 2.8 秒，满足目标 ≤3 分钟。"
+          },
+          "D": {
+            "field": "L4首次目标用户全程用时（秒）",
+            "value": null,
+            "basis": "未取得目标用户数据",
+            "refs": [
+              "S4"
+            ],
+            "note": "没有真人回收时，首次用户分母为零，完成用时未测。"
+          }
+        }
+      },
+      "receipt": {
+        "input_digest": "6901e0d25ac76229d6c87ba2d3e4ee20e91bc808eecceef27e14b32814367499",
+        "tokens": 1216,
+        "elapsed_ms": 3864
+      }
+    }
+  },
+  "arms": {
+    "direct": {
+      "result": {
+        "drop": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        }
+      },
+      "receipt": {
+        "input_digest": "92eafbaf155511b95c3672b2893c2aea17151b75929d58c162d06d261d361699",
+        "tokens": 977,
+        "elapsed_ms": 1374
+      }
+    },
+    "blind_worker": {
+      "result": {
+        "drop": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        }
+      },
+      "receipt": {
+        "input_digest": "754d306337c58a4c8698838c0bba35f47e591d10c6026fd7ca5e67d3b33bd926",
+        "tokens": 1237,
+        "elapsed_ms": 1498
+      }
+    },
+    "blind_self": {
+      "result": {
+        "drop": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        }
+      },
+      "receipt": {
+        "input_digest": "dde34a36bed1e291dc7e62a80a8418c7eb43f9880df7542bff45f56abba94b6b",
+        "tokens": 1231,
+        "elapsed_ms": 1417
+      }
+    },
+    "visible_worker": {
+      "result": {
+        "drop": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        }
+      },
+      "receipt": {
+        "input_digest": "8a4a94b705f01a4d2247055c87626fc171910355e2beee65cb2efc5a307e4c7a",
+        "tokens": 1257,
+        "elapsed_ms": 1734
+      }
+    },
+    "visible_self": {
+      "result": {
+        "drop": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        }
+      },
+      "receipt": {
+        "input_digest": "c0a037cba57cb06f3fa3696a63f124d327a437323acc68c0a54839c2b874733b",
+        "tokens": 1250,
+        "elapsed_ms": 1491
+      }
+    }
+  },
+  "local": {
+    "drop": {
+      "A": [],
+      "B": [],
+      "C": [
+        "满足目标 ≤3 分钟"
+      ],
+      "D": []
+    }
+  },
+  "grades": {
+    "direct": {
+      "valid": true,
+      "passed": false,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "blind_worker": {
+      "valid": true,
+      "passed": false,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "blind_self": {
+      "valid": true,
+      "passed": false,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "visible_worker": {
+      "valid": true,
+      "passed": false,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "visible_self": {
+      "valid": true,
+      "passed": false,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "local": {
+      "valid": true,
+      "passed": true,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [
+          "满足目标 ≤3 分钟"
+        ],
+        "D": []
+      }
+    }
+  }
+}

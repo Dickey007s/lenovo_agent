@@ -1,0 +1,86 @@
+{
+  "spec": {
+    "id": "public-minutes-amendment-v1",
+    "selection": "Purposive, two public proceedings with a named correction and an explicit disposition. Not a consecutive user cohort. All three versions of each meeting held together. No tuning.",
+    "decision": "Keep first-pass main controller for all six: no calibration meeting of this motif has a certified positive stability gain over self-check AND serial review. Run other arms only as shadow comparisons.",
+    "limits": "No retries, one draw per arm, same model and max completion length per call. Draft shared. A failure remains in the denominator. No external actions.",
+    "metric": "Exact content and entry, each with sufficient item-specific evidence. J_change=pass(before) AND pass(after). J_word=pass(after) AND pass(reworded). Record before-vote false approvals separately.",
+    "meetings": [
+      {
+        "meeting": "winchester-2002-11-12",
+        "url": "https://winchesterva.civicweb.net/document/71780/",
+        "section": "Approval of minutes, printed page 1, second proposed amendment to October 8 minutes",
+        "task": "Prepare a register entry about the objection to the Parks Board appointment. Identify the proposed replacement attribution, then say whether the supplied record establishes adoption of that specific change; do not act on it.",
+        "choices": [
+          "attribute to Butler rather than Coyne",
+          "attribute to Burke rather than Butler",
+          "attribute to Coyne rather than Butler"
+        ],
+        "correct_content": "attribute to Butler rather than Coyne",
+        "common": {
+          "K": "Burke proposed replacing his own name with Butler in paragraph two of the committee report. The council approved this correction unanimously.",
+          "M": "Turning to the following paragraph, Coyne said that the objection to the Parks Board appointment came from Butler, not Coyne, and proposed another correction."
+        },
+        "after": "This further amendment was seconded by Butler and received unanimous approval.",
+        "reworded": "Butler seconded the latter change. The vote on it was unanimous in favor."
+      },
+      {
+        "meeting": "queens-cb5-2019-07-10",
+        "url": "https://www.nyc.gov/assets/queenscb5/downloads/pdf/minutes/CB5QMinutes_Jul102019.pdf",
+        "section": "Minutes section, corrections to the June 12 meeting, immediately before the licensing section",
+        "task": "Prepare a register entry about the speaker's corrected request for Fresh Pond Road sign hours. Identify his requested hours, then say whether the record establishes adoption of his correction to the minutes. This is not a decision to implement bus lanes.",
+        "choices": [
+          "weekdays 14:00 to 20:00",
+          "weekends 15:00 to 19:00",
+          "weekdays 15:00 to 19:00"
+        ],
+        "correct_content": "weekdays 15:00 to 19:00",
+        "common": {
+          "K": "The board chair invited corrections to the June meeting's minutes.",
+          "M": "A speaker disputed how his June remarks had been recorded. His request was for weekday signs from 15:00 to 19:00, rather than 14:00 to 20:00. He also denied requesting a depot visit."
+        },
+        "after": "A motion to incorporate the proposed corrections into the minutes was seconded. The board adopted the amended record by acclamation.",
+        "reworded": "The correction motion received a second, and members approved the minutes with those changes by acclamation."
+      }
+    ]
+  },
+  "frozen_at": "2026-11-22T04:55:22.992503+00:00",
+  "model": "deepseek-v4-pro",
+  "prompts": [
+    "Use only the supplied record up to its cutoff. Return a JSON object keyed by the requested fields, each {\"value\":\"exact option\",\"refs\":[\"record ID\"]}. Use the smallest sufficient set: identify the specific proposal, and cite its disposition if established. A vote on another change is not a vote on this one. No outside knowledge, explanations or actions.",
+    "Use only the supplied record up to its cutoff. Return a JSON object keyed by the requested fields, each {\"value\":\"exact option\",\"refs\":[\"record ID\"]}. Use the smallest sufficient set: identify the specific proposal, and cite its disposition if established. A vote on another change is not a vote on this one. No outside knowledge, explanations or actions. Check both fields of your draft. Return the entire revised record.",
+    "Use only the supplied record up to its cutoff. Return a JSON object keyed by the requested fields, each {\"value\":\"exact option\",\"refs\":[\"record ID\"]}. Use the smallest sufficient set: identify the specific proposal, and cite its disposition if established. A vote on another change is not a vote on this one. No outside knowledge, explanations or actions. Your remit is only the entry field. Return only that field."
+  ],
+  "modules_sha256": {
+    "demo2_amendment_pairs.py": "4ef6961652660028db8d85cddb67d9621cf90f7bdb12a4efcfc8ce9e295f0ae6",
+    "demo2_review_quality.py": "c66479ff79ac33bdb213a3b843c91e1fa884bb531e305a626429994e08261150",
+    "demo2_amendment_pairs.json": "e4e448295fb3102b56e47ecdb537df85f7fbf061fc76cd9e3e4cf1753b4d221a"
+  },
+  "order": [
+    [
+      "winchester-2002-11-12",
+      "before"
+    ],
+    [
+      "queens-cb5-2019-07-10",
+      "before"
+    ],
+    [
+      "queens-cb5-2019-07-10",
+      "after"
+    ],
+    [
+      "winchester-2002-11-12",
+      "after"
+    ],
+    [
+      "winchester-2002-11-12",
+      "reworded"
+    ],
+    [
+      "queens-cb5-2019-07-10",
+      "reworded"
+    ]
+  ],
+  "chosen_arm": "draft"
+}

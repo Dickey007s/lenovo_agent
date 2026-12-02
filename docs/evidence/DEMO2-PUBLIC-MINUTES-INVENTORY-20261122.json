@@ -1,0 +1,61 @@
+{
+  "manifest_sha256": "3b7b0375206afa334023f47e4160c844c92e60834375363209c5829fd02fbad0",
+  "rows": [
+    {
+      "case": "translation-help",
+      "input_sha256": "b43a307755004021a917af870684b12d5085e022e3e063c0135d4e0bcb2e5ad2",
+      "http": 200,
+      "method": "inventory_only",
+      "items": [
+        {
+          "action": "CSS3的翻译和修订",
+          "quote_p": [
+            [
+              197
+            ]
+          ],
+          "all_located": true
+        },
+        {
+          "action": "翻译工作找人处理",
+          "quote_p": [
+            [
+              203
+            ]
+          ],
+          "all_located": true
+        }
+      ]
+    },
+    {
+      "case": "wiki-guide",
+      "input_sha256": "673c2f3cb5daa6d39e3b0d7b8492cf89b357e52adf19555be7e144d480f80bdc",
+      "http": 200,
+      "method": "inventory_only",
+      "items": []
+    },
+    {
+      "case": "translation-status",
+      "input_sha256": "387abaa5c393192233dcd49bda9ad64622115736a480feb676c02674ee1095d5",
+      "http": 200,
+      "method": "inventory_only",
+      "items": []
+    },
+    {
+      "case": "glossary-column",
+      "input_sha256": "2b9828aaf5dcef2b2cb6caa78b755d685186e9140ef062e9a221af76e056aa52",
+      "http": 200,
+      "method": "inventory_only",
+      "items": []
+    },
+    {
+      "case": "reader-opinion",
+      "input_sha256": "e34b995035a7044bc8e2a5af854e62d41ee1ab70aa7b80f90ff846dac4b19d04",
+      "http": 200,
+      "method": "inventory_only",
+      "items": []
+    }
+  ],
+  "prompt_sha256": "2ce92a64e27f6b6d1d7c34721d2c126e3b1712b67b7505afe312bbd5003ba796",
+  "configured_model": "deepseek-v4-pro"
+}

@@ -1,0 +1,168 @@
+{
+  "tasks": 1,
+  "unique_timing_drafts": 3,
+  "unique_field_note_pairs": 10,
+  "bad_deadline_rows": 1,
+  "returned_counting_scope": "three deduplicated drafts of four rows each",
+  "routes": {
+    "direct": {
+      "whole": 1,
+      "invalid": 0,
+      "calls": 3,
+      "known_tokens": 2928,
+      "clean_left": 10,
+      "unneeded_deletion": 1,
+      "exact_removal": 0,
+      "missed": 1
+    },
+    "visible_self": {
+      "whole": 2,
+      "invalid": 0,
+      "calls": 6,
+      "known_tokens": 6347,
+      "clean_left": 11,
+      "unneeded_deletion": 0,
+      "exact_removal": 0,
+      "missed": 1
+    },
+    "visible_worker": {
+      "whole": 1,
+      "invalid": 1,
+      "calls": 6,
+      "known_tokens": 5381,
+      "clean_left": 7,
+      "unneeded_deletion": 0,
+      "exact_removal": 0,
+      "missed": 1
+    },
+    "blind_self": {
+      "whole": 2,
+      "invalid": 0,
+      "calls": 6,
+      "known_tokens": 6240,
+      "clean_left": 11,
+      "unneeded_deletion": 0,
+      "exact_removal": 0,
+      "missed": 1
+    },
+    "blind_worker": {
+      "whole": 2,
+      "invalid": 0,
+      "calls": 6,
+      "known_tokens": 6257,
+      "clean_left": 11,
+      "unneeded_deletion": 0,
+      "exact_removal": 0,
+      "missed": 1
+    },
+    "manual_binding": {
+      "whole": 3,
+      "invalid": 0,
+      "calls": 0,
+      "known_tokens": 0,
+      "clean_left": 11,
+      "unneeded_deletion": 0,
+      "exact_removal": 1,
+      "missed": 0
+    },
+    "joint": {
+      "whole": 1,
+      "invalid": 0,
+      "calls": 3,
+      "known_tokens": 3748,
+      "clean_left": 10,
+      "unneeded_deletion": 1,
+      "exact_removal": 0,
+      "missed": 0
+    },
+    "shared": {
+      "whole": 0,
+      "invalid": 3,
+      "calls": 6,
+      "known_tokens": 5778
+    },
+    "separated": {
+      "whole": 0,
+      "invalid": 3,
+      "calls": 6,
+      "known_tokens": 4141
+    }
+  },
+  "actual": {
+    "requests": 36,
+    "with_usage": 35,
+    "known_tokens": 35092,
+    "provider_error": 1
+  },
+  "clock_proof": {
+    "actual_scope": {
+      "verdict": "unresolved",
+      "within": {
+        "first_user": {
+          "finished": 0,
+          "start": 0
+        },
+        "historical_example": {
+          "decision": 2800,
+          "submitted": 0
+        }
+      },
+      "over": {
+        "first_user": {
+          "finished": 180001,
+          "start": 0
+        },
+        "historical_example": {
+          "decision": 2800,
+          "submitted": 0
+        }
+      }
+    },
+    "even_if_same_start_and_trial": {
+      "verdict": "unresolved",
+      "within": {
+        "historical_example": {
+          "decision": 2800,
+          "finished": 2800,
+          "submitted": 0
+        }
+      },
+      "over": {
+        "historical_example": {
+          "decision": 2800,
+          "finished": 180001,
+          "submitted": 0
+        }
+      }
+    }
+  },
+  "independent_equipment": [
+    {
+      "path": "outputs/research/demo3-l4-equipment/3a103a9a-dff4-451e-a1d9-134d6bfcedaa.json",
+      "sha256": "114bcad745250a8becb5ddb097aa0fc2de9a62757390137b5b6b8ed0091f1359",
+      "kind": "equipment",
+      "observed_end": "visible_receipt",
+      "observed_ms": 669,
+      "equipment_completion": "supported",
+      "human_completion": "unresolved"
+    },
+    {
+      "path": "outputs/research/demo3-l4-equipment-direct/1d757f5a-f1a2-40dc-94b3-636000d1fe0a.json",
+      "sha256": "0109dc8f177032e6bf5f17a0515fc8d65a011b7e162861133da587c768e09eb3",
+      "kind": "equipment",
+      "observed_end": "visible_receipt",
+      "observed_ms": 1351,
+      "equipment_completion": "supported",
+      "human_completion": "unresolved"
+    },
+    {
+      "path": "outputs/research/demo3-l4-equipment-direct/3b32ae07-169f-4516-8a63-eb6bdd774adc.json",
+      "sha256": "963e22571b68d0f8322c2c656e17efff338c46242a58a53b6bacc0829773f849",
+      "kind": "equipment",
+      "observed_end": "deferred",
+      "observed_ms": 465,
+      "equipment_completion": "not_completed",
+      "human_completion": "unresolved"
+    }
+  ]
+}

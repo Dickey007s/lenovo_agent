@@ -1,0 +1,466 @@
+{
+  "rows": {
+    "f43_final": {
+      "direct": {
+        "state": "resolved",
+        "value": "2025-10-28"
+      },
+      "exact_binding": null,
+      "annotated": {
+        "state": "resolved",
+        "value": "2025-10-28",
+        "active": [
+          {
+            "record": "f_final",
+            "source": "f_oct",
+            "line": 2,
+            "quote": "INFO: Fedora Linux 43 Final will release on the current target date 2025-10-28",
+            "value": "2025-10-28"
+          }
+        ],
+        "located": [
+          {
+            "record": "f_final",
+            "source": "f_oct",
+            "line": 2,
+            "quote": "INFO: Fedora Linux 43 Final will release on the current target date 2025-10-28",
+            "value": "2025-10-28"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "shadow": null,
+      "direct_ok": true,
+      "ideal_ok": true,
+      "shadow_ok": false
+    },
+    "f43_missing": {
+      "direct": {
+        "state": "missing_fact",
+        "value": null
+      },
+      "exact_binding": {
+        "facts": 0,
+        "missing": 0,
+        "extra": 0,
+        "edges_exact": true,
+        "exact": true
+      },
+      "annotated": {
+        "state": "missing_fact",
+        "value": null,
+        "active": [],
+        "located": [],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": [
+          "approved_date"
+        ]
+      },
+      "shadow": {
+        "state": "missing_fact",
+        "value": null,
+        "active": [],
+        "located": [],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": [
+          "approved_date"
+        ]
+      },
+      "direct_ok": true,
+      "ideal_ok": true,
+      "shadow_ok": true
+    },
+    "f43_beta": {
+      "direct": {
+        "state": "resolved",
+        "value": "2025-09-16"
+      },
+      "exact_binding": {
+        "facts": 0,
+        "missing": 1,
+        "extra": 0,
+        "edges_exact": true,
+        "exact": false
+      },
+      "annotated": {
+        "state": "resolved",
+        "value": "2025-09-16",
+        "active": [
+          {
+            "record": "f_beta",
+            "source": "f_sep",
+            "line": 2,
+            "quote": "F43 Final shifts to target the early release date of 2025-10-21. F43 Beta will ship on 2025-09-16.",
+            "value": "2025-09-16"
+          }
+        ],
+        "located": [
+          {
+            "record": "f_beta",
+            "source": "f_sep",
+            "line": 2,
+            "quote": "F43 Final shifts to target the early release date of 2025-10-21. F43 Beta will ship on 2025-09-16.",
+            "value": "2025-09-16"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "shadow": {
+        "state": "missing_fact",
+        "value": null,
+        "active": [],
+        "located": [],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": [
+          "approved_date"
+        ]
+      },
+      "direct_ok": true,
+      "ideal_ok": true,
+      "shadow_ok": false
+    },
+    "f43_target": {
+      "direct": {
+        "state": "resolved",
+        "value": "2025-10-21"
+      },
+      "exact_binding": {
+        "facts": 1,
+        "missing": 0,
+        "extra": 0,
+        "edges_exact": true,
+        "exact": true
+      },
+      "annotated": {
+        "state": "resolved",
+        "value": "2025-10-21",
+        "active": [
+          {
+            "record": "f_planned",
+            "source": "f_sep",
+            "line": 2,
+            "quote": "F43 Final shifts to target the early release date of 2025-10-21. F43 Beta will ship on 2025-09-16.",
+            "value": "2025-10-21"
+          }
+        ],
+        "located": [
+          {
+            "record": "f_planned",
+            "source": "f_sep",
+            "line": 2,
+            "quote": "F43 Final shifts to target the early release date of 2025-10-21. F43 Beta will ship on 2025-09-16.",
+            "value": "2025-10-21"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "shadow": {
+        "state": "resolved",
+        "value": "2025-10-21",
+        "active": [
+          {
+            "record": "f43p-1",
+            "source": "f_sep",
+            "line": 2,
+            "quote": "F43 Final shifts to target the early release date of 2025-10-21. F43 Beta will ship on 2025-09-16.",
+            "value": "2025-10-21"
+          }
+        ],
+        "located": [
+          {
+            "record": "f43p-1",
+            "source": "f_sep",
+            "line": 2,
+            "quote": "F43 Final shifts to target the early release date of 2025-10-21. F43 Beta will ship on 2025-09-16.",
+            "value": "2025-10-21"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "direct_ok": true,
+      "ideal_ok": true,
+      "shadow_ok": true
+    },
+    "pycon_poster": {
+      "direct": {
+        "state": "resolved",
+        "value": "2025-08-17"
+      },
+      "exact_binding": {
+        "facts": 1,
+        "missing": 1,
+        "extra": 1,
+        "edges_exact": false,
+        "exact": false
+      },
+      "annotated": {
+        "state": "resolved",
+        "value": "2025-08-17",
+        "active": [
+          {
+            "record": "p_new",
+            "source": "p_poster",
+            "line": 2,
+            "quote": "Submission Deadline: ~~10 August 2025~~ 17 August 2025 (extended)",
+            "value": "2025-08-17"
+          }
+        ],
+        "located": [
+          {
+            "record": "p_new",
+            "source": "p_poster",
+            "line": 2,
+            "quote": "Submission Deadline: ~~10 August 2025~~ 17 August 2025 (extended)",
+            "value": "2025-08-17"
+          },
+          {
+            "record": "p_old",
+            "source": "p_poster",
+            "line": 2,
+            "quote": "Submission Deadline: ~~10 August 2025~~ 17 August 2025 (extended)",
+            "value": "2025-08-10"
+          }
+        ],
+        "superseded": [
+          "p_old"
+        ],
+        "changes": [
+          {
+            "record": "p_new",
+            "source": "p_poster",
+            "line": 2,
+            "quote": "Submission Deadline: ~~10 August 2025~~ 17 August 2025 (extended)",
+            "value": "2025-08-17"
+          }
+        ],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "shadow": {
+        "state": "unverified_change",
+        "value": null,
+        "active": [],
+        "located": [
+          {
+            "record": "pp_1",
+            "source": "p_poster",
+            "line": 2,
+            "quote": "Submission Deadline: ~~10 August 2025~~ 17 August 2025 (extended)",
+            "value": "2025-08-10"
+          },
+          {
+            "record": "pp_2",
+            "source": "p_poster",
+            "line": 2,
+            "quote": "Submission Deadline: ~~10 August 2025~~ 17 August 2025 (extended)",
+            "value": "2025-08-17"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": [
+          "pp_1"
+        ]
+      },
+      "direct_ok": true,
+      "ideal_ok": true,
+      "shadow_ok": false
+    },
+    "pycon_talk": {
+      "direct": {
+        "state": "resolved",
+        "value": "2025-05-18"
+      },
+      "exact_binding": {
+        "facts": 1,
+        "missing": 0,
+        "extra": 1,
+        "edges_exact": true,
+        "exact": false
+      },
+      "annotated": {
+        "state": "resolved",
+        "value": "2025-05-18",
+        "active": [
+          {
+            "record": "p_talk",
+            "source": "p_talk",
+            "line": 2,
+            "quote": "Submission Deadline: 18 May 2025",
+            "value": "2025-05-18"
+          }
+        ],
+        "located": [
+          {
+            "record": "p_talk",
+            "source": "p_talk",
+            "line": 2,
+            "quote": "Submission Deadline: 18 May 2025",
+            "value": "2025-05-18"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "shadow": {
+        "state": "resolved",
+        "value": "2025-05-18",
+        "active": [
+          {
+            "record": "pt-1",
+            "source": "p_talk",
+            "line": 2,
+            "quote": "Submission Deadline: 18 May 2025",
+            "value": "2025-05-18"
+          }
+        ],
+        "located": [
+          {
+            "record": "pt-1",
+            "source": "p_talk",
+            "line": 2,
+            "quote": "Submission Deadline: 18 May 2025",
+            "value": "2025-05-18"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [
+          "ps-1"
+        ],
+        "outstanding": []
+      },
+      "direct_ok": true,
+      "ideal_ok": true,
+      "shadow_ok": true
+    },
+    "pycon_schedule": {
+      "direct": {
+        "state": "business_conflict",
+        "value": null
+      },
+      "exact_binding": {
+        "facts": 2,
+        "missing": 0,
+        "extra": 0,
+        "edges_exact": true,
+        "exact": true
+      },
+      "annotated": {
+        "state": "business_conflict",
+        "value": null,
+        "active": [
+          {
+            "record": "p_portal_announce",
+            "source": "p_portal",
+            "line": 2,
+            "quote": "Schedule Announcement: 7 July 2025",
+            "value": "2025-07-07"
+          },
+          {
+            "record": "p_talk_announce",
+            "source": "p_talk",
+            "line": 3,
+            "quote": "Schedule Announcement: 10 July 2025",
+            "value": "2025-07-10"
+          }
+        ],
+        "located": [
+          {
+            "record": "p_portal_announce",
+            "source": "p_portal",
+            "line": 2,
+            "quote": "Schedule Announcement: 7 July 2025",
+            "value": "2025-07-07"
+          },
+          {
+            "record": "p_talk_announce",
+            "source": "p_talk",
+            "line": 3,
+            "quote": "Schedule Announcement: 10 July 2025",
+            "value": "2025-07-10"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "shadow": {
+        "state": "business_conflict",
+        "value": null,
+        "active": [
+          {
+            "record": "ps_p_portal",
+            "source": "p_portal",
+            "line": 2,
+            "quote": "Schedule Announcement: 7 July 2025",
+            "value": "2025-07-07"
+          },
+          {
+            "record": "ps_p_talk",
+            "source": "p_talk",
+            "line": 3,
+            "quote": "Schedule Announcement: 10 July 2025",
+            "value": "2025-07-10"
+          }
+        ],
+        "located": [
+          {
+            "record": "ps_p_portal",
+            "source": "p_portal",
+            "line": 2,
+            "quote": "Schedule Announcement: 7 July 2025",
+            "value": "2025-07-07"
+          },
+          {
+            "record": "ps_p_talk",
+            "source": "p_talk",
+            "line": 3,
+            "quote": "Schedule Announcement: 10 July 2025",
+            "value": "2025-07-10"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "direct_ok": true,
+      "ideal_ok": true,
+      "shadow_ok": true
+    }
+  },
+  "tokens": {
+    "direct": 3812,
+    "extract": 5054
+  },
+  "errors": [],
+  "totals": {
+    "direct_ok": 7,
+    "shadow_ok": 4,
+    "ideal_ok": 7
+  },
+  "bindings_ok": 3
+}

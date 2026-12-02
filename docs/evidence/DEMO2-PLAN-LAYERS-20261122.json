@@ -1,0 +1,374 @@
+{
+  "scope": "four historical report archives, every live/swarm*/snapshot.json; latest available version per run",
+  "cases": [
+    {
+      "snapshot": "docs/reports/demo12-reliability-20260920/live/swarm-174813/snapshot.json",
+      "version": 19,
+      "sha256": "7df22b6c5c46b5f91781e1c117cdd88cd2c5405c93844df35dcc1135c74c458c",
+      "status_at_snapshot": "waiting_input",
+      "route": "adaptive_readonly_workers",
+      "instruction_source_dependency_key": "cfddc0bc36b46c05322a5c3c40954f4207c269ced3afe33207daed725168df00",
+      "legacy_parallelism": 3,
+      "structural_layer_sizes": [
+        3
+      ],
+      "layers": [
+        {
+          "units": [
+            "algorithm_research_review",
+            "product_management_review",
+            "user_experience_review"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 0
+        }
+      ],
+      "ledger_join": "not_matched",
+      "ledger_units": 5,
+      "recorded_attempts": 3,
+      "recorded_adopted_returns": 1
+    },
+    {
+      "snapshot": "docs/reports/demo12-reliability-20260920/live/swarm-180020/snapshot.json",
+      "version": 12,
+      "sha256": "51822d3d117ec919ed69aa421fb97d83f83197a0e74a0be554d6e2811801481a",
+      "status_at_snapshot": "waiting_input",
+      "route": "single_controller",
+      "instruction_source_dependency_key": "91040efa6e3dbd59bb62f43d8fcec0ceb1e16e8d35c0dbd0f0f2a5cabf86dc59",
+      "legacy_parallelism": 1,
+      "structural_layer_sizes": [
+        1
+      ],
+      "layers": [
+        {
+          "units": [
+            "search_agent_risk_review"
+          ],
+          "unique_sources": 3,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 0
+        }
+      ],
+      "ledger_join": "not_matched",
+      "ledger_units": 0,
+      "recorded_attempts": 0,
+      "recorded_adopted_returns": 0
+    },
+    {
+      "snapshot": "docs/reports/demo12-reliability-20260920/live/swarm-180730/snapshot.json",
+      "version": 18,
+      "sha256": "7109d2e4a9b1acbe8ed813fc7156ffbc7446388d89e3ea78ed8a28f1c209b067",
+      "status_at_snapshot": "waiting_input",
+      "route": "fixed_workflow",
+      "instruction_source_dependency_key": "ebec19f6ccc61cee0c601dc2a889b3879cdc12552bd34e69877e4501aee0110f",
+      "legacy_parallelism": 1,
+      "structural_layer_sizes": [
+        3,
+        2
+      ],
+      "layers": [
+        {
+          "units": [
+            "u_algo_agent",
+            "u_product_mgmt",
+            "u_ux_interaction"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 0
+        },
+        {
+          "units": [
+            "u_agent_todo_review",
+            "u_product_ux_priority"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 10
+        }
+      ],
+      "ledger_join": "not_matched",
+      "ledger_units": 0,
+      "recorded_attempts": 0,
+      "recorded_adopted_returns": 0
+    },
+    {
+      "snapshot": "docs/reports/demo12-reliability-20260920/live/swarm_readonly-181715/snapshot.json",
+      "version": 16,
+      "sha256": "04351861ccfe8f1224422b4c95064b24c564ef9dbd41dc6c4d1d0f51bfef3c81",
+      "status_at_snapshot": "waiting_input",
+      "route": "adaptive_readonly_workers",
+      "instruction_source_dependency_key": "79695783ac6b1f9f414a61d0877b8fd12cc5dfff8abdd9d056874a71a6737cbe",
+      "legacy_parallelism": 1,
+      "structural_layer_sizes": [
+        3,
+        2
+      ],
+      "layers": [
+        {
+          "units": [
+            "u_algorithm_rd",
+            "u_product_mgmt",
+            "u_ux"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 0,
+          "recorded_attempts": 3,
+          "units_with_adopted_return": 1,
+          "ledger_states": {
+            "adopted": 1,
+            "waiting": 2
+          }
+        },
+        {
+          "units": [
+            "u_product_ux_compare",
+            "u_search_agent_todo"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 10,
+          "recorded_attempts": 0,
+          "units_with_adopted_return": 0,
+          "ledger_states": {
+            "blocked": 2
+          }
+        }
+      ],
+      "ledger_join": "matched",
+      "ledger_units": 5,
+      "recorded_attempts": 3,
+      "recorded_adopted_returns": 1
+    },
+    {
+      "snapshot": "docs/reports/demo12-handoff-20260921/live/swarm_handoff-194754/snapshot.json",
+      "version": 22,
+      "sha256": "fdff2cd9d6390da10e86cbfa5270b30f913151c8ed2264378988900405a463d6",
+      "status_at_snapshot": "waiting_input",
+      "route": "adaptive_readonly_workers",
+      "instruction_source_dependency_key": "6a64e946f66674bb16c1cd53e1d8549ca4cb44c67527df6bfa351c47f98eee91",
+      "legacy_parallelism": 1,
+      "structural_layer_sizes": [
+        3,
+        2
+      ],
+      "layers": [
+        {
+          "units": [
+            "u1_prd_rule",
+            "u2_workflow_step",
+            "u3_ux_rule"
+          ],
+          "unique_sources": 3,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 0,
+          "recorded_attempts": 3,
+          "units_with_adopted_return": 3,
+          "ledger_states": {
+            "adopted": 3
+          }
+        },
+        {
+          "units": [
+            "u4_workflow_review_question",
+            "u5_product_ux_review_todos"
+          ],
+          "unique_sources": 3,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 3,
+          "recorded_attempts": 2,
+          "units_with_adopted_return": 1,
+          "ledger_states": {
+            "adopted": 1,
+            "waiting": 1
+          }
+        }
+      ],
+      "ledger_join": "matched",
+      "ledger_units": 5,
+      "recorded_attempts": 5,
+      "recorded_adopted_returns": 4
+    },
+    {
+      "snapshot": "docs/reports/demo12-outcomes-20260922/live/swarm_readonly-154403/snapshot.json",
+      "version": 23,
+      "sha256": "b5a225a17c3853ff4ef5b54ffea846e2f1a12948c06c953df32df267fa801131",
+      "status_at_snapshot": "waiting_input",
+      "route": "adaptive_readonly_workers",
+      "instruction_source_dependency_key": "79695783ac6b1f9f414a61d0877b8fd12cc5dfff8abdd9d056874a71a6737cbe",
+      "legacy_parallelism": 1,
+      "structural_layer_sizes": [
+        3,
+        2
+      ],
+      "layers": [
+        {
+          "units": [
+            "u_algorithm_review",
+            "u_product_mgmt_review",
+            "u_ux_review"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 0,
+          "recorded_attempts": 3,
+          "units_with_adopted_return": 2,
+          "ledger_states": {
+            "adopted": 2,
+            "waiting": 1
+          }
+        },
+        {
+          "units": [
+            "u_agent_todo_review",
+            "u_product_ux_compare"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 10,
+          "recorded_attempts": 1,
+          "units_with_adopted_return": 0,
+          "ledger_states": {
+            "blocked": 1,
+            "waiting": 1
+          }
+        }
+      ],
+      "ledger_join": "matched",
+      "ledger_units": 5,
+      "recorded_attempts": 4,
+      "recorded_adopted_returns": 2
+    },
+    {
+      "snapshot": "docs/reports/demo12-source-checks-20260922/live/swarm_readonly-170835/snapshot.json",
+      "version": 16,
+      "sha256": "4e12fd39f543c88ba1c9c4990ce4657d86419034d96273a0e4e4ff3693612bff",
+      "status_at_snapshot": "waiting_input",
+      "route": "adaptive_readonly_workers",
+      "instruction_source_dependency_key": "79695783ac6b1f9f414a61d0877b8fd12cc5dfff8abdd9d056874a71a6737cbe",
+      "legacy_parallelism": 1,
+      "structural_layer_sizes": [
+        3,
+        2
+      ],
+      "layers": [
+        {
+          "units": [
+            "u_algorithm_rd",
+            "u_product_mgmt",
+            "u_ux"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 0,
+          "recorded_attempts": 3,
+          "units_with_adopted_return": 0,
+          "ledger_states": {
+            "failed": 1,
+            "waiting": 2
+          }
+        },
+        {
+          "units": [
+            "u_product_ux_priority",
+            "u_search_agent_todo"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 10,
+          "recorded_attempts": 0,
+          "units_with_adopted_return": 0,
+          "ledger_states": {
+            "blocked": 2
+          }
+        }
+      ],
+      "ledger_join": "matched",
+      "ledger_units": 5,
+      "recorded_attempts": 3,
+      "recorded_adopted_returns": 0
+    },
+    {
+      "snapshot": "docs/reports/demo12-source-checks-20260922/live/swarm_readonly-171327/snapshot.json",
+      "version": 19,
+      "sha256": "8c0c4b0153bead33b4623e37f98d1aaea4d28e1ca8c52fc4c5b8e18f7aa7c8c6",
+      "status_at_snapshot": "waiting_input",
+      "route": "adaptive_readonly_workers",
+      "instruction_source_dependency_key": "79695783ac6b1f9f414a61d0877b8fd12cc5dfff8abdd9d056874a71a6737cbe",
+      "legacy_parallelism": 1,
+      "structural_layer_sizes": [
+        3,
+        2
+      ],
+      "layers": [
+        {
+          "units": [
+            "u_algo_agent",
+            "u_product_mgmt",
+            "u_ux"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 0,
+          "recorded_attempts": 3,
+          "units_with_adopted_return": 1,
+          "ledger_states": {
+            "adopted": 1,
+            "waiting": 2
+          }
+        },
+        {
+          "units": [
+            "u_agent_todos",
+            "u_compare_product_ux"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 10,
+          "recorded_attempts": 0,
+          "units_with_adopted_return": 0,
+          "ledger_states": {
+            "blocked": 2
+          }
+        }
+      ],
+      "ledger_join": "matched",
+      "ledger_units": 5,
+      "recorded_attempts": 3,
+      "recorded_adopted_returns": 1
+    }
+  ],
+  "earlier_not_counted": [
+    {
+      "superseded_by": "docs/reports/demo12-reliability-20260920/live/swarm-174813/snapshot.json",
+      "snapshot": "docs/reports/demo12-reliability-20260920/live/swarm-174157/snapshot.json",
+      "version": 11,
+      "sha256": "145b3eff008001c2a175ca1d0f793ca09d38c8bd2edc30b98c372299402d1447",
+      "status_at_snapshot": "waiting_input",
+      "route": "adaptive_readonly_workers",
+      "instruction_source_dependency_key": "cfddc0bc36b46c05322a5c3c40954f4207c269ced3afe33207daed725168df00",
+      "legacy_parallelism": 3,
+      "structural_layer_sizes": [
+        3
+      ],
+      "layers": [
+        {
+          "units": [
+            "algorithm_research_review",
+            "product_management_review",
+            "user_experience_review"
+          ],
+          "unique_sources": 10,
+          "within_layer_repeat_assignments": 0,
+          "sources_already_assigned_in_earlier_layers": 0
+        }
+      ],
+      "ledger_join": "not_matched",
+      "ledger_units": 0,
+      "recorded_attempts": 0,
+      "recorded_adopted_returns": 0
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "kind": "automated_browser_witness_not_participant_data",
+  "study": "f9e2ea3a4111e6f01ba447fc6979d6b7393a069d0298ed4a9bc76b335bdfd1ad",
+  "forms": [
+    {
+      "form": 1,
+      "download_matches_target": true,
+      "checks": [
+        {
+          "code": "F1-1",
+          "changed_fields": 1,
+          "value_edits": 1,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F1-2",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F1-3",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        }
+      ]
+    },
+    {
+      "form": 2,
+      "download_matches_target": true,
+      "checks": [
+        {
+          "code": "F2-1",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F2-2",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F2-3",
+          "changed_fields": 1,
+          "value_edits": 0,
+          "add_ref": 1,
+          "remove_ref": 0
+        }
+      ]
+    },
+    {
+      "form": 3,
+      "download_matches_target": true,
+      "checks": [
+        {
+          "code": "F3-1",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F3-2",
+          "changed_fields": 1,
+          "value_edits": 1,
+          "add_ref": 2,
+          "remove_ref": 0
+        },
+        {
+          "code": "F3-3",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        }
+      ]
+    },
+    {
+      "form": 4,
+      "download_matches_target": true,
+      "checks": [
+        {
+          "code": "F4-1",
+          "changed_fields": 1,
+          "value_edits": 0,
+          "add_ref": 1,
+          "remove_ref": 0
+        },
+        {
+          "code": "F4-2",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F4-3",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        }
+      ]
+    },
+    {
+      "form": 5,
+      "download_matches_target": true,
+      "checks": [
+        {
+          "code": "F5-1",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F5-2",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F5-3",
+          "changed_fields": 1,
+          "value_edits": 1,
+          "add_ref": 1,
+          "remove_ref": 0
+        }
+      ]
+    },
+    {
+      "form": 6,
+      "download_matches_target": true,
+      "checks": [
+        {
+          "code": "F6-1",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F6-2",
+          "changed_fields": 0,
+          "value_edits": 0,
+          "add_ref": 0,
+          "remove_ref": 0
+        },
+        {
+          "code": "F6-3",
+          "changed_fields": 1,
+          "value_edits": 0,
+          "add_ref": 1,
+          "remove_ref": 0
+        }
+      ]
+    }
+  ],
+  "browser": "158.0.4370.33"
+}

@@ -1,0 +1,233 @@
+{
+  "out": {
+    "draft": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V"
+        ]
+      }
+    },
+    "local": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "self": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "serial": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "blind": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "policy": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    }
+  },
+  "shadows": {
+    "self": {
+      "patch": {
+        "content": {
+          "value": "council agreed to leave parking requirements unchanged",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "88ac1154953bd4bf4a68436b6356c5cad60414974d97dfaf41612b95ee387dac",
+        "tokens": 560,
+        "elapsed_ms": 2002
+      },
+      "disposition": "adopted"
+    },
+    "serial": {
+      "patch": {
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "1e67d128c91a1381b1a92bf31077aa85adf823f905532feb54b4e0e10deda33f",
+        "tokens": 430,
+        "elapsed_ms": 1445
+      },
+      "disposition": "adopted"
+    },
+    "blind": {
+      "patch": {
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": []
+        }
+      },
+      "call": {
+        "input_digest": "54341427e379782059231c1de016b5adb698ac4d0b95df8141732c0c32351f4d",
+        "tokens": 386,
+        "elapsed_ms": 1584
+      },
+      "disposition": "invalid_entry"
+    }
+  },
+  "scores": {
+    "draft": {
+      "passed": false,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": false
+        }
+      },
+      "false_approval": false
+    },
+    "local": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "self": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "serial": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "blind": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "policy": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    }
+  }
+}

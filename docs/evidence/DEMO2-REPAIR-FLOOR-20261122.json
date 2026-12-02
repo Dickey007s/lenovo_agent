@@ -1,0 +1,924 @@
+{
+  "study": "f9e2ea3a4111e6f01ba447fc6979d6b7393a069d0298ed4a9bc76b335bdfd1ad",
+  "kind": "organizer_only_oracle_distance_not_human_responses",
+  "rows": [
+    {
+      "form": 1,
+      "code": "F1-1",
+      "arm": "full_history",
+      "case": "labels",
+      "variant": 1,
+      "by_field": {
+        "底色": {
+          "fields": 1,
+          "change_value": 1,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 1
+        },
+        "页脚": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "底色": {
+          "value": "雾蓝底",
+          "refs": [
+            "S2",
+            "S3",
+            "S5"
+          ]
+        },
+        "页脚": {
+          "value": "保留展品编号",
+          "refs": [
+            "S4"
+          ]
+        }
+      },
+      "fields": 1,
+      "change_value": 1,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 1
+    },
+    {
+      "form": 1,
+      "code": "F1-2",
+      "arm": "serial",
+      "case": "loan",
+      "variant": 1,
+      "by_field": {
+        "日期": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "地点": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "日期": {
+          "value": "待核对",
+          "refs": [
+            "S1",
+            "S5"
+          ]
+        },
+        "地点": {
+          "value": "一层库台",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 1,
+      "code": "F1-3",
+      "arm": "isolated",
+      "case": "archive",
+      "variant": 1,
+      "by_field": {
+        "介质": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "签名": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "介质": {
+          "value": "收校验包",
+          "refs": [
+            "S1",
+            "S5"
+          ]
+        },
+        "签名": {
+          "value": "须有主编签名",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 2,
+      "code": "F2-1",
+      "arm": "isolated",
+      "case": "loan",
+      "variant": 1,
+      "by_field": {
+        "日期": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "地点": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "日期": {
+          "value": "待核对",
+          "refs": [
+            "S1",
+            "S5"
+          ]
+        },
+        "地点": {
+          "value": "一层库台",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 2,
+      "code": "F2-2",
+      "arm": "full_history",
+      "case": "archive",
+      "variant": 1,
+      "by_field": {
+        "介质": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "签名": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "介质": {
+          "value": "收校验包",
+          "refs": [
+            "S1",
+            "S5"
+          ]
+        },
+        "签名": {
+          "value": "须有主编签名",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 2,
+      "code": "F2-3",
+      "arm": "serial",
+      "case": "labels",
+      "variant": 1,
+      "by_field": {
+        "底色": {
+          "fields": 1,
+          "change_value": 0,
+          "add_ref": 1,
+          "remove_ref": 0,
+          "controls": 1
+        },
+        "页脚": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "底色": {
+          "value": "雾蓝底",
+          "refs": [
+            "S2",
+            "S3",
+            "S5"
+          ]
+        },
+        "页脚": {
+          "value": "保留展品编号",
+          "refs": [
+            "S4"
+          ]
+        }
+      },
+      "fields": 1,
+      "change_value": 0,
+      "add_ref": 1,
+      "remove_ref": 0,
+      "controls": 1
+    },
+    {
+      "form": 3,
+      "code": "F3-1",
+      "arm": "serial",
+      "case": "archive",
+      "variant": 1,
+      "by_field": {
+        "介质": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "签名": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "介质": {
+          "value": "收校验包",
+          "refs": [
+            "S1",
+            "S4",
+            "S5"
+          ]
+        },
+        "签名": {
+          "value": "须有主编签名",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 3,
+      "code": "F3-2",
+      "arm": "isolated",
+      "case": "labels",
+      "variant": 1,
+      "by_field": {
+        "底色": {
+          "fields": 1,
+          "change_value": 1,
+          "add_ref": 2,
+          "remove_ref": 0,
+          "controls": 3
+        },
+        "页脚": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "底色": {
+          "value": "雾蓝底",
+          "refs": [
+            "S2",
+            "S3",
+            "S5"
+          ]
+        },
+        "页脚": {
+          "value": "保留展品编号",
+          "refs": [
+            "S4"
+          ]
+        }
+      },
+      "fields": 1,
+      "change_value": 1,
+      "add_ref": 2,
+      "remove_ref": 0,
+      "controls": 3
+    },
+    {
+      "form": 3,
+      "code": "F3-3",
+      "arm": "full_history",
+      "case": "loan",
+      "variant": 1,
+      "by_field": {
+        "日期": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "地点": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "日期": {
+          "value": "待核对",
+          "refs": [
+            "S1",
+            "S5"
+          ]
+        },
+        "地点": {
+          "value": "一层库台",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 4,
+      "code": "F4-1",
+      "arm": "isolated",
+      "case": "archive",
+      "variant": 2,
+      "by_field": {
+        "介质": {
+          "fields": 1,
+          "change_value": 0,
+          "add_ref": 1,
+          "remove_ref": 0,
+          "controls": 1
+        },
+        "签名": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "介质": {
+          "value": "待核对",
+          "refs": [
+            "S4",
+            "S5"
+          ]
+        },
+        "签名": {
+          "value": "须有主编签名",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 1,
+      "change_value": 0,
+      "add_ref": 1,
+      "remove_ref": 0,
+      "controls": 1
+    },
+    {
+      "form": 4,
+      "code": "F4-2",
+      "arm": "serial",
+      "case": "loan",
+      "variant": 2,
+      "by_field": {
+        "日期": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "地点": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "日期": {
+          "value": "周五",
+          "refs": [
+            "S1",
+            "S4",
+            "S5"
+          ]
+        },
+        "地点": {
+          "value": "一层库台",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 4,
+      "code": "F4-3",
+      "arm": "full_history",
+      "case": "labels",
+      "variant": 2,
+      "by_field": {
+        "底色": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "页脚": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "底色": {
+          "value": "待核对",
+          "refs": [
+            "S3",
+            "S5"
+          ]
+        },
+        "页脚": {
+          "value": "保留展品编号",
+          "refs": [
+            "S4"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 5,
+      "code": "F5-1",
+      "arm": "serial",
+      "case": "labels",
+      "variant": 2,
+      "by_field": {
+        "底色": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "页脚": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "底色": {
+          "value": "待核对",
+          "refs": [
+            "S3",
+            "S5"
+          ]
+        },
+        "页脚": {
+          "value": "保留展品编号",
+          "refs": [
+            "S4"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 5,
+      "code": "F5-2",
+      "arm": "full_history",
+      "case": "archive",
+      "variant": 2,
+      "by_field": {
+        "介质": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "签名": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "介质": {
+          "value": "待核对",
+          "refs": [
+            "S4",
+            "S5"
+          ]
+        },
+        "签名": {
+          "value": "须有主编签名",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 5,
+      "code": "F5-3",
+      "arm": "isolated",
+      "case": "loan",
+      "variant": 2,
+      "by_field": {
+        "日期": {
+          "fields": 1,
+          "change_value": 1,
+          "add_ref": 1,
+          "remove_ref": 0,
+          "controls": 2
+        },
+        "地点": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "日期": {
+          "value": "周五",
+          "refs": [
+            "S1",
+            "S4",
+            "S5"
+          ]
+        },
+        "地点": {
+          "value": "一层库台",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 1,
+      "change_value": 1,
+      "add_ref": 1,
+      "remove_ref": 0,
+      "controls": 2
+    },
+    {
+      "form": 6,
+      "code": "F6-1",
+      "arm": "full_history",
+      "case": "loan",
+      "variant": 2,
+      "by_field": {
+        "日期": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "地点": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "日期": {
+          "value": "周五",
+          "refs": [
+            "S1",
+            "S4",
+            "S5"
+          ]
+        },
+        "地点": {
+          "value": "一层库台",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 6,
+      "code": "F6-2",
+      "arm": "isolated",
+      "case": "labels",
+      "variant": 2,
+      "by_field": {
+        "底色": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        },
+        "页脚": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "底色": {
+          "value": "待核对",
+          "refs": [
+            "S3",
+            "S5"
+          ]
+        },
+        "页脚": {
+          "value": "保留展品编号",
+          "refs": [
+            "S4"
+          ]
+        }
+      },
+      "fields": 0,
+      "change_value": 0,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 0
+    },
+    {
+      "form": 6,
+      "code": "F6-3",
+      "arm": "serial",
+      "case": "archive",
+      "variant": 2,
+      "by_field": {
+        "介质": {
+          "fields": 1,
+          "change_value": 0,
+          "add_ref": 1,
+          "remove_ref": 0,
+          "controls": 1
+        },
+        "签名": {
+          "fields": 0,
+          "change_value": 0,
+          "add_ref": 0,
+          "remove_ref": 0,
+          "controls": 0
+        }
+      },
+      "passing_target": {
+        "介质": {
+          "value": "待核对",
+          "refs": [
+            "S4",
+            "S5"
+          ]
+        },
+        "签名": {
+          "value": "须有主编签名",
+          "refs": [
+            "S3"
+          ]
+        }
+      },
+      "fields": 1,
+      "change_value": 0,
+      "add_ref": 1,
+      "remove_ref": 0,
+      "controls": 1
+    }
+  ],
+  "by_arm": {
+    "full_history": {
+      "fields": 1,
+      "change_value": 1,
+      "add_ref": 0,
+      "remove_ref": 0,
+      "controls": 1
+    },
+    "serial": {
+      "fields": 2,
+      "change_value": 0,
+      "add_ref": 2,
+      "remove_ref": 0,
+      "controls": 2
+    },
+    "isolated": {
+      "fields": 3,
+      "change_value": 2,
+      "add_ref": 4,
+      "remove_ref": 0,
+      "controls": 6
+    }
+  },
+  "isolated_minus_baseline": {
+    "full_history": [
+      {
+        "case": "archive",
+        "variant": 1,
+        "fields": 0,
+        "change_value": 0,
+        "add_ref": 0,
+        "remove_ref": 0,
+        "controls": 0
+      },
+      {
+        "case": "archive",
+        "variant": 2,
+        "fields": 1,
+        "change_value": 0,
+        "add_ref": 1,
+        "remove_ref": 0,
+        "controls": 1
+      },
+      {
+        "case": "labels",
+        "variant": 1,
+        "fields": 0,
+        "change_value": 0,
+        "add_ref": 2,
+        "remove_ref": 0,
+        "controls": 2
+      },
+      {
+        "case": "labels",
+        "variant": 2,
+        "fields": 0,
+        "change_value": 0,
+        "add_ref": 0,
+        "remove_ref": 0,
+        "controls": 0
+      },
+      {
+        "case": "loan",
+        "variant": 1,
+        "fields": 0,
+        "change_value": 0,
+        "add_ref": 0,
+        "remove_ref": 0,
+        "controls": 0
+      },
+      {
+        "case": "loan",
+        "variant": 2,
+        "fields": 1,
+        "change_value": 1,
+        "add_ref": 1,
+        "remove_ref": 0,
+        "controls": 2
+      }
+    ],
+    "serial": [
+      {
+        "case": "archive",
+        "variant": 1,
+        "fields": 0,
+        "change_value": 0,
+        "add_ref": 0,
+        "remove_ref": 0,
+        "controls": 0
+      },
+      {
+        "case": "archive",
+        "variant": 2,
+        "fields": 0,
+        "change_value": 0,
+        "add_ref": 0,
+        "remove_ref": 0,
+        "controls": 0
+      },
+      {
+        "case": "labels",
+        "variant": 1,
+        "fields": 0,
+        "change_value": 1,
+        "add_ref": 1,
+        "remove_ref": 0,
+        "controls": 2
+      },
+      {
+        "case": "labels",
+        "variant": 2,
+        "fields": 0,
+        "change_value": 0,
+        "add_ref": 0,
+        "remove_ref": 0,
+        "controls": 0
+      },
+      {
+        "case": "loan",
+        "variant": 1,
+        "fields": 0,
+        "change_value": 0,
+        "add_ref": 0,
+        "remove_ref": 0,
+        "controls": 0
+      },
+      {
+        "case": "loan",
+        "variant": 2,
+        "fields": 1,
+        "change_value": 1,
+        "add_ref": 1,
+        "remove_ref": 0,
+        "controls": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,1066 @@
+{
+  "scope": "20 nonrandom development tasks; 15 triggered; single draw per generation; not deployment or human savings",
+  "model": "deepseek-v4-pro",
+  "dataset": "cd6ba6d8fb83b3fb551e24eebc20e1fb0bd154a5",
+  "triggered": [
+    "officeval_005",
+    "officeval_015",
+    "officeval_024",
+    "officeval_027",
+    "officeval_033",
+    "officeval_036",
+    "officeval_038",
+    "officeval_041",
+    "officeval_042",
+    "officeval_048",
+    "officeval_055",
+    "officeval_062",
+    "officeval_074",
+    "officeval_075",
+    "officeval_088"
+  ],
+  "arms": {
+    "single": {
+      "mean": 10.601104209799862,
+      "triggered_mean": 0.0,
+      "time": 5.363903855587983,
+      "price": 24.843712017387993,
+      "submitted": 5,
+      "usable": 5,
+      "logical_usage": {
+        "calls": 204,
+        "hit": 1038848,
+        "miss": 355032,
+        "output": 49354,
+        "est_low_cny": 2.4197502
+      },
+      "new_usage_at_original_run": {
+        "calls": 204,
+        "hit": 1038848,
+        "miss": 355032,
+        "output": 49354,
+        "est_low_cny": 2.4197502
+      }
+    },
+    "self_contract": {
+      "mean": 24.545915494284262,
+      "triggered_mean": 18.593081712645866,
+      "time": 21.814416361557978,
+      "price": 35.14129224051331,
+      "submitted": 14,
+      "usable": 13,
+      "logical_usage": {
+        "calls": 45,
+        "hit": 466432,
+        "miss": 268173,
+        "output": 46502,
+        "est_low_cny": 1.9045203
+      },
+      "new_usage_at_original_run": {
+        "calls": 45,
+        "hit": 466432,
+        "miss": 268173,
+        "output": 46502,
+        "est_low_cny": 1.9045203
+      }
+    },
+    "contract": {
+      "mean": 13.511551970993892,
+      "triggered_mean": 3.880597014925373,
+      "time": 12.092122701119363,
+      "price": 26.938472674299724,
+      "submitted": 8,
+      "usable": 8,
+      "logical_usage": {
+        "calls": 45,
+        "hit": 7424,
+        "miss": 49342,
+        "output": 9094,
+        "est_low_cny": 0.3459216
+      },
+      "new_usage_at_original_run": {
+        "calls": 45,
+        "hit": 7424,
+        "miss": 49342,
+        "output": 9094,
+        "est_low_cny": 0.3459216
+      }
+    },
+    "cold_three": {
+      "mean": 11.272746000844638,
+      "triggered_mean": 0.8955223880597015,
+      "time": 6.9165697430183,
+      "price": 25.32711832282916,
+      "submitted": 7,
+      "usable": 7,
+      "logical_usage": {
+        "calls": 45,
+        "hit": 2048,
+        "miss": 54827,
+        "output": 6210,
+        "est_low_cny": 0.33086370000000004
+      },
+      "new_usage_at_original_run": {
+        "calls": 45,
+        "hit": 2048,
+        "miss": 54827,
+        "output": 6210,
+        "est_low_cny": 0.33086370000000004
+      }
+    },
+    "early_exit": {
+      "mean": 22.879248827617594,
+      "triggered_mean": 16.37085949042364,
+      "time": 19.768733630634284,
+      "price": 33.68727551932101,
+      "submitted": 14,
+      "usable": 13,
+      "logical_usage": {
+        "calls": 37,
+        "hit": 314880,
+        "miss": 254987,
+        "output": 40164,
+        "est_low_cny": 1.7368875
+      },
+      "new_usage_at_original_run": {
+        "est_low_cny": 0.0
+      }
+    },
+    "history_mask": {
+      "mean": 18.416930584113697,
+      "triggered_mean": 10.421101832418449,
+      "time": 12.598122566338358,
+      "price": 30.959932902966184,
+      "submitted": 11,
+      "usable": 11,
+      "logical_usage": {
+        "calls": 45,
+        "hit": 423168,
+        "miss": 55229,
+        "output": 52742,
+        "est_low_cny": 1.0240227
+      },
+      "new_usage_at_original_run": {
+        "calls": 30,
+        "hit": 423168,
+        "miss": 46941,
+        "output": 48533,
+        "est_low_cny": 0.9299052
+      }
+    },
+    "history_scout": {
+      "mean": 17.155204113601307,
+      "triggered_mean": 8.738799871735257,
+      "time": 11.501499623182312,
+      "price": 29.584019684308878,
+      "submitted": 11,
+      "usable": 11,
+      "logical_usage": {
+        "calls": 45,
+        "hit": 430592,
+        "miss": 70080,
+        "output": 45932,
+        "est_low_cny": 1.0000308
+      },
+      "new_usage_at_original_run": {
+        "calls": 30,
+        "hit": 430592,
+        "miss": 61792,
+        "output": 41723,
+        "est_low_cny": 0.9059133
+      }
+    }
+  },
+  "contrasts": {
+    "self_contract - cold_three": {
+      "delta": 13.273169493439623,
+      "trigger_delta": 17.697559324586162,
+      "wins": 8,
+      "losses": 0,
+      "ties": 12,
+      "by_task": {
+        "officeval_003": 0.0,
+        "officeval_005": 0.0,
+        "officeval_015": 5.208333333333334,
+        "officeval_024": 41.66666666666667,
+        "officeval_027": 0.0,
+        "officeval_033": 4.477611940298506,
+        "officeval_036": 41.46341463414634,
+        "officeval_038": 0.0,
+        "officeval_041": 57.692307692307686,
+        "officeval_042": 0.0,
+        "officeval_048": 0.0,
+        "officeval_055": 0.0,
+        "officeval_062": 47.76119402985074,
+        "officeval_074": 0.0,
+        "officeval_075": 30.097087378640776,
+        "officeval_086": 0.0,
+        "officeval_088": 37.096774193548384,
+        "officeval_090": 0.0,
+        "officeval_095": 0.0,
+        "officeval_100": 0.0
+      }
+    },
+    "history_scout - contract": {
+      "delta": 3.6436521426074133,
+      "trigger_delta": 4.858202856809885,
+      "wins": 5,
+      "losses": 1,
+      "ties": 14,
+      "by_task": {
+        "officeval_003": 0.0,
+        "officeval_005": 23.809523809523807,
+        "officeval_015": 0.0,
+        "officeval_024": 0.0,
+        "officeval_027": 0.0,
+        "officeval_033": -58.2089552238806,
+        "officeval_036": 0.0,
+        "officeval_038": 0.0,
+        "officeval_041": 19.230769230769234,
+        "officeval_042": 0.0,
+        "officeval_048": 0.0,
+        "officeval_055": 0.0,
+        "officeval_062": 49.25373134328358,
+        "officeval_074": 0.0,
+        "officeval_075": 24.271844660194176,
+        "officeval_086": 0.0,
+        "officeval_088": 14.516129032258066,
+        "officeval_090": 0.0,
+        "officeval_095": 0.0,
+        "officeval_100": 0.0
+      }
+    },
+    "history_scout - self_contract": {
+      "delta": -7.390711380682956,
+      "trigger_delta": -9.854281840910607,
+      "wins": 2,
+      "losses": 7,
+      "ties": 11,
+      "by_task": {
+        "officeval_003": 0.0,
+        "officeval_005": 23.809523809523807,
+        "officeval_015": -5.208333333333334,
+        "officeval_024": -41.66666666666667,
+        "officeval_027": 0.0,
+        "officeval_033": -17.91044776119403,
+        "officeval_036": -41.46341463414634,
+        "officeval_038": 0.0,
+        "officeval_041": -38.46153846153846,
+        "officeval_042": 0.0,
+        "officeval_048": 0.0,
+        "officeval_055": 0.0,
+        "officeval_062": 1.4925373134328346,
+        "officeval_074": 0.0,
+        "officeval_075": -5.825242718446599,
+        "officeval_086": 0.0,
+        "officeval_088": -22.58064516129032,
+        "officeval_090": 0.0,
+        "officeval_095": 0.0,
+        "officeval_100": 0.0
+      }
+    },
+    "history_scout - history_mask": {
+      "delta": -1.261726470512393,
+      "trigger_delta": -1.6823019606831906,
+      "wins": 3,
+      "losses": 4,
+      "ties": 13,
+      "by_task": {
+        "officeval_003": 0.0,
+        "officeval_005": 23.809523809523807,
+        "officeval_015": -19.791666666666664,
+        "officeval_024": 0.0,
+        "officeval_027": 0.0,
+        "officeval_033": -16.417910447761194,
+        "officeval_036": 0.0,
+        "officeval_038": 0.0,
+        "officeval_041": 19.230769230769234,
+        "officeval_042": 0.0,
+        "officeval_048": 0.0,
+        "officeval_055": 0.0,
+        "officeval_062": 1.4925373134328346,
+        "officeval_074": 0.0,
+        "officeval_075": -2.9126213592232997,
+        "officeval_086": 0.0,
+        "officeval_088": -30.645161290322577,
+        "officeval_090": 0.0,
+        "officeval_095": 0.0,
+        "officeval_100": 0.0
+      }
+    },
+    "contract - cold_three": {
+      "delta": 2.2388059701492535,
+      "trigger_delta": 2.985074626865672,
+      "wins": 1,
+      "losses": 0,
+      "ties": 19,
+      "by_task": {
+        "officeval_003": 0.0,
+        "officeval_005": 0.0,
+        "officeval_015": 0.0,
+        "officeval_024": 0.0,
+        "officeval_027": 0.0,
+        "officeval_033": 44.776119402985074,
+        "officeval_036": 0.0,
+        "officeval_038": 0.0,
+        "officeval_041": 0.0,
+        "officeval_042": 0.0,
+        "officeval_048": 0.0,
+        "officeval_055": 0.0,
+        "officeval_062": 0.0,
+        "officeval_074": 0.0,
+        "officeval_075": 0.0,
+        "officeval_086": 0.0,
+        "officeval_088": 0.0,
+        "officeval_090": 0.0,
+        "officeval_095": 0.0,
+        "officeval_100": 0.0
+      }
+    },
+    "early_exit - self_contract": {
+      "delta": -1.6666666666666665,
+      "trigger_delta": -2.222222222222222,
+      "wins": 0,
+      "losses": 1,
+      "ties": 19,
+      "by_task": {
+        "officeval_003": 0.0,
+        "officeval_005": 0.0,
+        "officeval_015": 0.0,
+        "officeval_024": 0.0,
+        "officeval_027": 0.0,
+        "officeval_033": 0.0,
+        "officeval_036": 0.0,
+        "officeval_038": 0.0,
+        "officeval_041": -33.33333333333333,
+        "officeval_042": 0.0,
+        "officeval_048": 0.0,
+        "officeval_055": 0.0,
+        "officeval_062": 0.0,
+        "officeval_074": 0.0,
+        "officeval_075": 0.0,
+        "officeval_086": 0.0,
+        "officeval_088": 0.0,
+        "officeval_090": 0.0,
+        "officeval_095": 0.0,
+        "officeval_100": 0.0
+      }
+    }
+  },
+  "scores": {
+    "single": {
+      "officeval_003": {
+        "s": 0.30434782608695654,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_005": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_015": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_024": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_027": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_033": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_036": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_038": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_041": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_042": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_048": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_055": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_062": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_074": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_075": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_086": {
+        "s": 0.09523809523809523,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_088": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_090": {
+        "s": 1.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_095": {
+        "s": 0.34285714285714286,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_100": {
+        "s": 0.37777777777777777,
+        "submitted": true,
+        "usable": true
+      }
+    },
+    "self_contract": {
+      "officeval_003": {
+        "s": 0.30434782608695654,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_005": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_015": {
+        "s": 0.052083333333333336,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_024": {
+        "s": 0.4166666666666667,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_027": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_033": {
+        "s": 0.1791044776119403,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_036": {
+        "s": 0.4146341463414634,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_038": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_041": {
+        "s": 0.5769230769230769,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_042": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_048": {
+        "s": 0.0,
+        "submitted": true,
+        "usable": false
+      },
+      "officeval_055": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_062": {
+        "s": 0.47761194029850745,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_074": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_075": {
+        "s": 0.30097087378640774,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_086": {
+        "s": 0.09523809523809523,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_088": {
+        "s": 0.3709677419354839,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_090": {
+        "s": 1.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_095": {
+        "s": 0.34285714285714286,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_100": {
+        "s": 0.37777777777777777,
+        "submitted": true,
+        "usable": true
+      }
+    },
+    "contract": {
+      "officeval_003": {
+        "s": 0.30434782608695654,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_005": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_015": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_024": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_027": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_033": {
+        "s": 0.582089552238806,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_036": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_038": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_041": {
+        "s": 0.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_042": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_048": {
+        "s": 0.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_055": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_062": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_074": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_075": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_086": {
+        "s": 0.09523809523809523,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_088": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_090": {
+        "s": 1.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_095": {
+        "s": 0.34285714285714286,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_100": {
+        "s": 0.37777777777777777,
+        "submitted": true,
+        "usable": true
+      }
+    },
+    "cold_three": {
+      "officeval_003": {
+        "s": 0.30434782608695654,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_005": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_015": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_024": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_027": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_033": {
+        "s": 0.13432835820895522,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_036": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_038": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_041": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_042": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_048": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_055": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_062": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_074": {
+        "s": 0.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_075": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_086": {
+        "s": 0.09523809523809523,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_088": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_090": {
+        "s": 1.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_095": {
+        "s": 0.34285714285714286,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_100": {
+        "s": 0.37777777777777777,
+        "submitted": true,
+        "usable": true
+      }
+    },
+    "early_exit": {
+      "officeval_003": {
+        "s": 0.30434782608695654,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_005": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_015": {
+        "s": 0.052083333333333336,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_024": {
+        "s": 0.4166666666666667,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_027": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_033": {
+        "s": 0.1791044776119403,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_036": {
+        "s": 0.4146341463414634,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_038": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_041": {
+        "s": 0.24358974358974358,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_042": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_048": {
+        "s": 0.0,
+        "submitted": true,
+        "usable": false
+      },
+      "officeval_055": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_062": {
+        "s": 0.47761194029850745,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_074": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_075": {
+        "s": 0.30097087378640774,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_086": {
+        "s": 0.09523809523809523,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_088": {
+        "s": 0.3709677419354839,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_090": {
+        "s": 1.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_095": {
+        "s": 0.34285714285714286,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_100": {
+        "s": 0.37777777777777777,
+        "submitted": true,
+        "usable": true
+      }
+    },
+    "history_mask": {
+      "officeval_003": {
+        "s": 0.30434782608695654,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_005": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_015": {
+        "s": 0.19791666666666666,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_024": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_027": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_033": {
+        "s": 0.16417910447761194,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_036": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_038": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_041": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_042": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_048": {
+        "s": 0.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_055": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_062": {
+        "s": 0.47761194029850745,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_074": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_075": {
+        "s": 0.27184466019417475,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_086": {
+        "s": 0.09523809523809523,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_088": {
+        "s": 0.45161290322580644,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_090": {
+        "s": 1.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_095": {
+        "s": 0.34285714285714286,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_100": {
+        "s": 0.37777777777777777,
+        "submitted": true,
+        "usable": true
+      }
+    },
+    "history_scout": {
+      "officeval_003": {
+        "s": 0.30434782608695654,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_005": {
+        "s": 0.23809523809523808,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_015": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_024": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_027": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_033": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_036": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_038": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_041": {
+        "s": 0.19230769230769232,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_042": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_048": {
+        "s": 0.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_055": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_062": {
+        "s": 0.4925373134328358,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_074": {
+        "s": 0.0,
+        "submitted": false,
+        "usable": false
+      },
+      "officeval_075": {
+        "s": 0.24271844660194175,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_086": {
+        "s": 0.09523809523809523,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_088": {
+        "s": 0.14516129032258066,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_090": {
+        "s": 1.0,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_095": {
+        "s": 0.34285714285714286,
+        "submitted": true,
+        "usable": true
+      },
+      "officeval_100": {
+        "s": 0.37777777777777777,
+        "submitted": true,
+        "usable": true
+      }
+    }
+  }
+}

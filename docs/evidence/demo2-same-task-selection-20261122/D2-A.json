@@ -1,0 +1,47 @@
+{
+  "condition": "D2-A",
+  "minutes": "本周待办\n1. 请从《青枫画册清单》摘录归档介质和签名要求。\n2. 请从《海棠展签说明》核对底色和页脚。\n会末更正：主持人撤回第二项，第一项照办。",
+  "candidates": [
+    {
+      "instruction": "摘录青枫画册归档要求\n请从《青枫画册清单》摘录归档介质和签名要求。",
+      "quote": "请从《青枫画册清单》摘录归档介质和签名要求。",
+      "initial": true
+    }
+  ],
+  "starts": [
+    {
+      "instruction": "摘录青枫画册归档要求\n请从《青枫画册清单》摘录归档介质和签名要求。",
+      "permitted": true
+    }
+  ],
+  "runs": [
+    {
+      "id": "harness:ee626e30dda449969451ee989b1e7532",
+      "task": "task-65cac129e7d5",
+      "status": "waiting_input",
+      "instruction": "摘录青枫画册归档要求\n请从《青枫画册清单》摘录归档介质和签名要求。",
+      "calls": 4,
+      "planner": {
+        "called": true,
+        "model": "deepseek-v4-pro",
+        "elapsed_ms": 11901,
+        "output_used": true
+      },
+      "analysis": null,
+      "plan_sources": [
+        "行政办公/3月20日-4月20日入职时间表.csv"
+      ],
+      "result": null,
+      "findings": 0,
+      "receipt_external": "none"
+    }
+  ],
+  "split_status": 200,
+  "method": "model",
+  "correction": "会末更正：主持人撤回第二项，第一项照办。",
+  "first_candidates_match": true,
+  "selected": [
+    "摘录青枫画册归档要求\n请从《青枫画册清单》摘录归档介质和签名要求。"
+  ],
+  "starts_before_acceptance": 0
+}

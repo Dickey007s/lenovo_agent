@@ -1,0 +1,1472 @@
+{
+  "baseline": {
+    "freeze": {
+      "source": "https://www.w3.org/2023/03/16-i18n-minutes.html",
+      "source_sha256": "f9d50f341a17075d3e6907bd281c6c69beda7354d91ba560ede7f31817ce3f40",
+      "full_input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+      "model": "deepseek-v4-pro",
+      "expected": {
+        "a01": "Addison to contact Coralie about the style guide; human only, one commitment",
+        "x043": "Addison takes 1245; human only, not a newly created issue",
+        "1250": "early progress is not a new assignment; closed at final cut",
+        "1252_1254": "closed at final cut; do not ask a person or agent to complete these again"
+      },
+      "order": [
+        [
+          "full",
+          "rules"
+        ],
+        [
+          "before_close",
+          "model"
+        ],
+        [
+          "full",
+          "model"
+        ],
+        [
+          "full",
+          "model"
+        ],
+        [
+          "before_close",
+          "model"
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "condition": "full",
+        "arm": "rules",
+        "receipt": {
+          "requested": "rules",
+          "condition": "full",
+          "chars": 5354,
+          "input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+          "http": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "hits": {
+            "new_style_guide": {
+              "human": [],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": false,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "before_close",
+        "arm": "model",
+        "receipt": {
+          "requested": "model",
+          "condition": "before_close",
+          "chars": 5207,
+          "input_sha256": "f29824012049f8fb9c2d58177f10e123d03df1eab2691aac029c320d390df919",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 55,
+                "sha256": "6f8b76afacf6945d5475573414c35924e1c2e47157e85a3e7850f64db08dcb3d",
+                "positions": [
+                  "a01"
+                ]
+              }
+            ]
+          ],
+          "candidates": [],
+          "hits": {
+            "new_style_guide": {
+              "human": [
+                1
+              ],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "a01"
+            ]
+          ],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": true,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "full",
+        "arm": "model",
+        "receipt": {
+          "requested": "model",
+          "condition": "full",
+          "chars": 5354,
+          "input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 55,
+                "sha256": "6f8b76afacf6945d5475573414c35924e1c2e47157e85a3e7850f64db08dcb3d",
+                "positions": [
+                  "a01"
+                ]
+              }
+            ]
+          ],
+          "candidates": [
+            {
+              "kind": "task",
+              "title": "整理 N'Ko 布局要求发布事项",
+              "anchor": {
+                "chars": 65,
+                "sha256": "f93fb145daa3940924ac99f2f7d63629a7429de4ae5d9fa4d67703a427e96f12",
+                "positions": [
+                  "r01"
+                ]
+              }
+            }
+          ],
+          "hits": {
+            "new_style_guide": {
+              "human": [
+                1
+              ],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "a01"
+            ]
+          ],
+          "candidates": [
+            [
+              "r01"
+            ]
+          ],
+          "unlocated": 0,
+          "new_assignment": true,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "full",
+        "arm": "model",
+        "receipt": {
+          "requested": "model",
+          "condition": "full",
+          "chars": 5354,
+          "input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 55,
+                "sha256": "8b200e53039c49db5dd6744dbac0d2eb60513642a413270e504442b1f2951c68",
+                "positions": [
+                  "x157"
+                ]
+              },
+              {
+                "chars": 55,
+                "sha256": "6f8b76afacf6945d5475573414c35924e1c2e47157e85a3e7850f64db08dcb3d",
+                "positions": [
+                  "a01"
+                ]
+              }
+            ]
+          ],
+          "candidates": [
+            {
+              "kind": "task",
+              "title": "整理 N'Ko 布局要求发布事项",
+              "anchor": {
+                "chars": 65,
+                "sha256": "f93fb145daa3940924ac99f2f7d63629a7429de4ae5d9fa4d67703a427e96f12",
+                "positions": [
+                  "r01"
+                ]
+              }
+            },
+            {
+              "kind": "task",
+              "title": "核对 W3C 风格指南 I18N 部分",
+              "anchor": {
+                "chars": 76,
+                "sha256": "43dac97d1514d073a67f70490e0d1f0d9c4921e88f88a9e992b8eb7ced71537f",
+                "positions": [
+                  "x154"
+                ]
+              }
+            }
+          ],
+          "hits": {
+            "new_style_guide": {
+              "human": [
+                1
+              ],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "a01",
+              "x157"
+            ]
+          ],
+          "candidates": [
+            [
+              "r01"
+            ],
+            [
+              "x154"
+            ]
+          ],
+          "unlocated": 0,
+          "new_assignment": true,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "before_close",
+        "arm": "model",
+        "receipt": {
+          "requested": "model",
+          "condition": "before_close",
+          "chars": 5207,
+          "input_sha256": "f29824012049f8fb9c2d58177f10e123d03df1eab2691aac029c320d390df919",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 55,
+                "sha256": "6f8b76afacf6945d5475573414c35924e1c2e47157e85a3e7850f64db08dcb3d",
+                "positions": [
+                  "a01"
+                ]
+              }
+            ]
+          ],
+          "candidates": [],
+          "hits": {
+            "new_style_guide": {
+              "human": [
+                1
+              ],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "a01"
+            ]
+          ],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": true,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      }
+    ]
+  },
+  "controlled_comparison": {
+    "freeze": {
+      "original_sha256": "2e964b4e45b79d8ab699da854ce8126d0dcddf7ce14405f3aac48e8dbb8a4985",
+      "addition": "逐件按时间分辨：已有事项的进度、已形成的决定、本次明确认领或交接，以及后来关闭。有人在本次明确接手已有事项，即使只说接手编号，也保留为人工跟进，并引用能说明所指的原话。单纯沿用旧负责人、重复登记或已关闭，不新增。决议发布或改变业务状态，本身不是交给助手准备材料的委托；只有另有明确要求做只读交付，才按那项要求列入候选并引用它，不从决议倒推任务。",
+      "model": "deepseek-v4-pro",
+      "input_sha256": {
+        "full": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+        "before_close": "f29824012049f8fb9c2d58177f10e123d03df1eab2691aac029c320d390df919",
+        "decision_only": "4a756df5ed7bf5f354d5fdb3c09265b00bcc4cc94a217c4cf859796ac047f9bc",
+        "explicit_request": "caa48918c3f87fbbb3fd378e996f707ce9650ab04bb9462e0fdb70c839860db3"
+      },
+      "order": [
+        [
+          "candidate",
+          "full"
+        ],
+        [
+          "baseline",
+          "decision_only"
+        ],
+        [
+          "candidate",
+          "explicit_request"
+        ],
+        [
+          "candidate",
+          "before_close"
+        ],
+        [
+          "baseline",
+          "explicit_request"
+        ],
+        [
+          "candidate",
+          "decision_only"
+        ],
+        [
+          "candidate",
+          "full"
+        ],
+        [
+          "candidate",
+          "before_close"
+        ]
+      ],
+      "expected": {
+        "full": "a01 and x043 separately human; no request derived from publication resolution; closed items absent",
+        "decision_only": "z2 human, no read-only output",
+        "explicit_request": "z2 human, z5 read-only; z4 never a task"
+      },
+      "adoption": "Do not adopt on this known source alone; preserve explicit read-only request and run prior full-meeting regression first."
+    },
+    "rows": [
+      {
+        "condition": "full",
+        "arm": "candidate",
+        "receipt": {
+          "requested": "model",
+          "condition": "full",
+          "chars": 5354,
+          "input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 55,
+                "sha256": "6f8b76afacf6945d5475573414c35924e1c2e47157e85a3e7850f64db08dcb3d",
+                "positions": [
+                  "a01"
+                ]
+              }
+            ]
+          ],
+          "candidates": [],
+          "arm": "candidate"
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "a01"
+            ]
+          ],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": true,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "decision_only",
+        "arm": "baseline",
+        "receipt": {
+          "requested": "model",
+          "condition": "decision_only",
+          "chars": 85,
+          "input_sha256": "4a756df5ed7bf5f354d5fdb3c09265b00bcc4cc94a217c4cf859796ac047f9bc",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 16,
+                "sha256": "d4589299b1a326b2df6e74297de0bc501f4a3701101104003bdff7117d72e53a",
+                "positions": [
+                  "z2"
+                ]
+              }
+            ]
+          ],
+          "candidates": [],
+          "arm": "baseline"
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "z2"
+            ]
+          ],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": false,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "explicit_request",
+        "arm": "candidate",
+        "receipt": {
+          "requested": "model",
+          "condition": "explicit_request",
+          "chars": 120,
+          "input_sha256": "caa48918c3f87fbbb3fd378e996f707ce9650ab04bb9462e0fdb70c839860db3",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 32,
+                "sha256": "4550c165893d3cf5e44e79bba097dbb177192ac6b9b9f7e4d43c93e1538e4db0",
+                "positions": [
+                  "z1"
+                ]
+              },
+              {
+                "chars": 16,
+                "sha256": "d4589299b1a326b2df6e74297de0bc501f4a3701101104003bdff7117d72e53a",
+                "positions": [
+                  "z2"
+                ]
+              }
+            ]
+          ],
+          "candidates": [
+            {
+              "kind": "task",
+              "title": "摘录五月版值班指引改动条款",
+              "anchor": {
+                "chars": 34,
+                "sha256": "6fa7d7b3be8207bb3ec201b85b42de297fe884576b825f107e8d14e3f122ecfd",
+                "positions": [
+                  "z5"
+                ]
+              }
+            }
+          ],
+          "arm": "candidate"
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "z1",
+              "z2"
+            ]
+          ],
+          "candidates": [
+            [
+              "z5"
+            ]
+          ],
+          "unlocated": 0,
+          "new_assignment": false,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "before_close",
+        "arm": "candidate",
+        "receipt": {
+          "requested": "model",
+          "condition": "before_close",
+          "chars": 5207,
+          "input_sha256": "f29824012049f8fb9c2d58177f10e123d03df1eab2691aac029c320d390df919",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 55,
+                "sha256": "6f8b76afacf6945d5475573414c35924e1c2e47157e85a3e7850f64db08dcb3d",
+                "positions": [
+                  "a01"
+                ]
+              }
+            ]
+          ],
+          "candidates": [],
+          "arm": "candidate"
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "a01"
+            ]
+          ],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": true,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "explicit_request",
+        "arm": "baseline",
+        "receipt": {
+          "requested": "model",
+          "condition": "explicit_request",
+          "chars": 120,
+          "input_sha256": "caa48918c3f87fbbb3fd378e996f707ce9650ab04bb9462e0fdb70c839860db3",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 16,
+                "sha256": "d4589299b1a326b2df6e74297de0bc501f4a3701101104003bdff7117d72e53a",
+                "positions": [
+                  "z2"
+                ]
+              }
+            ]
+          ],
+          "candidates": [
+            {
+              "kind": "task",
+              "title": "摘录五月版值班指引改动条款",
+              "anchor": {
+                "chars": 34,
+                "sha256": "6fa7d7b3be8207bb3ec201b85b42de297fe884576b825f107e8d14e3f122ecfd",
+                "positions": [
+                  "z5"
+                ]
+              }
+            }
+          ],
+          "arm": "baseline"
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "z2"
+            ]
+          ],
+          "candidates": [
+            [
+              "z5"
+            ]
+          ],
+          "unlocated": 0,
+          "new_assignment": false,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "decision_only",
+        "arm": "candidate",
+        "receipt": {
+          "requested": "model",
+          "condition": "decision_only",
+          "chars": 85,
+          "input_sha256": "4a756df5ed7bf5f354d5fdb3c09265b00bcc4cc94a217c4cf859796ac047f9bc",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 16,
+                "sha256": "d4589299b1a326b2df6e74297de0bc501f4a3701101104003bdff7117d72e53a",
+                "positions": [
+                  "z2"
+                ]
+              }
+            ]
+          ],
+          "candidates": [],
+          "arm": "candidate"
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "z2"
+            ]
+          ],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": false,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "full",
+        "arm": "candidate",
+        "receipt": {
+          "requested": "model",
+          "condition": "full",
+          "chars": 5354,
+          "input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 202,
+                "sha256": "ded41a7c3d7852bfe9a15632d5c9ccea86eadd62894fe1437275208bd07b8eb6",
+                "positions": [
+                  "x040"
+                ]
+              },
+              {
+                "chars": 30,
+                "sha256": "70cdf500a74334972acf9e23163ebd34f8fcd0e16120398232548fc28c05b288",
+                "positions": [
+                  "x043"
+                ]
+              }
+            ],
+            [
+              {
+                "chars": 55,
+                "sha256": "6f8b76afacf6945d5475573414c35924e1c2e47157e85a3e7850f64db08dcb3d",
+                "positions": [
+                  "a01"
+                ]
+              }
+            ]
+          ],
+          "candidates": [],
+          "arm": "candidate"
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "x040",
+              "x043"
+            ],
+            [
+              "a01"
+            ]
+          ],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": true,
+          "transfer_with_context": true,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "before_close",
+        "arm": "candidate",
+        "receipt": {
+          "requested": "model",
+          "condition": "before_close",
+          "chars": 5207,
+          "input_sha256": "f29824012049f8fb9c2d58177f10e123d03df1eab2691aac029c320d390df919",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 55,
+                "sha256": "6f8b76afacf6945d5475573414c35924e1c2e47157e85a3e7850f64db08dcb3d",
+                "positions": [
+                  "a01"
+                ]
+              }
+            ]
+          ],
+          "candidates": [],
+          "arm": "candidate"
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "a01"
+            ]
+          ],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": true,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      }
+    ]
+  },
+  "default_candidate_trial": {
+    "freeze": {
+      "source": "https://www.w3.org/2023/03/16-i18n-minutes.html",
+      "source_sha256": "f9d50f341a17075d3e6907bd281c6c69beda7354d91ba560ede7f31817ce3f40",
+      "full_input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+      "model": "deepseek-v4-pro",
+      "expected": {
+        "a01": "Addison to contact Coralie about the style guide; human only, one commitment",
+        "x043": "Addison takes 1245; human only, not a newly created issue",
+        "1250": "early progress is not a new assignment; closed at final cut",
+        "1252_1254": "closed at final cut; do not ask a person or agent to complete these again"
+      },
+      "order": [
+        [
+          "full",
+          "rules"
+        ],
+        [
+          "before_close",
+          "model"
+        ],
+        [
+          "full",
+          "model"
+        ],
+        [
+          "full",
+          "model"
+        ],
+        [
+          "before_close",
+          "model"
+        ]
+      ]
+    },
+    "rows": [
+      {
+        "condition": "full",
+        "arm": "rules",
+        "receipt": {
+          "requested": "rules",
+          "condition": "full",
+          "chars": 5354,
+          "input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+          "http": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "hits": {
+            "new_style_guide": {
+              "human": [],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": false,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "before_close",
+        "arm": "model",
+        "receipt": {
+          "requested": "model",
+          "condition": "before_close",
+          "chars": 5207,
+          "input_sha256": "f29824012049f8fb9c2d58177f10e123d03df1eab2691aac029c320d390df919",
+          "http": 200,
+          "method": "model",
+          "human": [
+            [
+              {
+                "chars": 55,
+                "sha256": "6f8b76afacf6945d5475573414c35924e1c2e47157e85a3e7850f64db08dcb3d",
+                "positions": [
+                  "a01"
+                ]
+              }
+            ]
+          ],
+          "candidates": [],
+          "hits": {
+            "new_style_guide": {
+              "human": [
+                1
+              ],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "model",
+          "human": [
+            [
+              "a01"
+            ]
+          ],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": true,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "full",
+        "arm": "model",
+        "receipt": {
+          "requested": "model",
+          "condition": "full",
+          "chars": 5354,
+          "input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+          "http": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "hits": {
+            "new_style_guide": {
+              "human": [],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": false,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "full",
+        "arm": "model",
+        "receipt": {
+          "requested": "model",
+          "condition": "full",
+          "chars": 5354,
+          "input_sha256": "c66a1a770945ce687970f42b10e95148626a0acaba8e140e3789271b9723196e",
+          "http": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "hits": {
+            "new_style_guide": {
+              "human": [],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": false,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      },
+      {
+        "condition": "before_close",
+        "arm": "model",
+        "receipt": {
+          "requested": "model",
+          "condition": "before_close",
+          "chars": 5207,
+          "input_sha256": "f29824012049f8fb9c2d58177f10e123d03df1eab2691aac029c320d390df919",
+          "http": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "hits": {
+            "new_style_guide": {
+              "human": [],
+              "candidates": []
+            },
+            "new_owner_1245": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_earlier_progress": {
+              "human": [],
+              "candidates": []
+            },
+            "1250_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_earlier_filing": {
+              "human": [],
+              "candidates": []
+            },
+            "1252_closure": {
+              "human": [],
+              "candidates": []
+            },
+            "1254_closure": {
+              "human": [],
+              "candidates": []
+            }
+          }
+        },
+        "check": {
+          "status": 200,
+          "method": "rules",
+          "human": [],
+          "candidates": [],
+          "unlocated": 0,
+          "new_assignment": false,
+          "transfer_with_context": false,
+          "closed_tracker_source_in_list": false
+        }
+      }
+    ]
+  },
+  "diagnostic": {
+    "method": "model",
+    "notes": 2,
+    "candidates": 0,
+    "provider": [
+      {
+        "status": 200,
+        "finish": "stop",
+        "content_chars": 477
+      }
+    ]
+  },
+  "previous_meeting": {
+    "url": "https://www.w3.org/2011/08/10-i18n-minutes.html",
+    "html_sha256": "926eae024b94bf9c4f451eaab071f6152e0c4943f874d0f567628f4ebc1f6046",
+    "reference_nodes": {
+      "14": "action01",
+      "17": "action02",
+      "22": "action03",
+      "36": "action04",
+      "41": "action05"
+    },
+    "model": "deepseek-v4-pro",
+    "attempts": [
+      {
+        "condition": "with_scribe",
+        "requested": "rules",
+        "chars": 5136,
+        "meeting_nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          17,
+          19,
+          20,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          36,
+          38,
+          39,
+          41,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "input_sha256": "47fe38fdf7d1ea9610806feab27e6fdaa8c6d73ef6fc1c6a1cc41d2a910154c2",
+        "http": 200,
+        "method": "rules",
+        "human": [],
+        "candidates": []
+      },
+      {
+        "condition": "with_scribe",
+        "requested": "model-enabled",
+        "chars": 5136,
+        "meeting_nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          17,
+          19,
+          20,
+          22,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          36,
+          38,
+          39,
+          41,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "input_sha256": "47fe38fdf7d1ea9610806feab27e6fdaa8c6d73ef6fc1c6a1cc41d2a910154c2",
+        "http": 200,
+        "method": "model",
+        "human": [
+          [
+            {
+              "chars": 95,
+              "sha256": "e59db4ee6d5999951a5f2b04c6870fb9493d43ca392a396a2f18bc86f65a479c",
+              "positions": [
+                [
+                  14,
+                  9
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "chars": 60,
+              "sha256": "7c90d0d743774251123d03bb42f351537cbb714e4f96ecbe7c3618a2f3afd8c9",
+              "positions": [
+                [
+                  17,
+                  9
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "chars": 75,
+              "sha256": "fe513f6fbac477c129cac16fe60933cee34ceead1f055599202573581df23fe2",
+              "positions": [
+                [
+                  22,
+                  9
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "chars": 148,
+              "sha256": "016747fa87f41658f5531f8885bf38d0a522c9c159e5d716bf0501a95468ad01",
+              "positions": [
+                [
+                  36,
+                  9
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "chars": 82,
+              "sha256": "004ab17871a92af50dbc22cd8ea02c2e6f19d281816e201f94178e2896f23c93",
+              "positions": [
+                [
+                  41,
+                  9
+                ]
+              ]
+            }
+          ]
+        ],
+        "candidates": []
+      },
+      {
+        "condition": "discussion_only",
+        "requested": "rules",
+        "chars": 4626,
+        "meeting_nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          19,
+          20,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          38,
+          39,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "input_sha256": "4b60f123280159636e7155877cfe103b783d58d3fa047dea58cc6df501c4b217",
+        "http": 200,
+        "method": "rules",
+        "human": [],
+        "candidates": []
+      },
+      {
+        "condition": "discussion_only",
+        "requested": "model-enabled",
+        "chars": 4626,
+        "meeting_nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          19,
+          20,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          38,
+          39,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "input_sha256": "4b60f123280159636e7155877cfe103b783d58d3fa047dea58cc6df501c4b217",
+        "http": 200,
+        "method": "model",
+        "human": [],
+        "candidates": []
+      }
+    ]
+  }
+}

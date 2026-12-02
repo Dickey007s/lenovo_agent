@@ -1,0 +1,316 @@
+{
+  "scope": "line_membership_not_semantic_completion",
+  "spec_sha256": "082b0c23adb200d2aa998cad109e2b1c8fc145cf934568a9f6c86c2e92ccd15d",
+  "rows": [
+    {
+      "case": "early-actions",
+      "requested": "rules",
+      "repeat": 1,
+      "http": 200,
+      "method": "rules",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 3,
+        "matching_lines": [],
+        "missing": [
+          "early:1",
+          "early:2",
+          "early:3"
+        ],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "early-actions",
+      "requested": "model-enabled",
+      "repeat": 1,
+      "http": 200,
+      "method": "model",
+      "todos": [
+        {
+          "title": "整理委派收益定义",
+          "instruction": "整理委派收益定义\n先出一页“委派收益定义”，说明并行深度、上下文隔离、复核分离各在什么条件下算有收益。",
+          "source_quote": "先出一页\"委派收益定义\"(并行深度、上下文隔离、复核分离各在什么条件下算有收益)。"
+        },
+        {
+          "title": "补充文献综述",
+          "instruction": "补充文献综述\n再补一份文献综述。",
+          "source_quote": "再补一份文献综述。"
+        },
+        {
+          "title": "核对阈值与定义对应关系",
+          "instruction": "核对阈值与定义对应关系\n代码里把阈值和这份定义对应起来，每次决策输出“命中了哪条”。",
+          "source_quote": "代码里把阈值和这份定义对应起来,每次决策输出\"命中了哪条\"。"
+        }
+      ],
+      "audit": {
+        "proposed": 3,
+        "distinct_expected": 3,
+        "expected": 3,
+        "matching_lines": [
+          "early:1",
+          "early:2",
+          "early:3"
+        ],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "early-actions",
+      "requested": "model-enabled",
+      "repeat": 2,
+      "http": 200,
+      "method": "model",
+      "todos": [
+        {
+          "title": "整理委派收益定义",
+          "instruction": "整理委派收益定义\n先出一页“委派收益定义”，说明并行深度、上下文隔离、复核分离各在什么条件下算有收益。",
+          "source_quote": "先出一页\"委派收益定义\"(并行深度、上下文隔离、复核分离各在什么条件下算有收益)。"
+        },
+        {
+          "title": "补充文献综述",
+          "instruction": "补充文献综述\n再补一份文献综述。",
+          "source_quote": "再补一份文献综述。"
+        },
+        {
+          "title": "核对阈值与定义对应关系",
+          "instruction": "核对阈值与定义对应关系\n代码里把阈值和这份定义对应起来，每次决策输出“命中了哪条”。",
+          "source_quote": "代码里把阈值和这份定义对应起来,每次决策输出\"命中了哪条\"。"
+        }
+      ],
+      "audit": {
+        "proposed": 3,
+        "distinct_expected": 3,
+        "expected": 3,
+        "matching_lines": [
+          "early:1",
+          "early:2",
+          "early:3"
+        ],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "early-actions",
+      "requested": "model-enabled",
+      "repeat": 3,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 3,
+        "matching_lines": [],
+        "missing": [
+          "early:1",
+          "early:2",
+          "early:3"
+        ],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-and-next",
+      "requested": "rules",
+      "repeat": 1,
+      "http": 200,
+      "method": "rules",
+      "todos": [
+        {
+          "title": "围绕人机共驾风险分级体系主线，完成 DEMO1 单任务人机协",
+          "instruction": "围绕人机共驾风险分级体系主线，完成 DEMO1 单任务人机协。\n围绕人机共驾风险分级体系主线，完成 DEMO1 单任务人机协作、DEMO2 多 Agent 多任务并行、DEMO3 风险分级 & 设计手册共 3 套交互方案构思，覆盖证据溯源协同、多智能体调度、人机权责管控三大方向。",
+          "source_quote": "围绕人机共驾风险分级体系主线，完成 DEMO1 单任务人机协作、DEMO2 多 Agent 多任务并行、DEMO3 风险分级 & 设计手册共 3 套交互方案构思，覆盖证据溯源协同、多智能体调度、人机权责管控三大方向。"
+        },
+        {
+          "title": "完成各方案业务场景梳理、交互逻辑设计、风险分级框架搭建",
+          "instruction": "完成各方案业务场景梳理、交互逻辑设计、风险分级框架搭建。\n完成各方案业务场景梳理、交互逻辑设计、风险分级框架搭建；方案包含基于证据溯源的单任务协同执行、任务树可视化多 Agent 并行编排、L0-L5 六级人机共驾风险管控体系，配套 D01-D14 共 14 条设计规则与业务案例库。\n\n**b) 下次会议重点**",
+          "source_quote": "完成各方案业务场景梳理、交互逻辑设计、风险分级框架搭建；方案包含基于证据溯源的单任务协同执行、任务树可视化多 Agent 并行编排、L0-L5 六级人机共驾风险管控体系，配套 D01-D14 共 14 条设计规则与业务案例库。\n\n**b) 下次会议重点**"
+        },
+        {
+          "title": "同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果",
+          "instruction": "同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果。\n同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果；",
+          "source_quote": "同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果；"
+        },
+        {
+          "title": "对齐各原型差异化竞争力，明确创新优势",
+          "instruction": "对齐各原型差异化竞争力，明确创新优势。\n对齐各原型差异化竞争力，明确创新优势；",
+          "source_quote": "对齐各原型差异化竞争力，明确创新优势；"
+        },
+        {
+          "title": "确定最终重点打磨原型清单，规划原型制作、验证",
+          "instruction": "确定最终重点打磨原型清单，规划原型制作、验证。",
+          "source_quote": "确定最终重点打磨原型清单，规划原型制作、验证。"
+        }
+      ],
+      "audit": {
+        "proposed": 5,
+        "distinct_expected": 3,
+        "expected": 3,
+        "matching_lines": [
+          "done:1",
+          null,
+          "next:1",
+          "next:2",
+          "next:3"
+        ],
+        "missing": [],
+        "nonagenda_candidates": 1,
+        "unlocated_candidates": 1
+      }
+    },
+    {
+      "case": "completed-and-next",
+      "requested": "model-enabled",
+      "repeat": 1,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 3,
+        "matching_lines": [],
+        "missing": [
+          "next:1",
+          "next:2",
+          "next:3"
+        ],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-and-next",
+      "requested": "model-enabled",
+      "repeat": 2,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 3,
+        "matching_lines": [],
+        "missing": [
+          "next:1",
+          "next:2",
+          "next:3"
+        ],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-and-next",
+      "requested": "model-enabled",
+      "repeat": 3,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 3,
+        "matching_lines": [],
+        "missing": [
+          "next:1",
+          "next:2",
+          "next:3"
+        ],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-only",
+      "requested": "rules",
+      "repeat": 1,
+      "http": 200,
+      "method": "rules",
+      "todos": [
+        {
+          "title": "围绕人机共驾风险分级体系主线，完成 DEMO1 单任务人机协",
+          "instruction": "围绕人机共驾风险分级体系主线，完成 DEMO1 单任务人机协。\n围绕人机共驾风险分级体系主线，完成 DEMO1 单任务人机协作、DEMO2 多 Agent 多任务并行、DEMO3 风险分级 & 设计手册共 3 套交互方案构思，覆盖证据溯源协同、多智能体调度、人机权责管控三大方向。",
+          "source_quote": "围绕人机共驾风险分级体系主线，完成 DEMO1 单任务人机协作、DEMO2 多 Agent 多任务并行、DEMO3 风险分级 & 设计手册共 3 套交互方案构思，覆盖证据溯源协同、多智能体调度、人机权责管控三大方向。"
+        },
+        {
+          "title": "完成各方案业务场景梳理、交互逻辑设计、风险分级框架搭建",
+          "instruction": "完成各方案业务场景梳理、交互逻辑设计、风险分级框架搭建。\n完成各方案业务场景梳理、交互逻辑设计、风险分级框架搭建；方案包含基于证据溯源的单任务协同执行、任务树可视化多 Agent 并行编排、L0-L5 六级人机共驾风险管控体系，配套 D01-D14 共 14 条设计规则与业务案例库。",
+          "source_quote": "完成各方案业务场景梳理、交互逻辑设计、风险分级框架搭建；方案包含基于证据溯源的单任务协同执行、任务树可视化多 Agent 并行编排、L0-L5 六级人机共驾风险管控体系，配套 D01-D14 共 14 条设计规则与业务案例库。"
+        }
+      ],
+      "audit": {
+        "proposed": 2,
+        "distinct_expected": 0,
+        "expected": 0,
+        "matching_lines": [
+          "done:1",
+          "done:2"
+        ],
+        "missing": [],
+        "nonagenda_candidates": 2,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-only",
+      "requested": "model-enabled",
+      "repeat": 1,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 0,
+        "matching_lines": [],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-only",
+      "requested": "model-enabled",
+      "repeat": 2,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 0,
+        "matching_lines": [],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-only",
+      "requested": "model-enabled",
+      "repeat": 3,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 0,
+        "matching_lines": [],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "scope": "one Chinese project; three dated excerpts, not three independent projects",
+  "selection": {
+    "population": [
+      "original/领文件末日",
+      "original/开标时间",
+      "original/参与方式",
+      "corrected/领文件末日",
+      "corrected/开标时间",
+      "corrected/参与方式",
+      "new_round/领文件末日",
+      "new_round/开标时间",
+      "new_round/参与方式"
+    ],
+    "ranking": [
+      "corrected/参与方式",
+      "corrected/开标时间",
+      "corrected/领文件末日",
+      "original/开标时间",
+      "original/参与方式",
+      "new_round/开标时间",
+      "new_round/领文件末日",
+      "new_round/参与方式",
+      "original/领文件末日"
+    ],
+    "disputed": [
+      "corrected/参与方式"
+    ],
+    "policy": [
+      "corrected/参与方式",
+      "corrected/开标时间"
+    ],
+    "random": [
+      "corrected/参与方式",
+      "corrected/开标时间"
+    ],
+    "displaced": 0,
+    "distinct": false
+  },
+  "labels": {
+    "original/领文件末日": "correct",
+    "original/开标时间": "correct",
+    "original/参与方式": "correct",
+    "corrected/领文件末日": "correct",
+    "corrected/开标时间": "correct",
+    "corrected/参与方式": "citation_only",
+    "new_round/领文件末日": "wrong_value",
+    "new_round/开标时间": "wrong_value",
+    "new_round/参与方式": "citation_only"
+  },
+  "unsupported_definite_values": 0,
+  "exact": {
+    "citation_only": {
+      "policy": "9/8",
+      "random": "4/9",
+      "difference": "49/72"
+    },
+    "correct": {
+      "policy": "5/8",
+      "random": "10/9",
+      "difference": "-35/72"
+    },
+    "wrong_value": {
+      "policy": "1/4",
+      "random": "4/9",
+      "difference": "-7/36"
+    }
+  },
+  "probability_same_with_shared_random_priority": "2/9",
+  "calls": 3,
+  "tokens": 2035,
+  "receipts_with_usage": 3,
+  "corrected_human_outcomes": null,
+  "admit_original_ab": false
+}

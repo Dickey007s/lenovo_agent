@@ -1,0 +1,475 @@
+{
+  "scope": "retrospective_task_only_legacy_score",
+  "historical_runs": [
+    "demo2-equal-calls-20261121T143547497784Z",
+    "demo2-cross-project-20261121T205840017790Z"
+  ],
+  "rounds": [
+    {
+      "n": 12,
+      "selected_isolated": 0,
+      "passed": 11,
+      "comparisons": {
+        "full_history": {
+          "saved": 0,
+          "lost": 0
+        },
+        "serial": {
+          "saved": 2,
+          "lost": 0
+        }
+      },
+      "possible_rescues_vs_primary": 0,
+      "records": [
+        {
+          "family": "equal:labels",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": false,
+          "routes": {
+            "full_history": false,
+            "serial": false,
+            "isolated": false
+          }
+        },
+        {
+          "family": "equal:labels",
+          "variant": 2,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "equal:loan",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "equal:loan",
+          "variant": 2,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": false
+          }
+        },
+        {
+          "family": "equal:archive",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "equal:archive",
+          "variant": 2,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": false,
+            "isolated": false
+          }
+        },
+        {
+          "family": "cross:样衣封样",
+          "variant": "near",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "cross:样衣封样",
+          "variant": "far",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "cross:字幕移交",
+          "variant": "near",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "cross:字幕移交",
+          "variant": "far",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "cross:巡检仪交接",
+          "variant": "near",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": false,
+            "isolated": false
+          }
+        },
+        {
+          "family": "cross:巡检仪交接",
+          "variant": "far",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": false
+          }
+        }
+      ],
+      "predictions": {
+        "equal:labels": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.16,
+          "review_gain": 0.63,
+          "coordination_cost": 0.235,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.095,
+          "benefit": 0.182,
+          "cost": 0.1573,
+          "net_score": 0.0247,
+          "blocked": true
+        },
+        "equal:loan": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.14,
+          "review_gain": 0.72,
+          "coordination_cost": 0.235,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.12,
+          "benefit": 0.193,
+          "cost": 0.166,
+          "net_score": 0.027,
+          "blocked": true
+        },
+        "equal:archive": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.14,
+          "review_gain": 0.64,
+          "coordination_cost": 0.27,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.165,
+          "benefit": 0.177,
+          "cost": 0.1958,
+          "net_score": -0.0188,
+          "blocked": true
+        },
+        "cross:样衣封样": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.18,
+          "review_gain": 0.72,
+          "coordination_cost": 0.235,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.07,
+          "benefit": 0.207,
+          "cost": 0.1485,
+          "net_score": 0.0585,
+          "blocked": true
+        },
+        "cross:字幕移交": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.28,
+          "review_gain": 0.48,
+          "coordination_cost": 0.27,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.165,
+          "benefit": 0.194,
+          "cost": 0.1958,
+          "net_score": -0.0018,
+          "blocked": true
+        },
+        "cross:巡检仪交接": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.28,
+          "review_gain": 0.48,
+          "coordination_cost": 0.27,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.165,
+          "benefit": 0.194,
+          "cost": 0.1958,
+          "net_score": -0.0018,
+          "blocked": false
+        }
+      },
+      "calls": 6,
+      "failures": 0,
+      "tokens": 3043
+    },
+    {
+      "n": 12,
+      "selected_isolated": 0,
+      "passed": 11,
+      "comparisons": {
+        "full_history": {
+          "saved": 0,
+          "lost": 0
+        },
+        "serial": {
+          "saved": 2,
+          "lost": 0
+        }
+      },
+      "possible_rescues_vs_primary": 0,
+      "records": [
+        {
+          "family": "equal:labels",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": false,
+          "routes": {
+            "full_history": false,
+            "serial": false,
+            "isolated": false
+          }
+        },
+        {
+          "family": "equal:labels",
+          "variant": 2,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "equal:loan",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "equal:loan",
+          "variant": 2,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": false
+          }
+        },
+        {
+          "family": "equal:archive",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "equal:archive",
+          "variant": 2,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": false,
+            "isolated": false
+          }
+        },
+        {
+          "family": "cross:样衣封样",
+          "variant": "near",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "cross:样衣封样",
+          "variant": "far",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "cross:字幕移交",
+          "variant": "near",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "cross:字幕移交",
+          "variant": "far",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "cross:巡检仪交接",
+          "variant": "near",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": false,
+            "isolated": false
+          }
+        },
+        {
+          "family": "cross:巡检仪交接",
+          "variant": "far",
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": false
+          }
+        }
+      ],
+      "predictions": {
+        "equal:labels": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.06,
+          "review_gain": 0.36,
+          "coordination_cost": 0.235,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.22,
+          "benefit": 0.093,
+          "cost": 0.201,
+          "net_score": -0.108,
+          "blocked": true
+        },
+        "equal:loan": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.14,
+          "review_gain": 0.72,
+          "coordination_cost": 0.235,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.12,
+          "benefit": 0.193,
+          "cost": 0.166,
+          "net_score": 0.027,
+          "blocked": true
+        },
+        "equal:archive": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.14,
+          "review_gain": 0.64,
+          "coordination_cost": 0.27,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.165,
+          "benefit": 0.177,
+          "cost": 0.1958,
+          "net_score": -0.0188,
+          "blocked": true
+        },
+        "cross:样衣封样": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.28,
+          "review_gain": 0.64,
+          "coordination_cost": 0.27,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.165,
+          "benefit": 0.226,
+          "cost": 0.1958,
+          "net_score": 0.0302,
+          "blocked": true
+        },
+        "cross:字幕移交": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.28,
+          "review_gain": 0.48,
+          "coordination_cost": 0.27,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.165,
+          "benefit": 0.194,
+          "cost": 0.1958,
+          "net_score": -0.0018,
+          "blocked": true
+        },
+        "cross:巡检仪交接": {
+          "route": "single_controller",
+          "parallel_gain": 0.0,
+          "isolation_gain": 0.08,
+          "review_gain": 0.56,
+          "coordination_cost": 0.27,
+          "cognitive_cost": 0.12,
+          "failure_cost": 0.14,
+          "benefit": 0.14,
+          "cost": 0.187,
+          "net_score": -0.047,
+          "blocked": false
+        }
+      },
+      "calls": 6,
+      "failures": 0,
+      "tokens": 3050
+    }
+  ]
+}

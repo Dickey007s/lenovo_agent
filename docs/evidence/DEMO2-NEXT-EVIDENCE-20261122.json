@@ -1,0 +1,394 @@
+{
+  "scope": "Finite research replay; one read is one authorized observation, not a model call or human time. Individual observations require explicit authority; do not split an unauthorized row. Open domains cannot certify values.",
+  "source_hashes": {
+    "demo-enterprise-data\\forte\\administration-001\\input\\3月20日-4月20日入职时间表.csv": "2f02cdcb8363d515f656a60a0fb8dff82e162fef4d0a93c39eef304e897ba21a",
+    "demo-enterprise-data\\forte\\administration-001\\input\\入职物资权限软件分配.pdf": "033d90e1aac8d3429d3c2cab5badf870b684fc5fa5c38e9a6dab9f59c3ef983d",
+    "demo-enterprise-data\\forte\\Finance-018\\input\\2026往来明细.xlsx": "4ee1f69d3346eea3b99660ab8a2efc946c93f00123ba83e121277bc7be66f4f3",
+    "docs\\reports\\office-task-story-20260914\\evidence\\onboarding-final\\入职资产匹配表.csv": "5375e9f97047e0303cd8da9604e0328c8d099ae541096495db21caabcd877078",
+    "docs\\reports\\office-task-story-20260914\\evidence\\onboarding-final\\receipt.json": "f63fce733d9a2509e6e6430129ce314e142c89b8c05fede95fb1a61990b56de2",
+    "docs\\evidence\\DEMO2-DEFAULT-PRESET-20261122.json": "323543652f63dab5934dfaeae8ef2be0c838c5cc09030d62b3b362d68e3c9773"
+  },
+  "results": {
+    "individual": {
+      "frontier": {
+        "0": {
+          "固定查项": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "order": []
+          },
+          "immediate": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          },
+          "ec2": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          },
+          "lookahead": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          }
+        },
+        "1": {
+          "固定查项": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "order": []
+          },
+          "immediate": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          },
+          "ec2": {
+            "guaranteed": 0,
+            "worst_reads": 1,
+            "first": "岗位"
+          },
+          "lookahead": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          }
+        },
+        "2": {
+          "固定查项": {
+            "guaranteed": 1,
+            "worst_reads": 2,
+            "order": [
+              "岗位",
+              "共享工位"
+            ]
+          },
+          "immediate": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          },
+          "ec2": {
+            "guaranteed": 1,
+            "worst_reads": 2,
+            "first": "岗位"
+          },
+          "lookahead": {
+            "guaranteed": 1,
+            "worst_reads": 2,
+            "first": "岗位"
+          }
+        },
+        "3": {
+          "固定查项": {
+            "guaranteed": 1,
+            "worst_reads": 2,
+            "order": [
+              "岗位",
+              "共享工位"
+            ]
+          },
+          "immediate": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          },
+          "ec2": {
+            "guaranteed": 2,
+            "worst_reads": 3,
+            "first": "岗位"
+          },
+          "lookahead": {
+            "guaranteed": 2,
+            "worst_reads": 3,
+            "first": "岗位"
+          }
+        },
+        "4": {
+          "固定查项": {
+            "guaranteed": 2,
+            "worst_reads": 4,
+            "order": [
+              "岗位",
+              "禁研发软件",
+              "禁设计软件",
+              "共享工位"
+            ]
+          },
+          "immediate": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          },
+          "ec2": {
+            "guaranteed": 2,
+            "worst_reads": 3,
+            "first": "岗位"
+          },
+          "lookahead": {
+            "guaranteed": 2,
+            "worst_reads": 3,
+            "first": "岗位"
+          }
+        }
+      },
+      "archived_rows": {
+        "R14": {
+          "visits": [
+            [
+              "岗位",
+              "研发"
+            ],
+            [
+              "禁研发软件",
+              true
+            ],
+            [
+              "共享工位",
+              false
+            ]
+          ],
+          "fields": {
+            "软件权限空间": [
+              "大象 IM",
+              "学城文档",
+              "Microsoft 365"
+            ],
+            "独立工位": "是"
+          }
+        },
+        "R17": {
+          "visits": [
+            [
+              "岗位",
+              "运营"
+            ]
+          ],
+          "fields": {
+            "软件权限空间": [
+              "大象 IM",
+              "学城文档",
+              "Microsoft 365"
+            ],
+            "独立工位": "否"
+          }
+        },
+        "R19": {
+          "visits": [
+            [
+              "岗位",
+              "设计"
+            ],
+            [
+              "禁设计软件",
+              true
+            ],
+            [
+              "共享工位",
+              true
+            ]
+          ],
+          "fields": {
+            "软件权限空间": [
+              "大象 IM",
+              "学城文档",
+              "Microsoft 365"
+            ],
+            "独立工位": "否"
+          }
+        }
+      }
+    },
+    "whole_row_allowed": {
+      "frontier": {
+        "0": {
+          "固定查项": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "order": []
+          },
+          "immediate": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          },
+          "ec2": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          },
+          "lookahead": {
+            "guaranteed": 0,
+            "worst_reads": 0,
+            "first": null
+          }
+        },
+        "1": {
+          "固定查项": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "order": [
+              "整行原文"
+            ]
+          },
+          "immediate": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          },
+          "ec2": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          },
+          "lookahead": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          }
+        },
+        "2": {
+          "固定查项": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "order": [
+              "整行原文"
+            ]
+          },
+          "immediate": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          },
+          "ec2": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          },
+          "lookahead": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          }
+        },
+        "3": {
+          "固定查项": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "order": [
+              "整行原文"
+            ]
+          },
+          "immediate": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          },
+          "ec2": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          },
+          "lookahead": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          }
+        },
+        "4": {
+          "固定查项": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "order": [
+              "整行原文"
+            ]
+          },
+          "immediate": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          },
+          "ec2": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          },
+          "lookahead": {
+            "guaranteed": 2,
+            "worst_reads": 1,
+            "first": "整行原文"
+          }
+        }
+      },
+      "archived_rows": {
+        "R14": {
+          "visits": [
+            [
+              "整行原文",
+              [
+                "研发",
+                false,
+                true,
+                false,
+                false
+              ]
+            ]
+          ],
+          "fields": {
+            "软件权限空间": [
+              "大象 IM",
+              "学城文档",
+              "Microsoft 365"
+            ],
+            "独立工位": "是"
+          }
+        },
+        "R17": {
+          "visits": [
+            [
+              "整行原文",
+              [
+                "运营",
+                false,
+                false,
+                false,
+                false
+              ]
+            ]
+          ],
+          "fields": {
+            "软件权限空间": [
+              "大象 IM",
+              "学城文档",
+              "Microsoft 365"
+            ],
+            "独立工位": "否"
+          }
+        },
+        "R19": {
+          "visits": [
+            [
+              "整行原文",
+              [
+                "设计",
+                false,
+                false,
+                true,
+                true
+              ]
+            ]
+          ],
+          "fields": {
+            "软件权限空间": [
+              "大象 IM",
+              "学城文档",
+              "Microsoft 365"
+            ],
+            "独立工位": "否"
+          }
+        }
+      }
+    }
+  }
+}

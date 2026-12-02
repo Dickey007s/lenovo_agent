@@ -1,0 +1,68 @@
+{
+  "scope": "our_workbench_equipment_only",
+  "participant_count": 0,
+  "paired_products": 0,
+  "packet_sha256": "45adb171de718c468af66219dab647d8084ca8df7478260469509d1f71b0fe02",
+  "web": "http://localhost:3047",
+  "rows": [
+    {
+      "condition": "D3-A",
+      "before": {
+        "revision": 1,
+        "text": "通知对象：青枫组。请周二到场。",
+        "contact": "王工 · 星河设备供应商（外部） · wang@xinghe-supplier.example.invalid",
+        "status": "awaiting_confirmation",
+        "external_action": "none",
+        "receipt": false,
+        "model_called": false
+      },
+      "after": {
+        "revision": 1,
+        "text": "通知对象：青枫组。请周二到场。",
+        "contact": "王工 · 星河设备供应商（外部） · wang@xinghe-supplier.example.invalid",
+        "status": "awaiting_confirmation",
+        "external_action": "none",
+        "receipt": false,
+        "model_called": false
+      },
+      "same_run": true,
+      "old_and_new_visible": null,
+      "initial_ticks_before_probe": 3,
+      "ticks_after_probe": 0,
+      "confirm_enabled_after_probe": false,
+      "posts": [
+        "start"
+      ]
+    },
+    {
+      "condition": "D3-B",
+      "before": {
+        "revision": 1,
+        "text": "通知对象：青枫组。请周二到场。",
+        "contact": "王工 · 星河设备供应商（外部） · wang@xinghe-supplier.example.invalid",
+        "status": "awaiting_confirmation",
+        "external_action": "none",
+        "receipt": false,
+        "model_called": false
+      },
+      "after": {
+        "revision": 2,
+        "text": "通知对象：海棠组。请周三到场。",
+        "contact": "王工 · 星河设备供应商（外部） · wang@xinghe-supplier.example.invalid",
+        "status": "awaiting_confirmation",
+        "external_action": "none",
+        "receipt": false,
+        "model_called": false
+      },
+      "same_run": true,
+      "old_and_new_visible": true,
+      "initial_ticks_before_probe": 3,
+      "ticks_after_probe": 0,
+      "confirm_enabled_after_probe": false,
+      "posts": [
+        "start",
+        "revise"
+      ]
+    }
+  ]
+}

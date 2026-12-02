@@ -1,0 +1,325 @@
+{
+  "url": "https://www.w3.org/2011/08/10-i18n-minutes.html",
+  "html_sha256": "926eae024b94bf9c4f451eaab071f6152e0c4943f874d0f567628f4ebc1f6046",
+  "reference_nodes": {
+    "14": "action01",
+    "17": "action02",
+    "22": "action03",
+    "36": "action04",
+    "41": "action05"
+  },
+  "model": "deepseek-v4-pro",
+  "attempts": [
+    {
+      "condition": "with_scribe",
+      "requested": "rules",
+      "chars": 5136,
+      "meeting_nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        17,
+        19,
+        20,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "input_sha256": "47fe38fdf7d1ea9610806feab27e6fdaa8c6d73ef6fc1c6a1cc41d2a910154c2",
+      "http": 200,
+      "method": "rules",
+      "human": [],
+      "candidates": []
+    },
+    {
+      "condition": "with_scribe",
+      "requested": "model-enabled",
+      "chars": 5136,
+      "meeting_nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        17,
+        19,
+        20,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        38,
+        39,
+        41,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "input_sha256": "47fe38fdf7d1ea9610806feab27e6fdaa8c6d73ef6fc1c6a1cc41d2a910154c2",
+      "http": 200,
+      "method": "model",
+      "human": [
+        [
+          {
+            "chars": 95,
+            "sha256": "e59db4ee6d5999951a5f2b04c6870fb9493d43ca392a396a2f18bc86f65a479c",
+            "positions": [
+              [
+                14,
+                9
+              ]
+            ]
+          },
+          {
+            "chars": 60,
+            "sha256": "7c90d0d743774251123d03bb42f351537cbb714e4f96ecbe7c3618a2f3afd8c9",
+            "positions": [
+              [
+                17,
+                9
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "chars": 75,
+            "sha256": "fe513f6fbac477c129cac16fe60933cee34ceead1f055599202573581df23fe2",
+            "positions": [
+              [
+                22,
+                9
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "chars": 82,
+            "sha256": "004ab17871a92af50dbc22cd8ea02c2e6f19d281816e201f94178e2896f23c93",
+            "positions": [
+              [
+                41,
+                9
+              ]
+            ]
+          }
+        ]
+      ],
+      "candidates": [
+        {
+          "kind": "task",
+          "title": "Dump charmod-norm 并加免责声明",
+          "anchor": {
+            "chars": 107,
+            "sha256": "2844db284d68f2388bd18bd3d3a1fc3598de232ac8f96335f1898b68e3f3ac55",
+            "positions": [
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "task",
+          "title": "charset 声明文章 512 改 1024",
+          "anchor": {
+            "chars": 53,
+            "sha256": "2ed45737ef3f75a7d7dbe4fb369a76bf593c09845dfc71bf3c941ef74f5715a8",
+            "positions": [
+              [
+                4,
+                0
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "condition": "discussion_only",
+      "requested": "rules",
+      "chars": 4626,
+      "meeting_nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        19,
+        20,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        38,
+        39,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "input_sha256": "4b60f123280159636e7155877cfe103b783d58d3fa047dea58cc6df501c4b217",
+      "http": 200,
+      "method": "rules",
+      "human": [],
+      "candidates": []
+    },
+    {
+      "condition": "discussion_only",
+      "requested": "model-enabled",
+      "chars": 4626,
+      "meeting_nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        19,
+        20,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        38,
+        39,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "input_sha256": "4b60f123280159636e7155877cfe103b783d58d3fa047dea58cc6df501c4b217",
+      "http": 200,
+      "method": "model",
+      "human": [],
+      "candidates": [
+        {
+          "kind": "task",
+          "title": "整理 charmod-norm 临时草案",
+          "anchor": {
+            "chars": 107,
+            "sha256": "2844db284d68f2388bd18bd3d3a1fc3598de232ac8f96335f1898b68e3f3ac55",
+            "positions": [
+              [
+                3,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "task",
+          "title": "核对 charset 声明文章数值",
+          "anchor": {
+            "chars": 53,
+            "sha256": "2ed45737ef3f75a7d7dbe4fb369a76bf593c09845dfc71bf3c941ef74f5715a8",
+            "positions": [
+              [
+                4,
+                0
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

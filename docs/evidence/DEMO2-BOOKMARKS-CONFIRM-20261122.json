@@ -1,0 +1,1539 @@
+{
+  "freeze": {
+    "revision": "83d7768c1f2b4dfeb091385d3dc7e239b8e5bb7e",
+    "code": "94c383e7a195ed8833c1e9fd06c01891f79ca5ee504428d73512b472af040858",
+    "dependency": "bac8e355ffc802f9a28ae4ad9a58b8767131a63f7d70c62b42035817e939ab9c",
+    "meetings": [
+      {
+        "doc": "Bed016",
+        "j": 1,
+        "ids": [
+          0,
+          90,
+          134,
+          159,
+          175,
+          193,
+          201,
+          208,
+          250,
+          290,
+          518,
+          692
+        ],
+        "source": "52bcacb86dcb21a2e87b1307f1cf7f15ed2c190643a624b3854abeef5a8c48c8",
+        "input_digest": "0d62d118a87bf53087a7f993d38f384765b876118db6646a5ae05575c4b25fe2"
+      },
+      {
+        "doc": "Bmr023",
+        "j": 0,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          35,
+          208,
+          293,
+          334
+        ],
+        "source": "55bc2c9b2c31d5c6156647899e9a1cdc40b72c73072c4dcb9c4a85db60fa9992",
+        "input_digest": "1ff156387cf14285df423a09777739aaa49fd0b150b252633d9075e0d9cd85fd"
+      },
+      {
+        "doc": "Bro027",
+        "j": 4,
+        "ids": [
+          250,
+          251,
+          252,
+          309,
+          431,
+          439,
+          865,
+          934,
+          935,
+          1015,
+          1025,
+          1040
+        ],
+        "source": "5a05d669f58270f23281144cd8583444ad0c1572c4359fc772eace7047470d95",
+        "input_digest": "5ce64d0d07d5bc8d71ee359efefc188a2a341912c996542835492f9e552fc4f9"
+      },
+      {
+        "doc": "ES2004d",
+        "j": 3,
+        "ids": [
+          12,
+          284,
+          400,
+          401,
+          403,
+          498,
+          511,
+          522,
+          528,
+          687,
+          690,
+          705
+        ],
+        "source": "0b9cdfd5dd1b9e042f26dba43a21d83affbf0d622065d34edaabc441376c51be",
+        "input_digest": "3ccde539ca0b28ae4d853c1ba8ad1806b9673cd4ba2f904e38756fa54395b6a1"
+      },
+      {
+        "doc": "ES2011d",
+        "j": 3,
+        "ids": [
+          1,
+          2,
+          3,
+          239,
+          248,
+          253,
+          254,
+          308,
+          338,
+          347,
+          371,
+          380
+        ],
+        "source": "158b9eda7e39dd9a502faaa99846ab93d3589b3e3b6c9015449324ceb4277a27",
+        "input_digest": "0973a7220da304453d8dd8ff24e29b8a5c0d4310c11473ad82809df650d86dd2"
+      },
+      {
+        "doc": "IS1003a",
+        "j": 1,
+        "ids": [
+          4,
+          28,
+          52,
+          54,
+          113,
+          120,
+          132,
+          142,
+          154,
+          157,
+          161,
+          280
+        ],
+        "source": "e844349eec3148b10ae9077977b6a9e9aa70d4b90deb63e9c9b3a33543d73744",
+        "input_digest": "cbf35f8880e5680f397f7305f4efe3f1b5129c6e29ae8035f7f6f280cbb5fa26"
+      },
+      {
+        "doc": "TS3004b",
+        "j": 1,
+        "ids": [
+          54,
+          64,
+          80,
+          84,
+          425,
+          520,
+          573,
+          576,
+          585,
+          591,
+          599,
+          613
+        ],
+        "source": "05ba9bee2410e9d20e0dbff59512325f5c9541715cadbda977705bbe3e5cb097",
+        "input_digest": "297f5840dab364a9c51d1460fc38989c05d3af25a6b3ca8f589e62ff0b0719d5"
+      },
+      {
+        "doc": "TS3011a",
+        "j": 0,
+        "ids": [
+          46,
+          50,
+          52,
+          102,
+          115,
+          131,
+          140,
+          151,
+          154,
+          176,
+          235,
+          248
+        ],
+        "source": "b9abaa50629fa6293da6fa7f05ce0adbbf1206a970e01c9f2a8c27def6f6ca1d",
+        "input_digest": "2138b57fc4481c86285b9d85d77f274c06208445999d8c0682511454aec5c8c3"
+      },
+      {
+        "doc": "education_4",
+        "j": 5,
+        "ids": [
+          34,
+          36,
+          41,
+          64,
+          138,
+          139,
+          161,
+          163,
+          200,
+          205,
+          211,
+          213
+        ],
+        "source": "d245c138f5de373a93b11dfa2b95466e8673fab29a717bc39e3d5a391b3822c8",
+        "input_digest": "db49dcf64247821f2cf4d8b4d6fc055f03b226a999b07abdb5090bee68337f82"
+      },
+      {
+        "doc": "education_9",
+        "j": 2,
+        "ids": [
+          10,
+          11,
+          14,
+          16,
+          18,
+          21,
+          22,
+          23,
+          25,
+          26,
+          45,
+          154
+        ],
+        "source": "b5d2c4e3574347a03da808c350a4566418a5e400a154212aedb956cd9e3c773d",
+        "input_digest": "3f7aa47a67c3ec449ca105a2e321a26c56844953b3900c5b794ddf2972f1fa6a"
+      }
+    ],
+    "model": "deepseek-v4-pro",
+    "order": "blind-first vs initial-first by document hash",
+    "primary": "same range-complete and zero-stray metric as discovery; all cases including invalid; paired by meeting",
+    "hypothesis": "consult only on two initial bookmarks; when both readers share any IDs keep exactly intersection; when disjoint use anonymous union judge. No fallback on invalid. Compare against initial alone, independent reader alone, own revisiting with same fusion, and unrestricted judge. Do not enable if no net gain vs stronger single prompt or if omissions increase."
+  },
+  "rows": [
+    {
+      "doc": "Bed016",
+      "j": 1,
+      "ids": [
+        0,
+        90,
+        134,
+        159,
+        175,
+        193,
+        201,
+        208,
+        250,
+        290,
+        518,
+        692
+      ],
+      "source": "52bcacb86dcb21a2e87b1307f1cf7f15ed2c190643a624b3854abeef5a8c48c8",
+      "input_digest": "0d62d118a87bf53087a7f993d38f384765b876118db6646a5ae05575c4b25fe2",
+      "answers": {
+        "standalone": [
+          159
+        ],
+        "single": [
+          159,
+          193
+        ],
+        "independent_free": [
+          159,
+          193
+        ],
+        "independent": [
+          159
+        ],
+        "own_free": [
+          159,
+          193
+        ],
+        "own": [
+          159,
+          193
+        ]
+      },
+      "paths": {
+        "standalone": [
+          "standalone"
+        ],
+        "single": [
+          "single"
+        ],
+        "independent_free": [
+          "single",
+          "standalone",
+          "independent_judge"
+        ],
+        "independent": [
+          "single",
+          "standalone"
+        ],
+        "own_free": [
+          "single",
+          "own_check"
+        ],
+        "own": [
+          "single",
+          "own_check"
+        ]
+      },
+      "calls": {
+        "standalone": {
+          "input_digest": "a4b29bcd077750d8a815df71038db0f063b1da911e6692fd88faefb95d5a3502",
+          "tokens": 1322,
+          "elapsed_ms": 1922
+        },
+        "single": {
+          "input_digest": "187c8adfb8da2b0959fce06227a4cf0eab9389265434e73c93031a7cb796bdb8",
+          "tokens": 1312,
+          "elapsed_ms": 1644
+        },
+        "independent_judge": {
+          "input_digest": "4792797435d32695334a8a4818b3cebc701ead9fd5e894d01132e23e843ed62b",
+          "tokens": 1337,
+          "elapsed_ms": 1301
+        },
+        "own_check": {
+          "input_digest": "1260d05e0f657f2a4d3bf938304f380e93cdd8f1d970011f8067ec64f68a6243",
+          "tokens": 1339,
+          "elapsed_ms": 1374
+        }
+      },
+      "active": true,
+      "ranges": [
+        [
+          176,
+          210
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "standalone": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "single": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "Bmr023",
+      "j": 0,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        35,
+        208,
+        293,
+        334
+      ],
+      "source": "55bc2c9b2c31d5c6156647899e9a1cdc40b72c73072c4dcb9c4a85db60fa9992",
+      "input_digest": "1ff156387cf14285df423a09777739aaa49fd0b150b252633d9075e0d9cd85fd",
+      "answers": {
+        "single": [
+          35,
+          208
+        ],
+        "standalone": [
+          35
+        ],
+        "independent_free": [
+          35
+        ],
+        "independent": [
+          35
+        ],
+        "own_free": [
+          35,
+          208
+        ],
+        "own": [
+          35,
+          208
+        ]
+      },
+      "paths": {
+        "single": [
+          "single"
+        ],
+        "standalone": [
+          "standalone"
+        ],
+        "independent_free": [
+          "single",
+          "standalone",
+          "independent_judge"
+        ],
+        "independent": [
+          "single",
+          "standalone"
+        ],
+        "own_free": [
+          "single",
+          "own_check"
+        ],
+        "own": [
+          "single",
+          "own_check"
+        ]
+      },
+      "calls": {
+        "single": {
+          "input_digest": "f7ac63120eb7c2014432d2cb52a1b6d2d2b31d0bc3698e23bfef68e4365c96b5",
+          "tokens": 958,
+          "elapsed_ms": 1901
+        },
+        "standalone": {
+          "input_digest": "06f28c41ff7f5788e9b4baee6b3393d66775a19f20e0f1cc1f0988c196e643fc",
+          "tokens": 968,
+          "elapsed_ms": 1407
+        },
+        "independent_judge": {
+          "input_digest": "c246b3eba8a3414d6516649c08411f4e8b64b9cfd5ec9c573ee2502be6e00150",
+          "tokens": 984,
+          "elapsed_ms": 1866
+        },
+        "own_check": {
+          "input_digest": "4eb5f007dec50b049d8a1ea4c69ae9a587a2bb82295e749093c887147f5d3a58",
+          "tokens": 981,
+          "elapsed_ms": 1268
+        }
+      },
+      "active": true,
+      "ranges": [
+        [
+          32,
+          35
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "standalone": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "Bro027",
+      "j": 4,
+      "ids": [
+        250,
+        251,
+        252,
+        309,
+        431,
+        439,
+        865,
+        934,
+        935,
+        1015,
+        1025,
+        1040
+      ],
+      "source": "5a05d669f58270f23281144cd8583444ad0c1572c4359fc772eace7047470d95",
+      "input_digest": "5ce64d0d07d5bc8d71ee359efefc188a2a341912c996542835492f9e552fc4f9",
+      "answers": {
+        "standalone": [
+          250
+        ],
+        "single": [
+          250
+        ],
+        "independent": [
+          250
+        ],
+        "independent_free": [
+          250
+        ],
+        "own": [
+          250
+        ],
+        "own_free": [
+          250
+        ]
+      },
+      "paths": {
+        "standalone": [
+          "standalone"
+        ],
+        "single": [
+          "single"
+        ],
+        "independent_free": [
+          "single"
+        ],
+        "independent": [
+          "single"
+        ],
+        "own_free": [
+          "single"
+        ],
+        "own": [
+          "single"
+        ]
+      },
+      "calls": {
+        "standalone": {
+          "input_digest": "08fef2f35b0b7c955f42656339503fea3139fdef463113299650d1cda91ffc2d",
+          "tokens": 1239,
+          "elapsed_ms": 1873
+        },
+        "single": {
+          "input_digest": "fadfcfd0a236dab65a3a71fbab5a9b5d531caa30f7f8616ebed1653776f1faa8",
+          "tokens": 1223,
+          "elapsed_ms": 1350
+        }
+      },
+      "active": false,
+      "ranges": [
+        [
+          251,
+          346
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "standalone": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "single": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "ES2004d",
+      "j": 3,
+      "ids": [
+        12,
+        284,
+        400,
+        401,
+        403,
+        498,
+        511,
+        522,
+        528,
+        687,
+        690,
+        705
+      ],
+      "source": "0b9cdfd5dd1b9e042f26dba43a21d83affbf0d622065d34edaabc441376c51be",
+      "input_digest": "3ccde539ca0b28ae4d853c1ba8ad1806b9673cd4ba2f904e38756fa54395b6a1",
+      "answers": {
+        "single": [
+          284,
+          687
+        ],
+        "standalone": [
+          400,
+          687
+        ],
+        "independent_free": [
+          284,
+          400
+        ],
+        "independent": [
+          687
+        ],
+        "own_free": [
+          284,
+          687
+        ],
+        "own": [
+          284,
+          687
+        ]
+      },
+      "paths": {
+        "single": [
+          "single"
+        ],
+        "standalone": [
+          "standalone"
+        ],
+        "independent_free": [
+          "single",
+          "standalone",
+          "independent_judge"
+        ],
+        "independent": [
+          "single",
+          "standalone"
+        ],
+        "own_free": [
+          "single",
+          "own_check"
+        ],
+        "own": [
+          "single",
+          "own_check"
+        ]
+      },
+      "calls": {
+        "single": {
+          "input_digest": "a2a84bc326077df10e7862705ba66f3a838970f569d3b8c4aeb78e3e9c9c24e0",
+          "tokens": 1130,
+          "elapsed_ms": 1292
+        },
+        "standalone": {
+          "input_digest": "36b87eaa8aa2d8339e5293261493f11516d8e11ea593d427773ebf679ab68991",
+          "tokens": 1147,
+          "elapsed_ms": 1895
+        },
+        "independent_judge": {
+          "input_digest": "f9f38c931e2cae07766239f2359af223ca5f8efce1b731aeb551203136942c5f",
+          "tokens": 1162,
+          "elapsed_ms": 1194
+        },
+        "own_check": {
+          "input_digest": "d1242b4b487616e534c5f1e17ef4b09a35b7719b5a3ac9bc617cbcca9b2fa20a",
+          "tokens": 1157,
+          "elapsed_ms": 1268
+        }
+      },
+      "active": true,
+      "ranges": [
+        [
+          335,
+          534
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 1,
+          "stray": 2,
+          "invalid": 0
+        },
+        "standalone": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": false,
+          "miss": 1,
+          "stray": 2,
+          "invalid": 0
+        },
+        "own": {
+          "pass": false,
+          "miss": 1,
+          "stray": 2,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "ES2011d",
+      "j": 3,
+      "ids": [
+        1,
+        2,
+        3,
+        239,
+        248,
+        253,
+        254,
+        308,
+        338,
+        347,
+        371,
+        380
+      ],
+      "source": "158b9eda7e39dd9a502faaa99846ab93d3589b3e3b6c9015449324ceb4277a27",
+      "input_digest": "0973a7220da304453d8dd8ff24e29b8a5c0d4310c11473ad82809df650d86dd2",
+      "answers": {
+        "single": [
+          347
+        ],
+        "standalone": [
+          347
+        ],
+        "independent": [
+          347
+        ],
+        "independent_free": [
+          347
+        ],
+        "own": [
+          347
+        ],
+        "own_free": [
+          347
+        ]
+      },
+      "paths": {
+        "single": [
+          "single"
+        ],
+        "standalone": [
+          "standalone"
+        ],
+        "independent_free": [
+          "single"
+        ],
+        "independent": [
+          "single"
+        ],
+        "own_free": [
+          "single"
+        ],
+        "own": [
+          "single"
+        ]
+      },
+      "calls": {
+        "single": {
+          "input_digest": "de14a39e29a7626ea9849374a4a36091adf1ca0f5815430ffc3009670b5580ef",
+          "tokens": 1070,
+          "elapsed_ms": 1824
+        },
+        "standalone": {
+          "input_digest": "bfd4cafa416ee4f69aefbc80f0c1651f2cc188edecbff048c405a1198e20d1a3",
+          "tokens": 1086,
+          "elapsed_ms": 1213
+        }
+      },
+      "active": false,
+      "ranges": [
+        [
+          239,
+          398
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "standalone": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "own": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "IS1003a",
+      "j": 1,
+      "ids": [
+        4,
+        28,
+        52,
+        54,
+        113,
+        120,
+        132,
+        142,
+        154,
+        157,
+        161,
+        280
+      ],
+      "source": "e844349eec3148b10ae9077977b6a9e9aa70d4b90deb63e9c9b3a33543d73744",
+      "input_digest": "cbf35f8880e5680f397f7305f4efe3f1b5129c6e29ae8035f7f6f280cbb5fa26",
+      "answers": {
+        "single": [
+          113,
+          120
+        ],
+        "standalone": [
+          113
+        ],
+        "independent_free": [
+          113
+        ],
+        "independent": [
+          113
+        ],
+        "own_free": [
+          113,
+          120
+        ],
+        "own": [
+          113,
+          120
+        ]
+      },
+      "paths": {
+        "single": [
+          "single"
+        ],
+        "standalone": [
+          "standalone"
+        ],
+        "independent_free": [
+          "single",
+          "standalone",
+          "independent_judge"
+        ],
+        "independent": [
+          "single",
+          "standalone"
+        ],
+        "own_free": [
+          "single",
+          "own_check"
+        ],
+        "own": [
+          "single",
+          "own_check"
+        ]
+      },
+      "calls": {
+        "single": {
+          "input_digest": "755fc7989925ec3cfe04c4e63b51a22619f03589decef1fcaa0c8ccef23ae3fe",
+          "tokens": 905,
+          "elapsed_ms": 1350
+        },
+        "standalone": {
+          "input_digest": "911d39fffbc0b3161ac0f803581916ce801bc55fc9a6f49e8cf444a36b171a73",
+          "tokens": 915,
+          "elapsed_ms": 1389
+        },
+        "independent_judge": {
+          "input_digest": "70c496e9fd68b2a8401d7215cde7258040d5c195b7b9674f84670d0e6cb0670c",
+          "tokens": 931,
+          "elapsed_ms": 1386
+        },
+        "own_check": {
+          "input_digest": "dcbc40c3dedbccf5228483b91845e1a0e9e00f73e5d75b01553d52b0824e3524",
+          "tokens": 927,
+          "elapsed_ms": 1524
+        }
+      },
+      "active": true,
+      "ranges": [
+        [
+          28,
+          30
+        ],
+        [
+          113,
+          121
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "standalone": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "own": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "TS3004b",
+      "j": 1,
+      "ids": [
+        54,
+        64,
+        80,
+        84,
+        425,
+        520,
+        573,
+        576,
+        585,
+        591,
+        599,
+        613
+      ],
+      "source": "05ba9bee2410e9d20e0dbff59512325f5c9541715cadbda977705bbe3e5cb097",
+      "input_digest": "297f5840dab364a9c51d1460fc38989c05d3af25a6b3ca8f589e62ff0b0719d5",
+      "answers": {
+        "single": [
+          84,
+          591
+        ],
+        "standalone": [
+          573,
+          591
+        ],
+        "independent_free": [
+          573
+        ],
+        "independent": [
+          591
+        ],
+        "own_free": [
+          84,
+          591
+        ],
+        "own": [
+          84,
+          591
+        ]
+      },
+      "paths": {
+        "single": [
+          "single"
+        ],
+        "standalone": [
+          "standalone"
+        ],
+        "independent_free": [
+          "single",
+          "standalone",
+          "independent_judge"
+        ],
+        "independent": [
+          "single",
+          "standalone"
+        ],
+        "own_free": [
+          "single",
+          "own_check"
+        ],
+        "own": [
+          "single",
+          "own_check"
+        ]
+      },
+      "calls": {
+        "single": {
+          "input_digest": "643b3e5b1763f9adee5fb368a28fc0b6a6db1ac085e8d0bcc0ff9280c019e82a",
+          "tokens": 1290,
+          "elapsed_ms": 1473
+        },
+        "standalone": {
+          "input_digest": "305336afd488664f65213d2d1a56d194edd784902dab7ccbffca81435f7a2063",
+          "tokens": 1303,
+          "elapsed_ms": 1298
+        },
+        "independent_judge": {
+          "input_digest": "602df0a823edc8bcb3d2660ffa2d9e00bcb1a18e231377dabe84d6958710b674",
+          "tokens": 1319,
+          "elapsed_ms": 1201
+        },
+        "own_check": {
+          "input_digest": "892b80f1369878d548cc4b1e17709169187f73483e184e1984a2da2861ea4685",
+          "tokens": 1317,
+          "elapsed_ms": 1733
+        }
+      },
+      "active": true,
+      "ranges": [
+        [
+          80,
+          91
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "standalone": {
+          "pass": false,
+          "miss": 1,
+          "stray": 2,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "TS3011a",
+      "j": 0,
+      "ids": [
+        46,
+        50,
+        52,
+        102,
+        115,
+        131,
+        140,
+        151,
+        154,
+        176,
+        235,
+        248
+      ],
+      "source": "b9abaa50629fa6293da6fa7f05ce0adbbf1206a970e01c9f2a8c27def6f6ca1d",
+      "input_digest": "2138b57fc4481c86285b9d85d77f274c06208445999d8c0682511454aec5c8c3",
+      "answers": {
+        "standalone": [
+          115,
+          151
+        ],
+        "single": [
+          115,
+          248
+        ],
+        "independent_free": [
+          115,
+          248
+        ],
+        "independent": [
+          115
+        ],
+        "own_free": [
+          115,
+          248
+        ],
+        "own": [
+          115,
+          248
+        ]
+      },
+      "paths": {
+        "standalone": [
+          "standalone"
+        ],
+        "single": [
+          "single"
+        ],
+        "independent_free": [
+          "single",
+          "standalone",
+          "independent_judge"
+        ],
+        "independent": [
+          "single",
+          "standalone"
+        ],
+        "own_free": [
+          "single",
+          "own_check"
+        ],
+        "own": [
+          "single",
+          "own_check"
+        ]
+      },
+      "calls": {
+        "standalone": {
+          "input_digest": "384f519747560e1d849c38d17e72ab9a1235f410dcf2fa602b705db4e16b858c",
+          "tokens": 1360,
+          "elapsed_ms": 1507
+        },
+        "single": {
+          "input_digest": "3bfa617f0978e4d2ee38fd627d4cd3ed51ffdf78e2cd20f0b969b55841590c46",
+          "tokens": 1347,
+          "elapsed_ms": 1318
+        },
+        "independent_judge": {
+          "input_digest": "8d62ae11550d26538554fb2e7b3965ec9e0b13dbe4428103cebac7bdf7c0d5f4",
+          "tokens": 1379,
+          "elapsed_ms": 1406
+        },
+        "own_check": {
+          "input_digest": "f3ff9ed427f43d73b3bd1b67f9c7aacd1707e14151ff193a9be7f00d818e4941",
+          "tokens": 1374,
+          "elapsed_ms": 1269
+        }
+      },
+      "active": true,
+      "ranges": [
+        [
+          107,
+          118
+        ],
+        [
+          137,
+          186
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "standalone": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "single": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "education_4",
+      "j": 5,
+      "ids": [
+        34,
+        36,
+        41,
+        64,
+        138,
+        139,
+        161,
+        163,
+        200,
+        205,
+        211,
+        213
+      ],
+      "source": "d245c138f5de373a93b11dfa2b95466e8673fab29a717bc39e3d5a391b3822c8",
+      "input_digest": "db49dcf64247821f2cf4d8b4d6fc055f03b226a999b07abdb5090bee68337f82",
+      "answers": {
+        "standalone": [
+          41
+        ],
+        "single": [
+          41
+        ],
+        "independent": [
+          41
+        ],
+        "independent_free": [
+          41
+        ],
+        "own": [
+          41
+        ],
+        "own_free": [
+          41
+        ]
+      },
+      "paths": {
+        "standalone": [
+          "standalone"
+        ],
+        "single": [
+          "single"
+        ],
+        "independent_free": [
+          "single"
+        ],
+        "independent": [
+          "single"
+        ],
+        "own_free": [
+          "single"
+        ],
+        "own": [
+          "single"
+        ]
+      },
+      "calls": {
+        "standalone": {
+          "input_digest": "0f4c8508505e1e2723f7bdbe6f4efc8122a0b474c4b6371422d56e64fcf00797",
+          "tokens": 2250,
+          "elapsed_ms": 1675
+        },
+        "single": {
+          "input_digest": "d8f88c1930ecd0f07671db3b65f33e34f5956961b7f49ab1a7fbf589cc2d1b11",
+          "tokens": 2238,
+          "elapsed_ms": 1228
+        }
+      },
+      "active": false,
+      "ranges": [
+        [
+          47,
+          47
+        ],
+        [
+          53,
+          53
+        ]
+      ],
+      "ceiling": false,
+      "score": {
+        "standalone": {
+          "pass": false,
+          "miss": 2,
+          "stray": 1,
+          "invalid": 0
+        },
+        "single": {
+          "pass": false,
+          "miss": 2,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": false,
+          "miss": 2,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": false,
+          "miss": 2,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own": {
+          "pass": false,
+          "miss": 2,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": false,
+          "miss": 2,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "education_9",
+      "j": 2,
+      "ids": [
+        10,
+        11,
+        14,
+        16,
+        18,
+        21,
+        22,
+        23,
+        25,
+        26,
+        45,
+        154
+      ],
+      "source": "b5d2c4e3574347a03da808c350a4566418a5e400a154212aedb956cd9e3c773d",
+      "input_digest": "3f7aa47a67c3ec449ca105a2e321a26c56844953b3900c5b794ddf2972f1fa6a",
+      "answers": {
+        "single": [
+          18,
+          23
+        ],
+        "standalone": [
+          18
+        ],
+        "independent_free": [
+          18
+        ],
+        "independent": [
+          18
+        ],
+        "own_free": [
+          18,
+          23
+        ],
+        "own": [
+          18,
+          23
+        ]
+      },
+      "paths": {
+        "single": [
+          "single"
+        ],
+        "standalone": [
+          "standalone"
+        ],
+        "independent_free": [
+          "single",
+          "standalone",
+          "independent_judge"
+        ],
+        "independent": [
+          "single",
+          "standalone"
+        ],
+        "own_free": [
+          "single",
+          "own_check"
+        ],
+        "own": [
+          "single",
+          "own_check"
+        ]
+      },
+      "calls": {
+        "single": {
+          "input_digest": "e5d13b9648ca27e0b257dcdcc00feaf06543b1fbe2272752f165f6be97d9b002",
+          "tokens": 2207,
+          "elapsed_ms": 1406
+        },
+        "standalone": {
+          "input_digest": "a08dd875626d171d916e2ba9314512ee563eae8e5d12442c753016a9b8c8296e",
+          "tokens": 2217,
+          "elapsed_ms": 1603
+        },
+        "independent_judge": {
+          "input_digest": "0bcdc0a511a5f03293aaa3f00cf5a15b450aabee9761f40dd3c295783dabcac6",
+          "tokens": 2233,
+          "elapsed_ms": 1840
+        },
+        "own_check": {
+          "input_digest": "489644877f7d9fad674c023a3ae5829d399e509d362df46b1c4da4aabbef985d",
+          "tokens": 2229,
+          "elapsed_ms": 1362
+        }
+      },
+      "active": true,
+      "ranges": [
+        [
+          21,
+          23
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "standalone": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent_free": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "independent": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own_free": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "own": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    }
+  ]
+}

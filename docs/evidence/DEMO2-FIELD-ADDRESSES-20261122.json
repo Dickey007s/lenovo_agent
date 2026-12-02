@@ -1,0 +1,91 @@
+{
+  "rows": [
+    {
+      "meeting": "IS1008a",
+      "spans": {
+        "A": [],
+        "B": []
+      },
+      "grade": {
+        "A": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "B": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      },
+      "receipt": {
+        "input_digest": "1cc3621c1bb65fbd776b315ba9cab95a4202f8f0eb3f1de3ab44a61049609395",
+        "tokens": 1773,
+        "elapsed_ms": 2973
+      },
+      "hash": "1dcdb228bc8c21438e4352330b0a73defa773377ffd1d22a92e70e39c177206f"
+    },
+    {
+      "meeting": "ES2013b",
+      "spans": {
+        "A": [],
+        "B": []
+      },
+      "grade": {
+        "A": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "B": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      },
+      "receipt": {
+        "input_digest": "0c1bd944df3426ee20b2e862828dedfd1fbab2ed267e0ebc9a1ad8669e4e8104",
+        "tokens": 2631,
+        "elapsed_ms": 3433
+      },
+      "hash": "cfc8fa6aac648ed2b3957fc75e1b4c9eebb3135b13ddf93a92469250637a6515"
+    },
+    {
+      "meeting": "IS1000c",
+      "spans": {
+        "A": [],
+        "B": []
+      },
+      "grade": {
+        "A": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "B": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      },
+      "receipt": {
+        "input_digest": "39d2b2880df724e9ede942eb5f62e1dd5ab7342829e4e66661a32cabcb506460",
+        "tokens": 2152,
+        "elapsed_ms": 3100
+      },
+      "hash": "6830cf90ceb5652297f2d34f23ab0d46418d11b54cb56de37321118cf9cc7923"
+    }
+  ]
+}

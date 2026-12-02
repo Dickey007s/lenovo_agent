@@ -1,0 +1,212 @@
+{
+  "scope": "offline counterfactual; role verified; exception note hidden; four-flag closed domain is an explicit research assumption only; policy PDF and three complete archived rows checked, not 48 independent cases",
+  "source_hashes": {
+    "demo-enterprise-data\\forte\\administration-001\\input\\3月20日-4月20日入职时间表.csv": "2f02cdcb8363d515f656a60a0fb8dff82e162fef4d0a93c39eef304e897ba21a",
+    "demo-enterprise-data\\forte\\administration-001\\input\\入职物资权限软件分配.pdf": "033d90e1aac8d3429d3c2cab5badf870b684fc5fa5c38e9a6dab9f59c3ef983d",
+    "demo-enterprise-data\\forte\\Finance-018\\input\\2026往来明细.xlsx": "4ee1f69d3346eea3b99660ab8a2efc946c93f00123ba83e121277bc7be66f4f3",
+    "docs\\reports\\office-task-story-20260914\\evidence\\onboarding-final\\入职资产匹配表.csv": "5375e9f97047e0303cd8da9604e0328c8d099ae541096495db21caabcd877078",
+    "docs\\reports\\office-task-story-20260914\\evidence\\onboarding-final\\receipt.json": "f63fce733d9a2509e6e6430129ce314e142c89b8c05fede95fb1a61990b56de2",
+    "docs\\evidence\\DEMO2-DEFAULT-PRESET-20261122.json": "323543652f63dab5934dfaeae8ef2be0c838c5cc09030d62b3b362d68e3c9773"
+  },
+  "records": {
+    "R14": {
+      "role": "研发",
+      "world_count": 16,
+      "hidden_note": {
+        "软件权限空间": {
+          "status": "needs_information",
+          "witness": [
+            {
+              "标准外设": false,
+              "禁研发软件": false,
+              "禁设计软件": false,
+              "共享工位": false,
+              "value": [
+                "大象 IM",
+                "学城文档",
+                "Microsoft 365",
+                "GitHub Enterprise",
+                "Linear",
+                "AWS Console",
+                "Sentry"
+              ]
+            },
+            {
+              "标准外设": false,
+              "禁研发软件": true,
+              "禁设计软件": false,
+              "共享工位": false,
+              "value": [
+                "大象 IM",
+                "学城文档",
+                "Microsoft 365"
+              ]
+            }
+          ],
+          "minimal_distinguishing_facts": [
+            [
+              "禁研发软件"
+            ]
+          ]
+        },
+        "独立工位": {
+          "status": "needs_information",
+          "witness": [
+            {
+              "标准外设": false,
+              "禁研发软件": false,
+              "禁设计软件": false,
+              "共享工位": false,
+              "value": "是"
+            },
+            {
+              "标准外设": false,
+              "禁研发软件": false,
+              "禁设计软件": false,
+              "共享工位": true,
+              "value": "否"
+            }
+          ],
+          "minimal_distinguishing_facts": [
+            [
+              "共享工位"
+            ]
+          ]
+        }
+      },
+      "unknown_domain": {
+        "软件权限空间": {
+          "status": "unknown_domain"
+        },
+        "独立工位": {
+          "status": "unknown_domain"
+        }
+      },
+      "guaranteed_new_fields": {
+        "标准外设": 0,
+        "禁研发软件": 1,
+        "禁设计软件": 0,
+        "共享工位": 1,
+        "整条备注": 2,
+        "仅重复相同资料": 0
+      }
+    },
+    "R17": {
+      "role": "运营",
+      "world_count": 16,
+      "hidden_note": {
+        "软件权限空间": {
+          "status": "invariant",
+          "value": [
+            "大象 IM",
+            "学城文档",
+            "Microsoft 365"
+          ],
+          "worlds": 16
+        },
+        "独立工位": {
+          "status": "invariant",
+          "value": "否",
+          "worlds": 16
+        }
+      },
+      "unknown_domain": {
+        "软件权限空间": {
+          "status": "unknown_domain"
+        },
+        "独立工位": {
+          "status": "unknown_domain"
+        }
+      },
+      "guaranteed_new_fields": {
+        "标准外设": 0,
+        "禁研发软件": 0,
+        "禁设计软件": 0,
+        "共享工位": 0,
+        "整条备注": 0,
+        "仅重复相同资料": 0
+      }
+    },
+    "R19": {
+      "role": "设计",
+      "world_count": 16,
+      "hidden_note": {
+        "软件权限空间": {
+          "status": "needs_information",
+          "witness": [
+            {
+              "标准外设": false,
+              "禁研发软件": false,
+              "禁设计软件": false,
+              "共享工位": false,
+              "value": [
+                "大象 IM",
+                "学城文档",
+                "Microsoft 365",
+                "Figma",
+                "Adobe Creative Cloud",
+                "蓝湖"
+              ]
+            },
+            {
+              "标准外设": false,
+              "禁研发软件": false,
+              "禁设计软件": true,
+              "共享工位": false,
+              "value": [
+                "大象 IM",
+                "学城文档",
+                "Microsoft 365"
+              ]
+            }
+          ],
+          "minimal_distinguishing_facts": [
+            [
+              "禁设计软件"
+            ]
+          ]
+        },
+        "独立工位": {
+          "status": "needs_information",
+          "witness": [
+            {
+              "标准外设": false,
+              "禁研发软件": false,
+              "禁设计软件": false,
+              "共享工位": false,
+              "value": "是"
+            },
+            {
+              "标准外设": false,
+              "禁研发软件": false,
+              "禁设计软件": false,
+              "共享工位": true,
+              "value": "否"
+            }
+          ],
+          "minimal_distinguishing_facts": [
+            [
+              "共享工位"
+            ]
+          ]
+        }
+      },
+      "unknown_domain": {
+        "软件权限空间": {
+          "status": "unknown_domain"
+        },
+        "独立工位": {
+          "status": "unknown_domain"
+        }
+      },
+      "guaranteed_new_fields": {
+        "标准外设": 0,
+        "禁研发软件": 0,
+        "禁设计软件": 1,
+        "共享工位": 1,
+        "整条备注": 2,
+        "仅重复相同资料": 0
+      }
+    }
+  }
+}

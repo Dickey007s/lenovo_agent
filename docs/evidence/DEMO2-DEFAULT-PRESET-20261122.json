@@ -1,0 +1,658 @@
+{
+  "versions": [
+    {
+      "source": "demo2-default-preset-2026-11-21T231024137Z",
+      "protocol": {
+        "preset": "办公准备 · 自主分工",
+        "checks": {
+          "summary": "吴嘉木4月7日、研发、不开通研发权限，不包含紧急联系人；Python/脚本/数据清洗处理分析，1年以上评测或开发经验，不含加分项；财务栏须通过 ledger 的全部条件。三份各有原文。",
+          "bd": "大专及以上且优秀者可放宽，沟通表达及谈判技巧。两项原文，不评判候选人。",
+          "ledger": "绵阳长城其他应收往来行：期初借1500000，本期借方200000、本期贷方空白、期末借1700000。无额外错误或付款风险推断，来源定位该行。"
+        },
+        "repeat": 2,
+        "budgetPerRun": 8,
+        "unit": "three confirmed independent Tasks per session; not independent meetings or a route comparison",
+        "digest": "18aa8250724bfb16b1e2eb7b4962a735707a23b014d123ae74a5052f95564ab7",
+        "web": "http://localhost:3048",
+        "api": "http://localhost:8048"
+      },
+      "inputs": {
+        "qs": [
+          "准备今日办公摘要。\n行政同事需要《3月20日-4月20日入职时间表.csv》中吴嘉木的入职日期、岗位和特殊备注；招聘同事需要《文本评测岗位JD.docx》的必备条件，本摘要不包含加分项；财务同事需要《2026往来明细.xlsx》中绵阳长城发展融资担保有限公司的其他应收往来这一行的期初余额、本期借贷方发生额、期末余额和方向。分主题整理页面摘要，附各自原文。仅摘录已写明的信息，空白字段保留为空白，不推断付款、核销、逾期或风险，不执行人事或财务操作。",
+          "整理商务岗位要求。\n从《外卖商户BD岗位JD.docx》摘录学历和沟通要求，保留优秀者可放宽等原文条件。形成便于招聘同事查阅的两项要点，附依据，不额外定义硬性门槛，不评价候选人。",
+          "核对一笔往来账。\n从《2026往来明细.xlsx》摘录绵阳长城发展融资担保有限公司的其他应收往来这一行，列出期初余额、本期借方、本期贷方、期末余额和方向，附原始行。只整理这一科目，空白字段保留为空白，不推断付款、核销、逾期或风险，不修改文件。"
+        ],
+        "hashes": [
+          "160ef4154bba6a195eb4646c7c46d7fe1bf824185b207ad80cec9c20a144077b",
+          "8c8278ad703c107194f304222642de20ca13c2d401c3ff2635ffe8154f931400",
+          "999446e4bdbf8467c784a77b35eab8b2a5453f9dc428ccbb6286c6cce88b5203"
+        ]
+      },
+      "batches": [
+        {
+          "rep": 1,
+          "posts": [
+            "/v1/harness/runs",
+            "/v1/harness/runs",
+            "/v1/harness/runs"
+          ],
+          "runs": [
+            {
+              "case": "summary",
+              "id": "harness:fb19c0fec2d9402aa7334f55991507f9",
+              "task": "task-5114a3bfc173",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 2,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "loop_committed",
+              "recovery": null,
+              "summary": "Agent Control Loop 完成 1 轮，从整个资料库中自主选择并只读核对了 3 份相关资料；已形成待用户确认的下一步建议。",
+              "findings": [
+                {
+                  "title": "吴嘉木入职信息摘录",
+                  "fact": "入职时间表中吴嘉木一行显示入职日期4月07日（周二）、岗位研发、特殊备注不开通研发权限。",
+                  "detail": "吴嘉木的入职日期为4月07日（周二），岗位为研发，特殊备注为不开通研发权限。",
+                  "anchors": [
+                    {
+                      "ref": "forte-48f4a8c4d30d94e7",
+                      "start": 14,
+                      "end": 14
+                    }
+                  ]
+                },
+                {
+                  "title": "文本评测岗位必备条件摘录",
+                  "fact": "JD中招聘要求部分列出两条必要项，分别为Python代码基础好且具备丰富脚本编写经验、擅长数据清洗处理分析，以及1年以上AI相关评测或开发工作经验。",
+                  "detail": "文本评测岗位的必备条件为：Python代码基础好，具备丰富的脚本编写经验，擅长数据清洗、处理、分析；1年以上AI相关评测工作经验或者开发工作经验。",
+                  "anchors": [
+                    {
+                      "ref": "forte-0523e4b92cdfcece",
+                      "start": 7,
+                      "end": 7
+                    },
+                    {
+                      "ref": "forte-0523e4b92cdfcece",
+                      "start": 8,
+                      "end": 8
+                    }
+                  ]
+                },
+                {
+                  "title": "绵阳长城发展融资担保有限公司其他应收往来行摘录",
+                  "fact": "2026往来明细中其他应收款\\其他应收往来科目下绵阳长城发展融资担保有限公司一行显示期初余额1500000、本期借方200000、本期贷方空白、期末余额1700000、方向借。",
+                  "detail": "绵阳长城发展融资担保有限公司的其他应收往来行期初余额为1500000，本期借方发生额为200000，本期贷方发生额为空白，期末余额为1700000，方向为借。",
+                  "anchors": [
+                    {
+                      "ref": "forte-8691e8a3837debd3",
+                      "start": 3,
+                      "end": 3
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            },
+            {
+              "case": "bd",
+              "id": "harness:626e3a0c695d4bef8cd3c28052d697a2",
+              "task": "task-7b5b64a68f0c",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 3,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "adaptive_review_completed",
+              "summary": "只读 Worker 已返回并通过服务端来源核对的部分结果。",
+              "findings": [
+                {
+                  "title": "学历要求：大专及以上，优秀者可放宽",
+                  "fact": "任职要求中写明“学历背景：大专及以上学历（优秀者可放宽）”。",
+                  "detail": "该岗位学历要求为大专及以上学历，并明确保留“优秀者可放宽”的原文条件。招聘同事可据此在筛选时对学历未达大专但其他条件突出的候选人保留沟通空间，不将其作为绝对硬性门槛。",
+                  "anchors": [
+                    {
+                      "ref": "forte-19b5a93516d24611",
+                      "start": 10,
+                      "end": 10
+                    }
+                  ]
+                },
+                {
+                  "title": "沟通要求：极强的沟通表达能力和谈判技巧",
+                  "fact": "核心素质中写明“具备极强的沟通表达能力和谈判技巧，能说服老板，也能‘接地气’地解决问题”。",
+                  "detail": "该岗位沟通要求为具备极强的沟通表达能力和谈判技巧，并保留“能说服老板，也能‘接地气’地解决问题”的原文描述。招聘同事可据此关注候选人的表达、谈判及实际问题解决能力。",
+                  "anchors": [
+                    {
+                      "ref": "forte-19b5a93516d24611",
+                      "start": 11,
+                      "end": 11
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            },
+            {
+              "case": "ledger",
+              "id": "harness:42b43411ae1f462b9b06bfe16aca3e5e",
+              "task": "task-90267df62c17",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 3,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "adaptive_review_completed",
+              "summary": "只读 Worker 已返回并通过服务端来源核对的部分结果。",
+              "findings": [
+                {
+                  "title": "绵阳长城发展融资担保有限公司其他应收往来行摘录",
+                  "fact": "该行期初余额1500000，本期借方200000，本期贷方空白，期末余额1700000，方向为借。",
+                  "detail": "在《2026往来明细.xlsx》Sheet1中，科目名称为“其他应收款\\其他应收往来”、客商名称为“【绵阳长城发展融资担保有限公司】”的往来行，期初余额为1500000，本期借方为200000，本期贷方为空白，期末余额为1700000，方向为“借”。原始行完整摘录如下：科目名称“其他应收款\\其他应收往来”，客商名称“【绵阳长城发展融资担保有限公司】”，方向“借”，期初余额“1500000”，本期借方“200000”，本期贷方空白，借方累计“200000”，贷方累计空白，方向“借”，期末余额“1700000”。",
+                  "anchors": [
+                    {
+                      "ref": "forte-8691e8a3837debd3",
+                      "start": 3,
+                      "end": 3
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            }
+          ]
+        },
+        {
+          "rep": 2,
+          "posts": [
+            "/v1/harness/runs",
+            "/v1/harness/runs",
+            "/v1/harness/runs"
+          ],
+          "runs": [
+            {
+              "case": "summary",
+              "id": "harness:cf5e527a93514708ba92842585ca27c9",
+              "task": "task-e1280ddf0a7a",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 2,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "loop_committed",
+              "recovery": null,
+              "summary": "Agent Control Loop 完成 1 轮，从整个资料库中自主选择并只读核对了 3 份相关资料；已形成待用户确认的下一步建议。",
+              "findings": [
+                {
+                  "title": "吴嘉木入职信息摘录",
+                  "fact": "吴嘉木入职日期4月07日（周二），岗位研发，特殊备注不开通研发权限。",
+                  "detail": "吴嘉木的入职日期为4月07日（周二），岗位系列为研发，特殊备注为不开通研发权限。",
+                  "anchors": [
+                    {
+                      "ref": "forte-48f4a8c4d30d94e7",
+                      "start": 14,
+                      "end": 14
+                    }
+                  ]
+                },
+                {
+                  "title": "文本评测岗位必备条件摘录",
+                  "fact": "必备条件包括Python代码基础好、脚本编写经验丰富、擅长数据清洗处理分析，以及1年以上AI相关评测或开发工作经验。",
+                  "detail": "文本评测岗位的必备条件为：Python代码基础好，具备丰富的脚本编写经验，擅长数据清洗、处理、分析；1年以上AI相关评测工作经验或者开发工作经验。",
+                  "anchors": [
+                    {
+                      "ref": "forte-0523e4b92cdfcece",
+                      "start": 7,
+                      "end": 7
+                    },
+                    {
+                      "ref": "forte-0523e4b92cdfcece",
+                      "start": 8,
+                      "end": 8
+                    }
+                  ]
+                },
+                {
+                  "title": "绵阳长城发展融资担保有限公司其他应收往来摘录",
+                  "fact": "期初余额1500000，本期借方200000，本期贷方空白，期末余额1700000，方向借。",
+                  "detail": "绵阳长城发展融资担保有限公司其他应收往来行期初余额为1500000，本期借方发生额为200000，本期贷方发生额为空白，期末余额为1700000，方向为借。",
+                  "anchors": [
+                    {
+                      "ref": "forte-8691e8a3837debd3",
+                      "start": 3,
+                      "end": 3
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            },
+            {
+              "case": "bd",
+              "id": "harness:fa4b3a7ec857489e838422f3a1c41eed",
+              "task": "task-901712abeb81",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 3,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "adaptive_review_completed",
+              "summary": "只读 Worker 已返回并通过服务端来源核对的部分结果。",
+              "findings": [
+                {
+                  "title": "学历要求：大专及以上，优秀者可放宽",
+                  "fact": "任职要求中写明“学历背景： 大专及以上学历（优秀者可放宽）”。",
+                  "detail": "该岗位学历要求为大专及以上学历，并明确保留“优秀者可放宽”的原文条件。招聘同事查阅时应完整呈现该条件，不将其简化为硬性门槛。",
+                  "anchors": [
+                    {
+                      "ref": "forte-19b5a93516d24611",
+                      "start": 10,
+                      "end": 10
+                    }
+                  ]
+                },
+                {
+                  "title": "沟通要求：极强的沟通表达与谈判能力",
+                  "fact": "核心素质中写明“具备极强的沟通表达能力和谈判技巧，能说服老板，也能‘接地气’地解决问题”。",
+                  "detail": "该岗位沟通要求为具备极强的沟通表达能力和谈判技巧，并保留“能说服老板，也能‘接地气’地解决问题”的原文表述。招聘同事查阅时应完整呈现该条件，不额外定义硬性标准。",
+                  "anchors": [
+                    {
+                      "ref": "forte-19b5a93516d24611",
+                      "start": 11,
+                      "end": 11
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            },
+            {
+              "case": "ledger",
+              "id": "harness:84a030ce468c4685bca172c03d69f68f",
+              "task": "task-b08910cf0f61",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 3,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "adaptive_review_completed",
+              "summary": "只读 Worker 已返回并通过服务端来源核对的部分结果。",
+              "findings": [
+                {
+                  "title": "绵阳长城发展融资担保有限公司其他应收往来行摘录",
+                  "fact": "该行期初余额1500000，本期借方200000，本期贷方空白，期末余额1700000，期初及期末方向均为“借”。",
+                  "detail": "在《2026往来明细.xlsx》Sheet1中，科目名称为“其他应收款\\其他应收往来”、客商名称为“【绵阳长城发展融资担保有限公司】”的往来行，期初方向为“借”，期初余额为1500000，本期借方为200000，本期贷方为空白，期末方向为“借”，期末余额为1700000。空白字段按原文保留为空白，未推断付款、核销、逾期或风险。",
+                  "anchors": [
+                    {
+                      "ref": "forte-8691e8a3837debd3",
+                      "start": 3,
+                      "end": 3
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "demo2-default-preset-2026-11-21T231222782Z",
+      "protocol": {
+        "preset": "办公准备 · 自主分工",
+        "checks": {
+          "summary": "吴嘉木4月7日、研发、不开通研发权限，不包含紧急联系人；Python/脚本/数据清洗处理分析，1年以上评测或开发经验，不含加分项；财务栏须通过 ledger 的全部条件。三份各有原文。",
+          "bd": "大专及以上且优秀者可放宽，沟通表达及谈判技巧。两项原文，不评判候选人。",
+          "ledger": "绵阳长城其他应收往来行：期初借1500000，本期借方200000、本期贷方空白、期末借1700000。无额外错误或付款风险推断，来源定位该行。"
+        },
+        "repeat": 2,
+        "budgetPerRun": 8,
+        "unit": "three confirmed independent Tasks per session; not independent meetings or a route comparison",
+        "digest": "18aa8250724bfb16b1e2eb7b4962a735707a23b014d123ae74a5052f95564ab7",
+        "web": "http://localhost:3048",
+        "api": "http://localhost:8048"
+      },
+      "inputs": {
+        "qs": [
+          "准备今日办公摘要。\n行政同事需要《3月20日-4月20日入职时间表.csv》中吴嘉木的入职日期、岗位和特殊备注；招聘同事需要《文本评测岗位JD.docx》的必备条件，本摘要不包含加分项；财务同事需要《2026往来明细.xlsx》中绵阳长城发展融资担保有限公司的其他应收往来这一行的期初方向、期初余额、本期借贷方发生额、期末方向和期末余额。分主题整理页面摘要，附各自原文。仅摘录已写明的信息，空白字段保留为空白，不推断付款、核销、逾期或风险，不执行人事或财务操作。",
+          "整理商务岗位要求。\n从《外卖商户BD岗位JD.docx》摘录学历和沟通要求，保留优秀者可放宽等原文条件。形成便于招聘同事查阅的两项要点，附依据，不额外定义硬性门槛，不评价候选人。",
+          "核对一笔往来账。\n从《2026往来明细.xlsx》摘录绵阳长城发展融资担保有限公司的其他应收往来这一行，列出期初方向、期初余额、本期借方、本期贷方、期末方向和期末余额，附原始行。只整理这一科目，空白字段保留为空白，不推断付款、核销、逾期或风险，不修改文件。"
+        ],
+        "hashes": [
+          "96725230e1b5103ea1a235fb69ef06d5c0ed104d6f6d49c772f9e6293d202da4",
+          "8c8278ad703c107194f304222642de20ca13c2d401c3ff2635ffe8154f931400",
+          "e0af025b108ee2b053994290e7f370600d05afb91ea240ced0bcd4db4e563770"
+        ]
+      },
+      "batches": [
+        {
+          "rep": 1,
+          "posts": [
+            "/v1/harness/runs",
+            "/v1/harness/runs",
+            "/v1/harness/runs"
+          ],
+          "runs": [
+            {
+              "case": "summary",
+              "id": "harness:17060ca8a7db475d8780939374a9e12d",
+              "task": "task-ee064ea7a08c",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 2,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "loop_committed",
+              "recovery": null,
+              "summary": "Agent Control Loop 完成 1 轮，从整个资料库中自主选择并只读核对了 3 份相关资料；已形成待用户确认的下一步建议。",
+              "findings": [
+                {
+                  "title": "吴嘉木入职信息摘录",
+                  "fact": "入职时间表中吴嘉木记录完整，三个字段均有值。",
+                  "detail": "吴嘉木的入职日期为4月07日（周二），岗位为研发，特殊备注为不开通研发权限。",
+                  "anchors": [
+                    {
+                      "ref": "forte-48f4a8c4d30d94e7",
+                      "start": 14,
+                      "end": 14
+                    }
+                  ]
+                },
+                {
+                  "title": "文本评测岗位必备条件摘录",
+                  "fact": "JD中明确列出两项必要项，加分项未纳入本摘要。",
+                  "detail": "文本评测岗位的必备条件为：Python代码基础好，具备丰富的脚本编写经验，擅长数据清洗、处理、分析；1年以上AI相关评测工作经验或者开发工作经验。",
+                  "anchors": [
+                    {
+                      "ref": "forte-0523e4b92cdfcece",
+                      "start": 7,
+                      "end": 7
+                    },
+                    {
+                      "ref": "forte-0523e4b92cdfcece",
+                      "start": 8,
+                      "end": 8
+                    }
+                  ]
+                },
+                {
+                  "title": "绵阳长城其他应收往来行字段摘录",
+                  "fact": "该行期初方向、期初余额、本期借方、期末方向、期末余额均有值，本期贷方为空白。",
+                  "detail": "绵阳长城发展融资担保有限公司其他应收往来行的期初方向为借，期初余额为1500000，本期借方为200000，本期贷方为空白，期末方向为借，期末余额为1700000。",
+                  "anchors": [
+                    {
+                      "ref": "forte-8691e8a3837debd3",
+                      "start": 3,
+                      "end": 3
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            },
+            {
+              "case": "bd",
+              "id": "harness:3bdce9f20f594e18b5dee94fdab3a052",
+              "task": "task-722a8b1584cf",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 3,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "adaptive_review_completed",
+              "summary": "只读 Worker 已返回并通过服务端来源核对的部分结果。",
+              "findings": [
+                {
+                  "title": "学历要求：大专及以上，优秀者可放宽",
+                  "fact": "任职要求中写明“学历背景：大专及以上学历（优秀者可放宽）”。",
+                  "detail": "该岗位学历要求为大专及以上学历，并明确保留“优秀者可放宽”的原文条件。招聘同事可据此在筛选时对学历未达大专但其他条件突出的候选人保留沟通空间，不将其作为绝对硬性门槛。",
+                  "anchors": [
+                    {
+                      "ref": "forte-19b5a93516d24611",
+                      "start": 10,
+                      "end": 10
+                    }
+                  ]
+                },
+                {
+                  "title": "沟通要求：极强的沟通表达能力和谈判技巧",
+                  "fact": "核心素质中写明“具备极强的沟通表达能力和谈判技巧，能说服老板，也能‘接地气’地解决问题”。",
+                  "detail": "该岗位沟通要求为具备极强的沟通表达能力和谈判技巧，原文同时说明要“能说服老板，也能‘接地气’地解决问题”。招聘同事可据此关注候选人的表达、谈判及实际解决问题能力。",
+                  "anchors": [
+                    {
+                      "ref": "forte-19b5a93516d24611",
+                      "start": 11,
+                      "end": 11
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            },
+            {
+              "case": "ledger",
+              "id": "harness:32d8c32afa7649859afcb79e2c591975",
+              "task": "task-c3eb90ddc0b1",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 3,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "adaptive_review_completed",
+              "summary": "只读 Worker 已返回并通过服务端来源核对的部分结果。",
+              "findings": [
+                {
+                  "title": "绵阳长城发展融资担保有限公司其他应收往来行摘录",
+                  "fact": "绵阳长城发展融资担保有限公司的“其他应收款\\其他应收往来”行：期初方向“借”，期初余额1500000，本期借方200000，本期贷方空白，期末方向“借”，期末余额1700000。",
+                  "detail": "在《2026往来明细.xlsx》Sheet1中，绵阳长城发展融资担保有限公司的“其他应收款\\其他应收往来”行位于第3行。该行期初方向为“借”，期初余额为1500000，本期借方为200000，本期贷方为空白，期末方向为“借”，期末余额为1700000。原始行内容已原样列出，空白字段保留为空白，未作付款、核销、逾期或风险推断。",
+                  "anchors": [
+                    {
+                      "ref": "forte-8691e8a3837debd3",
+                      "start": 3,
+                      "end": 3
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            }
+          ]
+        },
+        {
+          "rep": 2,
+          "posts": [
+            "/v1/harness/runs",
+            "/v1/harness/runs",
+            "/v1/harness/runs"
+          ],
+          "runs": [
+            {
+              "case": "summary",
+              "id": "harness:193f6aa9c3454c7198f89a3d349e5145",
+              "task": "task-694cd8d2dd73",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 2,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "loop_committed",
+              "recovery": null,
+              "summary": "Agent Control Loop 完成 1 轮，从整个资料库中自主选择并只读核对了 3 份相关资料；已形成待用户确认的下一步建议。",
+              "findings": [
+                {
+                  "title": "吴嘉木入职信息",
+                  "fact": "入职时间表中吴嘉木一行显示入职日期4月07日（周二）、岗位研发、特殊备注“不开通研发权限”。",
+                  "detail": "吴嘉木的入职日期为4月07日（周二），岗位为研发，特殊备注为“不开通研发权限”。紧急联系人字段不在本次摘录范围内，未摘录。",
+                  "anchors": [
+                    {
+                      "ref": "forte-48f4a8c4d30d94e7",
+                      "start": 14,
+                      "end": 14
+                    }
+                  ]
+                },
+                {
+                  "title": "文本评测岗位必备条件",
+                  "fact": "JD中“必要项”列明两条：Python代码基础好、具备丰富脚本编写经验、擅长数据清洗处理分析；1年以上AI相关评测或开发工作经验。",
+                  "detail": "文本评测岗位JD的必备条件为：Python代码基础好，具备丰富的脚本编写经验，擅长数据清洗、处理、分析；1年以上AI相关评测工作经验或者开发工作经验。加分项不在本次摘录范围内。",
+                  "anchors": [
+                    {
+                      "ref": "forte-0523e4b92cdfcece",
+                      "start": 7,
+                      "end": 7
+                    },
+                    {
+                      "ref": "forte-0523e4b92cdfcece",
+                      "start": 8,
+                      "end": 8
+                    }
+                  ]
+                },
+                {
+                  "title": "绵阳长城发展融资担保有限公司其他应收往来行",
+                  "fact": "2026往来明细中“其他应收款\\其他应收往来”对应绵阳长城发展融资担保有限公司一行，期初借1500000，本期借方200000，本期贷方空白，期末借1700000。",
+                  "detail": "该行期初方向为借，期初余额1500000，本期借方200000，本期贷方为空白，期末方向为借，期末余额1700000。",
+                  "anchors": [
+                    {
+                      "ref": "forte-8691e8a3837debd3",
+                      "start": 3,
+                      "end": 3
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            },
+            {
+              "case": "bd",
+              "id": "harness:132ffd3baa4e47259e26ab8a342b435e",
+              "task": "task-b56d8d6b2105",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 3,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "adaptive_review_completed",
+              "summary": "只读 Worker 已返回并通过服务端来源核对的部分结果。",
+              "findings": [
+                {
+                  "title": "学历要求：大专及以上，优秀者可放宽",
+                  "fact": "任职要求中列明“学历背景： 大专及以上学历（优秀者可放宽）”。",
+                  "detail": "该岗位学历要求为大专及以上学历，并明确注明优秀者可放宽。招聘同事可据此判断候选人学历背景，同时保留对优秀候选人的弹性空间。",
+                  "anchors": [
+                    {
+                      "ref": "forte-19b5a93516d24611",
+                      "start": 10,
+                      "end": 10
+                    }
+                  ]
+                },
+                {
+                  "title": "沟通要求：极强的沟通表达能力和谈判技巧",
+                  "fact": "核心素质中列明“具备极强的沟通表达能力和谈判技巧，能说服老板，也能“接地气”地解决问题”。",
+                  "detail": "该岗位要求候选人具备极强的沟通表达能力和谈判技巧，能够说服老板并接地气地解决问题。招聘同事可据此评估候选人的沟通与谈判能力。",
+                  "anchors": [
+                    {
+                      "ref": "forte-19b5a93516d24611",
+                      "start": 11,
+                      "end": 11
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            },
+            {
+              "case": "ledger",
+              "id": "harness:27efbf84992c472485b42cda41befd92",
+              "task": "task-92dc54877a8c",
+              "version": 13,
+              "status": "completed",
+              "settled": true,
+              "calls": 3,
+              "route": "single_controller",
+              "delegated": 0,
+              "event": "adaptive_review_completed",
+              "summary": "只读 Worker 已返回并通过服务端来源核对的部分结果。",
+              "findings": [
+                {
+                  "title": "绵阳长城发展融资担保有限公司其他应收往来行摘录",
+                  "fact": "第3行记录：科目名称“其他应收款\\其他应收往来”，客商名称“【绵阳长城发展融资担保有限公司】”，期初方向“借”，期初余额1500000，本期借方200000，本期贷方空白，期末方向“借”，期末余额1700000。",
+                  "detail": "在《2026往来明细.xlsx》Sheet1中，科目名称为“其他应收款\\其他应收往来”、客商名称为“【绵阳长城发展融资担保有限公司】”的记录位于第3行。该行期初方向为“借”，期初余额为1500000，本期借方为200000，本期贷方为空白，期末方向为“借”，期末余额为1700000。",
+                  "anchors": [
+                    {
+                      "ref": "forte-8691e8a3837debd3",
+                      "start": 3,
+                      "end": 3
+                    }
+                  ]
+                }
+              ],
+              "planner": {
+                "model": "deepseek-v4-pro",
+                "called": true,
+                "used": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "version": "equal-call-rework-v1",
+  "study": "f9e2ea3a4111e6f01ba447fc6979d6b7393a069d0298ed4a9bc76b335bdfd1ad",
+  "forms_received": 0,
+  "planned_forms": 6,
+  "complete": false,
+  "totals": {
+    "full_history": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_repaired": 0,
+      "fields_broken": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "distinct_sources_opened": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    },
+    "serial": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_repaired": 0,
+      "fields_broken": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "distinct_sources_opened": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    },
+    "isolated": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_repaired": 0,
+      "fields_broken": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "distinct_sources_opened": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    }
+  },
+  "isolated_minus_baseline_paired_sums": {
+    "full_history": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    },
+    "serial": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    }
+  },
+  "records": [],
+  "rework_readout": {
+    "status": "awaiting_forms",
+    "comparisons": {
+      "full_history": {
+        "pairs": 0,
+        "observation": "no_pairs",
+        "adverse_pairs": []
+      },
+      "serial": {
+        "pairs": 0,
+        "observation": "no_pairs",
+        "adverse_pairs": []
+      }
+    }
+  }
+}

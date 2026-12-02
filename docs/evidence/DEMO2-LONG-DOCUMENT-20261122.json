@@ -1,0 +1,966 @@
+{
+  "archive_sha256": "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a",
+  "model": "deepseek-v4-pro",
+  "cases": [
+    {
+      "paper": "1603.01514",
+      "qid": "111afb77cfbf4c98e0458606378fa63a0e965e36",
+      "chars": 24586,
+      "paragraphs": 54,
+      "source_digest": "c93a44e15db67569ae791d7a8fdb042a02760b5140e26788556d1258332181b6",
+      "answer": "no",
+      "alternatives": [
+        [
+          "P052"
+        ],
+        [
+          "P052"
+        ]
+      ],
+      "lexical_top_six": [
+        "P001",
+        "P008",
+        "P011",
+        "P016",
+        "P042",
+        "P052"
+      ]
+    },
+    {
+      "paper": "1604.08504",
+      "qid": "dac087e1328e65ca08f66d8b5307d6624bf3943f",
+      "chars": 15580,
+      "paragraphs": 33,
+      "source_digest": "41b32de1d83fc014ab706b716cb50c45076a32da5bc9e90a5f14de2da0126de1",
+      "answer": "no",
+      "alternatives": [
+        [
+          "P030"
+        ],
+        [
+          "P030"
+        ]
+      ],
+      "lexical_top_six": [
+        "P001",
+        "P004",
+        "P007",
+        "P008",
+        "P015",
+        "P032"
+      ]
+    },
+    {
+      "paper": "1605.03481",
+      "qid": "b85fc420eb2f77f6f14f375cc1fcc5155eb5c0a8",
+      "chars": 15989,
+      "paragraphs": 31,
+      "source_digest": "50c7c027968083c05a9fabb913218df67ca8b4caff3d2907317bcaa83893cee4",
+      "answer": "yes",
+      "alternatives": [
+        [
+          "P004"
+        ]
+      ],
+      "lexical_top_six": [
+        "P001",
+        "P002",
+        "P006",
+        "P025",
+        "P028",
+        "P030"
+      ]
+    },
+    {
+      "paper": "1608.01084",
+      "qid": "1f07e837574519f2b696f3d6fa3230af0b931e5d",
+      "chars": 26611,
+      "paragraphs": 62,
+      "source_digest": "1526ecde58c37fd816b14f62c7feb3d8b0a1fadf4695ce410ec77849f7b8075d",
+      "answer": "yes",
+      "alternatives": [
+        [
+          "P040"
+        ],
+        [
+          "P040"
+        ]
+      ],
+      "lexical_top_six": [
+        "P008",
+        "P012",
+        "P042",
+        "P048",
+        "P052",
+        "P058"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "paper": "1603.01514",
+      "qid": "111afb77cfbf4c98e0458606378fa63a0e965e36",
+      "arm": "direct",
+      "response": {
+        "answer": "no",
+        "refs": [
+          "P001",
+          "P039",
+          "P041",
+          "P052"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "7946caee70e4131744b28cc11bbc1816ba74198cbf398a1ccb3c9ca36b8adf58",
+          "tokens": 5848,
+          "elapsed_ms": 7929
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.4,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1603.01514",
+      "qid": "111afb77cfbf4c98e0458606378fa63a0e965e36",
+      "arm": "full_history",
+      "response": {
+        "answer": "no",
+        "refs": [
+          "P001",
+          "P039",
+          "P041",
+          "P052"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "7946caee70e4131744b28cc11bbc1816ba74198cbf398a1ccb3c9ca36b8adf58",
+          "tokens": 5848,
+          "elapsed_ms": 7929
+        },
+        {
+          "stage": "critique",
+          "input_digest": "684afd22d488024afba284be28339e52c453edbd1551d7ff97aa45f959c6c33e",
+          "tokens": 6037,
+          "elapsed_ms": 2868
+        },
+        {
+          "stage": "revision",
+          "input_digest": "a96af63547e0a9b64184711fc9b424eab5e4bb59f3ca76985023494f631ac17a",
+          "tokens": 6079,
+          "elapsed_ms": 1444
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.4,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1603.01514",
+      "qid": "111afb77cfbf4c98e0458606378fa63a0e965e36",
+      "arm": "serial",
+      "response": {
+        "answer": "no",
+        "refs": [
+          "P001",
+          "P039",
+          "P041",
+          "P052"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "e2cc35a4b73f27063cf477cc3998e2c617fb10ad1affa94fce891c93065f817e",
+          "tokens": 2604,
+          "elapsed_ms": 4731
+        },
+        {
+          "stage": "annex",
+          "input_digest": "04ffd1e5ce9a512ca3bec78c1670b8f7873c5b0d3843c41427a446f5260b7b1f",
+          "tokens": 3710,
+          "elapsed_ms": 6449
+        },
+        {
+          "stage": "merge",
+          "input_digest": "a3c6355d675429c4184fa4eb65b914f3ff213146c136151df8a53719ea18aaae",
+          "tokens": 6061,
+          "elapsed_ms": 7854
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.4,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1603.01514",
+      "qid": "111afb77cfbf4c98e0458606378fa63a0e965e36",
+      "arm": "isolated",
+      "response": {
+        "answer": "no",
+        "refs": [
+          "P001",
+          "P039",
+          "P041",
+          "P052"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "e2cc35a4b73f27063cf477cc3998e2c617fb10ad1affa94fce891c93065f817e",
+          "tokens": 2561,
+          "elapsed_ms": 4650
+        },
+        {
+          "stage": "annex",
+          "input_digest": "7803e3e8defa9222cb1988bbe092ec2e7b406a644c4933db3b67c77117e4117b",
+          "tokens": 3620,
+          "elapsed_ms": 6192
+        },
+        {
+          "stage": "merge",
+          "input_digest": "561f33c2c0006f1b0cdc7bec5b52a142fba96ecd26ac75623898a52d13eeefa4",
+          "tokens": 6024,
+          "elapsed_ms": 7862
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.4,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1603.01514",
+      "qid": "111afb77cfbf4c98e0458606378fa63a0e965e36",
+      "arm": "retrieved",
+      "sources": [
+        "P001",
+        "P008",
+        "P011",
+        "P016",
+        "P042",
+        "P052"
+      ],
+      "calls": [
+        {
+          "input_digest": "d16119b63b863baccbce47aa7106a566dd3a35cd4d7469eb248f9dc9932b2193",
+          "tokens": 1181,
+          "elapsed_ms": 2618
+        }
+      ],
+      "response": {
+        "answer": "no",
+        "refs": [
+          "P001",
+          "P052"
+        ]
+      },
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.6666666666666666,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1604.08504",
+      "qid": "dac087e1328e65ca08f66d8b5307d6624bf3943f",
+      "arm": "direct",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "ef1adc6e23c0434d71e5f7043f805d6a1a444191ac1e6efb0b7c06eb921457e2",
+          "tokens": 4076,
+          "elapsed_ms": 5352
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": false,
+        "citation_exact": false,
+        "complete_reference": false,
+        "best_paragraph_f1": 0.0,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1604.08504",
+      "qid": "dac087e1328e65ca08f66d8b5307d6624bf3943f",
+      "arm": "full_history",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "ef1adc6e23c0434d71e5f7043f805d6a1a444191ac1e6efb0b7c06eb921457e2",
+          "tokens": 4076,
+          "elapsed_ms": 5352
+        },
+        {
+          "stage": "critique",
+          "input_digest": "6528a70e379446f664af58c53612dd2f3eaa584c9b623b0d6c4d0a9fa2d92d03",
+          "tokens": 4037,
+          "elapsed_ms": 2323
+        },
+        {
+          "stage": "revision",
+          "input_digest": "d9335c584ace62b4b69f1d74bbcac3d9500dc9b3497cf43303f4ebe165bba6b3",
+          "tokens": 4178,
+          "elapsed_ms": 1543
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": false,
+        "citation_exact": false,
+        "complete_reference": false,
+        "best_paragraph_f1": 0.0,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1604.08504",
+      "qid": "dac087e1328e65ca08f66d8b5307d6624bf3943f",
+      "arm": "serial",
+      "response": {
+        "answer": "no",
+        "refs": [
+          "P030",
+          "P032"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "484ee5a66a6be8f074789080e216dc5f52bf30e478eecaf89bc02c3211e57871",
+          "tokens": 2191,
+          "elapsed_ms": 4412
+        },
+        {
+          "stage": "annex",
+          "input_digest": "8a5cd4531c2ca376c10a028f12092ff4758f4f5a5bc603e787f8d9513276207e",
+          "tokens": 2384,
+          "elapsed_ms": 4368
+        },
+        {
+          "stage": "merge",
+          "input_digest": "38abd34aea9631265c3543c69d424f42c762a0c53a3e9ae8bd0153c98baac73c",
+          "tokens": 4295,
+          "elapsed_ms": 5909
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.6666666666666666,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1604.08504",
+      "qid": "dac087e1328e65ca08f66d8b5307d6624bf3943f",
+      "arm": "isolated",
+      "response": {
+        "answer": "no",
+        "refs": [
+          "P001",
+          "P004",
+          "P005",
+          "P030",
+          "P032"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "484ee5a66a6be8f074789080e216dc5f52bf30e478eecaf89bc02c3211e57871",
+          "tokens": 2206,
+          "elapsed_ms": 4548
+        },
+        {
+          "stage": "annex",
+          "input_digest": "a377eb10bfce33cdaca9955d10021e20743e3a9a6730afbd47a7fff6aa7dd574",
+          "tokens": 2257,
+          "elapsed_ms": 4238
+        },
+        {
+          "stage": "merge",
+          "input_digest": "ac9b492d2433edbea3bfd4377f6e47cbe9ad6801889fb5b445909acdcc808f17",
+          "tokens": 4316,
+          "elapsed_ms": 5826
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.3333333333333333,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1604.08504",
+      "qid": "dac087e1328e65ca08f66d8b5307d6624bf3943f",
+      "arm": "retrieved",
+      "sources": [
+        "P001",
+        "P004",
+        "P007",
+        "P008",
+        "P015",
+        "P032"
+      ],
+      "calls": [
+        {
+          "input_digest": "514eb76b4919e4d6cc59a4641028d9010b3d1ccfbb74e000ca1f256c543959f2",
+          "tokens": 776,
+          "elapsed_ms": 1861
+        }
+      ],
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001"
+        ]
+      },
+      "score": {
+        "schema": true,
+        "answer_correct": false,
+        "citation_exact": false,
+        "complete_reference": false,
+        "best_paragraph_f1": 0.0,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1605.03481",
+      "qid": "b85fc420eb2f77f6f14f375cc1fcc5155eb5c0a8",
+      "arm": "direct",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001",
+          "P004"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "c949fe93b1d0699d72429ee331cc7a700d2b2673442d9c661b847375570c1b6d",
+          "tokens": 3934,
+          "elapsed_ms": 5933
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.6666666666666666,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1605.03481",
+      "qid": "b85fc420eb2f77f6f14f375cc1fcc5155eb5c0a8",
+      "arm": "full_history",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001",
+          "P004"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "c949fe93b1d0699d72429ee331cc7a700d2b2673442d9c661b847375570c1b6d",
+          "tokens": 3934,
+          "elapsed_ms": 5933
+        },
+        {
+          "stage": "critique",
+          "input_digest": "16529a3a2494227ef1cdca977e3492d14160355f7488db1979a0bc6d6207b64e",
+          "tokens": 4111,
+          "elapsed_ms": 2732
+        },
+        {
+          "stage": "revision",
+          "input_digest": "f7488b9ecf0f4534d37b4c86beae9a112ac14290b842c1f6e11fb0a2d03e5bf5",
+          "tokens": 4154,
+          "elapsed_ms": 1358
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.6666666666666666,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1605.03481",
+      "qid": "b85fc420eb2f77f6f14f375cc1fcc5155eb5c0a8",
+      "arm": "serial",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001",
+          "P004"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "666563f5cf2f928d8a4c76d2888041aedd6236e4ae9da179e50a62711ac76ab8",
+          "tokens": 2271,
+          "elapsed_ms": 4827
+        },
+        {
+          "stage": "annex",
+          "input_digest": "562df078e4a4ca37ce66b36b7ed492ee955a308873040a46cc85719ea2354d46",
+          "tokens": 2136,
+          "elapsed_ms": 3712
+        },
+        {
+          "stage": "merge",
+          "input_digest": "0c45d8d6f04ad0ad3d7af1af50b323c26c6ec3029f43c44c8ee690caf4670262",
+          "tokens": 4146,
+          "elapsed_ms": 6091
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.6666666666666666,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1605.03481",
+      "qid": "b85fc420eb2f77f6f14f375cc1fcc5155eb5c0a8",
+      "arm": "isolated",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001",
+          "P004"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "666563f5cf2f928d8a4c76d2888041aedd6236e4ae9da179e50a62711ac76ab8",
+          "tokens": 2293,
+          "elapsed_ms": 4633
+        },
+        {
+          "stage": "annex",
+          "input_digest": "acf18afb1fce56b5c6e2ab905569e401d9cd016f5336afa2e101eb5bcf50e926",
+          "tokens": 1979,
+          "elapsed_ms": 3486
+        },
+        {
+          "stage": "merge",
+          "input_digest": "50c9d38cfb52c0357cba3366946542227f449e2468ec666e8d255b3e690b73de",
+          "tokens": 4118,
+          "elapsed_ms": 5531
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.6666666666666666,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1605.03481",
+      "qid": "b85fc420eb2f77f6f14f375cc1fcc5155eb5c0a8",
+      "arm": "retrieved",
+      "sources": [
+        "P001",
+        "P002",
+        "P006",
+        "P025",
+        "P028",
+        "P030"
+      ],
+      "calls": [
+        {
+          "input_digest": "6200b65c0c515ce1bfcd8de8223ba300de800c8c49f62360dfd8e592f988f72e",
+          "tokens": 1016,
+          "elapsed_ms": 3887
+        }
+      ],
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001"
+        ]
+      },
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": false,
+        "best_paragraph_f1": 0.0,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1608.01084",
+      "qid": "1f07e837574519f2b696f3d6fa3230af0b931e5d",
+      "arm": "direct",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "f7b4c38a94752aa98a740541ff461bd9677f2415d5be880698e7c6ec26fdfdc6",
+          "tokens": 6555,
+          "elapsed_ms": 8012
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": false,
+        "best_paragraph_f1": 0.0,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1608.01084",
+      "qid": "1f07e837574519f2b696f3d6fa3230af0b931e5d",
+      "arm": "full_history",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "f7b4c38a94752aa98a740541ff461bd9677f2415d5be880698e7c6ec26fdfdc6",
+          "tokens": 6555,
+          "elapsed_ms": 8012
+        },
+        {
+          "stage": "critique",
+          "input_digest": "908612d536f1ad6de2308aba95bf8a1dd612ef15544b3986122f19ad7a0d3e45",
+          "tokens": 6656,
+          "elapsed_ms": 1882
+        },
+        {
+          "stage": "revision",
+          "input_digest": "d9e7d77cbaa6c564e6cab07289ff4d6b189142ab160aa246ecfa87651222ca28",
+          "tokens": 6698,
+          "elapsed_ms": 1383
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": false,
+        "best_paragraph_f1": 0.0,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1608.01084",
+      "qid": "1f07e837574519f2b696f3d6fa3230af0b931e5d",
+      "arm": "serial",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001",
+          "P040"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "a03cf16876bfb69a59d76c8a11fb7d854fa746d47429c2bf7e825d2afe511999",
+          "tokens": 3532,
+          "elapsed_ms": 5311
+        },
+        {
+          "stage": "annex",
+          "input_digest": "503d879ec2d15223410db01cc75c62395761271ccc1b4220e5a083f6cea7902f",
+          "tokens": 3367,
+          "elapsed_ms": 5284
+        },
+        {
+          "stage": "merge",
+          "input_digest": "462fb4300495c4adc74671cea08c751325500efbfb09308e33bc01b832c929e8",
+          "tokens": 6692,
+          "elapsed_ms": 9779
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": true,
+        "best_paragraph_f1": 0.6666666666666666,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1608.01084",
+      "qid": "1f07e837574519f2b696f3d6fa3230af0b931e5d",
+      "arm": "isolated",
+      "response": {
+        "answer": "yes",
+        "refs": [
+          "P001"
+        ]
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "a03cf16876bfb69a59d76c8a11fb7d854fa746d47429c2bf7e825d2afe511999",
+          "tokens": 3532,
+          "elapsed_ms": 5009
+        },
+        {
+          "stage": "annex",
+          "input_digest": "f1b9e228f74d1b96f3117cf710f10280cce3e2f058a8c7f5c6d9e466d003e176",
+          "tokens": 3308,
+          "elapsed_ms": 5712
+        },
+        {
+          "stage": "merge",
+          "input_digest": "2d81795ce039ece48398106cdec82c74466060daef03aae5517640bbf7115947",
+          "tokens": 6688,
+          "elapsed_ms": 8646
+        }
+      ],
+      "score": {
+        "schema": true,
+        "answer_correct": true,
+        "citation_exact": false,
+        "complete_reference": false,
+        "best_paragraph_f1": 0.0,
+        "handoff": false
+      }
+    },
+    {
+      "paper": "1608.01084",
+      "qid": "1f07e837574519f2b696f3d6fa3230af0b931e5d",
+      "arm": "retrieved",
+      "sources": [
+        "P008",
+        "P012",
+        "P042",
+        "P048",
+        "P052",
+        "P058"
+      ],
+      "calls": [
+        {
+          "input_digest": "b28d3080348c862f47e02d595e734e2937ad72a2c0fe5ca38089e930f5c696d8",
+          "tokens": 787,
+          "elapsed_ms": 3117
+        }
+      ],
+      "response": {
+        "answer": "unknown",
+        "refs": []
+      },
+      "score": {
+        "schema": true,
+        "answer_correct": false,
+        "citation_exact": false,
+        "complete_reference": false,
+        "best_paragraph_f1": 0.0,
+        "handoff": false
+      }
+    }
+  ],
+  "totals": {
+    "direct": {
+      "schema": 4,
+      "answer_correct": 3,
+      "citation_exact": 0,
+      "complete_reference": 2,
+      "handoff": 0,
+      "answer_and_covered": 2,
+      "mean_f1": 0.26666666666666666,
+      "calls": 4,
+      "tokens": 20413
+    },
+    "full_history": {
+      "schema": 4,
+      "answer_correct": 3,
+      "citation_exact": 0,
+      "complete_reference": 2,
+      "handoff": 0,
+      "answer_and_covered": 2,
+      "mean_f1": 0.26666666666666666,
+      "calls": 12,
+      "tokens": 62363
+    },
+    "serial": {
+      "schema": 4,
+      "answer_correct": 4,
+      "citation_exact": 0,
+      "complete_reference": 4,
+      "handoff": 0,
+      "answer_and_covered": 4,
+      "mean_f1": 0.6,
+      "calls": 12,
+      "tokens": 43389
+    },
+    "isolated": {
+      "schema": 4,
+      "answer_correct": 4,
+      "citation_exact": 0,
+      "complete_reference": 3,
+      "handoff": 0,
+      "answer_and_covered": 3,
+      "mean_f1": 0.35,
+      "calls": 12,
+      "tokens": 42902
+    },
+    "retrieved": {
+      "schema": 4,
+      "answer_correct": 2,
+      "citation_exact": 0,
+      "complete_reference": 1,
+      "handoff": 0,
+      "answer_and_covered": 1,
+      "mean_f1": 0.16666666666666666,
+      "calls": 4,
+      "tokens": 3760
+    }
+  },
+  "pairs": {
+    "direct": {
+      "handoff": {
+        "rescued": [],
+        "harmed": []
+      },
+      "answer_correct": {
+        "rescued": [
+          "1604.08504"
+        ],
+        "harmed": []
+      },
+      "answer_and_covered": {
+        "rescued": [
+          "1604.08504"
+        ],
+        "harmed": []
+      }
+    },
+    "full_history": {
+      "handoff": {
+        "rescued": [],
+        "harmed": []
+      },
+      "answer_correct": {
+        "rescued": [
+          "1604.08504"
+        ],
+        "harmed": []
+      },
+      "answer_and_covered": {
+        "rescued": [
+          "1604.08504"
+        ],
+        "harmed": []
+      }
+    },
+    "serial": {
+      "handoff": {
+        "rescued": [],
+        "harmed": []
+      },
+      "answer_correct": {
+        "rescued": [],
+        "harmed": []
+      },
+      "answer_and_covered": {
+        "rescued": [],
+        "harmed": [
+          "1608.01084"
+        ]
+      }
+    },
+    "retrieved": {
+      "handoff": {
+        "rescued": [],
+        "harmed": []
+      },
+      "answer_correct": {
+        "rescued": [
+          "1604.08504",
+          "1608.01084"
+        ],
+        "harmed": []
+      },
+      "answer_and_covered": {
+        "rescued": [
+          "1604.08504",
+          "1605.03481"
+        ],
+        "harmed": []
+      }
+    }
+  },
+  "calls_excluding_nested": 40
+}

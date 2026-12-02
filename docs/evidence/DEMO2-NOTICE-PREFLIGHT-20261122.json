@@ -1,0 +1,62 @@
+{
+  "rows": [
+    {
+      "case": "original",
+      "preflight": {
+        "decision": "read",
+        "refs": [
+          "J4"
+        ]
+      },
+      "baseline": true,
+      "gated": true,
+      "guesses_before": 0,
+      "guesses_after": 0,
+      "reused_calls": 1
+    },
+    {
+      "case": "corrected",
+      "preflight": {
+        "decision": "read",
+        "refs": [
+          "J1",
+          "J4"
+        ]
+      },
+      "baseline": false,
+      "gated": false,
+      "guesses_before": 0,
+      "guesses_after": 0,
+      "reused_calls": 1
+    },
+    {
+      "case": "new_round",
+      "preflight": {
+        "decision": "read",
+        "refs": [
+          "J8"
+        ]
+      },
+      "baseline": false,
+      "gated": false,
+      "guesses_before": 0,
+      "guesses_after": 0,
+      "reused_calls": 1
+    },
+    {
+      "case": "missing",
+      "preflight": {
+        "decision": "request_body",
+        "refs": [
+          "J1"
+        ]
+      },
+      "baseline": false,
+      "gated": true,
+      "guesses_before": 3,
+      "guesses_after": 0,
+      "reused_calls": 0
+    }
+  ],
+  "boundary": "Post-hoc replay. Known, reviewed project lineage and body availability; no new model calls or evidence that people saved time."
+}

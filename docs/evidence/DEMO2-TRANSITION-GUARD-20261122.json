@@ -1,0 +1,47 @@
+{
+  "scope": "post-hoc fault injection; not a live run or a semantic verifier",
+  "rows": {
+    "release_change": {
+      "original": {
+        "status": "anchors_match_only"
+      },
+      "swap_dates": {
+        "status": "check_fields",
+        "fields": [
+          "原计划",
+          "实际状态"
+        ]
+      },
+      "omit_new_source": {
+        "status": "check_fields",
+        "fields": [
+          "实际状态"
+        ]
+      },
+      "false_value_right_source": {
+        "status": "anchors_match_only"
+      }
+    },
+    "sprint_change": {
+      "original": {
+        "status": "anchors_match_only"
+      },
+      "swap_dates": {
+        "status": "check_fields",
+        "fields": [
+          "较早会议",
+          "后次会议"
+        ]
+      },
+      "omit_new_source": {
+        "status": "check_fields",
+        "fields": [
+          "后次会议"
+        ]
+      },
+      "false_value_right_source": {
+        "status": "anchors_match_only"
+      }
+    }
+  }
+}

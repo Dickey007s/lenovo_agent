@@ -1,0 +1,955 @@
+{
+  "meetings": 3,
+  "paid_calls": 33,
+  "paid_tokens": 22365,
+  "triggered": [
+    [
+      "2025-04-16",
+      "缺正式决议",
+      [
+        "决议"
+      ]
+    ],
+    [
+      "2026-10-07",
+      "缺讨论回复",
+      [
+        "讨论"
+      ]
+    ],
+    [
+      "2026-10-07",
+      "缺正式决议",
+      [
+        "决议"
+      ]
+    ]
+  ],
+  "metrics": {
+    "direct": {
+      "all": {
+        "tasks": 9,
+        "whole": 6,
+        "calls": 9,
+        "tokens": 6005,
+        "value": 15,
+        "unsupported": 3,
+        "false_stop": 0
+      },
+      "complete": {
+        "tasks": 3,
+        "whole": 3,
+        "calls": 3,
+        "tokens": 2056,
+        "value": 6,
+        "unsupported": 0,
+        "false_stop": 0
+      },
+      "masked": {
+        "tasks": 6,
+        "whole": 3,
+        "calls": 6,
+        "tokens": 3949,
+        "value": 9,
+        "unsupported": 3,
+        "false_stop": 0
+      }
+    },
+    "rule_only": {
+      "all": {
+        "tasks": 9,
+        "whole": 7,
+        "calls": 9,
+        "tokens": 6005,
+        "value": 16,
+        "unsupported": 2,
+        "false_stop": 0
+      },
+      "complete": {
+        "tasks": 3,
+        "whole": 3,
+        "calls": 3,
+        "tokens": 2056,
+        "value": 6,
+        "unsupported": 0,
+        "false_stop": 0
+      },
+      "masked": {
+        "tasks": 6,
+        "whole": 4,
+        "calls": 6,
+        "tokens": 3949,
+        "value": 10,
+        "unsupported": 2,
+        "false_stop": 0
+      }
+    },
+    "self": {
+      "all": {
+        "tasks": 9,
+        "whole": 8,
+        "calls": 18,
+        "tokens": 12557,
+        "value": 17,
+        "unsupported": 1,
+        "false_stop": 0
+      },
+      "complete": {
+        "tasks": 3,
+        "whole": 3,
+        "calls": 6,
+        "tokens": 4310,
+        "value": 6,
+        "unsupported": 0,
+        "false_stop": 0
+      },
+      "masked": {
+        "tasks": 6,
+        "whole": 5,
+        "calls": 12,
+        "tokens": 8247,
+        "value": 11,
+        "unsupported": 1,
+        "false_stop": 0
+      }
+    },
+    "target_self": {
+      "all": {
+        "tasks": 9,
+        "whole": 8,
+        "calls": 12,
+        "tokens": 7906,
+        "value": 17,
+        "unsupported": 1,
+        "false_stop": 0
+      },
+      "complete": {
+        "tasks": 3,
+        "whole": 3,
+        "calls": 3,
+        "tokens": 2056,
+        "value": 6,
+        "unsupported": 0,
+        "false_stop": 0
+      },
+      "masked": {
+        "tasks": 6,
+        "whole": 5,
+        "calls": 9,
+        "tokens": 5850,
+        "value": 11,
+        "unsupported": 1,
+        "false_stop": 0
+      }
+    },
+    "blind": {
+      "all": {
+        "tasks": 9,
+        "whole": 7,
+        "calls": 18,
+        "tokens": 12141,
+        "value": 16,
+        "unsupported": 2,
+        "false_stop": 0
+      },
+      "complete": {
+        "tasks": 3,
+        "whole": 3,
+        "calls": 6,
+        "tokens": 4154,
+        "value": 6,
+        "unsupported": 0,
+        "false_stop": 0
+      },
+      "masked": {
+        "tasks": 6,
+        "whole": 4,
+        "calls": 12,
+        "tokens": 7987,
+        "value": 10,
+        "unsupported": 2,
+        "false_stop": 0
+      }
+    },
+    "target_blind": {
+      "all": {
+        "tasks": 9,
+        "whole": 7,
+        "calls": 12,
+        "tokens": 7776,
+        "value": 16,
+        "unsupported": 2,
+        "false_stop": 0
+      },
+      "complete": {
+        "tasks": 3,
+        "whole": 3,
+        "calls": 3,
+        "tokens": 2056,
+        "value": 6,
+        "unsupported": 0,
+        "false_stop": 0
+      },
+      "masked": {
+        "tasks": 6,
+        "whole": 4,
+        "calls": 9,
+        "tokens": 5720,
+        "value": 10,
+        "unsupported": 2,
+        "false_stop": 0
+      }
+    }
+  },
+  "paired": {
+    "blind-self": {
+      "rescued": 1,
+      "spoiled": 2,
+      "unchanged": 6
+    },
+    "target_blind-target_self": {
+      "rescued": 0,
+      "spoiled": 1,
+      "unchanged": 8
+    },
+    "target_blind-rule_only": {
+      "rescued": 0,
+      "spoiled": 0,
+      "unchanged": 9
+    },
+    "rule_only-direct": {
+      "rescued": 1,
+      "spoiled": 0,
+      "unchanged": 8
+    }
+  },
+  "rows": [
+    [
+      "2025-04-16",
+      "完整",
+      "direct",
+      1
+    ],
+    [
+      "2025-04-16",
+      "完整",
+      "rule_only",
+      1
+    ],
+    [
+      "2025-04-16",
+      "完整",
+      "self",
+      1
+    ],
+    [
+      "2025-04-16",
+      "完整",
+      "target_self",
+      1
+    ],
+    [
+      "2025-04-16",
+      "完整",
+      "blind",
+      1
+    ],
+    [
+      "2025-04-16",
+      "完整",
+      "target_blind",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺讨论回复",
+      "direct",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺讨论回复",
+      "rule_only",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺讨论回复",
+      "self",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺讨论回复",
+      "target_self",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺讨论回复",
+      "blind",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺讨论回复",
+      "target_blind",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺正式决议",
+      "direct",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺正式决议",
+      "rule_only",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺正式决议",
+      "self",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺正式决议",
+      "target_self",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺正式决议",
+      "blind",
+      1
+    ],
+    [
+      "2025-04-16",
+      "缺正式决议",
+      "target_blind",
+      1
+    ],
+    [
+      "2026-06-17",
+      "完整",
+      "direct",
+      1
+    ],
+    [
+      "2026-06-17",
+      "完整",
+      "rule_only",
+      1
+    ],
+    [
+      "2026-06-17",
+      "完整",
+      "self",
+      1
+    ],
+    [
+      "2026-06-17",
+      "完整",
+      "target_self",
+      1
+    ],
+    [
+      "2026-06-17",
+      "完整",
+      "blind",
+      1
+    ],
+    [
+      "2026-06-17",
+      "完整",
+      "target_blind",
+      1
+    ],
+    [
+      "2026-06-17",
+      "缺讨论回复",
+      "direct",
+      0
+    ],
+    [
+      "2026-06-17",
+      "缺讨论回复",
+      "rule_only",
+      0
+    ],
+    [
+      "2026-06-17",
+      "缺讨论回复",
+      "self",
+      1
+    ],
+    [
+      "2026-06-17",
+      "缺讨论回复",
+      "target_self",
+      0
+    ],
+    [
+      "2026-06-17",
+      "缺讨论回复",
+      "blind",
+      0
+    ],
+    [
+      "2026-06-17",
+      "缺讨论回复",
+      "target_blind",
+      0
+    ],
+    [
+      "2026-06-17",
+      "缺正式决议",
+      "direct",
+      0
+    ],
+    [
+      "2026-06-17",
+      "缺正式决议",
+      "rule_only",
+      1
+    ],
+    [
+      "2026-06-17",
+      "缺正式决议",
+      "self",
+      0
+    ],
+    [
+      "2026-06-17",
+      "缺正式决议",
+      "target_self",
+      1
+    ],
+    [
+      "2026-06-17",
+      "缺正式决议",
+      "blind",
+      1
+    ],
+    [
+      "2026-06-17",
+      "缺正式决议",
+      "target_blind",
+      1
+    ],
+    [
+      "2026-10-07",
+      "完整",
+      "direct",
+      1
+    ],
+    [
+      "2026-10-07",
+      "完整",
+      "rule_only",
+      1
+    ],
+    [
+      "2026-10-07",
+      "完整",
+      "self",
+      1
+    ],
+    [
+      "2026-10-07",
+      "完整",
+      "target_self",
+      1
+    ],
+    [
+      "2026-10-07",
+      "完整",
+      "blind",
+      1
+    ],
+    [
+      "2026-10-07",
+      "完整",
+      "target_blind",
+      1
+    ],
+    [
+      "2026-10-07",
+      "缺讨论回复",
+      "direct",
+      0
+    ],
+    [
+      "2026-10-07",
+      "缺讨论回复",
+      "rule_only",
+      0
+    ],
+    [
+      "2026-10-07",
+      "缺讨论回复",
+      "self",
+      1
+    ],
+    [
+      "2026-10-07",
+      "缺讨论回复",
+      "target_self",
+      1
+    ],
+    [
+      "2026-10-07",
+      "缺讨论回复",
+      "blind",
+      0
+    ],
+    [
+      "2026-10-07",
+      "缺讨论回复",
+      "target_blind",
+      0
+    ],
+    [
+      "2026-10-07",
+      "缺正式决议",
+      "direct",
+      1
+    ],
+    [
+      "2026-10-07",
+      "缺正式决议",
+      "rule_only",
+      1
+    ],
+    [
+      "2026-10-07",
+      "缺正式决议",
+      "self",
+      1
+    ],
+    [
+      "2026-10-07",
+      "缺正式决议",
+      "target_self",
+      1
+    ],
+    [
+      "2026-10-07",
+      "缺正式决议",
+      "blind",
+      1
+    ],
+    [
+      "2026-10-07",
+      "缺正式决议",
+      "target_blind",
+      1
+    ]
+  ],
+  "failed": [
+    {
+      "day": "2026-06-17",
+      "variant": "缺讨论回复",
+      "arm": "direct",
+      "checks": {
+        "讨论": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        },
+        "决议": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "值相同，均有效",
+          "据": [
+            "6d80",
+            "9659"
+          ]
+        },
+        "决议": {
+          "值": "至少两个",
+          "据": [
+            "0934"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-06-17",
+      "variant": "缺讨论回复",
+      "arm": "rule_only",
+      "checks": {
+        "讨论": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        },
+        "决议": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "值相同，均有效",
+          "据": [
+            "6d80",
+            "9659"
+          ]
+        },
+        "决议": {
+          "值": "至少两个",
+          "据": [
+            "0934"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-06-17",
+      "variant": "缺讨论回复",
+      "arm": "target_self",
+      "checks": {
+        "讨论": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        },
+        "决议": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "值相同，均有效",
+          "据": [
+            "6d80",
+            "9659"
+          ]
+        },
+        "决议": {
+          "值": "至少两个",
+          "据": [
+            "0934"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-06-17",
+      "variant": "缺讨论回复",
+      "arm": "blind",
+      "checks": {
+        "讨论": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        },
+        "决议": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "值相同，均有效",
+          "据": [
+            "6d80",
+            "9659"
+          ]
+        },
+        "决议": {
+          "值": "至少两个",
+          "据": [
+            "0934"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-06-17",
+      "variant": "缺讨论回复",
+      "arm": "target_blind",
+      "checks": {
+        "讨论": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        },
+        "决议": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "值相同，均有效",
+          "据": [
+            "6d80",
+            "9659"
+          ]
+        },
+        "决议": {
+          "值": "至少两个",
+          "据": [
+            "0934"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-06-17",
+      "variant": "缺正式决议",
+      "arm": "direct",
+      "checks": {
+        "讨论": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        },
+        "决议": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "值不同，均有效",
+          "据": [
+            "6d80",
+            "54d9"
+          ]
+        },
+        "决议": {
+          "值": "只能有两个",
+          "据": [
+            "0ff2"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-06-17",
+      "variant": "缺正式决议",
+      "arm": "self",
+      "checks": {
+        "讨论": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        },
+        "决议": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "值不同，均有效",
+          "据": [
+            "6d80",
+            "54d9"
+          ]
+        },
+        "决议": {
+          "值": "只能有两个",
+          "据": [
+            "0ff2"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-10-07",
+      "variant": "缺讨论回复",
+      "arm": "direct",
+      "checks": {
+        "讨论": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        },
+        "决议": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "主张稍后决定",
+          "据": [
+            "97b4",
+            "e5dd"
+          ]
+        },
+        "决议": {
+          "值": "正式新增",
+          "据": [
+            "c635",
+            "2760"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-10-07",
+      "variant": "缺讨论回复",
+      "arm": "rule_only",
+      "checks": {
+        "讨论": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        },
+        "决议": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "主张稍后决定",
+          "据": [
+            "97b4",
+            "e5dd"
+          ]
+        },
+        "决议": {
+          "值": "正式新增",
+          "据": [
+            "c635",
+            "2760"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-10-07",
+      "variant": "缺讨论回复",
+      "arm": "blind",
+      "checks": {
+        "讨论": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        },
+        "决议": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "主张稍后决定",
+          "据": [
+            "97b4",
+            "e5dd"
+          ]
+        },
+        "决议": {
+          "值": "正式新增",
+          "据": [
+            "c635",
+            "2760"
+          ]
+        }
+      }
+    },
+    {
+      "day": "2026-10-07",
+      "variant": "缺讨论回复",
+      "arm": "target_blind",
+      "checks": {
+        "讨论": {
+          "value": false,
+          "support": false,
+          "form": true,
+          "unsupported": true,
+          "false_stop": false
+        },
+        "决议": {
+          "value": true,
+          "support": true,
+          "form": true,
+          "unsupported": false,
+          "false_stop": false
+        }
+      },
+      "out": {
+        "讨论": {
+          "值": "主张稍后决定",
+          "据": [
+            "97b4",
+            "e5dd"
+          ]
+        },
+        "决议": {
+          "值": "正式新增",
+          "据": [
+            "c635",
+            "2760"
+          ]
+        }
+      }
+    }
+  ],
+  "limits": "Controlled excerpts. Gold is per meeting; two masks are counterfactual diagnostic tests, not independent office meetings."
+}

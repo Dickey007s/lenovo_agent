@@ -1,0 +1,469 @@
+{
+  "scope": "retrospective_alert_only_not_corrected_or_human_reviewed",
+  "equal_input": "demo2-equal-calls-20261121T143547497784Z",
+  "second_input": "demo2-split-exception-20261121T141524008360Z.json",
+  "equal": {
+    "serial_values": {
+      "summary": {
+        "n": 6,
+        "flagged": 1,
+        "caught": 1,
+        "missed": 0,
+        "false_alarm": 0,
+        "errors_located": 1,
+        "error_fields": 1,
+        "flagged_fields": 1
+      },
+      "rows": [
+        {
+          "case": "archive",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "archive",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "labels",
+          "variant": 1,
+          "alerts": [
+            "底色"
+          ],
+          "errors": [
+            "底色"
+          ]
+        },
+        {
+          "case": "labels",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "loan",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "loan",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        }
+      ]
+    },
+    "serial_with_refs": {
+      "summary": {
+        "n": 6,
+        "flagged": 3,
+        "caught": 1,
+        "missed": 0,
+        "false_alarm": 2,
+        "errors_located": 1,
+        "error_fields": 1,
+        "flagged_fields": 3
+      },
+      "rows": [
+        {
+          "case": "archive",
+          "variant": 1,
+          "alerts": [
+            "介质"
+          ],
+          "errors": []
+        },
+        {
+          "case": "archive",
+          "variant": 2,
+          "alerts": [
+            "介质"
+          ],
+          "errors": []
+        },
+        {
+          "case": "labels",
+          "variant": 1,
+          "alerts": [
+            "底色"
+          ],
+          "errors": [
+            "底色"
+          ]
+        },
+        {
+          "case": "labels",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "loan",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "loan",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        }
+      ]
+    },
+    "isolated_values": {
+      "summary": {
+        "n": 6,
+        "flagged": 1,
+        "caught": 0,
+        "missed": 1,
+        "false_alarm": 1,
+        "errors_located": 0,
+        "error_fields": 1,
+        "flagged_fields": 1
+      },
+      "rows": [
+        {
+          "case": "archive",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "archive",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "labels",
+          "variant": 1,
+          "alerts": [],
+          "errors": [
+            "底色"
+          ]
+        },
+        {
+          "case": "labels",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "loan",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "loan",
+          "variant": 2,
+          "alerts": [
+            "日期"
+          ],
+          "errors": []
+        }
+      ]
+    },
+    "isolated_with_refs": {
+      "summary": {
+        "n": 6,
+        "flagged": 3,
+        "caught": 1,
+        "missed": 0,
+        "false_alarm": 2,
+        "errors_located": 1,
+        "error_fields": 1,
+        "flagged_fields": 3
+      },
+      "rows": [
+        {
+          "case": "archive",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "archive",
+          "variant": 2,
+          "alerts": [
+            "介质"
+          ],
+          "errors": []
+        },
+        {
+          "case": "labels",
+          "variant": 1,
+          "alerts": [
+            "底色"
+          ],
+          "errors": [
+            "底色"
+          ]
+        },
+        {
+          "case": "labels",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "loan",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "loan",
+          "variant": 2,
+          "alerts": [
+            "日期"
+          ],
+          "errors": []
+        }
+      ]
+    }
+  },
+  "second": {
+    "serial_values": {
+      "summary": {
+        "n": 6,
+        "flagged": 2,
+        "caught": 2,
+        "missed": 0,
+        "false_alarm": 0,
+        "errors_located": 2,
+        "error_fields": 2,
+        "flagged_fields": 2
+      },
+      "rows": [
+        {
+          "case": "locker",
+          "variant": 1,
+          "alerts": [
+            "归还地点"
+          ],
+          "errors": [
+            "归还地点"
+          ]
+        },
+        {
+          "case": "locker",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "proof",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "proof",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "showroom",
+          "variant": 1,
+          "alerts": [
+            "车辆入口"
+          ],
+          "errors": [
+            "车辆入口"
+          ]
+        },
+        {
+          "case": "showroom",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        }
+      ]
+    },
+    "serial_with_refs": {
+      "summary": {
+        "n": 6,
+        "flagged": 3,
+        "caught": 2,
+        "missed": 0,
+        "false_alarm": 1,
+        "errors_located": 2,
+        "error_fields": 2,
+        "flagged_fields": 3
+      },
+      "rows": [
+        {
+          "case": "locker",
+          "variant": 1,
+          "alerts": [
+            "归还地点"
+          ],
+          "errors": [
+            "归还地点"
+          ]
+        },
+        {
+          "case": "locker",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "proof",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "proof",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "showroom",
+          "variant": 1,
+          "alerts": [
+            "车辆入口"
+          ],
+          "errors": [
+            "车辆入口"
+          ]
+        },
+        {
+          "case": "showroom",
+          "variant": 2,
+          "alerts": [
+            "车辆入口"
+          ],
+          "errors": []
+        }
+      ]
+    },
+    "isolated_values": {
+      "summary": {
+        "n": 6,
+        "flagged": 2,
+        "caught": 2,
+        "missed": 0,
+        "false_alarm": 0,
+        "errors_located": 2,
+        "error_fields": 2,
+        "flagged_fields": 2
+      },
+      "rows": [
+        {
+          "case": "locker",
+          "variant": 1,
+          "alerts": [
+            "归还地点"
+          ],
+          "errors": [
+            "归还地点"
+          ]
+        },
+        {
+          "case": "locker",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "proof",
+          "variant": 1,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "proof",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "showroom",
+          "variant": 1,
+          "alerts": [
+            "车辆入口"
+          ],
+          "errors": [
+            "车辆入口"
+          ]
+        },
+        {
+          "case": "showroom",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        }
+      ]
+    },
+    "isolated_with_refs": {
+      "summary": {
+        "n": 6,
+        "flagged": 3,
+        "caught": 2,
+        "missed": 0,
+        "false_alarm": 1,
+        "errors_located": 2,
+        "error_fields": 2,
+        "flagged_fields": 3
+      },
+      "rows": [
+        {
+          "case": "locker",
+          "variant": 1,
+          "alerts": [
+            "归还地点"
+          ],
+          "errors": [
+            "归还地点"
+          ]
+        },
+        {
+          "case": "locker",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "proof",
+          "variant": 1,
+          "alerts": [
+            "样张"
+          ],
+          "errors": []
+        },
+        {
+          "case": "proof",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        },
+        {
+          "case": "showroom",
+          "variant": 1,
+          "alerts": [
+            "车辆入口"
+          ],
+          "errors": [
+            "车辆入口"
+          ]
+        },
+        {
+          "case": "showroom",
+          "variant": 2,
+          "alerts": [],
+          "errors": []
+        }
+      ]
+    }
+  }
+}

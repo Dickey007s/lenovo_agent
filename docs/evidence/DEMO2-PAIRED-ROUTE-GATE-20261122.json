@@ -1,0 +1,240 @@
+{
+  "excluded_initial_failure": [
+    "DenverCityCouncil_03212022"
+  ],
+  "paired": 11,
+  "councils": {
+    "LongBeachCC": 3,
+    "AlamedaCC": 1,
+    "SeattleCityCouncil": 7
+  },
+  "rows": [
+    {
+      "meeting": "LongBeachCC_08252020",
+      "org": "LongBeachCC",
+      "outcomes": {
+        "fresh_full": false,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": false
+      }
+    },
+    {
+      "meeting": "AlamedaCC_04042017",
+      "org": "AlamedaCC",
+      "outcomes": {
+        "fresh_full": false,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": false
+      }
+    },
+    {
+      "meeting": "SeattleCityCouncil_08142017",
+      "org": "SeattleCityCouncil",
+      "outcomes": {
+        "fresh_full": true,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": true
+      }
+    },
+    {
+      "meeting": "LongBeachCC_12052017",
+      "org": "LongBeachCC",
+      "outcomes": {
+        "fresh_full": true,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": false
+      }
+    },
+    {
+      "meeting": "SeattleCityCouncil_09122016",
+      "org": "SeattleCityCouncil",
+      "outcomes": {
+        "fresh_full": false,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": false
+      }
+    },
+    {
+      "meeting": "SeattleCityCouncil_11092020",
+      "org": "SeattleCityCouncil",
+      "outcomes": {
+        "fresh_full": true,
+        "fresh_local": true,
+        "keep_local": true,
+        "keep_full": true
+      }
+    },
+    {
+      "meeting": "SeattleCityCouncil_10072019",
+      "org": "SeattleCityCouncil",
+      "outcomes": {
+        "fresh_full": true,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": false
+      }
+    },
+    {
+      "meeting": "LongBeachCC_08112020",
+      "org": "LongBeachCC",
+      "outcomes": {
+        "fresh_full": true,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": true
+      }
+    },
+    {
+      "meeting": "SeattleCityCouncil_08082016",
+      "org": "SeattleCityCouncil",
+      "outcomes": {
+        "fresh_full": true,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": true
+      }
+    },
+    {
+      "meeting": "SeattleCityCouncil_05262020",
+      "org": "SeattleCityCouncil",
+      "outcomes": {
+        "fresh_full": false,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": false
+      }
+    },
+    {
+      "meeting": "SeattleCityCouncil_02212017",
+      "org": "SeattleCityCouncil",
+      "outcomes": {
+        "fresh_full": true,
+        "fresh_local": false,
+        "keep_local": false,
+        "keep_full": true
+      }
+    }
+  ],
+  "contrasts": {
+    "reader_full": {
+      "counts": [
+        2,
+        0,
+        9
+      ],
+      "lower": -0.3905521218585264,
+      "mean": 0.18181818181818182,
+      "by_org": {
+        "AlamedaCC": [
+          0
+        ],
+        "LongBeachCC": [
+          0,
+          1,
+          0
+        ],
+        "SeattleCityCouncil": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "reader_local": {
+      "counts": [
+        0,
+        0,
+        11
+      ],
+      "lower": -0.46602857768096584,
+      "mean": 0.0,
+      "by_org": {
+        "AlamedaCC": [
+          0
+        ],
+        "LongBeachCC": [
+          0,
+          0,
+          0
+        ],
+        "SeattleCityCouncil": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "material_fresh": {
+      "counts": [
+        6,
+        0,
+        5
+      ],
+      "lower": -0.2117685731200183,
+      "mean": 0.5454545454545454,
+      "by_org": {
+        "AlamedaCC": [
+          0
+        ],
+        "LongBeachCC": [
+          0,
+          1,
+          1
+        ],
+        "SeattleCityCouncil": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    "material_keep": {
+      "counts": [
+        4,
+        0,
+        7
+      ],
+      "lower": -0.3059603016734229,
+      "mean": 0.36363636363636365,
+      "by_org": {
+        "AlamedaCC": [
+          0
+        ],
+        "LongBeachCC": [
+          0,
+          0,
+          1
+        ],
+        "SeattleCityCouncil": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "family": 4,
+  "alpha": 0.05,
+  "scope": "retrospective conditional comparison; not an admission receipt"
+}

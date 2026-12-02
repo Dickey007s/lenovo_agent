@@ -1,0 +1,97 @@
+{
+  "scope": "diagnostic layout-only normalization and offline swaps; no new calls or credited policy",
+  "repairs": [
+    {
+      "draft": 1,
+      "restored": {
+        "joint": [],
+        "shared": [
+          "C"
+        ],
+        "separated": [
+          "C"
+        ]
+      }
+    },
+    {
+      "draft": 2,
+      "restored": {
+        "joint": [],
+        "shared": [
+          "C"
+        ],
+        "separated": [
+          "C"
+        ]
+      }
+    },
+    {
+      "draft": 3,
+      "restored": {
+        "joint": [],
+        "shared": [
+          "C"
+        ],
+        "separated": [
+          "C"
+        ]
+      }
+    }
+  ],
+  "swaps": {
+    "joint+joint": {
+      "whole": 1,
+      "invalid": 0,
+      "correct_target": 0,
+      "clean_drafts_spoiled": 1
+    },
+    "joint+shared": {
+      "whole": 1,
+      "invalid": 0,
+      "correct_target": 0,
+      "clean_drafts_spoiled": 1
+    },
+    "joint+separated": {
+      "whole": 2,
+      "invalid": 0,
+      "correct_target": 1,
+      "clean_drafts_spoiled": 1
+    },
+    "shared+joint": {
+      "whole": 1,
+      "invalid": 0,
+      "correct_target": 0,
+      "clean_drafts_spoiled": 1
+    },
+    "shared+shared": {
+      "whole": 1,
+      "invalid": 0,
+      "correct_target": 0,
+      "clean_drafts_spoiled": 1
+    },
+    "shared+separated": {
+      "whole": 2,
+      "invalid": 0,
+      "correct_target": 1,
+      "clean_drafts_spoiled": 1
+    },
+    "separated+joint": {
+      "whole": 1,
+      "invalid": 0,
+      "correct_target": 0,
+      "clean_drafts_spoiled": 1
+    },
+    "separated+shared": {
+      "whole": 1,
+      "invalid": 0,
+      "correct_target": 0,
+      "clean_drafts_spoiled": 1
+    },
+    "separated+separated": {
+      "whole": 2,
+      "invalid": 0,
+      "correct_target": 1,
+      "clean_drafts_spoiled": 1
+    }
+  }
+}

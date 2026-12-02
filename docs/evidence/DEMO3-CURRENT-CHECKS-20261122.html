@@ -1,0 +1,1905 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="paper" data-mode="auto" data-style="80">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="Answer me with HTML 0.5.0">
+<title>改了收件人，原来的确认还算数吗？</title>
+<style>
+html[data-theme="blueprint"], html[data-theme="blueprint"][data-mode="light"] {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --radius: 0px;
+  --shadow: none;
+  --bw: 1.5px;
+  --head-font: var(--font-sans);
+  --bg: #f6f6f3;
+  --paper: #ffffff;
+  --ink: #16181d;
+  --ink-2: #4b5260;
+  --ink-3: #8b929e;
+  --line: #1d2026;
+  --line-2: #d6dae1;
+  --fill: #f3f5f8;
+  --accent: #1d5fbf;
+  --accent-bg: #e4ecf8;
+  --ok: #1d5fbf;
+  --ok-bg: #e4ecf8;
+  --err: #c62828;
+  --err-bg: #fbeaea;
+  --warn: #a8620a;
+  --warn-bg: #fdf3e2;
+  --head-bg: #16181d;
+  --head-fg: #ffffff;
+}
+html[data-theme="blueprint"][data-mode="dark"] {
+  --bg: #081322;
+  --paper: #0d1c31;
+  --ink: #e6edf7;
+  --ink-2: #a9b8cc;
+  --ink-3: #6b7f99;
+  --line: #c9d6e8;
+  --line-2: #23385a;
+  --fill: #12253f;
+  --accent: #6ea8ff;
+  --accent-bg: #16305a;
+  --ok: #6ea8ff;
+  --ok-bg: #16305a;
+  --err: #ff7070;
+  --err-bg: #3b1620;
+  --warn: #f0b14a;
+  --warn-bg: #3a2a10;
+  --head-bg: #e6edf7;
+  --head-fg: #081322;
+}
+@media (prefers-color-scheme: dark) {
+html[data-theme="blueprint"][data-mode="auto"] {
+  --bg: #081322;
+  --paper: #0d1c31;
+  --ink: #e6edf7;
+  --ink-2: #a9b8cc;
+  --ink-3: #6b7f99;
+  --line: #c9d6e8;
+  --line-2: #23385a;
+  --fill: #12253f;
+  --accent: #6ea8ff;
+  --accent-bg: #16305a;
+  --ok: #6ea8ff;
+  --ok-bg: #16305a;
+  --err: #ff7070;
+  --err-bg: #3b1620;
+  --warn: #f0b14a;
+  --warn-bg: #3a2a10;
+  --head-bg: #e6edf7;
+  --head-fg: #081322;
+}
+}
+
+html[data-theme="shadcn"], html[data-theme="shadcn"][data-mode="light"] {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --radius: 8px;
+  --shadow: 0 1px 2px 0 rgba(0,0,0,0.05);
+  --bw: 1px;
+  --head-font: var(--font-sans);
+  --bg: #fafafa;
+  --paper: #ffffff;
+  --ink: #09090b;
+  --ink-2: #71717a;
+  --ink-3: #a1a1aa;
+  --line: #e4e4e7;
+  --line-2: #f0f0f2;
+  --fill: #f4f4f5;
+  --accent: #2563eb;
+  --accent-bg: #eff6ff;
+  --ok: #16a34a;
+  --ok-bg: #f0fdf4;
+  --err: #dc2626;
+  --err-bg: #fef2f2;
+  --warn: #d97706;
+  --warn-bg: #fffbeb;
+  --head-bg: #18181b;
+  --head-fg: #fafafa;
+}
+html[data-theme="shadcn"][data-mode="dark"] {
+  --bg: #09090b;
+  --paper: #121215;
+  --ink: #fafafa;
+  --ink-2: #a1a1aa;
+  --ink-3: #71717a;
+  --line: #27272a;
+  --line-2: #1c1c1f;
+  --fill: #18181b;
+  --accent: #60a5fa;
+  --accent-bg: #172554;
+  --ok: #4ade80;
+  --ok-bg: #052e16;
+  --err: #f87171;
+  --err-bg: #450a0a;
+  --warn: #fbbf24;
+  --warn-bg: #451a03;
+  --head-bg: #fafafa;
+  --head-fg: #18181b;
+}
+@media (prefers-color-scheme: dark) {
+html[data-theme="shadcn"][data-mode="auto"] {
+  --bg: #09090b;
+  --paper: #121215;
+  --ink: #fafafa;
+  --ink-2: #a1a1aa;
+  --ink-3: #71717a;
+  --line: #27272a;
+  --line-2: #1c1c1f;
+  --fill: #18181b;
+  --accent: #60a5fa;
+  --accent-bg: #172554;
+  --ok: #4ade80;
+  --ok-bg: #052e16;
+  --err: #f87171;
+  --err-bg: #450a0a;
+  --warn: #fbbf24;
+  --warn-bg: #451a03;
+  --head-bg: #fafafa;
+  --head-fg: #18181b;
+}
+}
+
+html[data-theme="paper"], html[data-theme="paper"][data-mode="light"] {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+  --radius: 2px;
+  --shadow: none;
+  --bw: 1px;
+  --head-font: var(--font-serif);
+  --bg: #f5f2ea;
+  --paper: #fdfbf6;
+  --ink: #1f1c17;
+  --ink-2: #57514a;
+  --ink-3: #8c867b;
+  --line: #cbc3b4;
+  --line-2: #e5dfd3;
+  --fill: #f3eee4;
+  --accent: #8c2f1e;
+  --accent-bg: #f5e5df;
+  --ok: #2e6a3b;
+  --ok-bg: #e4efe5;
+  --err: #a3251b;
+  --err-bg: #f7e3e0;
+  --warn: #7f5300;
+  --warn-bg: #f6ecd6;
+  --head-bg: #1f1c17;
+  --head-fg: #fdfbf6;
+}
+html[data-theme="paper"][data-mode="dark"] {
+  --bg: #15130f;
+  --paper: #1c1a15;
+  --ink: #ebe5d8;
+  --ink-2: #b5ad9e;
+  --ink-3: #7b7467;
+  --line: #4a443a;
+  --line-2: #2d2a24;
+  --fill: #242119;
+  --accent: #e59a7d;
+  --accent-bg: #3a2219;
+  --ok: #8cc79a;
+  --ok-bg: #1c3122;
+  --err: #f0928a;
+  --err-bg: #3a1d1a;
+  --warn: #e3b866;
+  --warn-bg: #352a13;
+  --head-bg: #ebe5d8;
+  --head-fg: #15130f;
+}
+@media (prefers-color-scheme: dark) {
+html[data-theme="paper"][data-mode="auto"] {
+  --bg: #15130f;
+  --paper: #1c1a15;
+  --ink: #ebe5d8;
+  --ink-2: #b5ad9e;
+  --ink-3: #7b7467;
+  --line: #4a443a;
+  --line-2: #2d2a24;
+  --fill: #242119;
+  --accent: #e59a7d;
+  --accent-bg: #3a2219;
+  --ok: #8cc79a;
+  --ok-bg: #1c3122;
+  --err: #f0928a;
+  --err-bg: #3a1d1a;
+  --warn: #e3b866;
+  --warn-bg: #352a13;
+  --head-bg: #ebe5d8;
+  --head-fg: #15130f;
+}
+}
+
+html:lang(zh-Hant)[data-theme][data-mode], html:lang(zh-TW)[data-theme][data-mode], html:lang(zh-HK)[data-theme][data-mode], html:lang(zh-MO)[data-theme][data-mode] {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Heiti TC", "Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans TC", "PingFang SC", "Microsoft YaHei", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html:lang(ja)[data-theme][data-mode] {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", Meiryo, "Noto Sans CJK JP", "Noto Sans JP", "PingFang SC", "Microsoft YaHei", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html:lang(he)[data-theme][data-mode] {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Hebrew", "Arial Hebrew", Arial, Roboto, "Helvetica Neue", sans-serif;
+}
+
+/* Answer me with HTML base — uses theme variables only, never hard-coded colors (theme tokens and decorations: themes/<name>.js). Exception: the var() fallbacks of diagrams (flow / sequence) equal the blueprint light tokens, guarded by a test. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-sans); font-size: 14px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+code, pre, kbd { font-family: var(--font-mono); }
+
+/* ── Toolbar ─────────────────────────────── */
+.am-toolbar {
+  position: fixed; top: 12px; inset-inline-end: 12px; z-index: 10; display: flex; gap: 6px;
+}
+.am-btn {
+  font: 12px/1 var(--font-sans); color: var(--ink); background: var(--paper);
+  border: 1px solid var(--line-2); border-radius: var(--radius); padding: 7px 10px; cursor: pointer;
+}
+.am-btn:hover { border-color: var(--ink-3); }
+.am-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* Theme and mode lists: a label and a native select inside one button-like box */
+.am-pick {
+  display: flex; align-items: center; gap: 6px; font: 12px/1 var(--font-sans); color: var(--ink-2); background: var(--paper);
+  border: 1px solid var(--line-2); border-radius: var(--radius); padding-block: 0; padding-inline: 10px 4px;
+}
+.am-pick:hover { border-color: var(--ink-3); }
+.am-pick:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.am-pick select {
+  font: inherit; color: var(--ink); background: transparent; border: 0; padding: 6px 2px; cursor: pointer; outline: none;
+}
+.am-pick option { color: var(--ink); background: var(--paper); }
+
+/* ── Header ───────────────────────────────── */
+.am-head { margin: 0 0 20px; padding-inline-end: 300px; }
+.am-head h1 { margin: 0; font-size: 24px; line-height: 1.25; letter-spacing: -0.01em; }
+.am-sub { margin: 4px 0 0; color: var(--ink-2); }
+.am-head-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; font-size: 12px; color: var(--ink-2); }
+.am-head-meta b { font-family: var(--font-mono); font-weight: 400; color: var(--ink-3); margin-inline-end: 6px; }
+.am-intro { margin-top: 12px; max-width: 80ch; }
+
+/* ── sheet template ────────────────────────── */
+.am-sheet { max-width: 1680px; margin: 0 auto; padding: 32px 28px 40px; }
+.am-frame { position: relative; }
+.am-grid {
+  display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+  gap: 20px; align-items: start;
+}
+.am-ruler { display: none; }
+.am-ruler span { flex: 1; display: flex; align-items: center; justify-content: center; }
+.am-ruler--top, .am-ruler--bottom { left: 18px; right: 18px; height: 18px; }
+.am-ruler--top { top: 0; }
+.am-ruler--bottom { bottom: 0; }
+.am-ruler--left, .am-ruler--right { top: 18px; bottom: 18px; width: 18px; flex-direction: column; }
+.am-ruler--left { left: 0; }
+.am-ruler--right { right: 0; }
+.am-ruler--top span + span, .am-ruler--bottom span + span { border-inline-start: 1px solid var(--line); }
+.am-ruler--left span + span, .am-ruler--right span + span { border-top: 1px solid var(--line); }
+
+/* ── Panels ───────────────────────────────── */
+.am-panel {
+  background: var(--paper); border: var(--bw) solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); min-width: 0; overflow: hidden;
+}
+.am-panel-head {
+  display: flex; align-items: stretch; gap: 0; border-bottom: var(--bw) solid var(--line); min-height: 34px;
+}
+.am-panel-id {
+  display: flex; align-items: center; justify-content: center; min-width: 34px; padding: 0 8px;
+  background: var(--head-bg); color: var(--head-fg); font-weight: 600; font-size: 14px;
+}
+.am-panel-head h2 { margin: 0; padding: 7px 12px; font-size: 15px; font-weight: 600; flex: 1; display: flex; align-items: center; }
+.am-panel-meta { align-self: center; padding: 0 12px; font: 11px/1.3 var(--font-mono); color: var(--ink-2); text-align: end; }
+.am-panel-body { padding: 14px 16px 16px; }
+.am-panel-body > * + * { margin-top: 12px; }
+
+/* ── Markdown body ───────────────────────── */
+.am-md > :first-child { margin-top: 0; }
+.am-md > :last-child { margin-bottom: 0; }
+.am-md p { margin: 0 0 8px; }
+.am-md ul, .am-md ol { margin: 0 0 8px; padding-inline-start: 20px; }
+.am-md li + li { margin-top: 3px; }
+.am-md h3, .am-md h4 { margin: 14px 0 6px; font-size: 13px; }
+.am-md a { color: var(--accent); }
+.am-md blockquote { margin: 0 0 8px; padding: 2px 12px; border-inline-start: 3px solid var(--line-2); color: var(--ink-2); }
+.am-md :not(pre) > code { font-size: 0.9em; background: var(--fill); padding: 1px 5px; border-radius: 4px; }
+.am-md hr { border: 0; border-top: 1px solid var(--line-2); margin: 12px 0; }
+.am-md table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.am-md th {
+  text-align: start; font: 11px/1.3 var(--font-mono); color: var(--ink-2); font-weight: 400;
+  padding: 6px 10px; border-bottom: 1px solid var(--line-2);
+}
+/* th { text-align: start } outranks the align attribute from Markdown alignment, so restore right and center columns explicitly. */
+.am-md th[align="right"] { text-align: right; }
+.am-md th[align="center"] { text-align: center; }
+.am-md td { padding: 7px 10px; border-bottom: 1px solid var(--line-2); vertical-align: top; }
+.am-md tbody tr:nth-child(even) td { background: var(--fill); }
+.am-table-wrap { overflow-x: auto; }
+/* Images scale down to the panel and never past 70% of the window height, keeping their shape. */
+.am-md img { max-width: 100%; max-height: 70vh; height: auto; }
+.am-figure { margin: 0; text-align: center; }
+.am-figure img { display: block; margin: 0 auto; border: 1px solid var(--line-2); border-radius: var(--radius); }
+.am-figure figcaption { margin-top: 6px; font-size: 12px; line-height: 1.4; color: var(--ink-2); }
+.am-code {
+  margin: 0; padding: 12px 14px; background: var(--fill); border: 1px solid var(--line-2);
+  border-radius: var(--radius); overflow-x: auto; font-size: 12.5px; line-height: 1.5;
+}
+/* Ask: a decision the reader makes; the suggested option starts selected */
+.am-ask { margin: 10px 0; padding: 10px 12px 8px; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--fill); min-width: 0; }
+/* The question floats inside the box, so a long question wraps like text instead of riding on the border */
+.am-ask-q { float: left; width: 100%; padding: 0; margin-bottom: 4px; font-weight: 600; }
+/* Two columns: the control, then the label, tag and note, which wrap under the label and never under the control */
+.am-ask-opt { clear: both; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 8px; align-items: baseline; padding: 5px 2px; cursor: pointer; }
+.am-ask-opt input { margin: 0; accent-color: var(--accent); position: relative; top: 2px; }
+.am-ask-tag { display: inline-block; font-size: 11px; line-height: 1.5; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 0 6px; white-space: nowrap; }
+.am-ask-note { display: block; color: var(--ink-2); }
+/* Comment box under each panel, and the Reply sheet */
+.am-comment-btn {
+  display: flex; flex-shrink: 0; align-self: center; margin-block: 0; margin-inline: auto 6px; color: var(--ink-3); background: transparent;
+  border: 1px solid transparent; border-radius: var(--radius); padding: 3px; cursor: pointer;
+}
+.am-panel-meta + .am-comment-btn { margin-inline-start: 0; }
+.am-panel:hover .am-comment-btn, .am-comment-btn:focus-visible, .am-comment-btn[aria-expanded="true"] { border-color: var(--line-2); color: var(--ink-2); }
+.am-panel .am-comment-btn.am-comment-btn--on { color: var(--accent); border-color: var(--accent); }
+.am-panel--bare { position: relative; }
+.am-panel--bare > .am-comment-btn { position: absolute; top: 4px; inset-inline-end: 0; }
+.am-comment { padding: 0 14px 12px; }
+.am-comment textarea, .am-reply textarea {
+  width: 100%; font: 13px/1.5 var(--font-sans); color: var(--ink); background: var(--paper);
+  border: 1px solid var(--line-2); border-radius: var(--radius); padding: 8px 10px; resize: vertical;
+}
+.am-comment textarea:focus-visible, .am-reply textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.am-btn--reply { color: var(--paper); background: var(--ink); border-color: var(--ink); }
+.am-btn--reply:hover { opacity: .88; }
+.am-reply {
+  width: min(640px, calc(100vw - 32px)); padding: 16px; color: var(--ink); background: var(--paper);
+  border: 1px solid var(--line-2); border-radius: var(--radius); box-shadow: 0 12px 40px rgba(0,0,0,.25);
+}
+.am-reply::backdrop { background: rgba(0,0,0,.35); }
+.am-reply-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 10px; }
+.am-reply-head span { color: var(--ink-2); font-size: 13px; }
+.am-reply textarea { font-family: var(--font-mono); font-size: 12.5px; }
+.am-reply-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 10px; }
+.am-reply .am-btn:disabled { opacity: .5; cursor: default; }
+/* Code block: a header (title or path:lines, language, copy), then one span per line; numbered blocks show the line number in a gutter */
+.am-codeblock { margin: 10px 0; min-width: 0; }
+.am-codeblock .am-code { border-top-left-radius: 0; border-top-right-radius: 0; padding: 10px 0; }
+.am-code-head {
+  display: flex; align-items: center; gap: 8px; padding: 5px 6px 5px 12px; font: 12px/1.3 var(--font-sans); color: var(--ink-2);
+  background: var(--paper); border: 1px solid var(--line-2); border-bottom: 0; border-radius: var(--radius) var(--radius) 0 0;
+}
+.am-code-title { font-family: var(--font-mono); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.am-code-lang { margin-left: auto; color: var(--ink-3); text-transform: lowercase; }
+.am-code-copy { font: 12px/1 var(--font-sans); color: var(--ink-2); background: transparent; border: 1px solid var(--line-2); border-radius: var(--radius); padding: 4px 8px; cursor: pointer; margin-left: auto; }
+.am-code-lang + .am-code-copy { margin-left: 0; }
+.am-code-copy:hover { border-color: var(--ink-3); color: var(--ink); }
+.am-code-copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.am-code code { display: block; min-width: max-content; }
+.am-ln { display: block; padding: 0 14px; min-height: 1.5em; white-space: pre; }
+.am-ln--hl { background: var(--accent-bg); box-shadow: inset 3px 0 0 var(--accent); }
+.am-code--num .am-ln::before {
+  content: attr(data-n); display: inline-block; width: 3.5ch; margin-right: 12px; text-align: right; color: var(--ink-3);
+  user-select: none; -webkit-user-select: none;
+}
+
+/* ── Status badges ok / no / warn ──────────────── */
+.am-status { white-space: nowrap; font-weight: 500; }
+.am-status--ok { color: var(--ok); }
+.am-status--no { color: var(--err); }
+.am-status--warn { color: var(--warn); }
+.am-status-icon { display: inline-block; width: 1.1em; font-weight: 700; }
+
+/* ── callout ─────────────────────────────── */
+.am-callout {
+  border: 1px solid var(--line-2); border-inline-start: 3px solid var(--accent); background: var(--accent-bg);
+  padding: 10px 14px; border-radius: var(--radius);
+}
+.am-callout--ok { border-inline-start-color: var(--ok); background: var(--ok-bg); }
+.am-callout--warn { border-inline-start-color: var(--warn); background: var(--warn-bg); }
+.am-callout--err { border-inline-start-color: var(--err); background: var(--err-bg); }
+.am-callout-title { font-weight: 600; margin-bottom: 4px; }
+
+/* ── kv title block ─────────────────────────── */
+.am-kv {
+  display: grid; grid-template-columns: repeat(var(--kv-cols, 2), minmax(0, 1fr)); margin: 0;
+  border-top: var(--bw) solid var(--line); border-inline-start: var(--bw) solid var(--line);
+}
+.am-kv-cell { border-inline-end: var(--bw) solid var(--line); border-bottom: var(--bw) solid var(--line); padding: 6px 10px 8px; min-width: 0; }
+.am-kv-cell--wide { grid-column: 1 / -1; }
+.am-kv dt { font: 11px/1.4 var(--font-mono); color: var(--ink-2); }
+.am-kv dd { margin: 2px 0 0; font-size: 14px; font-weight: 500; overflow-wrap: anywhere; }
+.am-kv-cell--wide dd { font-size: 17px; font-weight: 600; }
+
+/* ── timeline ────────────────────────────── */
+.am-timeline { list-style: none; margin: 0; padding: 0; }
+.am-timeline--h { display: grid; grid-template-columns: repeat(var(--n, 1), minmax(0, 1fr)); padding-top: 4px; }
+.am-timeline--h li { position: relative; text-align: center; padding: 0 6px; }
+.am-timeline--h li::before {
+  content: ""; position: absolute; top: 31px; left: 0; right: 0; border-top: var(--bw) solid var(--line);
+}
+.am-timeline--h li:first-child::before { inset-inline-start: 50%; }
+.am-timeline--h li:last-child::before { inset-inline-end: 50%; }
+.am-tl-when { display: block; font-size: 15px; font-weight: 500; height: 24px; }
+.am-tl-dot {
+  position: relative; display: block; width: 11px; height: 11px; margin: 2px auto 8px;
+  border: var(--bw) solid var(--line); border-radius: 50%; background: var(--paper);
+}
+.am-tl-item--hi .am-tl-dot { background: var(--accent); border-color: var(--accent); }
+.am-tl-title { display: block; font-size: 12.5px; font-weight: 500; }
+.am-tl-text { display: block; font-size: 12px; color: var(--ink-2); line-height: 1.45; }
+.am-timeline--v li { position: relative; padding: 0 0 14px; padding-inline-start: 22px; }
+.am-timeline--v li::before { content: ""; position: absolute; inset-inline-start: 5px; top: 6px; bottom: -6px; border-inline-start: var(--bw) solid var(--line-2); }
+.am-timeline--v li:last-child::before { display: none; }
+.am-timeline--v .am-tl-dot { position: absolute; inset-inline-start: 0; top: 4px; margin: 0; }
+.am-timeline--v .am-tl-when { display: inline; height: auto; font: 12px var(--font-mono); color: var(--ink-2); margin-inline-end: 8px; }
+.am-timeline--v .am-tl-title { display: inline; font-size: 14px; }
+.am-timeline--v .am-tl-text { margin-top: 2px; }
+/* .am-tl-wrap is the container (src/components/timeline.js): a horizontal timeline answers to the width it has, not to the width of the window, since a
+   sheet puts panels two or three to a row. Below 560 px (about 90 px for each of the six items a timeline has by default) its dates
+   wrap and the dots cover them, so it lays out like timeline v: line and dots at the start, text beside them. */
+.am-tl-wrap { container-type: inline-size; }
+@container (max-width: 560px) {
+  .am-timeline--h { display: block; padding-top: 0; }
+  .am-timeline--h li { text-align: start; padding: 0 0 14px; padding-inline-start: 22px; }
+  .am-timeline--h li::before, .am-timeline--h li:first-child::before {
+    top: 6px; bottom: -6px; inset-inline-start: 5px; inset-inline-end: auto; border-top: 0; border-inline-start: var(--bw) solid var(--line-2);
+  }
+  .am-timeline--h li:last-child::before { display: none; }
+  .am-timeline--h .am-tl-dot { position: absolute; inset-inline-start: 0; top: 4px; margin: 0; }
+  .am-timeline--h .am-tl-when { display: inline; height: auto; font: 12px var(--font-mono); color: var(--ink-2); margin-inline-end: 8px; }
+  .am-timeline--h .am-tl-title { display: inline; font-size: 14px; }
+  .am-timeline--h .am-tl-text { margin-top: 2px; }
+}
+
+/* ── annot sentence notes ──────────────────────── */
+.am-annot + .am-annot { border-top: 1px solid var(--line-2); padding-top: 12px; }
+.am-annot-head { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.am-annot-meta { font: 11px var(--font-mono); font-weight: 400; color: var(--ink-2); }
+.am-annot-scroll { overflow-x: auto; }
+.am-annot-line {
+  position: relative; display: inline-block; white-space: pre; font: 14px/1.6 var(--font-mono);
+  padding-bottom: calc(var(--rows, 0) * 17px + 14px);
+}
+.am-annot-line--wrap { display: block; white-space: normal; padding-bottom: 10px; }
+.am-annot-line--wrap .am-seg { white-space: nowrap; }
+.am-seg { position: relative; }
+.am-seg::after {
+  content: ""; position: absolute; left: 1px; right: 1px; top: calc(100% + 1px); height: 5px;
+  border: 1px solid var(--accent); border-top: 0;
+}
+.am-seg-n {
+  position: absolute; inset-inline-start: 0; top: calc(100% + 8px + var(--row, 0) * 17px);
+  font: 11px/16px var(--font-sans); color: var(--accent); white-space: nowrap;
+}
+.am-seg--err { color: var(--err); }
+.am-seg--err::after { border-color: var(--err); }
+.am-seg--err .am-seg-n { color: var(--err); }
+.am-annot-caption { font-size: 12px; color: var(--ink-2); }
+
+/* ── limits bars ───────────────────────── */
+.am-lim + .am-lim { margin-top: 14px; }
+.am-lim-head { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; margin-bottom: 4px; }
+.am-lim-val { font: 12px var(--font-mono); color: var(--accent); white-space: nowrap; }
+.am-lim-track { position: relative; height: 12px; border: 1px solid var(--line-2); background: var(--fill); border-radius: calc(var(--radius) / 2); }
+.am-lim-fill { position: absolute; inset-inline-start: 0; top: 0; bottom: 0; background: var(--accent-bg); border-inline-end: 1px solid var(--accent); }
+.am-lim-mark { position: absolute; top: -4px; bottom: -4px; border-left: 2px solid var(--accent); }
+.am-lim.is-over .am-lim-fill { background: var(--err-bg); border-inline-end-color: var(--err); }
+.am-lim.is-over .am-lim-val { color: var(--err); }
+.am-lim-ticks { position: relative; height: 16px; font: 10px/16px var(--font-mono); color: var(--ink-3); }
+.am-lim-ticks span { position: absolute; transform: translateX(-50%); }
+.am-lim-ticks span:first-child { transform: none; }
+.am-lim-note { font-size: 11px; color: var(--ink-2); margin-inline-start: 6px; }
+
+/* ── tree ─────────────────────────── */
+.am-tree { font-size: 13px; }
+.am-tree-root { display: flex; justify-content: center; position: relative; padding-bottom: 18px; }
+.am-tree-root::after { content: ""; position: absolute; bottom: 0; left: 50%; height: 18px; border-left: var(--bw) solid var(--line); }
+.am-tree-root--solo { padding-bottom: 12px; }
+.am-tree-root--solo::after { display: none; }
+.am-tree-box {
+  border: var(--bw) solid var(--line); background: var(--paper); padding: 6px 14px; text-align: center;
+  border-radius: var(--radius); font-weight: 600;
+}
+.am-tree-box small { display: block; font-weight: 400; color: var(--ink-2); font-size: 12px; }
+.am-tree-box--root { background: var(--accent-bg); font-size: 15px; padding: 8px 28px; }
+.am-tree-cols { display: grid; grid-template-columns: repeat(var(--n, 1), minmax(0, 1fr)); }
+.am-tree-col { position: relative; padding: 18px 8px 0; min-width: 0; }
+.am-tree-col::before { content: ""; position: absolute; top: 0; left: 0; right: 0; border-top: var(--bw) solid var(--line); }
+.am-tree-col:first-child::before { inset-inline-start: 50%; }
+.am-tree-col:last-child::before { inset-inline-end: 50%; }
+.am-tree-col::after { content: ""; position: absolute; top: 0; left: 50%; height: 18px; border-left: var(--bw) solid var(--line); }
+.am-tree-list, .am-tree-list ul { list-style: none; margin: 0; padding: 0; }
+.am-tree-col > .am-tree-list { margin: 8px 0 0; margin-inline-start: 14px; }
+.am-tree-list ul { margin-inline-start: 16px; }
+.am-tree-list li { position: relative; padding: 3px 0; padding-inline-start: 18px; }
+.am-tree-list li::before { content: ""; position: absolute; inset-inline-start: 0; top: 0.95em; width: 12px; border-top: 1px solid var(--ink-3); }
+.am-tree-list li::after { content: ""; position: absolute; inset-inline-start: 0; top: 0; bottom: 0; border-inline-start: 1px solid var(--ink-3); }
+.am-tree-list li:last-child::after { bottom: auto; height: 0.95em; }
+.am-tree-tag { font: 11px var(--font-mono); color: var(--ink-3); margin-inline-end: 4px; }
+.am-tree code { font: 12px var(--font-mono); }
+.am-tree-sub { display: block; font-size: 11.5px; color: var(--ink-2); }
+.am-tree-hi > .am-tree-label { color: var(--accent); font-weight: 600; }
+
+/* ── Diagrams (flow / sequence) ───────────────── */
+.am-diagram { margin: 0; overflow-x: auto; text-align: center; }
+/* Embedded previews can lose html[data-theme]; the fallbacks keep diagrams readable, and defined theme variables still win. */
+.am-diagram svg { max-width: 100%; height: auto; font-family: var(--font-sans, sans-serif); }
+.am-diagram text { fill: var(--ink, #16181d); font-size: 13px; }
+.am-node-shape { fill: var(--paper, #ffffff); stroke: var(--line, #1d2026); stroke-width: var(--bw, 1.5px); }
+.am-node--hi .am-node-shape { fill: var(--accent-bg, #e4ecf8); stroke: var(--accent, #1d5fbf); }
+.am-node--hi text { fill: var(--accent, #1d5fbf); font-weight: 600; }
+.am-edge { fill: none; stroke: var(--ink-2, #4b5260); stroke-width: 1.3; }
+.am-edge--dashed { stroke-dasharray: 5 4; }
+.am-arrow { fill: var(--ink-2, #4b5260); }
+.am-edge-label rect { fill: var(--paper, #ffffff); }
+.am-diagram .am-edge-label text { fill: var(--accent, #1d5fbf); font-size: 11.5px; }
+.am-cluster { fill: var(--fill, #f3f5f8); stroke: var(--line-2, #d6dae1); stroke-width: 1; stroke-dasharray: 4 3; }
+.am-diagram .am-cluster-label { fill: var(--ink-2, #4b5260); font: 11px var(--font-mono, monospace); }
+.am-lifeline { stroke: var(--ink-3, #8b929e); stroke-width: 1; stroke-dasharray: 4 4; }
+.am-actor { fill: var(--paper, #ffffff); stroke: var(--line, #1d2026); stroke-width: var(--bw, 1.5px); }
+.am-note { fill: var(--warn-bg, #fdf3e2); stroke: var(--warn, #a8620a); stroke-width: 1; }
+.am-diagram .am-step { fill: var(--ink-3, #8b929e); font: 10px var(--font-mono, monospace); }
+
+.am-diagram-expand {
+  /* In flow and sticky: it sits at the end edge (right on a left-to-right page) and stays in view when the diagram scrolls sideways.
+     It takes its own row above the drawing, so it never covers a node at the top-right corner of the drawing. */
+  position: sticky; inset-inline-start: calc(100% - 36px); z-index: 2;
+  display: flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; padding: 0; margin: 0 0 4px; margin-inline: auto 8px;
+  color: var(--ink-2); background: var(--paper);
+  border: var(--bw, 1px) solid var(--line-2); border-radius: var(--radius);
+  cursor: pointer; opacity: 0.72;
+  transition: opacity 0.15s, color 0.15s, border-color 0.15s, background 0.15s;
+}
+.am-diagram:hover .am-diagram-expand,
+.am-diagram-expand:focus-visible { opacity: 1; }
+.am-diagram-expand:hover {
+  opacity: 1; color: var(--ink); border-color: var(--accent); background: var(--fill);
+}
+.am-diagram-expand:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* ── Diagram Lightbox and Pan-Zoom Viewer ─────────── */
+.am-lightbox {
+  position: fixed; inset: 0; z-index: 1000;
+  display: flex; flex-direction: column;
+  touch-action: none;
+}
+.am-lightbox[hidden] { display: none !important; }
+
+.am-lightbox-backdrop {
+  position: absolute; inset: 0;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.am-lightbox-header {
+  position: absolute; top: 12px; left: 24px; right: 24px; height: 36px;
+  display: flex; align-items: center; justify-content: space-between;
+  z-index: 10; pointer-events: none;
+}
+.am-lightbox-title {
+  display: inline-flex; align-items: center; gap: 8px;
+  color: rgba(255, 255, 255, 0.92);
+  font: 13px/1 var(--font-sans, sans-serif); font-weight: 500;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  pointer-events: auto;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 60vw;
+}
+.am-lightbox-title svg { stroke: rgba(255, 255, 255, 0.85); flex-shrink: 0; }
+.am-lightbox-actions {
+  display: flex; align-items: center; gap: 8px; pointer-events: auto;
+}
+.am-lightbox-close {
+  width: 32px; height: 32px;
+  background: var(--paper);
+  border: var(--bw, 1px) solid var(--line-2);
+  border-radius: 50%;
+  color: var(--ink);
+  font-size: 15px; line-height: 1;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  transition: background 0.15s, color 0.15s, transform 0.15s, border-color 0.15s;
+}
+.am-lightbox-close:hover {
+  color: var(--accent); border-color: var(--accent); background: var(--fill); transform: scale(1.05);
+}
+.am-lightbox-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.am-lightbox-stage {
+  position: absolute;
+  top: 54px; bottom: 20px; left: 24px; right: 24px;
+  background: var(--paper);
+  border: var(--bw, 1px) solid var(--line-2);
+  border-radius: max(var(--radius), 14px);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.am-lightbox-stage.am-panning { cursor: grabbing; }
+
+.am-lightbox-canvas {
+  position: absolute; left: 0; top: 0;
+  transform-origin: 0 0;
+  will-change: transform;
+  pointer-events: none;
+}
+.am-lightbox-canvas svg {
+  max-width: none !important;
+  max-height: none !important;
+  display: block;
+  font-family: var(--font-sans, sans-serif);
+}
+
+/* ── doc template ────────────────────────── */
+.am-doc { max-width: 1120px; margin: 0 auto; padding: 40px 28px 64px; }
+.am-doc-layout { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; align-items: start; }
+.am-doc-layout--notoc { grid-template-columns: minmax(0, 1fr); max-width: 860px; }
+.am-toc { position: sticky; top: 24px; font-size: 13px; }
+.am-toc a { display: block; color: var(--ink-2); text-decoration: none; padding: 4px 0; padding-inline-start: 10px; border-inline-start: 2px solid var(--line-2); }
+.am-toc a:hover { color: var(--ink); border-inline-start-color: var(--accent); }
+.am-doc-body > .am-panel + .am-panel { margin-top: 20px; }
+
+/* ── Responsive and print ─────────────────────────── */
+@media (max-width: 1100px) {
+  .am-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .am-grid > .am-panel { grid-column: auto !important; }
+  .am-grid > .am-panel.am-span-wide { grid-column: 1 / -1 !important; }
+}
+@media (max-width: 760px) {
+  .am-sheet, .am-doc { padding: 56px 12px 24px; }
+  .am-head { padding-inline-end: 0; }
+  .am-grid { grid-template-columns: minmax(0, 1fr); }
+  .am-grid > .am-panel.am-span-wide { grid-column: auto !important; }
+  .am-doc-layout { grid-template-columns: minmax(0, 1fr); }
+  .am-toc { position: static; }
+  .am-tree-cols { grid-template-columns: minmax(0, 1fr); }
+  /* Tables and diagrams keep their size: the wrapper scrolls horizontally when they overflow. A cell is never narrower than about
+     two short words, so a phone does not stack them one per line. On wider screens the sheet layout (src/runtime/layout-dom.js)
+     gives a table panel the width its columns read well at. */
+  .am-md th, .am-md td { min-width: 8em; }
+  .am-diagram svg { max-width: none; }
+  .am-lightbox-header { top: 8px; left: 12px; right: 12px; }
+  .am-lightbox-stage { top: 46px; bottom: 12px; left: 12px; right: 12px; border-radius: max(var(--radius), 10px); }
+}
+.am-colophon { text-align: center; padding: 0 0 28px; font: 11px var(--font-mono); color: var(--ink-3); }
+.am-colophon a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+@media print {
+  .am-toolbar, .am-diagram-expand, .am-lightbox, .am-code-copy, .am-comment-btn, .am-comment, .am-reply { display: none !important; }
+  body { background: var(--paper); }
+  .am-panel { break-inside: avoid; box-shadow: none; }
+}
+/* Printed on paper narrower than three columns, the two-column grid left a hole beside every panel next to a full-width one
+   (a wide table, a wide diagram): one panel per row instead. */
+@media print and (max-width: 1100px) {
+  .am-grid { grid-template-columns: minmax(0, 1fr); }
+  .am-grid > .am-panel { grid-column: auto !important; }
+}
+.am-panel--bare { border: 0; background: transparent; box-shadow: none; }
+.am-panel--bare > .am-panel-body { padding: 0; }
+.am-panel--bare .am-kv { background: var(--paper); }
+
+/* Remark mode: block marks with a note, collected into the Reply copy (src/runtime/remark.js). Each kind borrows a status colour of
+   the theme, so a mark reads in light and dark mode on every theme. */
+.am-btn--remark.is-on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.am-remark-hover { outline: 1px dashed var(--ink-3); outline-offset: 2px; cursor: pointer; }
+:is(.am-mark, .am-remark-kind)[data-kind="suggestion"] { --mark: var(--warn); --mark-bg: var(--warn-bg); }
+:is(.am-mark, .am-remark-kind)[data-kind="keep"] { --mark: var(--ok); --mark-bg: var(--ok-bg); }
+:is(.am-mark, .am-remark-kind)[data-kind="question"] { --mark: var(--accent); --mark-bg: var(--accent-bg); }
+:is(.am-mark, .am-remark-kind)[data-kind="concern"] { --mark: var(--err); --mark-bg: var(--err-bg); }
+.am-mark { border-inline-start: 3px solid var(--mark); padding-inline-start: 10px; background: var(--mark-bg); border-radius: 1px; }
+/* The note chip sits inside the marked block (a table takes it as its caption, a list item puts it before its sub-list), so lists and
+   grids keep their children. */
+.am-mark-note {
+  display: block; margin-block-start: 4px; font: 12px/1.5 var(--font-sans); letter-spacing: normal; text-transform: none;
+  color: var(--ink-2); white-space: pre-wrap; caption-side: bottom; text-align: start;
+}
+.am-mark-note b { color: var(--ink); font-weight: 600; }
+caption.am-mark-note { display: table-caption; }
+/* Table rows have their own backgrounds, so a tint on the table would show on every other row only: the bar marks a table. */
+table.am-mark { background: none; }
+.am-remark-pop {
+  position: absolute; z-index: 40; width: min(264px, calc(100vw - 16px)); padding: 8px; display: grid; gap: 6px;
+  color: var(--ink); background: var(--paper); border: 1px solid var(--line-2); border-radius: var(--radius); box-shadow: 0 6px 24px rgba(0, 0, 0, .14);
+}
+.am-remark-pop[hidden] { display: none; }
+.am-remark-kinds { display: flex; gap: 6px; flex-wrap: wrap; }
+.am-remark-kind { font: 12px/1 var(--font-sans); color: var(--ink-2); background: var(--paper); border: 1px solid var(--line-2); border-radius: 999px; padding: 4px 10px; cursor: pointer; }
+.am-remark-kind:hover { border-color: var(--ink-3); }
+.am-remark-kind[aria-pressed="true"] { color: var(--ink); border-color: var(--mark); background: var(--mark-bg); }
+.am-remark-kind:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.am-remark-pop textarea { font: 13px/1.5 var(--font-sans); color: var(--ink); background: var(--paper); border: 1px solid var(--line-2); border-radius: var(--radius); padding: 6px 8px; resize: vertical; }
+.am-remark-actions { display: flex; gap: 6px; }
+.am-remark-actions .am-btn:disabled { opacity: .5; cursor: default; }
+@media print { .am-remark-pop { display: none !important; } }
+
+
+html[data-theme="blueprint"] .am-frame { border: 1px solid var(--line); padding: 30px; }
+html[data-theme="blueprint"] .am-frame::before {
+  content: ""; position: absolute; inset: 18px; border: 1px solid var(--line); pointer-events: none;
+}
+html[data-theme="blueprint"] .am-ruler {
+  display: flex; position: absolute; font: 10px/1 var(--font-mono); color: var(--ink-3);
+}
+@media (max-width: 760px) {
+  html[data-theme="blueprint"] .am-frame { padding: 0; border: 0; }
+  html[data-theme="blueprint"] .am-frame::before, html[data-theme="blueprint"] .am-ruler { display: none; }
+}
+
+html[data-theme="shadcn"] .am-panel-id { border-radius: 6px; min-width: 24px; height: 24px; margin: 9px 0 9px 14px; font-size: 12px; }
+html[data-theme="shadcn"] .am-panel-head { border-bottom-width: 1px; }
+html[data-theme="shadcn"] .am-kv { border-color: var(--line); border-radius: var(--radius); overflow: hidden; }
+
+html[data-theme="paper"]:lang(zh-Hant)[data-mode], html[data-theme="paper"]:lang(zh-TW)[data-mode], html[data-theme="paper"]:lang(zh-HK)[data-mode], html[data-theme="paper"]:lang(zh-MO)[data-mode] { --font-serif: "Iowan Old Style", Palatino, Georgia, "Songti TC", "PMingLiU", "MingLiU", "Noto Serif CJK TC", "Noto Serif TC", "Source Han Serif TC", "Songti SC", serif; }
+html[data-theme="paper"]:lang(ja)[data-mode] { --font-serif: "Iowan Old Style", Palatino, Georgia, "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", "Noto Serif JP", "Songti SC", serif; }
+html[data-theme="paper"]:lang(he)[data-mode] { --font-serif: "Iowan Old Style", Palatino, Georgia, "Noto Serif Hebrew", "Frank Ruehl CLM", David, "Times New Roman", serif; }
+html[data-theme="paper"] .am-head h1, html[data-theme="paper"] .am-panel-head h2, html[data-theme="paper"] .am-md, html[data-theme="paper"] .am-intro, html[data-theme="paper"] .am-callout { font-family: var(--font-serif); }
+html[data-theme="paper"] .am-head h1 { font-weight: 600; letter-spacing: 0; }
+html[data-theme="paper"] .am-md p, html[data-theme="paper"] .am-md li, html[data-theme="paper"] .am-md blockquote, html[data-theme="paper"] .am-intro { font-size: 15.5px; line-height: 1.75; }
+html[data-theme="paper"] .am-md p { margin-bottom: 12px; }
+html[data-theme="paper"] .am-md table { font-family: var(--font-sans); }
+</style>
+</head>
+<body>
+<div class="am-toolbar" data-am-root-lang="zh-CN" data-am-root-theme="paper" data-am-root-mode="auto" data-am-root-style="80">
+<label class="am-pick">主题<select data-am="theme"><option value="blueprint">图纸</option><option value="shadcn">卡片</option><option value="paper" selected>纸张</option></select></label>
+<label class="am-pick">明暗<select data-am="mode"><option value="auto" selected>跟随系统</option><option value="light">亮</option><option value="dark">暗</option></select></label>
+<button class="am-btn am-btn--reply" type="button" data-am="reply" data-ui="{&quot;button&quot;:&quot;回复&quot;,&quot;comment&quot;:&quot;评论&quot;,&quot;commentHint&quot;:&quot;对这个面板的意见&quot;,&quot;title&quot;:&quot;你的回复&quot;,&quot;hint&quot;:&quot;复制后粘贴到对话里。&quot;,&quot;copy&quot;:&quot;复制回复&quot;,&quot;close&quot;:&quot;关闭&quot;,&quot;suggested&quot;:&quot;建议&quot;,&quot;empty&quot;:&quot;先选择选项，或在面板上写评论。&quot;,&quot;decisions&quot;:&quot;决定&quot;,&quot;comments&quot;:&quot;评论&quot;,&quot;confirmed&quot;:&quot;确认了建议&quot;,&quot;untouched&quot;:&quot;未作答，保留建议&quot;,&quot;was&quot;:&quot;原为&quot;,&quot;typed&quot;:&quot;以 \&quot;&gt;\&quot; 开头的行是读者输入的文字。&quot;,&quot;done&quot;:&quot;已复制 ✓&quot;,&quot;remarks&quot;:&quot;标注&quot;,&quot;kinds&quot;:{&quot;suggestion&quot;:&quot;建议&quot;,&quot;keep&quot;:&quot;保留&quot;,&quot;question&quot;:&quot;疑问&quot;,&quot;concern&quot;:&quot;关注&quot;}}">回复</button>
+<button class="am-btn am-btn--remark" type="button" data-am="remark" data-ui="{&quot;button&quot;:&quot;标注&quot;,&quot;hint&quot;:&quot;批注（可选）&quot;,&quot;save&quot;:&quot;保存&quot;,&quot;remove&quot;:&quot;删除&quot;,&quot;section&quot;:&quot;标注&quot;,&quot;kinds&quot;:{&quot;suggestion&quot;:&quot;建议&quot;,&quot;keep&quot;:&quot;保留&quot;,&quot;question&quot;:&quot;疑问&quot;,&quot;concern&quot;:&quot;关注&quot;}}">标注</button>
+<button class="am-btn" type="button" data-am="copy" data-done="已复制 ✓">复制源稿</button>
+</div>
+<main class="am-doc">
+<header class="am-head"><h1>改了收件人，原来的确认还算数吗？</h1><p class="am-sub">Demo3 · L4 测试发件 · 桌面与手机验收</p></header>
+<div class="am-doc-layout">
+<nav class="am-toc" aria-label="目录"><a href="#panel-A">A · 对着本版内容确认</a><a href="#panel-B">B · 一次反例验收</a><a href="#panel-C">C · 仍有哪些没验收</a></nav><div class="am-doc-body">
+<section class="am-panel" id="panel-A">
+<header class="am-panel-head"><span class="am-panel-id">A</span><h2>对着本版内容确认</h2></header>
+<div class="am-panel-body"><div class="am-md"><p>原来三个勾选项只有核对标签，对象、正文和影响在别处。现在每项紧挨着要核对的事实。用户可点文字查看或选取，只有主动勾选才算选择。辅助技术可以读取勾选项的名称和对应事实。尚未邀请使用读屏器的人验收。</p>
+<div class="am-table-wrap"><table>
+<thead>
+<tr>
+<th>要核对什么</th>
+<th>当前界面显示什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>给谁</td>
+<td>完整显示服务端给出的对象及地址，不只写“王工”</td>
+</tr>
+<tr>
+<td>给对方看什么</td>
+<td>当前版本的完整正文，保留换行</td>
+</tr>
+<tr>
+<td>确认有什么后果</td>
+<td>只登记测试记录；显示当前提交范围与撤回限制</td>
+</tr>
+</tbody></table></div>
+<figure class="am-figure"><img data-am-src="DEMO3-CURRENT-CHECKS-MOBILE-20261122.png" src="data:image/png;base64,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" alt="手机端，第 2 版改为外部客户联系人，新正文和三个未选勾选项。"><figcaption>手机端，第 2 版改为外部客户联系人，新正文和三个未选勾选项。</figcaption></figure>
+</div></div>
+</section>
+<section class="am-panel" id="panel-B">
+<header class="am-panel-head"><span class="am-panel-id">B</span><h2>一次反例验收</h2></header>
+<div class="am-panel-body"><div class="am-md"><p>先将第 1 版的三项全部勾上，不按确认。再把收件人从供应商换成客户评审联系人，换上两行新正文。服务端返回第 2 版，旧勾选全部清空。</p>
+<p>少一项时，确认按钮不可用。重新勾齐才允许登记。此次只提交一次修改和一次确认。测试回执记录的是新对象和新正文，没有调用模型，没有发送真实邮件。点击事实文字或单纯勾选均未提交请求。</p>
+</div></div>
+</section>
+<section class="am-panel" id="panel-C">
+<header class="am-panel-head"><span class="am-panel-id">C</span><h2>仍有哪些没验收</h2></header>
+<div class="am-panel-body"><div class="am-md"><p>390 与 1440 像素两种宽度走通了改版、重核和登记。9 项浏览器用例、60 项事项单元测试及 TypeScript 检查通过。首两轮还发现两处旧测试预期：一处把 L0 折叠栏也数成旧案例，另一处仍期待已替换的内部收件人。分别核对现有案例后修正测试，未更改等级或对象来迎合断言。</p>
+<p>强确认没有少一步。队友清单中的六步例外仍需项目方决定。要衡量人的负担，应请参与者指出“确认的是哪版、会不会真实外发”，再记录首次回答和用时。自动化脚本不能代答。本项不是 Demo2 委派收益，也没有改 Figma 云端。</p>
+<p><a href="../%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88/%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%A1%88%E4%BA%A4%E4%BB%98%E6%A0%B8%E5%AF%B9%E6%B8%85%E5%8D%95.md">队友原交付清单</a> · <a href="../scenarios/SCENARIO-096-review-revised-message-facts.md">验收场景</a> · <a href="../../apps/web/e2e/office-action-examples.spec.ts">浏览器用例</a> · <a href="../../outputs/demo3-inline-checks-r3-20261122/office-action-examples-L4--13b5f--current-revision-at-1440px-system-browser/current-facts.png">桌面截图</a>。</p>
+</div></div>
+</section>
+</div>
+</div>
+</main>
+<footer class="am-colophon">Generated by <a href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener">Answer me with HTML</a> 0.5.0 · 2026-11-22 01:42 · <a href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener">★ Star on GitHub</a></footer>
+<textarea id="am-source" hidden readonly aria-hidden="true">---
+title: 改了收件人，原来的确认还算数吗？
+subtitle: Demo3 · L4 测试发件 · 桌面与手机验收
+template: doc
+lang: zh
+---
+
+## A 对着本版内容确认
+
+原来三个勾选项只有核对标签，对象、正文和影响在别处。现在每项紧挨着要核对的事实。用户可点文字查看或选取，只有主动勾选才算选择。辅助技术可以读取勾选项的名称和对应事实。尚未邀请使用读屏器的人验收。
+
+| 要核对什么 | 当前界面显示什么 |
+|---|---|
+| 给谁 | 完整显示服务端给出的对象及地址，不只写“王工” |
+| 给对方看什么 | 当前版本的完整正文，保留换行 |
+| 确认有什么后果 | 只登记测试记录；显示当前提交范围与撤回限制 |
+
+![手机端，第 2 版改为外部客户联系人，新正文和三个未选勾选项。](DEMO3-CURRENT-CHECKS-MOBILE-20261122.png)
+
+## B 一次反例验收
+
+先将第 1 版的三项全部勾上，不按确认。再把收件人从供应商换成客户评审联系人，换上两行新正文。服务端返回第 2 版，旧勾选全部清空。
+
+少一项时，确认按钮不可用。重新勾齐才允许登记。此次只提交一次修改和一次确认。测试回执记录的是新对象和新正文，没有调用模型，没有发送真实邮件。点击事实文字或单纯勾选均未提交请求。
+
+## C 仍有哪些没验收
+
+390 与 1440 像素两种宽度走通了改版、重核和登记。9 项浏览器用例、60 项事项单元测试及 TypeScript 检查通过。首两轮还发现两处旧测试预期：一处把 L0 折叠栏也数成旧案例，另一处仍期待已替换的内部收件人。分别核对现有案例后修正测试，未更改等级或对象来迎合断言。
+
+强确认没有少一步。队友清单中的六步例外仍需项目方决定。要衡量人的负担，应请参与者指出“确认的是哪版、会不会真实外发”，再记录首次回答和用时。自动化脚本不能代答。本项不是 Demo2 委派收益，也没有改 Figma 云端。
+
+[队友原交付清单](../设计方案/设计方案交付核对清单.md) · [验收场景](../scenarios/SCENARIO-096-review-revised-message-facts.md) · [浏览器用例](../../apps/web/e2e/office-action-examples.spec.ts) · [桌面截图](../../outputs/demo3-inline-checks-r3-20261122/office-action-examples-L4--13b5f--current-revision-at-1440px-system-browser/current-facts.png)。
+</textarea>
+<script>
+(() => {
+  const root = document.documentElement;
+  // A host that serves this page inside its own document leaves the real root without the page's settings. The toolbar keeps a copy;
+  // set back what the root lacks, before anything below reads the root. A root's own value, even an empty one, is never replaced.
+  const carrier = document.querySelector('.am-toolbar');
+  for (const [attr, key] of [['lang', 'data-am-root-lang'], ['dir', 'data-am-root-dir'], ['data-theme', 'data-am-root-theme'], ['data-mode', 'data-am-root-mode'], ['data-style', 'data-am-root-style']]) {
+    if (root.getAttribute(attr) === null && carrier?.getAttribute(key) != null) root.setAttribute(attr, carrier.getAttribute(key));
+  }
+  // Each toolbar list sets one root attribute; its options name the values, so the runtime names no theme or mode.
+  for (const [name, attr] of [['theme', 'data-theme'], ['mode', 'data-mode']]) {
+    const select = document.querySelector(`select[data-am="${name}"]`);
+    if (!select) continue;
+    select.value = root.getAttribute(attr);
+    select.addEventListener('change', () => root.setAttribute(attr, select.value));
+  }
+
+  const copyText = async (text) => {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const ta = Object.assign(document.createElement('textarea'), { value: text });
+      document.body.append(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+    }
+  };
+  // The button reads its label from data-done for a moment after a copy.
+  const flash = (btn) => {
+    const original = btn.textContent;
+    btn.textContent = btn.dataset.done;
+    setTimeout(() => { btn.textContent = original; }, 1400);
+  };
+
+  const copyBtn = document.querySelector('[data-am="copy"]');
+  copyBtn?.addEventListener('click', async () => {
+    const nodes = document.querySelectorAll('#am-source');
+    await copyText(nodes[nodes.length - 1]?.value ?? '');
+    flash(copyBtn);
+  });
+
+  // Each code block copies its own lines, without the line numbers.
+  for (const btn of document.querySelectorAll('[data-am="copy-code"]')) {
+    btn.addEventListener('click', async () => {
+      const lines = btn.closest('.am-codeblock')?.querySelectorAll('.am-ln') ?? [];
+      await copyText([...lines].map((l) => l.textContent).join('\n'));
+      flash(btn);
+    });
+  }
+
+  // ── Diagram Lightbox & Pan-Zoom Viewer ─────────────
+  const diagrams = document.querySelectorAll('.am-diagram:not(.am-lightbox-canvas)');
+  const lb = document.querySelector('.am-lightbox');
+  if (diagrams.length && lb) {
+    const backdrop = lb.querySelector('.am-lightbox-backdrop');
+    const titleText = lb.querySelector('.am-lightbox-title-text');
+    const stage = lb.querySelector('.am-lightbox-stage');
+    const canvas = lb.querySelector('.am-lightbox-canvas');
+    const closeBtn = lb.querySelector('.am-lightbox-close');
+    const expandLabel = lb.getAttribute('data-expand') || 'Expand diagram';
+
+    let scale = 1, x = 0, y = 0, fitScale = 1, curVw = 800, curVh = 600;
+    let isDragging = false, activePointerId = null, startX = 0, startY = 0, origX = 0, origY = 0;
+    let lastTrigger = null;
+
+    const apply = () => {
+      canvas.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scale(${scale.toFixed(4)})`;
+    };
+
+    const zoomTo = (newScale, pivotX, pivotY) => {
+      newScale = Math.max(0.2, Math.min(6.0, newScale));
+      if (Math.abs(newScale - scale) < 0.0001) return;
+      const r = newScale / scale;
+      x = pivotX - (pivotX - x) * r;
+      y = pivotY - (pivotY - y) * r;
+      scale = newScale;
+      apply();
+    };
+
+    const open = (diag, trigger) => {
+      const svg = [...diag.children].find((el) => el.tagName.toLowerCase() === 'svg');
+      if (!svg) return;
+      lastTrigger = trigger;
+
+      const panel = diag.closest('.am-panel');
+      const panelTitle = panel?.querySelector('.am-panel-head h2')?.textContent?.trim() || panel?.querySelector('h2')?.textContent?.trim() || lb.getAttribute('aria-label') || 'Diagram viewer';
+      if (titleText) titleText.textContent = panelTitle;
+
+      const clone = svg.cloneNode(true);
+      const defElements = clone.querySelectorAll('[id]');
+      if (defElements.length) {
+        const idMap = new Map();
+        defElements.forEach((el, i) => {
+          const oldId = el.id;
+          const newId = `${oldId}-lb-${i}`;
+          idMap.set(oldId, newId);
+          el.id = newId;
+        });
+        const urlAttrs = ['marker-start', 'marker-mid', 'marker-end', 'fill', 'stroke', 'filter', 'clip-path', 'mask'];
+        clone.querySelectorAll('*').forEach((el) => {
+          for (const attr of urlAttrs) {
+            const val = el.getAttribute(attr);
+            if (val && val.startsWith('url(#')) {
+              const id = val.slice(5, -1);
+              if (idMap.has(id)) el.setAttribute(attr, `url(#${idMap.get(id)})`);
+            }
+          }
+          const href = el.getAttribute('href') || el.getAttribute('xlink:href');
+          if (href && href.startsWith('#')) {
+            const id = href.slice(1);
+            if (idMap.has(id)) {
+              if (el.hasAttribute('href')) el.setAttribute('href', `#${idMap.get(id)}`);
+              if (el.hasAttribute('xlink:href')) el.setAttribute('xlink:href', `#${idMap.get(id)}`);
+            }
+          }
+        });
+      }
+
+      const vb = svg.viewBox?.baseVal;
+      curVw = (vb && vb.width > 0) ? vb.width : (parseFloat(svg.getAttribute('width')) || svg.clientWidth || 800);
+      curVh = (vb && vb.height > 0) ? vb.height : (parseFloat(svg.getAttribute('height')) || svg.clientHeight || 600);
+      clone.style.width = `${curVw}px`;
+      clone.style.height = `${curVh}px`;
+      canvas.innerHTML = '';
+      canvas.append(clone);
+      lb.removeAttribute('hidden');
+      document.body.style.overflow = 'hidden';
+
+      const rect = stage.getBoundingClientRect();
+      const pad = 48;
+      const availW = Math.max(100, rect.width - pad * 2);
+      const availH = Math.max(100, rect.height - pad * 2);
+      fitScale = Math.min(availW / curVw, availH / curVh, 1.0);
+      scale = fitScale;
+      x = (rect.width - curVw * scale) / 2;
+      y = (rect.height - curVh * scale) / 2;
+      apply();
+      closeBtn.focus();
+    };
+
+    const close = () => {
+      if (lb.hasAttribute('hidden')) return;
+      lb.setAttribute('hidden', '');
+      canvas.innerHTML = '';
+      document.body.style.overflow = '';
+      lastTrigger?.focus();
+    };
+
+    stage.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const rect = stage.getBoundingClientRect();
+      const dy = e.deltaMode === 1 ? e.deltaY * 16 : (e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY);
+      const factor = Math.exp(-Math.max(-200, Math.min(200, dy)) * 0.0015);
+      zoomTo(scale * factor, e.clientX - rect.left, e.clientY - rect.top);
+    }, { passive: false });
+
+    stage.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0 || isDragging) return;
+      isDragging = true;
+      activePointerId = e.pointerId;
+      startX = e.clientX;
+      startY = e.clientY;
+      origX = x;
+      origY = y;
+      stage.setPointerCapture(e.pointerId);
+      stage.classList.add('am-panning');
+    });
+
+    stage.addEventListener('pointermove', (e) => {
+      if (!isDragging || e.pointerId !== activePointerId) return;
+      x = origX + (e.clientX - startX);
+      y = origY + (e.clientY - startY);
+      apply();
+    });
+
+    const endDrag = (e) => {
+      if (!isDragging || e.pointerId !== activePointerId) return;
+      isDragging = false;
+      activePointerId = null;
+      stage.classList.remove('am-panning');
+      try { stage.releasePointerCapture(e.pointerId); } catch {}
+    };
+    stage.addEventListener('pointerup', endDrag);
+    stage.addEventListener('pointercancel', endDrag);
+
+    stage.addEventListener('dblclick', () => {
+      const rect = stage.getBoundingClientRect();
+      scale = fitScale;
+      x = (rect.width - curVw * scale) / 2;
+      y = (rect.height - curVh * scale) / 2;
+      apply();
+    });
+
+    closeBtn.addEventListener('click', close);
+    backdrop.addEventListener('click', close);
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lb.hasAttribute('hidden')) close();
+    });
+
+    lb.addEventListener('keydown', (e) => {
+      if (e.key !== 'Tab') return;
+      const focusables = lb.querySelectorAll('button:not([disabled]), [tabindex]:not([tabindex="-1"])');
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    });
+
+    const expandSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>';
+    diagrams.forEach((diag) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'am-diagram-expand';
+      btn.title = expandLabel;
+      btn.setAttribute('aria-label', expandLabel);
+      btn.innerHTML = expandSvg;
+      btn.addEventListener('click', () => open(diag, btn));
+      diag.prepend(btn);
+    });
+  }
+})();
+(() => {
+// The reply a reader copies from the page: one Markdown text with the decisions, the panel comments and the block remarks.
+// A plain ES module for tests; the page gets it with its `export` keyword dropped (src/runtime/compose.js).
+// decisions: [{ panel, question, picked: [label], suggested: [label], touched }]; comments: [{ panel, title, text }];
+// remarks: [{ panel, quote, kind, note }], where quote is the start of the marked block and kind is a key of ui.kinds.
+// Comment and remark text is quoted line by line, so text the reader typed cannot pass as part of the structure.
+// rtl: the page reads right to left, so the arrow before each answer points left, the way the text runs.
+function replyText({ title, decisions, comments, remarks = [], ui, rtl = false }) {
+  const arrow = rtl ? '←' : '→';
+  const out = [`# Re: ${title}`];
+  if (decisions.length) {
+    out.push('', `## ${ui.decisions}`);
+    decisions.forEach((d, i) => {
+      const answer = d.picked.length ? d.picked.map((l) => `**${l}**`).join(', ') : '**—**';
+      const same = d.picked.length === d.suggested.length && d.picked.every((l) => d.suggested.includes(l));
+      const why = same ? (d.touched ? ui.confirmed : ui.untouched) : `${ui.was}: ${d.suggested.join(', ') || '—'}`;
+      out.push(`${i + 1}. [${d.panel}] ${d.question}`, `   ${arrow} ${answer} _(${why})_`);
+    });
+  }
+  const written = comments.filter((c) => c.text.trim());
+  const quoted = (text) => (text.trim() ? text.trim().split('\n').map((l) => `  > ${l}`) : []);
+  if (written.length) {
+    out.push('', `## ${ui.comments}`);
+    for (const c of written) out.push(`- **${c.panel} · ${c.title}**`, ...quoted(c.text));
+  }
+  if (remarks.length) {
+    out.push('', `## ${ui.remarks}`);
+    for (const r of remarks) {
+      const label = [r.panel, ui.kinds?.[r.kind] ?? r.kind].filter(Boolean).join(' · ');
+      out.push(`- **${label}** "${r.quote}"`, ...quoted(r.note));
+    }
+  }
+  if (written.length || remarks.some((r) => r.note.trim())) out.push('', `_${ui.typed}_`);
+  return `${out.join('\n')}\n`;
+}
+
+// Answer on the page: every panel gets a Comment box, and the Reply button collects the ask answers, the comments and the remarks
+// into one Markdown reply (replyText) to copy back to the agent. Answers and comments stay in localStorage across reloads.
+// The remark script (remark.js) adds the blocks the reader marked, through window.__amRemarkData.
+const replyBtn = document.querySelector('[data-am="reply"]');
+const COMMENT_ICON = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>';
+if (replyBtn) {
+  const ui = JSON.parse(replyBtn.dataset.ui);
+  const storeKey = `am-reply:${location.pathname}`;
+  const panels = [...document.querySelectorAll('.am-panel')];
+  const asks = [...document.querySelectorAll('.am-ask')];
+  // Answers are saved by question text, so they still match after am patch has renumbered the asks.
+  // Page text without the word joiners a right-to-left page puts after a Hebrew prefix hyphen (src/bidi.js): the reply and the saved
+  // answers hold the text as the draft wrote it.
+  const WJ = new RegExp(String.fromCharCode(0x2060), 'g');
+  const textOf = (el) => el?.textContent.replace(WJ, '').trim();
+  const keyOf = (ask) => textOf(ask.querySelector('legend')) ?? ask.dataset.ask;
+  const touched = new Set();
+  const boxes = new Map();
+
+  const load = () => {
+    try {
+      return JSON.parse(localStorage.getItem(storeKey)) || {};
+    } catch {
+      return {};
+    }
+  };
+  const save = () => {
+    const state = {
+      asks: Object.fromEntries(asks.map((a) => [keyOf(a), { picked: picked(a), touched: touched.has(a) }])),
+      comments: Object.fromEntries([...boxes].map(([id, box]) => [id, box.value]).filter(([, text]) => text.trim())),
+    };
+    try {
+      localStorage.setItem(storeKey, JSON.stringify(state));
+    } catch {
+      // Storage may be off (private window, file:// policy); answers then last until the page closes.
+    }
+  };
+  const picked = (ask) => [...ask.querySelectorAll('input')].filter((i) => i.checked).map((i) => i.value);
+  const panelOf = (el) => {
+    const panel = el.closest('.am-panel');
+    return { id: panel?.id.replace(/^panel-/, '') ?? '', title: textOf(panel?.querySelector('.am-panel-head h2')) ?? '' };
+  };
+
+  const saved = load();
+  for (const ask of asks) {
+    const inputs = [...ask.querySelectorAll('input')];
+    const state = saved.asks?.[keyOf(ask)];
+    // A saved answer applies only while every picked option still exists on the page.
+    if (state && state.picked.every((v) => inputs.some((i) => i.value === v))) {
+      for (const input of inputs) input.checked = state.picked.includes(input.value);
+      if (state.touched) touched.add(ask);
+    }
+    // A click counts even on the option that is already picked: the reader confirms the suggestion.
+    const answer = () => {
+      touched.add(ask);
+      save();
+    };
+    ask.addEventListener('change', answer);
+    ask.addEventListener('click', (e) => { if (e.target.matches('input')) answer(); });
+  }
+
+  for (const panel of panels) {
+    const id = panel.id.replace(/^panel-/, '');
+    // An icon only: narrow panels have no room for a word next to the title.
+    const btn = Object.assign(document.createElement('button'), { type: 'button', className: 'am-comment-btn', title: ui.comment, innerHTML: COMMENT_ICON });
+    btn.setAttribute('aria-label', `${ui.comment} ${id}`);
+    btn.setAttribute('aria-expanded', 'false');
+    const wrap = Object.assign(document.createElement('div'), { className: 'am-comment', hidden: true });
+    const box = Object.assign(document.createElement('textarea'), { rows: 3, placeholder: ui.commentHint, value: saved.comments?.[id] ?? '' });
+    box.setAttribute('aria-label', `${ui.comment} ${id}`);
+    wrap.append(box);
+    const show = (open) => {
+      wrap.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+    };
+    btn.addEventListener('click', () => {
+      show(wrap.hidden);
+      if (!wrap.hidden) box.focus();
+    });
+    box.addEventListener('input', () => {
+      btn.classList.toggle('am-comment-btn--on', Boolean(box.value.trim()));
+      save();
+    });
+    btn.classList.toggle('am-comment-btn--on', Boolean(box.value.trim()));
+    if (box.value.trim()) show(true);
+    (panel.querySelector('.am-panel-head') ?? panel).append(btn);
+    panel.append(wrap);
+    boxes.set(id, box);
+  }
+
+  const sheet = document.createElement('dialog');
+  sheet.className = 'am-reply';
+  sheet.setAttribute('aria-label', ui.title);
+  sheet.innerHTML = '<div class="am-reply-head"><strong></strong><span></span></div><textarea readonly rows="14"></textarea><div class="am-reply-actions"><button type="button" class="am-btn" data-act="copy"></button><button type="button" class="am-btn" data-act="close"></button></div>';
+  sheet.querySelector('strong').textContent = ui.title;
+  sheet.querySelector('span').textContent = ui.hint;
+  const text = sheet.querySelector('textarea');
+  const copy = sheet.querySelector('[data-act="copy"]');
+  const close = sheet.querySelector('[data-act="close"]');
+  copy.textContent = ui.copy;
+  close.textContent = ui.close;
+  document.body.append(sheet);
+
+  const compose = () => {
+    const decisions = asks.map((ask) => ({
+      panel: panelOf(ask).id,
+      question: textOf(ask.querySelector('legend')) ?? '',
+      picked: picked(ask),
+      suggested: [...ask.querySelectorAll('input[data-suggested]')].map((i) => i.value),
+      touched: touched.has(ask),
+    }));
+    const comments = [...boxes].map(([id, box]) => ({ panel: id, title: panelOf(box).title, text: box.value }));
+    const remarks = window.__amRemarkData?.() ?? [];
+    const empty = !decisions.length && !comments.some((c) => c.text.trim()) && !remarks.length;
+    const title = textOf(document.querySelector('.am-head h1')) ?? document.title;
+    return empty ? '' : replyText({ title, decisions, comments, remarks, ui, rtl: document.documentElement.dir === 'rtl' });
+  };
+
+  replyBtn.addEventListener('click', () => {
+    const reply = compose();
+    text.value = reply || ui.empty;
+    copy.disabled = !reply;
+    if (sheet.showModal) sheet.showModal();
+    else sheet.setAttribute('open', '');
+    (reply ? copy : close).focus();
+  });
+  close.addEventListener('click', () => (sheet.close ? sheet.close() : sheet.removeAttribute('open')));
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(text.value);
+    } catch {
+      text.select();
+      document.execCommand('copy');
+    }
+    copy.textContent = ui.done;
+    setTimeout(() => { copy.textContent = ui.copy; }, 1400);
+  });
+}
+})();
+(() => {
+// Text helpers for remark mode (src/runtime/remark.js): how a marked block is named and quoted.
+// A plain ES module for tests; the page gets it with its `export` keyword dropped (src/runtime/compose.js).
+// A block keeps its mark across `am patch` because the key is its panel, its tag and the start of its text, not its position.
+
+const collapse = (text) => String(text).replace(/\s+/g, ' ').trim();
+
+// The start of a block's text with whitespace collapsed: the readable identity of the block.
+function fingerprint(text, len = 80) {
+  return collapse(text).slice(0, len);
+}
+
+// What the reply quotes of a block: the start of its text, with an ellipsis when it is cut.
+function quote(text, len = 60) {
+  const t = collapse(text);
+  return t.length > len ? `${t.slice(0, len).trimEnd()}…` : t;
+}
+
+// Two blocks with the same text (two identical list items) get the same base key. The n-th one in the page gets "\t<n>" added;
+// a tab cannot be in a fingerprint, which has its whitespace collapsed, so the new key never meets another base key.
+function occurrenceKeys(bases) {
+  const seen = new Map();
+  return bases.map((base) => {
+    const n = seen.get(base) ?? 0;
+    seen.set(base, n + 1);
+    return n ? `${base}\t${n}` : base;
+  });
+}
+
+// Remark mode: the reader turns it on, clicks a block, tags it (suggestion, keep, question, concern) and may add a note.
+// A mark shows as a bar and a note chip inside the block, lives in localStorage like panel comments, and the Reply button carries it
+// back to the agent: reply.js calls window.__amRemarkData, and replyText (reply-text.js) writes the Remarks section.
+(() => {
+  const btn = document.querySelector('[data-am="remark"]');
+  if (!btn) return;
+  const ui = JSON.parse(btn.dataset.ui);
+  const KINDS = ['suggestion', 'keep', 'question', 'concern'];
+  const storeKey = `am-remark:${location.pathname}`;
+  // The one definition of a block a reader can mark: the content under <main>. The page and panel titles are left out, because the
+  // reply reads them as text; a panel has its Comment button.
+  const BLOCK = 'main :is(h1,h2,h3,h4,h5,h6,p,li,blockquote,pre,table,dd,dt,figure):not(.am-head *, .am-panel-head *)';
+  // A click on these does what it always did.
+  const LIVE = '.am-remark-pop, .am-toolbar, a, button, input, textarea, select, label';
+  const blockAt = (target) => (target.closest(LIVE) ? null : target.closest(BLOCK));
+
+  const WJ = new RegExp(String.fromCharCode(0x2060), 'g'); // word joiners of a right-to-left page (src/bidi.js); not part of the draft's text
+  const inlineBox = new WeakMap();
+  const isInline = (el) => {
+    if (!inlineBox.has(el)) inlineBox.set(el, getComputedStyle(el).display.startsWith('inline'));
+    return inlineBox.get(el);
+  };
+  // The text of a block as the reader sees it: separate lines, cells and timeline parts are joined by a space (textContent would run
+  // "2026" and "Ship" together), and the note chip is not part of it.
+  const blockText = (el) => {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    let text = '';
+    let last = null;
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      if (node.parentElement.closest('.am-mark-note')) continue;
+      let box = node.parentElement;
+      while (box !== el && isInline(box)) box = box.parentElement;
+      if (last && box !== last) text += ' ';
+      text += node.data.replace(WJ, '');
+      last = box;
+    }
+    return text;
+  };
+
+  const panelOf = (el) => el.closest('.am-panel')?.id.replace(/^panel-/, '') ?? '';
+  // Block keys, in page order. Built when first needed: a page nobody marked pays nothing.
+  let keys = null;
+  const keyMap = () => {
+    if (!keys) {
+      const blocks = [...document.querySelectorAll(BLOCK)];
+      const ids = occurrenceKeys(blocks.map((el) => `${panelOf(el)}|${el.localName}|${fingerprint(blockText(el))}`));
+      keys = new Map(blocks.map((el, i) => [el, ids[i]]));
+    }
+    return keys;
+  };
+
+  const load = () => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storeKey));
+      return Array.isArray(saved) ? saved.filter((m) => typeof m?.key === 'string' && KINDS.includes(m.kind)) : [];
+    } catch {
+      return [];
+    }
+  };
+  // A mark whose block is gone from the page stays stored (it may return with `am patch`); it is neither painted nor sent.
+  const marks = new Map(load().map((m) => [m.key, { key: m.key, kind: m.kind, note: String(m.note ?? '') }]));
+  const save = () => {
+    try {
+      localStorage.setItem(storeKey, JSON.stringify([...marks.values()]));
+    } catch {
+      // Storage may be off (private window, a sandboxed page); marks then last until the page closes.
+    }
+  };
+
+  const chip = (el, mark) => {
+    const note = document.createElement(el.localName === 'table' ? 'caption' : 'span');
+    note.className = 'am-mark-note';
+    const kind = document.createElement('b');
+    kind.textContent = ui.kinds[mark.kind];
+    note.append(kind, mark.note ? ` ${mark.note}` : '');
+    return note;
+  };
+  const clearChip = (el) => el.querySelector(':scope > .am-mark-note')?.remove();
+  const paint = (el, mark) => {
+    clearChip(el);
+    el.classList.add('am-mark');
+    el.dataset.kind = mark.kind;
+    // Inside the block, so a list item stays a child of its list. A table takes it as its caption; a list item with a sub-list shows
+    // it under its own text, before the sub-list.
+    const sub = el.querySelector(':scope > ul, :scope > ol');
+    if (el.localName === 'table') el.prepend(chip(el, mark));
+    else if (sub) sub.before(chip(el, mark));
+    else el.append(chip(el, mark));
+  };
+  const unpaint = (el) => {
+    clearChip(el);
+    el.classList.remove('am-mark');
+    delete el.dataset.kind;
+  };
+  if (marks.size) for (const [el, key] of keyMap()) if (marks.has(key)) paint(el, marks.get(key));
+
+  // The popover edits one block. Save stays off until a kind is picked.
+  const pop = document.createElement('div');
+  pop.className = 'am-remark-pop';
+  pop.hidden = true;
+  pop.setAttribute('role', 'dialog');
+  pop.setAttribute('aria-label', ui.button);
+  document.body.append(pop);
+  let opener = null;
+  let anchor = null;
+  const close = (restoreFocus) => {
+    if (pop.hidden) return;
+    pop.hidden = true;
+    if (restoreFocus) (opener?.isConnected && opener !== document.body ? opener : btn).focus();
+  };
+  const place = () => {
+    const rect = anchor.getBoundingClientRect();
+    const rtl = getComputedStyle(document.documentElement).direction === 'rtl';
+    const x = rtl ? rect.right - pop.offsetWidth : rect.left;
+    // Under the block; a block taller than the window gets the popover at the bottom of the window instead.
+    const y = Math.min(rect.bottom + 6, window.innerHeight - pop.offsetHeight - 8);
+    pop.style.left = `${window.scrollX + Math.min(Math.max(8, x), window.innerWidth - pop.offsetWidth - 8)}px`;
+    pop.style.top = `${window.scrollY + Math.max(8, y)}px`;
+  };
+  const make = (tag, props) => Object.assign(document.createElement(tag), props);
+  const open = (el) => {
+    const key = keyMap().get(el);
+    const mark = marks.get(key);
+    let kind = mark?.kind ?? '';
+    opener = document.activeElement;
+    anchor = el;
+
+    const note = make('textarea', { rows: 2, placeholder: ui.hint, value: mark?.note ?? '' });
+    note.setAttribute('aria-label', ui.hint);
+    const keep = make('button', { type: 'button', className: 'am-btn', textContent: ui.save, disabled: !kind });
+    keep.addEventListener('click', () => {
+      const saved = { key, kind, note: note.value.trim() };
+      marks.set(key, saved);
+      save();
+      paint(el, saved);
+      close(true);
+    });
+    const actions = make('div', { className: 'am-remark-actions' });
+    actions.append(keep);
+    if (mark) {
+      const drop = make('button', { type: 'button', className: 'am-btn', textContent: ui.remove });
+      drop.addEventListener('click', () => {
+        marks.delete(key);
+        save();
+        unpaint(el);
+        close(true);
+      });
+      actions.append(drop);
+    }
+    const kindBtns = KINDS.map((k) => {
+      const kb = make('button', { type: 'button', className: 'am-remark-kind', textContent: ui.kinds[k] });
+      kb.dataset.kind = k;
+      kb.setAttribute('aria-pressed', String(k === kind));
+      kb.addEventListener('click', () => {
+        kind = k;
+        for (const other of kindBtns) other.setAttribute('aria-pressed', String(other === kb));
+        keep.disabled = false;
+      });
+      return kb;
+    });
+    pop.replaceChildren(make('div', { className: 'am-remark-kinds' }), note, actions);
+    pop.firstChild.append(...kindBtns);
+    pop.hidden = false;
+    place();
+    (kindBtns.find((b) => b.dataset.kind === kind) ?? kindBtns[0]).focus({ preventScroll: true });
+  };
+
+  // Picking works only while remark mode is on. A click on a marked block edits its mark, on a plain block starts one.
+  // The block under the pointer gets an outline: the same blockAt decides what is outlined and what a click picks.
+  let hover = null;
+  const track = (e) => {
+    const el = e.type === 'mouseout' && e.relatedTarget === null ? null : blockAt(e.target);
+    if (el === hover) return;
+    hover?.classList.remove('am-remark-hover');
+    hover = el;
+    hover?.classList.add('am-remark-hover');
+  };
+  const pick = (e) => {
+    const el = blockAt(e.target);
+    if (el) open(el);
+  };
+  const setMode = (on) => {
+    btn.classList.toggle('is-on', on);
+    btn.setAttribute('aria-pressed', String(on));
+    const toggle = on ? 'addEventListener' : 'removeEventListener';
+    document.body[toggle]('click', pick);
+    document.body[toggle]('mouseover', track);
+    document.body[toggle]('mouseout', track);
+    if (!on) {
+      track({ type: 'mouseout', relatedTarget: null });
+      close(false);
+    }
+  };
+  btn.addEventListener('click', () => setMode(btn.getAttribute('aria-pressed') !== 'true'));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') close(true);
+  });
+  // A click outside the popover closes it; the same click may then start another mark.
+  document.addEventListener('click', (e) => {
+    if (!pop.hidden && !pop.contains(e.target)) close(false);
+  }, true);
+  setMode(false);
+
+  // What the Reply button reads: the marked blocks that are on the page, in page order.
+  window.__amRemarkData = () => {
+    if (!marks.size) return [];
+    const live = [];
+    for (const [el, key] of keyMap()) {
+      const mark = marks.get(key);
+      if (mark) live.push({ panel: panelOf(el), quote: quote(blockText(el)), kind: mark.kind, note: mark.note });
+    }
+    return live;
+  };
+})();
+})();
+(() => {
+// Pure planner for justified ("photo wall") rows on sheet pages. No DOM access.
+//
+// This file must stay inlinable into the page script: top-level declarations only, no imports, and the exports are
+// `planLayout` and the constants the DOM adapter shares (STEP, MAX_SCALE, MIN_SCALE). The page build strips the `export ` keyword,
+// and test/layout-plan.test.js checks that this still works.
+//
+// planLayout({ width, gap, cols, panels }) -> { rows: [{ columns: [{ panels: [index, ...], width }], height }] }
+//
+// Input (all lengths in px):
+//   width   container width
+//   gap     space between columns, and between two panels stacked in one column
+//   cols    most columns in one row (the planner never uses more than MAX_COLUMNS, but spans stay shares of `cols`)
+//   panels  one entry per panel, in reading order:
+//     samples   [{ w, h }] panel height at sampled widths, ascending by w (heights between samples are interpolated)
+//     minWidth  narrowest feasible width (clamped to `width`)
+//     maxWidth  widest useful width; beyond it the panel only gains empty space (default: no limit)
+//     natural   natural diagram width for a diagram-only panel (default: none)
+//     pad       panel width not used by the diagram (padding and border; default 0)
+//     span      the author's width hint in grid columns (default 1); span >= cols keeps the panel alone in its row
+//
+// Output: { rows, maxScale }. Rows are in reading order; a row is a list of columns (at most `cols`); a column holds one panel or two
+// consecutive panels, stacked. For integer inputs the column widths plus the gaps between them equal `width`.
+// Rows are chosen by dynamic programming over break points; widths by a search in STEP px steps. Cost per row:
+//   H = tallest column; waste = sum((H - columnHeight) * columnWidth) + sum over diagrams wider than maxWidth of (w - maxWidth) * h
+//   dev = sum(((w - preferred) / oneColumn)^2) + SCALE_WEIGHT * sum over diagrams of (ln(scale) / ln(MAX_SCALE))^2
+//   cost = waste / 1000 + PREF_WEIGHT * dev * H
+// Scale band: diagrams on one page stay at similar sizes. With the result's `maxScale` as the diagram size limit, a diagram is
+// shown at scale min(maxScale, (width - pad) / natural). The planner tries a few bands [lo, lo * BAND_RATIO] (lo in BAND_LOS) and
+// keeps the cheapest plan in which no diagram is narrower than scale lo and none is shown above the band's top, so the largest and
+// smallest diagram scale on the page differ by at most BAND_RATIO. A panel wider than its diagram's top size keeps the diagram at
+// that size, and the page script must set the diagram's max-width to natural * maxScale. The band starts no higher than the
+// largest scale the page allows the least roomy diagram, so one wide diagram lowers the band for the others.
+// If no band is feasible the plan is made without a band (maxScale = MAX_SCALE); if no plan fits (or the input is unusable) the
+// result is a single column: one panel per row at the full width.
+
+const STEP = 10;
+const MAX_SCALE = 1.25;
+const MIN_SCALE = 0.75; // the narrowest a diagram is shown, as a share of its natural width
+const MAX_COLUMNS = 6; // rows with more columns are unreadable, and the search grows steeply with the column count
+const BAND_RATIO = 1.25; // the largest and smallest diagram scale on a page differ by at most this
+const BAND_LOS = [MIN_SCALE, 0.85, 0.95, 1]; // lower ends tried for the band; lo * BAND_RATIO is the upper end (1.25 means no upper limit)
+const SCALE_WEIGHT = 3;
+const PREF_WEIGHT = 0.15;
+
+function heightAt(samples, w) {
+  const i = samples.findIndex((s) => s.w >= w);
+  if (i === -1) return samples[samples.length - 1].h;
+  if (i === 0) return samples[0].h;
+  const a = samples[i - 1];
+  const b = samples[i];
+  return a.h + ((b.h - a.h) * (w - a.w)) / (b.w - a.w);
+}
+
+// Every way to split `len` consecutive panels into columns of 1 or 2 panels, as lists of column sizes.
+function splits(len) {
+  if (len === 0) return [[]];
+  return [1, 2].filter((k) => k <= len).flatMap((k) => splits(len - k).map((rest) => [k, ...rest]));
+}
+
+function singleColumn(width, panels) {
+  return { rows: panels.map((_, i) => ({ columns: [{ panels: [i], width }], height: 0 })) };
+}
+
+function planLayout({ width, gap = 0, cols = 3, panels }) {
+  const usable = Number.isFinite(width) && width > 0 && panels.every((p) => Array.isArray(p.samples) && p.samples.length > 0);
+  if (!usable) return singleColumn(width, panels);
+
+  // `cols` stays the unit of the author's spans; no row gets more than MAX_COLUMNS columns however large `cols` is.
+  const maxColumns = Math.min(cols, MAX_COLUMNS);
+  const oneColumn = Math.max(1, (width - gap * (cols - 1)) / cols);
+  // Per-panel limits. With a band [lo, lo * BAND_RATIO], a diagram is no narrower than scale lo and shown at most at the top of the
+  // band: a wider panel keeps it at that size and gains empty space, which the cost counts as waste.
+  const prepare = (lo) => panels.map((p) => {
+    const pad = p.pad ?? 0;
+    const diagram = lo > 0 && p.natural > 0;
+    const scaleCap = diagram ? Math.min(MAX_SCALE, lo * BAND_RATIO) : MAX_SCALE;
+    return {
+      ...p,
+      minWidth: Math.min(width, Math.max(Math.ceil(p.minWidth || 0), diagram ? Math.ceil(p.natural * lo + pad) : 0)),
+      maxWidth: Math.min(p.maxWidth ?? Infinity, diagram ? p.natural * scaleCap + pad : Infinity),
+      scaleCap,
+      pad,
+      preferred: Math.min(width, (p.span ?? 1) * oneColumn + ((p.span ?? 1) - 1) * gap),
+      alone: (p.span ?? 1) >= cols,
+    };
+  });
+  let info = prepare(0);
+  // Beyond its maxWidth a panel only gains empty space, so its height stops changing there (matters when a band lowers maxWidth).
+  const heightOf = (p, w) => heightAt(p.samples, Math.min(w, p.maxWidth));
+  const columnHeight = (col, w) => col.reduce((h, k) => h + heightOf(info[k], w), 0) + gap * (col.length - 1);
+
+  function bestColumns(columns) {
+    const avail = width - gap * (columns.length - 1);
+    const mins = columns.map((c) => Math.max(...c.map((k) => info[k].minWidth)));
+    const minsFrom = mins.map((_, n) => mins.slice(n).reduce((s, w) => s + w, 0));
+    if (minsFrom[0] > avail) return null;
+    let best = null;
+    const evaluate = (ws) => {
+      const hs = ws.map((w, n) => columnHeight(columns[n], w));
+      const H = Math.max(...hs);
+      let waste = 0;
+      let dev = 0;
+      ws.forEach((w, n) => {
+        waste += (H - hs[n]) * w;
+        for (const k of columns[n]) {
+          const p = info[k];
+          if (w > p.maxWidth) waste += (w - p.maxWidth) * heightOf(p, w);
+          dev += ((w - p.preferred) / oneColumn) ** 2;
+          if (p.natural > 0) {
+            const scale = Math.min(p.scaleCap, Math.max(w - p.pad, 1) / p.natural);
+            dev += SCALE_WEIGHT * (Math.log(scale) / Math.log(MAX_SCALE)) ** 2;
+          }
+        }
+      });
+      const cost = waste / 1000 + PREF_WEIGHT * dev * H;
+      if (!best || cost < best.cost) best = { cost, ws, height: H, columns };
+    };
+    const choose = (n, used, ws) => {
+      if (n === columns.length - 1) {
+        const w = avail - used;
+        if (w >= mins[n]) evaluate([...ws, w]);
+        return;
+      }
+      for (let w = mins[n]; used + w + minsFrom[n + 1] <= avail; w += STEP) choose(n + 1, used + w, [...ws, w]);
+    };
+    choose(0, 0, []);
+    return best;
+  }
+
+  // Best columns for one row of panels i..j.
+  function bestRow(i, j) {
+    if (j > i && info.slice(i, j + 1).some((p) => p.alone)) return null;
+    let best = null;
+    for (const split of splits(j - i + 1)) {
+      if (split.length > maxColumns) continue;
+      let next = i;
+      const columns = split.map((size) => Array.from({ length: size }, () => next++));
+      const r = bestColumns(columns);
+      if (r && (!best || r.cost < best.cost)) best = r;
+    }
+    return best;
+  }
+
+  // Row breaks in reading order, for the band set up in `info`. A row holds at most 2 * maxColumns panels. Null if nothing fits.
+  function solve() {
+    const n = panels.length;
+    const total = Array(n + 1).fill(Infinity);
+    const from = Array(n + 1).fill(-1);
+    const chosen = Array(n + 1).fill(null);
+    total[0] = 0;
+    for (let j = 1; j <= n; j++) {
+      for (let i = Math.max(0, j - 2 * maxColumns); i < j; i++) {
+        if (total[i] === Infinity) continue;
+        const r = bestRow(i, j - 1);
+        if (r && total[i] + r.cost < total[j]) {
+          total[j] = total[i] + r.cost;
+          from[j] = i;
+          chosen[j] = r;
+        }
+      }
+    }
+    if (total[n] === Infinity) return null;
+    const rows = [];
+    for (let j = n; j > 0; j = from[j]) {
+      const r = chosen[j];
+      rows.unshift({ columns: r.columns.map((panelsInColumn, c) => ({ panels: panelsInColumn, width: r.ws[c] })), height: r.height });
+    }
+    return { rows, cost: total[n] };
+  }
+
+  let best = null;
+  const diagrams = panels.filter((p) => p.natural > 0);
+  if (diagrams.length > 1) {
+    // No diagram can be shown larger than the page allows, so the band cannot start above the smallest of those limits.
+    const reach = Math.min(...diagrams.map((p) => Math.min(MAX_SCALE, Math.max(width - (p.pad ?? 0), 1) / p.natural)));
+    for (const lo of new Set([...BAND_LOS.filter((x) => x < reach), reach])) {
+      info = prepare(lo);
+      const r = solve();
+      if (r && (!best || r.cost < best.cost)) best = { ...r, maxScale: Math.min(MAX_SCALE, lo * BAND_RATIO) };
+    }
+    info = prepare(0);
+  }
+  best ??= solve();
+  return best ? { rows: best.rows, maxScale: best.maxScale ?? MAX_SCALE } : singleColumn(width, panels);
+}
+
+// DOM adapter for the sheet's justified ("photo wall") layout. Not a module: compose.js puts it after src/runtime/layout-plan.js
+// (which defines planLayout and the shared STEP, MAX_SCALE, MIN_SCALE) inside one function scope of the page script.
+//
+// It measures every panel at sampled widths, asks planLayout for rows and column widths, and applies them with flexbox.
+// The rendered HTML keeps the plain CSS grid: with JavaScript off, at the single-column breakpoint, or while printing, the grid is what
+// shows (the planned widths belong to the screen width, so print never gets a mix of the two); after printing the layout comes back.
+
+const grid = document.querySelector('.am-grid');
+const panels = grid ? [...grid.children].filter((el) => el.classList.contains('am-panel')) : [];
+
+if (panels.length > 1) {
+  const SINGLE_COLUMN = '(max-width: 760px)'; // the single-column breakpoint in src/themes/base.css
+  const TWO_COLUMNS = '(max-width: 1100px)'; // below this the CSS grid has two columns
+  const SAMPLE_STEP = 20; // width sampling step, px; the planner interpolates between samples
+  const TEXT_MIN = 260; // text keeps at least about 16 CJK characters per line
+  const TABLE_COL_MIN = 96; // per table column, px
+  const TABLE_COL_COMFORT = 220; // a table column this wide reads three or four words per line
+  const KV_COL_MIN = 120; // per key-value column, px: a value of two short words stays on one line
+  const DIAGRAM_MIN = 160;
+  const RESIZE_DELAY = 150;
+  const OVERFLOWING = '.am-table-wrap, .am-diagram, .am-annot-scroll, pre';
+
+  // The first-row cells of each table carry the column widths fitTables() sets, so restore() resets them too.
+  const tables = [...grid.querySelectorAll('.am-table-wrap > table')];
+  const headCells = (table) => [...(table.rows[0]?.cells ?? [])];
+  const original = new Map([grid, ...panels, ...grid.querySelectorAll('.am-diagram > svg'), ...tables.flatMap(headCells)].map((el) => [el, el.getAttribute('style')]));
+  const restoreStyle = (el) => (original.get(el) === null ? el.removeAttribute('style') : el.setAttribute('style', original.get(el)));
+
+  // Back to the plain grid markup and styles.
+  const restore = () => {
+    for (const box of grid.querySelectorAll(':scope > .am-col')) box.replaceWith(...box.children);
+    for (const el of original.keys()) restoreStyle(el);
+  };
+
+  // The author's width hint, rendered as data-span only when the author wrote one. The inline grid-column is the no-JavaScript fallback
+  // and may hold spans the server added, so it is never read here.
+  const spanHint = (el) => Number(el.dataset.span) || 1;
+  const diagramOnly = (el) => {
+    const body = el.querySelector(':scope > .am-panel-body');
+    return body && body.children.length === 1 ? body.querySelector(':scope > .am-diagram > svg') : null;
+  };
+  const naturalWidth = (svg) => Number(svg.getAttribute('width')) || 0;
+
+  // The width each column of a table reads well at: its natural width, but no wider than TABLE_COL_COMFORT unless its longest word
+  // needs more. Below it the cells wrap one word per line, so a panel with a table is not planned narrower than the sum, and
+  // fitTables() keeps each column at its share (the browser would otherwise give the room to the longest column).
+  const columnWidths = new Map();
+  function comfortableWidth(table) {
+    const saved = table.getAttribute('style');
+    const columns = (width) => {
+      table.style.width = width;
+      return headCells(table).map((cell) => cell.getBoundingClientRect().width);
+    };
+    const most = columns('max-content');
+    const least = columns('min-content');
+    if (saved === null) table.removeAttribute('style');
+    else table.setAttribute('style', saved);
+    // A max-content column comes out a fraction under its text in Chrome, enough to wrap the last word, so it gets one pixel more.
+    const want = most.map((w, i) => Math.min(Math.ceil(w) + 1, Math.max(least[i], TABLE_COL_COMFORT)));
+    columnWidths.set(table, { least, want });
+    return want.reduce((sum, w) => sum + w, 0);
+  }
+
+  // After the layout: each column gets at least its comfortable width, scaled down toward its longest word when the panel came out
+  // narrower than planned (a page narrower than the table), so a table scrolls sideways only when even its longest words do not fit.
+  function fitTables() {
+    for (const [table, { least, want }] of columnWidths) {
+      // Each width is rounded up to a whole pixel (a column a fraction too narrow wraps its last word), so keep a pixel per column spare.
+      const room = table.parentElement.clientWidth - want.length;
+      const low = least.reduce((s, w) => s + w, 0);
+      const high = want.reduce((s, w) => s + w, 0);
+      const k = high > room ? Math.max(0, (room - low) / (high - low || 1)) : 1;
+      headCells(table).forEach((cell, i) => { cell.style.minWidth = `${Math.ceil(least[i] + (want[i] - least[i]) * k)}px`; });
+    }
+  }
+
+  // Height (and, for panels with tables or code, the narrowest width without sideways scrolling) at sampled widths.
+  // Only one panel is displayed while it is measured, so each width change lays out that panel alone.
+  function measure(width) {
+    grid.style.display = 'block';
+    for (const el of panels) {
+      el.style.display = 'none';
+      el.style.boxSizing = 'border-box';
+      for (const svg of el.querySelectorAll('.am-diagram > svg')) {
+        svg.style.width = '100%';
+        svg.style.maxWidth = `${naturalWidth(svg) * MAX_SCALE}px`;
+      }
+    }
+    const info = panels.map((el) => {
+      const svg = diagramOnly(el);
+      const svgs = [...el.querySelectorAll('.am-diagram > svg')];
+      const scrollers = el.querySelectorAll(OVERFLOWING);
+      const tableCols = Math.max(0, ...[...el.querySelectorAll('table tr:first-child')].map((tr) => tr.children.length));
+      el.style.display = '';
+      el.style.width = `${width}px`;
+      const pad = svg ? el.offsetWidth - svg.parentElement.clientWidth : 0;
+      const natural = svg ? naturalWidth(svg) : 0;
+      const shrunk = Math.max(0, ...svgs.map((s) => naturalWidth(s) * MIN_SCALE)) + (svg ? pad : 34);
+      const tableFloors = [...el.querySelectorAll('.am-table-wrap > table')].map((t) => comfortableWidth(t) + el.offsetWidth - t.parentElement.clientWidth);
+      // A key-value grid gets the same care: the room a table gains must not squeeze a neighbouring grid to one word per line.
+      const kvs = [...el.querySelectorAll('.am-kv')].map((kv) => (Number(kv.style.getPropertyValue('--kv-cols')) || 1) * KV_COL_MIN + el.offsetWidth - kv.clientWidth);
+      const floor = svg ? Math.max(DIAGRAM_MIN, natural * MIN_SCALE + pad) : Math.max(TEXT_MIN, shrunk, tableCols * TABLE_COL_MIN + 34, ...tableFloors, ...kvs);
+      const from = Math.min(width, Math.floor(floor / STEP) * STEP);
+      const samples = [];
+      let fits = null;
+      for (let w = from; ; w += SAMPLE_STEP) {
+        w = Math.min(w, width);
+        el.style.width = `${w}px`;
+        if (fits === null && !svg && scrollers.length && ![...scrollers].some((s) => s.scrollWidth > s.clientWidth + 1)) fits = w;
+        samples.push({ w, h: el.offsetHeight });
+        if (w === width) break;
+      }
+      el.style.display = 'none';
+      return {
+        samples,
+        minWidth: svg ? floor : Math.max(floor, fits ?? (scrollers.length ? width : 0)),
+        maxWidth: svg ? natural * MAX_SCALE + pad : Infinity,
+        natural,
+        pad,
+        span: spanHint(el),
+      };
+    });
+    for (const el of panels) {
+      el.style.display = '';
+      el.style.width = '';
+    }
+    return info;
+  }
+
+  // Each column gets a fixed width. A row adds up to the full width, so flex-wrap breaks rows by itself.
+  // Stacked panels go into a column wrapper whose last panel absorbs the extra height.
+  function apply(plan, gap) {
+    grid.style.display = 'flex';
+    grid.style.flexWrap = 'wrap';
+    grid.style.alignItems = 'stretch';
+    grid.style.gap = `${gap}px`;
+    for (const el of panels) {
+      el.style.gridColumn = '';
+      el.style.gridRow = '';
+      el.style.flex = '0 0 auto';
+    }
+    for (const row of plan.rows) {
+      for (const col of row.columns) {
+        const width = `${col.width}px`;
+        if (col.panels.length === 1) {
+          panels[col.panels[0]].style.width = width;
+          continue;
+        }
+        const box = document.createElement('div');
+        box.className = 'am-col';
+        box.style.cssText = `width:${width};flex:0 0 auto;display:flex;flex-direction:column;gap:${gap}px`;
+        panels[col.panels[0]].before(box);
+        for (const k of col.panels) {
+          panels[k].style.width = '';
+          box.append(panels[k]);
+        }
+        panels[col.panels[col.panels.length - 1]].style.flex = '1 1 auto';
+      }
+    }
+  }
+
+  // Diagram-only panels show their diagram at most at the top of the page's scale band; a wider panel gains empty space instead.
+  function capDiagrams(maxScale) {
+    for (const el of panels) {
+      const svg = diagramOnly(el);
+      if (svg) svg.style.maxWidth = `${naturalWidth(svg) * maxScale}px`;
+    }
+  }
+
+  const containerWidth = () => Math.floor(grid.getBoundingClientRect().width);
+
+  function justify() {
+    if (printing || printQuery.matches) return;
+    try {
+      // A vertical scrollbar can appear or vanish once the rows change height; plan again if the width moved.
+      let planned = -1;
+      for (let pass = 0; pass < 3 && planned !== containerWidth(); pass++) {
+        restore();
+        if (matchMedia(SINGLE_COLUMN).matches) return;
+        planned = containerWidth();
+        const gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
+        const cols = Math.max(1, Number(getComputedStyle(grid).getPropertyValue('--cols')) || 3);
+        const plan = planLayout({ width: planned, gap, cols: matchMedia(TWO_COLUMNS).matches ? Math.min(cols, 2) : cols, panels: measure(planned) });
+        apply(plan, gap);
+        capDiagrams(plan.maxScale);
+        fitTables();
+      }
+      // The width never settled: columns planned for another width would overflow or leave gaps, so show the plain grid.
+      if (planned !== containerWidth()) restore();
+    } catch {
+      restore();
+    }
+  }
+
+  // Printing: back to the plain grid (spans and all), and the layout again afterwards. Browsers disagree on which of the
+  // `beforeprint` event and the print media query change fires first, or at all, so listen to both; both are idempotent.
+  // While `printing` is set (beforeprint to afterprint) justify() does nothing, so a late resize cannot bring flex widths into the print layout.
+  let printing = false;
+  const printQuery = matchMedia('print');
+  let timer = 0;
+  const later = () => {
+    clearTimeout(timer);
+    timer = setTimeout(justify, RESIZE_DELAY);
+  };
+  const toPrint = () => {
+    clearTimeout(timer);
+    restore();
+  };
+  justify();
+  addEventListener('resize', later);
+  addEventListener('beforeprint', () => {
+    printing = true;
+    toPrint();
+  });
+  addEventListener('afterprint', () => {
+    printing = false;
+    later();
+  });
+  printQuery.addEventListener('change', (e) => (e.matches ? toPrint() : later()));
+  // Late changes to panel heights: web fonts arriving, and images inside the grid finishing their load (load does not bubble, so capture it).
+  document.fonts?.ready.then(later);
+  grid.addEventListener('load', later, true);
+  // Switching theme changes paddings and fonts, hence panel heights.
+  document.querySelector('[data-am="theme"]')?.addEventListener('click', later);
+}
+})();
+</script>
+</body>
+</html>

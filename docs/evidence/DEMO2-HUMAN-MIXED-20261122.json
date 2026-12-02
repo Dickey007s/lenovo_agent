@@ -1,0 +1,47 @@
+[
+  {
+    "minutes": "主持：谁来把评审纪要发给供应商？\n小陆：我会后负责发送。",
+    "http": 200,
+    "response": {
+      "is_multi": false,
+      "method": "model",
+      "summary": "只读候选 0 项，人工跟进线索 1 项。",
+      "todos": [],
+      "correction_quote": null,
+      "human_followups": [
+        {
+          "quotes": [
+            "主持：谁来把评审纪要发给供应商？",
+            "小陆：我会后负责发送。"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "minutes": "主持：谁来把评审纪要发给供应商？\n小陆：我会后负责发送。\n招聘同事：请从《外卖商户BD岗位JD.docx》摘录学历要求并保留原句。",
+    "http": 200,
+    "response": {
+      "is_multi": false,
+      "method": "model",
+      "summary": "只读候选 1 项，人工跟进线索 1 项。",
+      "todos": [
+        {
+          "title": "摘录外卖商户BD岗位学历要求",
+          "instruction": "摘录外卖商户BD岗位学历要求\n请从《外卖商户BD岗位JD.docx》摘录学历要求并保留原句。",
+          "source_quote": "请从《外卖商户BD岗位JD.docx》摘录学历要求并保留原句。",
+          "candidate_kind": "task"
+        }
+      ],
+      "correction_quote": null,
+      "human_followups": [
+        {
+          "quotes": [
+            "主持：谁来把评审纪要发给供应商？",
+            "小陆：我会后负责发送。"
+          ]
+        }
+      ]
+    }
+  }
+]

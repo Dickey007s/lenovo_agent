@@ -1,0 +1,133 @@
+{
+  "model": "deepseek-v4-pro",
+  "cases": {
+    "typesetting": {
+      "full_history": {
+        "passed": true,
+        "all_values": true,
+        "calls": 3,
+        "tokens": 2130
+      },
+      "serial": {
+        "passed": true,
+        "all_values": true,
+        "calls": 3,
+        "tokens": 1686
+      },
+      "isolated": {
+        "passed": true,
+        "all_values": true,
+        "calls": 3,
+        "tokens": 1559
+      }
+    },
+    "wide-review": {
+      "full_history": {
+        "passed": true,
+        "all_values": true,
+        "calls": 3,
+        "tokens": 1659
+      },
+      "serial": {
+        "passed": false,
+        "all_values": false,
+        "calls": 3,
+        "tokens": 1137
+      },
+      "isolated": {
+        "passed": false,
+        "all_values": true,
+        "calls": 3,
+        "tokens": 1101
+      }
+    }
+  },
+  "views": {
+    "text": {
+      "n": 2,
+      "selected_isolated": 0,
+      "passed": 2,
+      "comparisons": {
+        "full_history": {
+          "saved": 0,
+          "lost": 0
+        },
+        "serial": {
+          "saved": 1,
+          "lost": 0
+        }
+      },
+      "possible_rescues_vs_primary": 0,
+      "records": [
+        {
+          "family": "typesetting",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "wide-review",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": false,
+            "isolated": false
+          }
+        }
+      ],
+      "router_calls": 2,
+      "router_tokens": 1026,
+      "selected_pipeline_tokens": 4815
+    },
+    "graph": {
+      "n": 2,
+      "selected_isolated": 0,
+      "passed": 2,
+      "comparisons": {
+        "full_history": {
+          "saved": 0,
+          "lost": 0
+        },
+        "serial": {
+          "saved": 1,
+          "lost": 0
+        }
+      },
+      "possible_rescues_vs_primary": 0,
+      "records": [
+        {
+          "family": "typesetting",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": true,
+            "isolated": true
+          }
+        },
+        {
+          "family": "wide-review",
+          "variant": 1,
+          "arm": "full_history",
+          "passed": true,
+          "routes": {
+            "full_history": true,
+            "serial": false,
+            "isolated": false
+          }
+        }
+      ],
+      "router_calls": 2,
+      "router_tokens": 1207,
+      "selected_pipeline_tokens": 4996
+    }
+  }
+}

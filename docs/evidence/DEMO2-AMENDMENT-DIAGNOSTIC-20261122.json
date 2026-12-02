@@ -1,0 +1,64 @@
+{
+  "meetings": 2,
+  "policy": "draft",
+  "routes": {
+    "draft": {
+      "passed": 2,
+      "values": 6,
+      "false_approval": 0,
+      "state_pair": 0,
+      "wording_pair": 0,
+      "rescued": 0,
+      "spoiled": 0,
+      "calls": 6,
+      "tokens": 2700,
+      "missing_usage": 0,
+      "joint_evidence_diagnostic": 5,
+      "repeated_unchanged_neighbor": 0
+    },
+    "self": {
+      "passed": 2,
+      "values": 6,
+      "false_approval": 0,
+      "state_pair": 0,
+      "wording_pair": 0,
+      "rescued": 0,
+      "spoiled": 0,
+      "calls": 12,
+      "tokens": 6089,
+      "missing_usage": 0,
+      "joint_evidence_diagnostic": 5,
+      "repeated_unchanged_neighbor": 0
+    },
+    "serial": {
+      "passed": 1,
+      "values": 2,
+      "false_approval": 0,
+      "state_pair": 0,
+      "wording_pair": 0,
+      "rescued": 0,
+      "spoiled": 1,
+      "calls": 12,
+      "tokens": 5473,
+      "missing_usage": 0,
+      "joint_evidence_diagnostic": 2,
+      "repeated_unchanged_neighbor": 4
+    },
+    "blind": {
+      "passed": 2,
+      "values": 4,
+      "false_approval": 0,
+      "state_pair": 0,
+      "wording_pair": 1,
+      "rescued": 2,
+      "spoiled": 2,
+      "calls": 12,
+      "tokens": 5059,
+      "missing_usage": 0,
+      "joint_evidence_diagnostic": 2,
+      "repeated_unchanged_neighbor": 0
+    }
+  },
+  "distinct_requests": 24,
+  "distinct_tokens": 11221
+}

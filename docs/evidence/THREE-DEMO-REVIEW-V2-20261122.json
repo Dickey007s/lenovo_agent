@@ -1,0 +1,18 @@
+{
+  "source_commit": "0bada50538dd0b1ca3f87609c0debc3ea0de4b73",
+  "originals": 87,
+  "unchanged_v1_files": 96,
+  "updated_replay_templates": [
+    "review/meeting.html"
+  ],
+  "manifest_records": 125,
+  "workbook_links": 21,
+  "workbook_targets": 18,
+  "blank_rows": [
+    21,
+    69
+  ],
+  "old_sha256": "e5f375ea4fc9a474b9159291608cfdcd282786cf35d58fee9aefb6dce1f5ec9e",
+  "new_sha256": "6f1bc15298a876f099c4faabad7a804c951029c5a49c618ded181611d9bff2b7",
+  "zip_bytes": 52526477
+}

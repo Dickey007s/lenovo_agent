@@ -1,0 +1,4220 @@
+{
+  "freeze": {
+    "cases": [
+      {
+        "phase": "cal",
+        "meeting": "TS3007a",
+        "split": "dev",
+        "qids": [
+          "0-0-1-TS3007a-369",
+          "0-0-1-TS3007a-309"
+        ],
+        "previous_focus": "B",
+        "nsent": 515,
+        "public_sha": "aeb8f22885757157df3f781ea34820d33aeec7509ca5409b3f19e309c1133008",
+        "raw_sha": "6fa0625c463c323071a55c904201af1bddffde5d289eb7aa3784afb336aacbba"
+      },
+      {
+        "phase": "cal",
+        "meeting": "IS1002b",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IS1002b-247",
+          "0-0-1-IS1002b-54"
+        ],
+        "previous_focus": "A",
+        "nsent": 589,
+        "public_sha": "ba4a298943fcc60745954d4f0889c15605c0488528a44909eccfeccbd25a48db",
+        "raw_sha": "07640fe27ced16627a2e243bd5abb80738262450a0ae2670e510f7a4c6434966"
+      },
+      {
+        "phase": "cal",
+        "meeting": "ES2008b",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2008b-545",
+          "0-0-1-ES2008b-311"
+        ],
+        "previous_focus": "A",
+        "nsent": 573,
+        "public_sha": "a93dd61dcaec6f0bc8cf6a015ed4fca5be2b2174cde020b2b8dd5578952cdc1c",
+        "raw_sha": "dc79af45c5248e8c89565dd76623e797a40513a49929b80a8ee637f09c2b3499"
+      },
+      {
+        "phase": "cal",
+        "meeting": "IB4003",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IB4003-83",
+          "0-0-1-IB4003-477"
+        ],
+        "previous_focus": "B",
+        "nsent": 603,
+        "public_sha": "437a9abe84f38d79e61d948b2007bf85b0988959f15259a8d4a98474295c01ac",
+        "raw_sha": "b0db35f0aa22c2797f13d9807d00b573d049e44a9f3f232a34c521c4450b976b"
+      },
+      {
+        "phase": "cal",
+        "meeting": "ES2006a",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2006a-150",
+          "0-0-1-ES2006a-26"
+        ],
+        "previous_focus": "A",
+        "nsent": 269,
+        "public_sha": "67699fedda1f4949475cbad23535f4c777120c0c1a3009f45fd3949824544b06",
+        "raw_sha": "4c1b89356f32f9514a750e5655960ff9501e448d3c308e1c617fdb4a79f9d83c"
+      },
+      {
+        "phase": "cal",
+        "meeting": "ES2010c",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2010c-495",
+          "0-0-1-ES2010c-318"
+        ],
+        "previous_focus": "B",
+        "nsent": 563,
+        "public_sha": "e335121366d9dcd8d0f56ae1130e1137eca1447f669562c70d132ed1741a5d52",
+        "raw_sha": "4974d68aae8b3cc45063b5f82c6be99eccfe4ebc967564b4f9d518cd66ceea19"
+      },
+      {
+        "phase": "cal",
+        "meeting": "IB4005",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IB4005-593",
+          "0-0-1-IB4005-295"
+        ],
+        "previous_focus": "B",
+        "nsent": 711,
+        "public_sha": "39c9c9e82e012519b3d8ea60da5648e2762d6627e9e1f7a7e708887ff8377694",
+        "raw_sha": "6d0dec4aedc75ca13cd28b84febb1483595015f3b6d8a8e78a53e9a5887138b9"
+      },
+      {
+        "phase": "cal",
+        "meeting": "TS3003d",
+        "split": "dev",
+        "qids": [
+          "0-0-1-TS3003d-282",
+          "0-0-1-TS3003d-331"
+        ],
+        "previous_focus": "B",
+        "nsent": 895,
+        "public_sha": "01b4cfaed62c3e9477c8cfac2e5fda342c522638bec936bed06df7169bd9ec66",
+        "raw_sha": "c39de6f4c967492b2e356e0964d3b8ab18b453182a6237fdd0da796fe60429f9"
+      },
+      {
+        "phase": "replay",
+        "meeting": "ES2005c",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2005c-392",
+          "0-0-1-ES2005c-761"
+        ],
+        "previous_focus": "A",
+        "nsent": 782,
+        "public_sha": "b754266d7c4739424cb0ba2b2c2f541fa7dcb2cfa6abf9585cb5f103fe6e6560",
+        "raw_sha": "36a8c6a36d2de3467db15f52fa1d2e9c76870ff61b1e6e00737b1b498c70d290"
+      },
+      {
+        "phase": "replay",
+        "meeting": "ES2016a",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2016a-149",
+          "0-0-1-ES2016a-232"
+        ],
+        "previous_focus": "B",
+        "nsent": 274,
+        "public_sha": "dd2dc7cbb425050ed1dcf078c1a66558c64c5def74c73c4abd6db71df4558d63",
+        "raw_sha": "135e27fb911765aba45ea067869e90ea9e0834adcad0ed86af0f05e7469ba935"
+      },
+      {
+        "phase": "replay",
+        "meeting": "IN1016",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IN1016-887",
+          "0-0-1-IN1016-435"
+        ],
+        "previous_focus": "A",
+        "nsent": 1307,
+        "public_sha": "614f88b1a613d96ad554b502788d40febefe28303024396b01e90f4c6b01a60a",
+        "raw_sha": "9bbf6210af1daa17e92fa41ab11118fee42c029ecb59479a36c29eac52747e70"
+      },
+      {
+        "phase": "replay",
+        "meeting": "TS3006c",
+        "split": "dev",
+        "qids": [
+          "0-0-1-TS3006c-1089",
+          "0-0-1-TS3006c-306"
+        ],
+        "previous_focus": "B",
+        "nsent": 1119,
+        "public_sha": "908e56a7a155ffe4cfe0039f4a418e5de9f2ed9899223a3522faf12133fd6e62",
+        "raw_sha": "04be05a3816e5eccb1acbb2d5743192effc37bd91e24583b6c66a996094826a8"
+      },
+      {
+        "phase": "replay",
+        "meeting": "TS3012d",
+        "split": "dev",
+        "qids": [
+          "0-0-1-TS3012d-183",
+          "0-0-1-TS3012d-1"
+        ],
+        "previous_focus": "A",
+        "nsent": 841,
+        "public_sha": "b4986cd56a72863021f6ebb51f28f850c6a8fb4d077e3f8b0b8f603620d9e76d",
+        "raw_sha": "2d2e0e2e7db2f165ee449d0e9d27ea3324be74b5812693af07f65e980a4c50c3"
+      },
+      {
+        "phase": "replay",
+        "meeting": "IB4010",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IB4010-290",
+          "0-0-1-IB4010-654"
+        ],
+        "previous_focus": "B",
+        "nsent": 1076,
+        "public_sha": "6da670bc8cb0975edc8859f77da6453f936ddd96e26c901b40a05b500638e73a",
+        "raw_sha": "c42931cc8b1b0f8430bdd99426a30099965a5db77c42e75e56df346f446dce4b"
+      },
+      {
+        "phase": "replay",
+        "meeting": "ES2014d",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2014d-334",
+          "0-0-1-ES2014d-497"
+        ],
+        "previous_focus": "A",
+        "nsent": 786,
+        "public_sha": "ab157de9f261ff24b2825f0ec1b28944dd46b388d410cd6bd4bd6ae097ed169c",
+        "raw_sha": "7f2cfcb0886743a5f96f11b5b27588d0b442cb866f64aadfc642c1238a5f1ed8"
+      },
+      {
+        "phase": "transfer",
+        "meeting": "EN2003a",
+        "split": "train",
+        "qids": [
+          "0-0-1-EN2003a-155",
+          "0-0-1-EN2003a-414"
+        ],
+        "previous_focus": null,
+        "nsent": 616,
+        "public_sha": "e02b73338c90f5826e119f71a1a9d72a8638593c4d2f7f7e47687cf17bd352cd",
+        "raw_sha": "1d266b5c5dd859ca54cc54a7e6ea6312ede155771506dad08c8e9bd60b4bae9b"
+      },
+      {
+        "phase": "transfer",
+        "meeting": "EN2005a",
+        "split": "train",
+        "qids": [
+          "0-0-1-EN2005a-473",
+          "0-0-1-EN2005a-567"
+        ],
+        "previous_focus": null,
+        "nsent": 1250,
+        "public_sha": "f8f73caca42b94f68874186beabe04a75fb87fe1aa57e4c0efe6224f1278b37f",
+        "raw_sha": "44809a1452ebd50ccdc7b5b57451d7128bb7a41b018d61ac2bf45335063f39d8"
+      },
+      {
+        "phase": "transfer",
+        "meeting": "ES2002a",
+        "split": "train",
+        "qids": [
+          "0-0-1-ES2002a-202",
+          "0-0-1-ES2002a-41"
+        ],
+        "previous_focus": null,
+        "nsent": 326,
+        "public_sha": "4ba25781bdcb814c670259b2d6ffb9eeec677879faceadf2a6f9e28d6729bde3",
+        "raw_sha": "05163fbb9ab9a9ca5987c54f21cfc13066d3bd019fdf6d01258996e9ff72ab50"
+      },
+      {
+        "phase": "transfer",
+        "meeting": "IS1007b",
+        "split": "train",
+        "qids": [
+          "0-0-1-IS1007b-102",
+          "0-0-1-IS1007b-76"
+        ],
+        "previous_focus": null,
+        "nsent": 339,
+        "public_sha": "2059bfa9c29d9ba97ef361a2c9fb7d7f41c396e6b3b8290fdd2846ce6245db1f",
+        "raw_sha": "9fa7f182d58ba46d3b9afb7d0c3973a5c3601144b981d8b5167bc245e2388e67"
+      },
+      {
+        "phase": "transfer",
+        "meeting": "IB4001",
+        "split": "train",
+        "qids": [
+          "0-0-1-IB4001-331",
+          "0-0-1-IB4001-511"
+        ],
+        "previous_focus": null,
+        "nsent": 580,
+        "public_sha": "b86f988b41c521dc7b175866def70400732e6fd6039ed9ac81ec3e8441b1b381",
+        "raw_sha": "8c1b77746716e9bdf247577d7e50840dbd4ddeb70293c56e4dd83524ae43fde7"
+      },
+      {
+        "phase": "transfer",
+        "meeting": "IN1014",
+        "split": "train",
+        "qids": [
+          "0-0-1-IN1014-945",
+          "0-0-1-IN1014-1012"
+        ],
+        "previous_focus": null,
+        "nsent": 1139,
+        "public_sha": "7af4187c4f52f108a0fa651c906cdc6beff405ea29787528b3ff30ae829997c0",
+        "raw_sha": "d3b5ebe560f7ef770a80d809752ef2e688267eb676d281fbe613faf12f2871c7"
+      }
+    ],
+    "version": "5e3d1fbf4fefb60790d2445ce6721085b274024b",
+    "code": "f38116285965c227f178c56625bf744f35e457c4a10a6aa2a433c3a655eef733",
+    "model": "deepseek-v4-pro",
+    "prior": "5d707df245068c2507fa5d92c4b1478c74bb861606bbd52796a3cbea50f1327f",
+    "rule": "Two questions per meeting. Primary sees entire transcript; one field may change. Cal/replay retain old field nomination. On transfer choose a field with same-speaker continuation else empty else A. Controller revisiting sees its first selected IDs; identical blind read does not. Mechanical extension adds at most two consecutive same-speaker non-question sentences. Candidate policy chosen on 8 meetings: largest worst-delete-one gain in mean field sentence-set F1, subject to no extra off-gold refs, invalidity or spoiled exact packets in any calibration meeting. Default no change; report all shadow arms. Full and restricted policy classes. One draw, no retries, <=63 total requests."
+  },
+  "locked": {
+    "policy": [
+      "base",
+      "any"
+    ],
+    "no_blind": [
+      "base",
+      "any"
+    ],
+    "options": [
+      {
+        "p": [
+          "extend",
+          "empty"
+        ],
+        "floor": 0.0,
+        "mean": 0.0,
+        "cost": 0,
+        "eligible": false
+      },
+      {
+        "p": [
+          "extend",
+          "tail"
+        ],
+        "floor": 0.0,
+        "mean": 0.0,
+        "cost": 0,
+        "eligible": false
+      },
+      {
+        "p": [
+          "extend",
+          "other"
+        ],
+        "floor": 0.0,
+        "mean": 0.0,
+        "cost": 0,
+        "eligible": false
+      },
+      {
+        "p": [
+          "extend",
+          "any"
+        ],
+        "floor": 0.0,
+        "mean": 0.0,
+        "cost": 0,
+        "eligible": false
+      },
+      {
+        "p": [
+          "self",
+          "empty"
+        ],
+        "floor": 0.0,
+        "mean": 0.0,
+        "cost": 0,
+        "eligible": false
+      },
+      {
+        "p": [
+          "self",
+          "tail"
+        ],
+        "floor": 0.0,
+        "mean": 0.0,
+        "cost": 0,
+        "eligible": false
+      },
+      {
+        "p": [
+          "self",
+          "other"
+        ],
+        "floor": -0.022556390977443608,
+        "mean": -0.019736842105263157,
+        "cost": 8,
+        "eligible": false
+      },
+      {
+        "p": [
+          "self",
+          "any"
+        ],
+        "floor": -0.022556390977443608,
+        "mean": -0.019736842105263157,
+        "cost": 8,
+        "eligible": false
+      },
+      {
+        "p": [
+          "blind",
+          "empty"
+        ],
+        "floor": 0.0,
+        "mean": 0.0,
+        "cost": 0,
+        "eligible": false
+      },
+      {
+        "p": [
+          "blind",
+          "tail"
+        ],
+        "floor": 0.0,
+        "mean": 0.0,
+        "cost": 0,
+        "eligible": false
+      },
+      {
+        "p": [
+          "blind",
+          "other"
+        ],
+        "floor": -0.13037079879185143,
+        "mean": -0.11407444894287,
+        "cost": 8,
+        "eligible": false
+      },
+      {
+        "p": [
+          "blind",
+          "any"
+        ],
+        "floor": -0.13037079879185143,
+        "mean": -0.11407444894287,
+        "cost": 8,
+        "eligible": false
+      }
+    ]
+  },
+  "rows": [
+    {
+      "meta": {
+        "phase": "cal",
+        "meeting": "TS3007a",
+        "split": "dev",
+        "qids": [
+          "0-0-1-TS3007a-369",
+          "0-0-1-TS3007a-309"
+        ],
+        "previous_focus": "B",
+        "nsent": 515,
+        "public_sha": "aeb8f22885757157df3f781ea34820d33aeec7509ca5409b3f19e309c1133008",
+        "raw_sha": "6fa0625c463c323071a55c904201af1bddffde5d289eb7aa3784afb336aacbba"
+      },
+      "key": "B",
+      "answers": {
+        "base": {
+          "A": [
+            373,
+            377,
+            378,
+            380
+          ],
+          "B": [
+            310
+          ]
+        },
+        "extend": {
+          "A": [
+            373,
+            377,
+            378,
+            380
+          ],
+          "B": [
+            310
+          ]
+        },
+        "self": {
+          "A": [
+            373,
+            377,
+            378,
+            380
+          ],
+          "B": [
+            310
+          ]
+        },
+        "blind": {
+          "A": [
+            373,
+            377,
+            378,
+            380
+          ],
+          "B": [
+            310
+          ]
+        }
+      },
+      "gold": {
+        "A": [],
+        "B": [
+          310
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "d7fa652b6c671be08c4f90303027d81543dd32b252aed8cd44cd93ee8402f496",
+          "tokens": 6437,
+          "elapsed_ms": 6756
+        },
+        "blind": {
+          "input_digest": "d3bb42230f22dc5e727ab00574bc9f9546a399997db6afa6fc603eebb23689aa",
+          "tokens": 6420,
+          "elapsed_ms": 6329
+        },
+        "self": {
+          "input_digest": "8797f987d88223895fbb775dc159708df6286193c79feea2f50ebe6f1d8cc81b",
+          "tokens": 6431,
+          "elapsed_ms": 6632
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 4.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 4.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 4.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 4.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "cal",
+        "meeting": "IS1002b",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IS1002b-247",
+          "0-0-1-IS1002b-54"
+        ],
+        "previous_focus": "A",
+        "nsent": 589,
+        "public_sha": "ba4a298943fcc60745954d4f0889c15605c0488528a44909eccfeccbd25a48db",
+        "raw_sha": "07640fe27ced16627a2e243bd5abb80738262450a0ae2670e510f7a4c6434966"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            248
+          ],
+          "B": [
+            55,
+            57
+          ]
+        },
+        "extend": {
+          "A": [
+            248
+          ],
+          "B": [
+            55,
+            57
+          ]
+        },
+        "self": {
+          "A": [
+            248
+          ],
+          "B": [
+            55,
+            57
+          ]
+        },
+        "blind": {
+          "A": [
+            248
+          ],
+          "B": [
+            55,
+            57
+          ]
+        }
+      },
+      "gold": {
+        "A": [
+          248
+        ],
+        "B": [
+          55,
+          57
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "2e1008cdcaac68751999a884f640f37ef88a885905fce5fddde9d6438b3f3222",
+          "tokens": 11456,
+          "elapsed_ms": 12654
+        },
+        "self": {
+          "input_digest": "10592384980e9eec2df75b8558372c80d294d3701cd176a062e94a37749a2e2a",
+          "tokens": 11349,
+          "elapsed_ms": 13604
+        },
+        "blind": {
+          "input_digest": "11dbd6f12f90ac2f02e812849a7e91ac9e43f18f3ea887595d522401717482cd",
+          "tokens": 11443,
+          "elapsed_ms": 12121
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 1,
+          "exact": 2.0,
+          "missing": 0.0,
+          "extra": 0.0,
+          "f1": 1.0,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 1,
+          "exact": 2.0,
+          "missing": 0.0,
+          "extra": 0.0,
+          "f1": 1.0,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 1,
+          "exact": 2.0,
+          "missing": 0.0,
+          "extra": 0.0,
+          "f1": 1.0,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 1,
+          "exact": 2.0,
+          "missing": 0.0,
+          "extra": 0.0,
+          "f1": 1.0,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "cal",
+        "meeting": "ES2008b",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2008b-545",
+          "0-0-1-ES2008b-311"
+        ],
+        "previous_focus": "A",
+        "nsent": 573,
+        "public_sha": "a93dd61dcaec6f0bc8cf6a015ed4fca5be2b2174cde020b2b8dd5578952cdc1c",
+        "raw_sha": "dc79af45c5248e8c89565dd76623e797a40513a49929b80a8ee637f09c2b3499"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            546
+          ],
+          "B": [
+            312,
+            313,
+            315,
+            322,
+            324,
+            325,
+            412,
+            431,
+            433,
+            434,
+            437,
+            439,
+            444,
+            446,
+            450,
+            453,
+            459
+          ]
+        },
+        "extend": {
+          "A": [
+            546
+          ],
+          "B": [
+            312,
+            313,
+            315,
+            322,
+            324,
+            325,
+            412,
+            431,
+            433,
+            434,
+            437,
+            439,
+            444,
+            446,
+            450,
+            453,
+            459
+          ]
+        },
+        "self": {
+          "A": [
+            546
+          ],
+          "B": [
+            312,
+            313,
+            315,
+            322,
+            324,
+            325,
+            412,
+            431,
+            433,
+            434,
+            437,
+            439,
+            444,
+            446,
+            450,
+            453,
+            459
+          ]
+        },
+        "blind": {
+          "A": [
+            546
+          ],
+          "B": [
+            312,
+            313,
+            315,
+            322,
+            324,
+            325,
+            412,
+            431,
+            433,
+            434,
+            437,
+            439,
+            444,
+            446,
+            450,
+            453,
+            459
+          ]
+        }
+      },
+      "gold": {
+        "A": [
+          546,
+          548
+        ],
+        "B": [
+          312
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "45929086c864d2a7063e4be96a576da83d13b8289acebf57aa0a5470fc05df62",
+          "tokens": 10013,
+          "elapsed_ms": 11698
+        },
+        "blind": {
+          "input_digest": "ca88d09f4c84fb2a311e19b6f8d0674db827a7f2df8082301c368483f4527cbd",
+          "tokens": 9959,
+          "elapsed_ms": 10257
+        },
+        "self": {
+          "input_digest": "238b2c8faa46f7cf6420619b3848969bff6cca3c08bc64b29ae2aac0e820d27c",
+          "tokens": 9970,
+          "elapsed_ms": 10385
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 16.0,
+          "f1": 0.38888888888888884,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 16.0,
+          "f1": 0.38888888888888884,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 16.0,
+          "f1": 0.38888888888888884,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 16.0,
+          "f1": 0.38888888888888884,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "cal",
+        "meeting": "IB4003",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IB4003-83",
+          "0-0-1-IB4003-477"
+        ],
+        "previous_focus": "B",
+        "nsent": 603,
+        "public_sha": "437a9abe84f38d79e61d948b2007bf85b0988959f15259a8d4a98474295c01ac",
+        "raw_sha": "b0db35f0aa22c2797f13d9807d00b573d049e44a9f3f232a34c521c4450b976b"
+      },
+      "key": "B",
+      "answers": {
+        "base": {
+          "A": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "B": [
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493
+          ]
+        },
+        "extend": {
+          "A": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "B": [
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493
+          ]
+        },
+        "self": {
+          "A": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "B": null
+        },
+        "blind": {
+          "A": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "B": []
+        }
+      },
+      "gold": {
+        "A": [],
+        "B": [
+          478,
+          479,
+          480
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "9231808bac8807c52450bdd6ce297404cef87870df336ca02f6dfc34f549df09",
+          "tokens": 10404,
+          "elapsed_ms": 11279
+        },
+        "blind": {
+          "input_digest": "32a451a150e6d04add67838f0c38af61a13635137e164538c7d2deac152191c4",
+          "tokens": 10331,
+          "elapsed_ms": 10449
+        },
+        "self": {
+          "input_digest": "d25591f39437013cb1f36fcc9fe06dec8bdaac3107f521f367bdbd3b9034b4f5",
+          "tokens": 10342,
+          "elapsed_ms": 11909
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 21.0,
+          "f1": 0.15789473684210525,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 21.0,
+          "f1": 0.15789473684210525,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 3.0,
+          "extra": 8.0,
+          "f1": 0.0,
+          "invalid": 1.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 3.0,
+          "extra": 8.0,
+          "f1": 0.0,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "cal",
+        "meeting": "ES2006a",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2006a-150",
+          "0-0-1-ES2006a-26"
+        ],
+        "previous_focus": "A",
+        "nsent": 269,
+        "public_sha": "67699fedda1f4949475cbad23535f4c777120c0c1a3009f45fd3949824544b06",
+        "raw_sha": "4c1b89356f32f9514a750e5655960ff9501e448d3c308e1c617fdb4a79f9d83c"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            151
+          ],
+          "B": [
+            28,
+            30,
+            31,
+            32,
+            33
+          ]
+        },
+        "extend": {
+          "A": [
+            151
+          ],
+          "B": [
+            28,
+            30,
+            31,
+            32,
+            33
+          ]
+        },
+        "self": {
+          "A": [
+            151
+          ],
+          "B": [
+            28,
+            30,
+            31,
+            32,
+            33
+          ]
+        },
+        "blind": {
+          "A": [
+            151
+          ],
+          "B": [
+            28,
+            30,
+            31,
+            32,
+            33
+          ]
+        }
+      },
+      "gold": {
+        "A": [
+          151,
+          152
+        ],
+        "B": [
+          28
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "9c4a295a04e22ceaf6c8b2457e1374974ffa19bc9161fcbb975ac7878a769e3b",
+          "tokens": 4760,
+          "elapsed_ms": 5607
+        },
+        "self": {
+          "input_digest": "27889f0b7b7f38efe586180ad60a40d255548e43d45f770f4c5926a85f8c79d6",
+          "tokens": 4744,
+          "elapsed_ms": 6359
+        },
+        "blind": {
+          "input_digest": "7f33eccc595b8da84ec949e31ecce1e044cbf37f52563dea01ad0208a5b0696a",
+          "tokens": 4733,
+          "elapsed_ms": 5284
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 4.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 4.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 4.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 4.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "cal",
+        "meeting": "ES2010c",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2010c-495",
+          "0-0-1-ES2010c-318"
+        ],
+        "previous_focus": "B",
+        "nsent": 563,
+        "public_sha": "e335121366d9dcd8d0f56ae1130e1137eca1447f669562c70d132ed1741a5d52",
+        "raw_sha": "4974d68aae8b3cc45063b5f82c6be99eccfe4ebc967564b4f9d518cd66ceea19"
+      },
+      "key": "B",
+      "answers": {
+        "base": {
+          "A": [
+            496
+          ],
+          "B": [
+            319
+          ]
+        },
+        "extend": {
+          "A": [
+            496
+          ],
+          "B": [
+            319
+          ]
+        },
+        "self": {
+          "A": [
+            496
+          ],
+          "B": [
+            319
+          ]
+        },
+        "blind": {
+          "A": [
+            496
+          ],
+          "B": [
+            323,
+            325,
+            332,
+            333,
+            336
+          ]
+        }
+      },
+      "gold": {
+        "A": [],
+        "B": [
+          319
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "533494e5a88e6a19cc2c26a728fc457474cdc216f0f76d5fa3d026f45af1541a",
+          "tokens": 9215,
+          "elapsed_ms": 9823
+        },
+        "self": {
+          "input_digest": "7eeb8d361d630f0e58fc2431050bd83c81b30304c048486c26c29355817f88ba",
+          "tokens": 9222,
+          "elapsed_ms": 9398
+        },
+        "blind": {
+          "input_digest": "fff30ae42207dcc2eb66b7a11d26a9627dff2729a4e39485c4274679810cdffa",
+          "tokens": 9223,
+          "elapsed_ms": 9905
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 1.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 1.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 1.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 6.0,
+          "f1": 0.0,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "cal",
+        "meeting": "IB4005",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IB4005-593",
+          "0-0-1-IB4005-295"
+        ],
+        "previous_focus": "B",
+        "nsent": 711,
+        "public_sha": "39c9c9e82e012519b3d8ea60da5648e2762d6627e9e1f7a7e708887ff8377694",
+        "raw_sha": "6d0dec4aedc75ca13cd28b84febb1483595015f3b6d8a8e78a53e9a5887138b9"
+      },
+      "key": "B",
+      "answers": {
+        "base": {
+          "A": [
+            596
+          ],
+          "B": [
+            297,
+            298,
+            300
+          ]
+        },
+        "extend": {
+          "A": [
+            596
+          ],
+          "B": [
+            297,
+            298,
+            300
+          ]
+        },
+        "self": {
+          "A": [
+            596
+          ],
+          "B": [
+            297,
+            298,
+            300
+          ]
+        },
+        "blind": {
+          "A": [
+            596
+          ],
+          "B": [
+            297,
+            298,
+            300,
+            304,
+            305,
+            306,
+            308
+          ]
+        }
+      },
+      "gold": {
+        "A": [
+          596
+        ],
+        "B": [
+          297,
+          298
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "94c7a241a2f0fbb35569bb2e56ee071b79e22157a336f27d2c33b1989a011838",
+          "tokens": 11257,
+          "elapsed_ms": 11277
+        },
+        "blind": {
+          "input_digest": "a5aa1491b8a19dadf657a127d02bea88ad5cf40ee961d035c19ef01b71a532f5",
+          "tokens": 11254,
+          "elapsed_ms": 11032
+        },
+        "self": {
+          "input_digest": "367841fafc6e67e305b18d716eb2fac64ba21de0d611a9c2cbf593cec8f6cec7",
+          "tokens": 11259,
+          "elapsed_ms": 11327
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 1.0,
+          "f1": 0.9,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 1.0,
+          "f1": 0.9,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 1.0,
+          "f1": 0.9,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 5.0,
+          "f1": 0.7222222222222222,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "cal",
+        "meeting": "TS3003d",
+        "split": "dev",
+        "qids": [
+          "0-0-1-TS3003d-282",
+          "0-0-1-TS3003d-331"
+        ],
+        "previous_focus": "B",
+        "nsent": 895,
+        "public_sha": "01b4cfaed62c3e9477c8cfac2e5fda342c522638bec936bed06df7169bd9ec66",
+        "raw_sha": "c39de6f4c967492b2e356e0964d3b8ab18b453182a6237fdd0da796fe60429f9"
+      },
+      "key": "B",
+      "answers": {
+        "base": {
+          "A": [
+            283,
+            284,
+            285,
+            286,
+            287,
+            289,
+            290,
+            292,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302
+          ],
+          "B": [
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341
+          ]
+        },
+        "extend": {
+          "A": [
+            283,
+            284,
+            285,
+            286,
+            287,
+            289,
+            290,
+            292,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302
+          ],
+          "B": [
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341
+          ]
+        },
+        "self": {
+          "A": [
+            283,
+            284,
+            285,
+            286,
+            287,
+            289,
+            290,
+            292,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302
+          ],
+          "B": [
+            330,
+            331,
+            332,
+            333,
+            334,
+            335,
+            336,
+            337,
+            338,
+            339,
+            340,
+            341
+          ]
+        },
+        "blind": {
+          "A": [
+            283,
+            284,
+            285,
+            286,
+            287,
+            289,
+            290,
+            292,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302
+          ],
+          "B": [
+            331,
+            332
+          ]
+        }
+      },
+      "gold": {
+        "A": [
+          283,
+          284,
+          285,
+          289,
+          290
+        ],
+        "B": [
+          333
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "8534ec524eeff2ce0bb98790b0fbf61d66fcdb838899d2002bbdcd1c7acb96c8",
+          "tokens": 10949,
+          "elapsed_ms": 11186
+        },
+        "blind": {
+          "input_digest": "40c504786934672eb01b5dbd34953ce97faa8725ed5f1bc108911069aef5988e",
+          "tokens": 10866,
+          "elapsed_ms": 10152
+        },
+        "self": {
+          "input_digest": "1e13bc9f8f9fce310db48265e149c631083aa41d30dedec366e8c45c71846328",
+          "tokens": 10940,
+          "elapsed_ms": 10537
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 23.0,
+          "f1": 0.30419580419580416,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 23.0,
+          "f1": 0.30419580419580416,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 23.0,
+          "f1": 0.30419580419580416,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 14.0,
+          "f1": 0.22727272727272727,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "replay",
+        "meeting": "ES2005c",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2005c-392",
+          "0-0-1-ES2005c-761"
+        ],
+        "previous_focus": "A",
+        "nsent": 782,
+        "public_sha": "b754266d7c4739424cb0ba2b2c2f541fa7dcb2cfa6abf9585cb5f103fe6e6560",
+        "raw_sha": "36a8c6a36d2de3467db15f52fa1d2e9c76870ff61b1e6e00737b1b498c70d290"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409
+          ],
+          "B": [
+            762,
+            763,
+            764,
+            765,
+            766,
+            767,
+            768,
+            769,
+            770,
+            771,
+            772,
+            773,
+            774,
+            775,
+            776,
+            777,
+            778,
+            779,
+            780,
+            781
+          ]
+        },
+        "extend": {
+          "A": [
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409
+          ],
+          "B": [
+            762,
+            763,
+            764,
+            765,
+            766,
+            767,
+            768,
+            769,
+            770,
+            771,
+            772,
+            773,
+            774,
+            775,
+            776,
+            777,
+            778,
+            779,
+            780,
+            781
+          ]
+        },
+        "self": {
+          "A": [
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409
+          ],
+          "B": [
+            762,
+            763,
+            764,
+            765,
+            766,
+            767,
+            768,
+            769,
+            770,
+            771,
+            772,
+            773,
+            774,
+            775,
+            776,
+            777,
+            778,
+            779,
+            780,
+            781
+          ]
+        },
+        "blind": {
+          "A": [
+            392,
+            393,
+            394,
+            395,
+            396,
+            397,
+            398,
+            399,
+            400,
+            401,
+            402,
+            403,
+            404,
+            405,
+            406,
+            407,
+            408,
+            409
+          ],
+          "B": [
+            762,
+            763,
+            764,
+            765,
+            766,
+            767,
+            768,
+            769,
+            770,
+            771,
+            772,
+            773,
+            774,
+            775,
+            776,
+            777,
+            778,
+            779,
+            780,
+            781
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [],
+        "B": [
+          763
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "938d3b0f90c8f2992c4a927540567fee7d3c63a44adbbaaa44c5c1011124eabc",
+          "tokens": 11676,
+          "elapsed_ms": 12158
+        },
+        "blind": {
+          "input_digest": "1cd0e131e69080990e984e566723aa8a8ec4457dff1e1cbd37619f5cd5184fb5",
+          "tokens": 11617,
+          "elapsed_ms": 12096
+        },
+        "self": {
+          "input_digest": "bff1df0fc6e4047bca7c9aa0b3da4d8106aa4892430e020a9e1656ed9cf339bc",
+          "tokens": 11673,
+          "elapsed_ms": 11789
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 36.0,
+          "f1": 0.047619047619047616,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 36.0,
+          "f1": 0.047619047619047616,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 36.0,
+          "f1": 0.047619047619047616,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 37.0,
+          "f1": 0.047619047619047616,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "replay",
+        "meeting": "ES2016a",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2016a-149",
+          "0-0-1-ES2016a-232"
+        ],
+        "previous_focus": "B",
+        "nsent": 274,
+        "public_sha": "dd2dc7cbb425050ed1dcf078c1a66558c64c5def74c73c4abd6db71df4558d63",
+        "raw_sha": "135e27fb911765aba45ea067869e90ea9e0834adcad0ed86af0f05e7469ba935"
+      },
+      "key": "B",
+      "answers": {
+        "base": {
+          "A": [
+            150,
+            155,
+            157
+          ],
+          "B": [
+            233,
+            234
+          ]
+        },
+        "extend": {
+          "A": [
+            150,
+            155,
+            157
+          ],
+          "B": [
+            233,
+            234
+          ]
+        },
+        "self": {
+          "A": [
+            150,
+            155,
+            157
+          ],
+          "B": [
+            233,
+            234
+          ]
+        },
+        "blind": {
+          "A": [
+            150,
+            155,
+            157
+          ],
+          "B": [
+            233,
+            234
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          160,
+          161,
+          163
+        ],
+        "B": [
+          233,
+          234
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "bdadb6783a4034e938bd2b91b90fc00424571751d445bba43958e42039bc5946",
+          "tokens": 4872,
+          "elapsed_ms": 6135
+        },
+        "self": {
+          "input_digest": "98a07611a6f07a3e4209793934e29263cc5b375a0858c48f6fa41d6c910632f6",
+          "tokens": 4871,
+          "elapsed_ms": 5852
+        },
+        "blind": {
+          "input_digest": "dbaaef964ac32255175285657d65d9353071b475c9493e741eecd33aa5588298",
+          "tokens": 4857,
+          "elapsed_ms": 6362
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 3.0,
+          "extra": 3.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 3.0,
+          "extra": 3.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 3.0,
+          "extra": 3.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 3.0,
+          "extra": 3.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "replay",
+        "meeting": "IN1016",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IN1016-887",
+          "0-0-1-IN1016-435"
+        ],
+        "previous_focus": "A",
+        "nsent": 1307,
+        "public_sha": "614f88b1a613d96ad554b502788d40febefe28303024396b01e90f4c6b01a60a",
+        "raw_sha": "9bbf6210af1daa17e92fa41ab11118fee42c029ecb59479a36c29eac52747e70"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            892,
+            895,
+            898,
+            901
+          ],
+          "B": [
+            436,
+            438,
+            440,
+            441,
+            445
+          ]
+        },
+        "extend": {
+          "A": [
+            892,
+            895,
+            898,
+            901
+          ],
+          "B": [
+            436,
+            438,
+            440,
+            441,
+            445
+          ]
+        },
+        "self": {
+          "A": [
+            892,
+            895,
+            898,
+            901
+          ],
+          "B": [
+            436,
+            438,
+            440,
+            441,
+            445
+          ]
+        },
+        "blind": {
+          "A": [
+            892,
+            895,
+            898,
+            901
+          ],
+          "B": [
+            436,
+            438,
+            440,
+            441,
+            445
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          890
+        ],
+        "B": []
+      },
+      "calls": {
+        "base": {
+          "input_digest": "182e6bd1d5ea56aa0772c5f151c2afe40a1575e0a44363f7f8fa9fcc27ff5b10",
+          "tokens": 19452,
+          "elapsed_ms": 19314
+        },
+        "self": {
+          "input_digest": "bdc313f6aaaaa242582536caa368b6060124309af4083730c26f0025f0087495",
+          "tokens": 19444,
+          "elapsed_ms": 18368
+        },
+        "blind": {
+          "input_digest": "a7e2a2e6071b26cd5ff20655a12365378150ab37582841e5e01fe910add7b204",
+          "tokens": 19424,
+          "elapsed_ms": 18677
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 9.0,
+          "f1": 0.0,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 9.0,
+          "f1": 0.0,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 9.0,
+          "f1": 0.0,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 9.0,
+          "f1": 0.0,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "replay",
+        "meeting": "TS3006c",
+        "split": "dev",
+        "qids": [
+          "0-0-1-TS3006c-1089",
+          "0-0-1-TS3006c-306"
+        ],
+        "previous_focus": "B",
+        "nsent": 1119,
+        "public_sha": "908e56a7a155ffe4cfe0039f4a418e5de9f2ed9899223a3522faf12133fd6e62",
+        "raw_sha": "04be05a3816e5eccb1acbb2d5743192effc37bd91e24583b6c66a996094826a8"
+      },
+      "key": "B",
+      "answers": {
+        "base": {
+          "A": [
+            1091
+          ],
+          "B": [
+            307,
+            308,
+            309,
+            310,
+            311
+          ]
+        },
+        "extend": {
+          "A": [
+            1091
+          ],
+          "B": [
+            307,
+            308,
+            309,
+            310,
+            311
+          ]
+        },
+        "self": {
+          "A": [
+            1091
+          ],
+          "B": [
+            307,
+            308,
+            309,
+            310,
+            311
+          ]
+        },
+        "blind": {
+          "A": [
+            1091
+          ],
+          "B": []
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          1091
+        ],
+        "B": [
+          305,
+          307,
+          309,
+          310,
+          311
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "9e71161e7b3b27502409e9b4d03278c129a2f0e1cdec129f9948f31d1f8eeeff",
+          "tokens": 13992,
+          "elapsed_ms": 13729
+        },
+        "self": {
+          "input_digest": "785c01400efb4b8c97340267e3953e330199e98c9f9df067f4ac4ad94e4393f1",
+          "tokens": 14007,
+          "elapsed_ms": 12749
+        },
+        "blind": {
+          "input_digest": "c39e5e0c2b579de77f389c673beb746b4dec9b86568d18c01621424129740d14",
+          "tokens": 13970,
+          "elapsed_ms": 12277
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 1.0,
+          "extra": 1.0,
+          "f1": 0.9,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 1.0,
+          "extra": 1.0,
+          "f1": 0.9,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 1.0,
+          "extra": 1.0,
+          "f1": 0.9,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 5.0,
+          "extra": 0.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "replay",
+        "meeting": "TS3012d",
+        "split": "dev",
+        "qids": [
+          "0-0-1-TS3012d-183",
+          "0-0-1-TS3012d-1"
+        ],
+        "previous_focus": "A",
+        "nsent": 841,
+        "public_sha": "b4986cd56a72863021f6ebb51f28f850c6a8fb4d077e3f8b0b8f603620d9e76d",
+        "raw_sha": "2d2e0e2e7db2f165ee449d0e9d27ea3324be74b5812693af07f65e980a4c50c3"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            184,
+            185,
+            186,
+            187,
+            190,
+            192,
+            193
+          ],
+          "B": [
+            2
+          ]
+        },
+        "extend": {
+          "A": [
+            184,
+            185,
+            186,
+            187,
+            190,
+            192,
+            193
+          ],
+          "B": [
+            2
+          ]
+        },
+        "self": {
+          "A": [
+            184,
+            185,
+            186,
+            187,
+            190,
+            192,
+            193
+          ],
+          "B": [
+            2
+          ]
+        },
+        "blind": {
+          "A": [],
+          "B": [
+            2
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [],
+        "B": [
+          2
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "10a059b010987befb3362571bf78f4901aeafa7a10e1f8ec6cbf104be3033712",
+          "tokens": 12027,
+          "elapsed_ms": 11856
+        },
+        "self": {
+          "input_digest": "0ceec237965a8d9d92ff570cb350f3796d257304f71283816d40aa8f4994ac53",
+          "tokens": 12049,
+          "elapsed_ms": 11434
+        },
+        "blind": {
+          "input_digest": "80dbc273204eb0a292dad37174b5acf0dce8b230d92ff1e438b923389422a22f",
+          "tokens": 12000,
+          "elapsed_ms": 11535
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 7.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 7.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 0.0,
+          "extra": 7.0,
+          "f1": 0.5,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 1,
+          "exact": 2.0,
+          "missing": 0.0,
+          "extra": 0.0,
+          "f1": 1.0,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "replay",
+        "meeting": "IB4010",
+        "split": "dev",
+        "qids": [
+          "0-0-1-IB4010-290",
+          "0-0-1-IB4010-654"
+        ],
+        "previous_focus": "B",
+        "nsent": 1076,
+        "public_sha": "6da670bc8cb0975edc8859f77da6453f936ddd96e26c901b40a05b500638e73a",
+        "raw_sha": "c42931cc8b1b0f8430bdd99426a30099965a5db77c42e75e56df346f446dce4b"
+      },
+      "key": "B",
+      "answers": {
+        "base": {
+          "A": [
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321
+          ],
+          "B": [
+            655,
+            656,
+            657,
+            658,
+            659,
+            660,
+            661,
+            662,
+            663,
+            664,
+            665
+          ]
+        },
+        "extend": {
+          "A": [
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321
+          ],
+          "B": [
+            655,
+            656,
+            657,
+            658,
+            659,
+            660,
+            661,
+            662,
+            663,
+            664,
+            665
+          ]
+        },
+        "self": {
+          "A": [
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321
+          ],
+          "B": [
+            655,
+            656,
+            657,
+            658,
+            659,
+            660,
+            661,
+            662,
+            663,
+            664,
+            665
+          ]
+        },
+        "blind": {
+          "A": [
+            291,
+            292,
+            293,
+            294,
+            295,
+            296,
+            297,
+            298,
+            299,
+            300,
+            301,
+            302,
+            303,
+            304,
+            305,
+            306,
+            307,
+            308,
+            309,
+            310,
+            311,
+            312,
+            313,
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321
+          ],
+          "B": null
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          295
+        ],
+        "B": [
+          655,
+          656,
+          657
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "e7415a9ea34e56106fca8fd0640512405aa069ae295e34f41cca6c39070f10f9",
+          "tokens": 16944,
+          "elapsed_ms": 16696
+        },
+        "blind": {
+          "input_digest": "2672714cb4c3f298961458adaa56e75bce9da5274ea153f765ffd2e256ef9ab1",
+          "tokens": 16812,
+          "elapsed_ms": 15647
+        },
+        "self": {
+          "input_digest": "a2fdbd7877c92ae257bd45cc4762a6c5dac6e944ea19b2551d2e685c8bf3c081",
+          "tokens": 16869,
+          "elapsed_ms": 15918
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 38.0,
+          "f1": 0.24553571428571427,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 38.0,
+          "f1": 0.24553571428571427,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 38.0,
+          "f1": 0.24553571428571427,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 3.0,
+          "extra": 30.0,
+          "f1": 0.03125,
+          "invalid": 1.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "replay",
+        "meeting": "ES2014d",
+        "split": "dev",
+        "qids": [
+          "0-0-1-ES2014d-334",
+          "0-0-1-ES2014d-497"
+        ],
+        "previous_focus": "A",
+        "nsent": 786,
+        "public_sha": "ab157de9f261ff24b2825f0ec1b28944dd46b388d410cd6bd4bd6ae097ed169c",
+        "raw_sha": "7f2cfcb0886743a5f96f11b5b27588d0b442cb866f64aadfc642c1238a5f1ed8"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            336,
+            337,
+            340,
+            341,
+            342,
+            345,
+            346,
+            353,
+            354,
+            356,
+            358
+          ],
+          "B": [
+            495,
+            496,
+            497,
+            500,
+            501,
+            504,
+            508,
+            509,
+            510,
+            511,
+            512,
+            514,
+            515
+          ]
+        },
+        "extend": {
+          "A": [
+            336,
+            337,
+            340,
+            341,
+            342,
+            345,
+            346,
+            353,
+            354,
+            356,
+            358
+          ],
+          "B": [
+            495,
+            496,
+            497,
+            500,
+            501,
+            504,
+            508,
+            509,
+            510,
+            511,
+            512,
+            514,
+            515
+          ]
+        },
+        "self": {
+          "A": [
+            336,
+            337,
+            340,
+            341,
+            342,
+            345,
+            346,
+            353,
+            354,
+            356,
+            358
+          ],
+          "B": [
+            495,
+            496,
+            497,
+            500,
+            501,
+            504,
+            508,
+            509,
+            510,
+            511,
+            512,
+            514,
+            515
+          ]
+        },
+        "blind": {
+          "A": [
+            334,
+            335,
+            336,
+            337,
+            340,
+            341,
+            342,
+            345,
+            346,
+            350,
+            353,
+            354,
+            356,
+            358,
+            359,
+            360,
+            361,
+            364,
+            365
+          ],
+          "B": [
+            495,
+            496,
+            497,
+            500,
+            501,
+            504,
+            508,
+            509,
+            510,
+            511,
+            512,
+            514,
+            515
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          336,
+          337,
+          340
+        ],
+        "B": [
+          498
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "0fd8b1a2d25e6f2ec1277e25ac509e30b9f9211c965edaa0217738624dfa3abb",
+          "tokens": 12823,
+          "elapsed_ms": 14052
+        },
+        "self": {
+          "input_digest": "281e02300fe085be36e6394e3bd25f89de3b7fb93263c45eb854506c357ea414",
+          "tokens": 12811,
+          "elapsed_ms": 12610
+        },
+        "blind": {
+          "input_digest": "a88c2327d0b21f12095a56e0d97d0ce269a04352e953928b42910a6d9db3a155",
+          "tokens": 12794,
+          "elapsed_ms": 13273
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 21.0,
+          "f1": 0.21428571428571427,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 21.0,
+          "f1": 0.21428571428571427,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 21.0,
+          "f1": 0.21428571428571427,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 29.0,
+          "f1": 0.13636363636363635,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "transfer",
+        "meeting": "EN2003a",
+        "split": "train",
+        "qids": [
+          "0-0-1-EN2003a-155",
+          "0-0-1-EN2003a-414"
+        ],
+        "previous_focus": null,
+        "nsent": 616,
+        "public_sha": "e02b73338c90f5826e119f71a1a9d72a8638593c4d2f7f7e47687cf17bd352cd",
+        "raw_sha": "1d266b5c5dd859ca54cc54a7e6ea6312ede155771506dad08c8e9bd60b4bae9b"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161
+          ],
+          "B": [
+            417
+          ]
+        },
+        "extend": {
+          "A": [
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162
+          ],
+          "B": [
+            417
+          ]
+        },
+        "self": {
+          "A": [
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161
+          ],
+          "B": [
+            417
+          ]
+        },
+        "blind": {
+          "A": [
+            155
+          ],
+          "B": [
+            417
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          161,
+          162
+        ],
+        "B": [
+          415,
+          417
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "f9f2d84661ed50e5a90be96489d8e586c94d6f8b74bf33af70aa268bb9c8212a",
+          "tokens": 10429,
+          "elapsed_ms": 11058
+        },
+        "blind": {
+          "input_digest": "6aa599ed5cad43746cb1a1a1bad1141b0ea3bf4d75787fa46345c676f7f25352",
+          "tokens": 10400,
+          "elapsed_ms": 10723
+        },
+        "self": {
+          "input_digest": "db0c62ba89d93d5dd8fb15841e5a09782ffb0f54589d8a602de80e3916232220",
+          "tokens": 10447,
+          "elapsed_ms": 10694
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 2.0,
+          "extra": 6.0,
+          "f1": 0.4444444444444444,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 6.0,
+          "f1": 0.5333333333333333,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 2.0,
+          "extra": 6.0,
+          "f1": 0.4444444444444444,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 3.0,
+          "extra": 1.0,
+          "f1": 0.3333333333333333,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "transfer",
+        "meeting": "EN2005a",
+        "split": "train",
+        "qids": [
+          "0-0-1-EN2005a-473",
+          "0-0-1-EN2005a-567"
+        ],
+        "previous_focus": null,
+        "nsent": 1250,
+        "public_sha": "f8f73caca42b94f68874186beabe04a75fb87fe1aa57e4c0efe6224f1278b37f",
+        "raw_sha": "44809a1452ebd50ccdc7b5b57451d7128bb7a41b018d61ac2bf45335063f39d8"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504
+          ],
+          "B": [
+            566,
+            567,
+            568,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593
+          ]
+        },
+        "extend": {
+          "A": [
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504
+          ],
+          "B": [
+            566,
+            567,
+            568,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593
+          ]
+        },
+        "self": {
+          "A": [
+            474,
+            475,
+            476,
+            477,
+            478,
+            479,
+            480,
+            481,
+            482,
+            483,
+            484,
+            485,
+            486,
+            487,
+            488,
+            489,
+            490,
+            491,
+            492,
+            493,
+            494,
+            495,
+            496,
+            497,
+            498,
+            499,
+            500,
+            501,
+            502,
+            503,
+            504
+          ],
+          "B": [
+            566,
+            567,
+            568,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593
+          ]
+        },
+        "blind": {
+          "A": [],
+          "B": [
+            566,
+            567,
+            568,
+            569,
+            570,
+            571,
+            572,
+            573,
+            574,
+            575,
+            576,
+            577,
+            578,
+            579,
+            580,
+            581,
+            582,
+            583,
+            584,
+            585,
+            586,
+            587,
+            588,
+            589,
+            590,
+            591,
+            592,
+            593
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          475,
+          477,
+          478,
+          481,
+          482,
+          483,
+          484,
+          486,
+          487,
+          489
+        ],
+        "B": [
+          568,
+          570,
+          571,
+          573,
+          574,
+          575,
+          576,
+          578,
+          579
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "1d60349f8e16e8e0be143be5120d18a51141413284d11b67a66a84936144061b",
+          "tokens": 22816,
+          "elapsed_ms": 24578
+        },
+        "self": {
+          "input_digest": "ee3d66bbb0e009712de8b4456fc6839f502dd27e79118bf8eae705c7bbb36ec7",
+          "tokens": 22829,
+          "elapsed_ms": 23996
+        },
+        "blind": {
+          "input_digest": "aa9e68f1dde79855b88de90ae00ddde6430581efe1446f2f2d79ae4e47922e7f",
+          "tokens": 22636,
+          "elapsed_ms": 24755
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 40.0,
+          "f1": 0.4871456822676335,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 40.0,
+          "f1": 0.4871456822676335,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 40.0,
+          "f1": 0.4871456822676335,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 10.0,
+          "extra": 19.0,
+          "f1": 0.24324324324324326,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "transfer",
+        "meeting": "ES2002a",
+        "split": "train",
+        "qids": [
+          "0-0-1-ES2002a-202",
+          "0-0-1-ES2002a-41"
+        ],
+        "previous_focus": null,
+        "nsent": 326,
+        "public_sha": "4ba25781bdcb814c670259b2d6ffb9eeec677879faceadf2a6f9e28d6729bde3",
+        "raw_sha": "05163fbb9ab9a9ca5987c54f21cfc13066d3bd019fdf6d01258996e9ff72ab50"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            203,
+            204,
+            205,
+            209,
+            210,
+            212,
+            218,
+            220,
+            221,
+            224,
+            225
+          ],
+          "B": [
+            42,
+            43
+          ]
+        },
+        "extend": {
+          "A": [
+            203,
+            204,
+            205,
+            209,
+            210,
+            212,
+            218,
+            220,
+            221,
+            224,
+            225
+          ],
+          "B": [
+            42,
+            43
+          ]
+        },
+        "self": {
+          "A": [
+            203,
+            204,
+            205,
+            209,
+            210,
+            212,
+            218,
+            220,
+            221,
+            224,
+            225
+          ],
+          "B": [
+            42,
+            43
+          ]
+        },
+        "blind": {
+          "A": [
+            203,
+            204,
+            205,
+            209,
+            210,
+            212,
+            218,
+            220,
+            221,
+            224,
+            225
+          ],
+          "B": [
+            42,
+            43
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          203,
+          205
+        ],
+        "B": [
+          42
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "2745848be0e359ebc1b0dade4c27dfb32987d4866d264824d090092342fcf3ae",
+          "tokens": 4906,
+          "elapsed_ms": 6187
+        },
+        "self": {
+          "input_digest": "c97e463d747bd35dd0bc6eb086d0c9fb91935abd56fbc7e949b9a4ddf1d7e126",
+          "tokens": 4939,
+          "elapsed_ms": 5538
+        },
+        "blind": {
+          "input_digest": "6bb1140e8ab6b6c258aa355c26d578b485c7fe340c62560f12fb733960acc5da",
+          "tokens": 4898,
+          "elapsed_ms": 5505
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 10.0,
+          "f1": 0.48717948717948717,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 10.0,
+          "f1": 0.48717948717948717,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 10.0,
+          "f1": 0.48717948717948717,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 0.0,
+          "extra": 10.0,
+          "f1": 0.48717948717948717,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "transfer",
+        "meeting": "IS1007b",
+        "split": "train",
+        "qids": [
+          "0-0-1-IS1007b-102",
+          "0-0-1-IS1007b-76"
+        ],
+        "previous_focus": null,
+        "nsent": 339,
+        "public_sha": "2059bfa9c29d9ba97ef361a2c9fb7d7f41c396e6b3b8290fdd2846ce6245db1f",
+        "raw_sha": "9fa7f182d58ba46d3b9afb7d0c3973a5c3601144b981d8b5167bc245e2388e67"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            103,
+            104,
+            105,
+            106
+          ],
+          "B": [
+            77
+          ]
+        },
+        "extend": {
+          "A": [
+            103,
+            104,
+            105,
+            106
+          ],
+          "B": [
+            77
+          ]
+        },
+        "self": {
+          "A": [
+            103,
+            104,
+            105,
+            106
+          ],
+          "B": [
+            77
+          ]
+        },
+        "blind": {
+          "A": [
+            103,
+            104,
+            105,
+            106
+          ],
+          "B": [
+            77
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          103,
+          104,
+          105,
+          106
+        ],
+        "B": [
+          77
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "652965e4aed330929030ef6f5c906f150ff570a9b4a8291ed4f10d7bf6c575f5",
+          "tokens": 5184,
+          "elapsed_ms": 6122
+        },
+        "blind": {
+          "input_digest": "8888a998da2b48838e377a12c2dbcb7e7a69c9ab46a9fe8e8491fb01caff1849",
+          "tokens": 5177,
+          "elapsed_ms": 5799
+        },
+        "self": {
+          "input_digest": "1d8af490b608e54e8599f82ab384e04401c2fd036f84a4392952ba81245d0300",
+          "tokens": 5197,
+          "elapsed_ms": 6301
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 1,
+          "exact": 2.0,
+          "missing": 0.0,
+          "extra": 0.0,
+          "f1": 1.0,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 1,
+          "exact": 2.0,
+          "missing": 0.0,
+          "extra": 0.0,
+          "f1": 1.0,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 1,
+          "exact": 2.0,
+          "missing": 0.0,
+          "extra": 0.0,
+          "f1": 1.0,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 1,
+          "exact": 2.0,
+          "missing": 0.0,
+          "extra": 0.0,
+          "f1": 1.0,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "transfer",
+        "meeting": "IB4001",
+        "split": "train",
+        "qids": [
+          "0-0-1-IB4001-331",
+          "0-0-1-IB4001-511"
+        ],
+        "previous_focus": null,
+        "nsent": 580,
+        "public_sha": "b86f988b41c521dc7b175866def70400732e6fd6039ed9ac81ec3e8441b1b381",
+        "raw_sha": "8c1b77746716e9bdf247577d7e50840dbd4ddeb70293c56e4dd83524ae43fde7"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            331
+          ],
+          "B": [
+            511,
+            512,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534
+          ]
+        },
+        "extend": {
+          "A": [
+            331
+          ],
+          "B": [
+            511,
+            512,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534
+          ]
+        },
+        "self": {
+          "A": [
+            331
+          ],
+          "B": [
+            511,
+            512,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534
+          ]
+        },
+        "blind": {
+          "A": [],
+          "B": [
+            511,
+            512,
+            525,
+            526,
+            527,
+            528,
+            529,
+            530,
+            531,
+            532,
+            533,
+            534
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [],
+        "B": [
+          512,
+          513,
+          515,
+          516,
+          517,
+          520
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "8da9b55e0f40496630f3d24709a1dd329acd97151fecba4c0049ca129fbba3be",
+          "tokens": 8676,
+          "elapsed_ms": 9456
+        },
+        "blind": {
+          "input_digest": "231dd5be4ee41cdc8668a31337b07085fd8b5a325cd0893dce5147ad146b4704",
+          "tokens": 8633,
+          "elapsed_ms": 9018
+        },
+        "self": {
+          "input_digest": "ee29b3f24973f65f65058b89bae0ca871fefcb944f1212d8da67667aa15a4a4a",
+          "tokens": 8646,
+          "elapsed_ms": 8691
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 5.0,
+          "extra": 12.0,
+          "f1": 0.05555555555555555,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 5.0,
+          "extra": 12.0,
+          "f1": 0.05555555555555555,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 5.0,
+          "extra": 12.0,
+          "f1": 0.05555555555555555,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 1.0,
+          "missing": 5.0,
+          "extra": 11.0,
+          "f1": 0.5555555555555556,
+          "invalid": 0.0
+        }
+      }
+    },
+    {
+      "meta": {
+        "phase": "transfer",
+        "meeting": "IN1014",
+        "split": "train",
+        "qids": [
+          "0-0-1-IN1014-945",
+          "0-0-1-IN1014-1012"
+        ],
+        "previous_focus": null,
+        "nsent": 1139,
+        "public_sha": "7af4187c4f52f108a0fa651c906cdc6beff405ea29787528b3ff30ae829997c0",
+        "raw_sha": "d3b5ebe560f7ef770a80d809752ef2e688267eb676d281fbe613faf12f2871c7"
+      },
+      "key": "A",
+      "answers": {
+        "base": {
+          "A": [
+            947,
+            949,
+            952,
+            954,
+            955,
+            956,
+            957,
+            958,
+            959,
+            960,
+            961,
+            962,
+            963,
+            964,
+            965,
+            966,
+            967,
+            968,
+            969,
+            970,
+            971,
+            972,
+            973,
+            974,
+            975,
+            976,
+            977,
+            978,
+            979,
+            980,
+            981,
+            982,
+            983,
+            984,
+            985,
+            986,
+            987,
+            988,
+            989,
+            990,
+            991,
+            992,
+            993,
+            994,
+            995,
+            996,
+            997,
+            998,
+            999,
+            1000,
+            1001,
+            1002,
+            1003,
+            1004,
+            1005,
+            1006,
+            1007,
+            1008,
+            1009,
+            1010,
+            1011
+          ],
+          "B": [
+            1014,
+            1015,
+            1016,
+            1017,
+            1018,
+            1019,
+            1020,
+            1021,
+            1022,
+            1023,
+            1024,
+            1025,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032
+          ]
+        },
+        "extend": {
+          "A": [
+            947,
+            949,
+            952,
+            954,
+            955,
+            956,
+            957,
+            958,
+            959,
+            960,
+            961,
+            962,
+            963,
+            964,
+            965,
+            966,
+            967,
+            968,
+            969,
+            970,
+            971,
+            972,
+            973,
+            974,
+            975,
+            976,
+            977,
+            978,
+            979,
+            980,
+            981,
+            982,
+            983,
+            984,
+            985,
+            986,
+            987,
+            988,
+            989,
+            990,
+            991,
+            992,
+            993,
+            994,
+            995,
+            996,
+            997,
+            998,
+            999,
+            1000,
+            1001,
+            1002,
+            1003,
+            1004,
+            1005,
+            1006,
+            1007,
+            1008,
+            1009,
+            1010,
+            1011
+          ],
+          "B": [
+            1014,
+            1015,
+            1016,
+            1017,
+            1018,
+            1019,
+            1020,
+            1021,
+            1022,
+            1023,
+            1024,
+            1025,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032
+          ]
+        },
+        "self": {
+          "A": [
+            947,
+            949,
+            952,
+            954,
+            955,
+            956,
+            957,
+            958,
+            959,
+            960,
+            961,
+            962,
+            963,
+            964,
+            965,
+            966,
+            967,
+            968,
+            969,
+            970,
+            971,
+            972,
+            973,
+            974,
+            975,
+            976,
+            977,
+            978,
+            979,
+            980,
+            981,
+            982,
+            983,
+            984,
+            985,
+            986,
+            987,
+            988,
+            989,
+            990,
+            991,
+            992,
+            993,
+            994,
+            995,
+            996,
+            997,
+            998,
+            999,
+            1000,
+            1001,
+            1002,
+            1003,
+            1004,
+            1005,
+            1006,
+            1007,
+            1008,
+            1009,
+            1010,
+            1011
+          ],
+          "B": [
+            1014,
+            1015,
+            1016,
+            1017,
+            1018,
+            1019,
+            1020,
+            1021,
+            1022,
+            1023,
+            1024,
+            1025,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032
+          ]
+        },
+        "blind": {
+          "A": [
+            947,
+            949,
+            952,
+            956,
+            957,
+            958,
+            959,
+            960,
+            961,
+            962,
+            963,
+            964,
+            965,
+            966,
+            967,
+            968,
+            969,
+            970,
+            971,
+            972,
+            973,
+            974,
+            975,
+            976,
+            977,
+            978,
+            979,
+            980,
+            981,
+            982,
+            983,
+            984,
+            985,
+            986,
+            987,
+            988,
+            989,
+            990,
+            991,
+            992,
+            993,
+            994,
+            995,
+            996,
+            997,
+            998,
+            999,
+            1000,
+            1001,
+            1002,
+            1003,
+            1004,
+            1005,
+            1006,
+            1007,
+            1008,
+            1009,
+            1010,
+            1011,
+            1012,
+            1013,
+            1014,
+            1015,
+            1016,
+            1017,
+            1018,
+            1019,
+            1020,
+            1021,
+            1022,
+            1023,
+            1024,
+            1025,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032,
+            1033,
+            1034,
+            1035,
+            1036,
+            1037,
+            1038,
+            1039,
+            1040,
+            1041,
+            1042,
+            1043,
+            1044,
+            1045,
+            1046,
+            1047,
+            1048,
+            1049,
+            1050,
+            1051,
+            1052,
+            1053,
+            1054,
+            1055,
+            1056,
+            1057,
+            1058,
+            1059,
+            1060,
+            1061,
+            1062,
+            1063,
+            1064,
+            1065,
+            1066,
+            1067,
+            1068,
+            1069,
+            1070,
+            1071,
+            1072,
+            1073,
+            1074,
+            1075,
+            1076,
+            1077,
+            1078,
+            1079,
+            1080,
+            1081,
+            1082,
+            1083,
+            1084,
+            1085,
+            1086,
+            1087,
+            1088,
+            1089,
+            1090,
+            1091,
+            1092,
+            1093,
+            1094,
+            1095,
+            1096,
+            1097,
+            1098,
+            1099,
+            1100,
+            1101,
+            1102,
+            1103,
+            1104,
+            1105,
+            1106,
+            1107,
+            1108,
+            1109,
+            1110,
+            1111,
+            1112,
+            1113,
+            1114,
+            1115,
+            1116,
+            1117,
+            1118,
+            1119,
+            1120,
+            1121,
+            1122,
+            1123,
+            1124,
+            1125,
+            1126,
+            1127,
+            1128,
+            1129,
+            1130,
+            1131,
+            1132,
+            1133,
+            1134,
+            1135,
+            1136,
+            1137
+          ],
+          "B": [
+            1014,
+            1015,
+            1016,
+            1017,
+            1018,
+            1019,
+            1020,
+            1021,
+            1022,
+            1023,
+            1024,
+            1025,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032
+          ]
+        }
+      },
+      "choice": "base",
+      "gold": {
+        "A": [
+          949
+        ],
+        "B": [
+          1013,
+          1014
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "8eefc45f9e8bc48bdfca1d9d97713472d9fdd8541b8c1029db3900b3b003f084",
+          "tokens": 17648,
+          "elapsed_ms": 18501
+        },
+        "self": {
+          "input_digest": "4bafcd555455097e3b839bb1e4011930b94e0e8dc519de97c41fcdd23dbd989e",
+          "tokens": 17748,
+          "elapsed_ms": 17498
+        },
+        "blind": {
+          "input_digest": "278146ce0a1e5ffe0ee48108f8765af81190834439d339c0cdeb446bc442c27a",
+          "tokens": 18043,
+          "elapsed_ms": 20433
+        }
+      },
+      "scores": {
+        "base": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 78.0,
+          "f1": 0.06374807987711213,
+          "invalid": 0.0
+        },
+        "extend": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 78.0,
+          "f1": 0.06374807987711213,
+          "invalid": 0.0
+        },
+        "self": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 78.0,
+          "f1": 0.06374807987711213,
+          "invalid": 0.0
+        },
+        "blind": {
+          "packet": 0,
+          "exact": 0.0,
+          "missing": 1.0,
+          "extra": 202.0,
+          "f1": 0.052995391705069124,
+          "invalid": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "meeting": "queens-cb5-2019-07-10",
+  "version": "before",
+  "arms": {
+    "draft": {
+      "out": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "K",
+            "M"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "2f583be9879ae718811f1b01b87d0f4d619e52a5c36897dd01fd66deca7d70dd",
+        "tokens": 456,
+        "elapsed_ms": 2278
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": true,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    },
+    "serial": {
+      "out": null,
+      "patch": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "K",
+            "M"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "e12a6d036136f6148d0bd186b77376cb1f29cb4faaead4d327b73467f255fe45",
+        "tokens": 477,
+        "elapsed_ms": 1711
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": false,
+            "evidence": false
+          },
+          "entry": {
+            "value": false,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    },
+    "blind": {
+      "out": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": []
+        }
+      },
+      "patch": {
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": []
+        }
+      },
+      "call": {
+        "input_digest": "c917d22e56830603d5cdb6f9b738779f5703dec7827e5139892ef06c9b2f8ec4",
+        "tokens": 384,
+        "elapsed_ms": 1490
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": true,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    },
+    "self": {
+      "out": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "K",
+            "M"
+          ]
+        }
+      },
+      "patch": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "K",
+            "M"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "5dc90f32e444c0a2b9e2d44ca1eb837472be67cddf75d3785e3d35da7a5964a0",
+        "tokens": 593,
+        "elapsed_ms": 1688
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": true,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    }
+  }
+}

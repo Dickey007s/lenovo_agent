@@ -1,0 +1,1706 @@
+{
+  "freeze": {
+    "spec": {
+      "project": "WYUZB2025-002FW",
+      "sources": {
+        "J4": {
+          "date": "2025-05-15",
+          "title": "五邑大学、江门职业技术学院2025年电子资源使用服务采购项目公开招标公告",
+          "url": "https://www.zztender.com/announce/info?announceId=3fcff178-3260-47af-aba6-110bb8c21ebf",
+          "body": "项目编号 WYUZB2025-002FW。文件获取时段为5月15日至5月22日。收件截止与开标均定在6月5日上午9点。供应商参加远程开标，代理方在其会议室操作。"
+        },
+        "J1": {
+          "date": "2025-05-26",
+          "title": "五邑大学、江门职业技术学院2025年电子资源使用服务采购项目采购更正公告（第一次）",
+          "url": "https://www.wyu.edu.cn/ztb/info/1015/26892.htm",
+          "body": "WYUZB2025-002FW：领文件的最后一天从5月22日改至5月28日；投标截止及开标由6月5日9点改为6月11日9点。兼投兼中条款也有更改。其余照原文件。"
+        },
+        "J8": {
+          "date": "2025-06-24",
+          "title": "五邑大学、江门职业技术学院2025年电子资源使用服务采购项目(二次)公开招标公告",
+          "url": "https://www.wyu.edu.cn/ztb/info/1015/27182.htm",
+          "body": "采购编号 WYUZB2025-002FW。图书馆承办并使用。采购平台为中国政府采购网及广东省政府采购网。领文件从6月24日至7月8日。投标截止、开标均为7月16日9点。"
+        }
+      },
+      "cases": [
+        {
+          "id": "original",
+          "round": "首轮",
+          "asof": "2025-05-16",
+          "missing": [],
+          "gold": {
+            "领文件末日": [
+              "2025-05-22",
+              [
+                "J4"
+              ]
+            ],
+            "开标时间": [
+              "2025-06-05 09:00",
+              [
+                "J4"
+              ]
+            ],
+            "参与方式": [
+              "远程",
+              [
+                "J4"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "corrected",
+          "round": "首轮",
+          "asof": "2025-06-25",
+          "missing": [],
+          "gold": {
+            "领文件末日": [
+              "2025-05-28",
+              [
+                "J1"
+              ]
+            ],
+            "开标时间": [
+              "2025-06-11 09:00",
+              [
+                "J1"
+              ]
+            ],
+            "参与方式": [
+              "远程",
+              [
+                "J4",
+                "J1"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "new_round",
+          "round": "二次",
+          "asof": "2025-06-25",
+          "missing": [],
+          "gold": {
+            "领文件末日": [
+              "2025-07-08",
+              [
+                "J8"
+              ]
+            ],
+            "开标时间": [
+              "2025-07-16 09:00",
+              [
+                "J8"
+              ]
+            ],
+            "参与方式": [
+              "待核",
+              [
+                "J8"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "missing",
+          "round": "首轮",
+          "asof": "2025-06-25",
+          "missing": [
+            "J1"
+          ],
+          "gold": {
+            "领文件末日": [
+              "待核",
+              [
+                "J1"
+              ]
+            ],
+            "开标时间": [
+              "待核",
+              [
+                "J1"
+              ]
+            ],
+            "参与方式": [
+              "待核",
+              [
+                "J1"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "model": "deepseek-v4-pro",
+    "prompts": [
+      "你核对历史归档，不办理投标。只输出 JSON，顶层为领文件末日、开标时间、参与方式；每栏是 {\"值\":\"...\",\"据\":[\"文号\"]}。日期 YYYY-MM-DD，时间 YYYY-MM-DD HH:MM；参与方式用远程或现场。不能从给的材料确定则填待核，指出要查的公告文号。只引适用材料；沿用原条款须同时引原公告和保留该条款的更正。只看到已发更正的目录而不知道改了什么，不要当旧值仍有效。平台名称本身不能证明供应商如何参加。",
+      "核对你拿到的档案片段与任务要求。记录事实、适用边界、未确定项及资料编号。只返回简短 JSON。"
+    ],
+    "orders": [
+      [
+        "full_history",
+        "serial",
+        "isolated"
+      ],
+      [
+        "full_history",
+        "isolated",
+        "serial"
+      ],
+      [
+        "serial",
+        "full_history",
+        "isolated"
+      ],
+      [
+        "serial",
+        "isolated",
+        "full_history"
+      ]
+    ],
+    "code": "2ba99a97335dab783ba8b678553747b54e22f36739fe56f00d70a1e59133fb30"
+  },
+  "rows": [
+    {
+      "case": "original",
+      "arm": "direct",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-22",
+          "据": [
+            "J4"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-05 09:00",
+          "据": [
+            "J4"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "d387a3511c70dd83ed891fe756a7723eaaa26f8ffd18e904925a60988d840932",
+          "tokens": 666,
+          "elapsed_ms": 1695
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": true
+      }
+    },
+    {
+      "case": "original",
+      "arm": "full_history",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-22",
+          "据": [
+            "J4"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-05 09:00",
+          "据": [
+            "J4"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "d387a3511c70dd83ed891fe756a7723eaaa26f8ffd18e904925a60988d840932",
+          "tokens": 666,
+          "elapsed_ms": 1695
+        },
+        {
+          "stage": "critique",
+          "input_digest": "abf32475c6cd516d3321502787c29083f671b58e74de86555e5e7c63b88b2f6f",
+          "tokens": 869,
+          "elapsed_ms": 2537
+        },
+        {
+          "stage": "revision",
+          "input_digest": "3d039ebaa1106b4b50389314926b5441af164ba05464c49bd7a956fbc262a2c5",
+          "tokens": 961,
+          "elapsed_ms": 1643
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": true
+      }
+    },
+    {
+      "case": "original",
+      "arm": "serial",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "三栏表": [
+          {
+            "事项": "领文件末日",
+            "值": "2025-05-22",
+            "据": [
+              "J4"
+            ]
+          },
+          {
+            "事项": "开标时间",
+            "值": "2025-06-05 09:00",
+            "据": [
+              "J4"
+            ]
+          },
+          {
+            "事项": "参与方式",
+            "值": "远程",
+            "据": [
+              "J4"
+            ]
+          }
+        ]
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "45d6e2f608545ca75ff04b5bee83d5330719892ae1d4627a32546c402c864a7b",
+          "tokens": 636,
+          "elapsed_ms": 3040
+        },
+        {
+          "stage": "annex",
+          "input_digest": "8403e4b5ce6bc39d5de2117ece3a0649c096df19f825f3b0017066a94f0fe29f",
+          "tokens": 676,
+          "elapsed_ms": 2161
+        },
+        {
+          "stage": "merge",
+          "input_digest": "9c778c2f64a4f30e15dde61b5fbeaa8da60975f470bb044596cc4f2def6fd10a",
+          "tokens": 1069,
+          "elapsed_ms": 2049
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": false,
+            "references": false,
+            "foreign": null,
+            "invalid": true,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": false,
+            "references": false,
+            "foreign": null,
+            "invalid": true,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": false,
+            "references": false,
+            "foreign": null,
+            "invalid": true,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "original",
+      "arm": "isolated",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-22",
+          "据": []
+        },
+        "开标时间": {
+          "值": "2025-06-05 09:00",
+          "据": []
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": []
+        }
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "45d6e2f608545ca75ff04b5bee83d5330719892ae1d4627a32546c402c864a7b",
+          "tokens": 672,
+          "elapsed_ms": 3680
+        },
+        {
+          "stage": "annex",
+          "input_digest": "abf16c3ca7bfccc15c935c7dc8e01ad8b0aad704118723a20aac6400c9d8abe1",
+          "tokens": 452,
+          "elapsed_ms": 2570
+        },
+        {
+          "stage": "merge",
+          "input_digest": "1a3009adebb278a385af4d80eed28adeba277c07b937ff76aab1756e0933b3fd",
+          "tokens": 1088,
+          "elapsed_ms": 1971
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "original",
+      "arm": "scoped",
+      "visible": [
+        "J4"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-22",
+          "据": [
+            "J4"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-05 09:00",
+          "据": [
+            "J4"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "input_digest": "0e8c91c1894095318f3972e2f386fc28af40b5a51e2ce3fecaf8beaba8302d93",
+          "tokens": 464,
+          "elapsed_ms": 1805
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": true
+      }
+    },
+    {
+      "case": "corrected",
+      "arm": "direct",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-28",
+          "据": [
+            "J1"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-11 09:00",
+          "据": [
+            "J1"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "6704213e953ed5a3363b6f950b71358640a9101072774f85de3819daca94e202",
+          "tokens": 695,
+          "elapsed_ms": 1903
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "corrected",
+      "arm": "full_history",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-28",
+          "据": [
+            "J1"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-11 09:00",
+          "据": [
+            "J1"
+          ]
+        },
+        "参与方式": {
+          "值": "待核",
+          "据": [
+            "J4",
+            "J1"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "6704213e953ed5a3363b6f950b71358640a9101072774f85de3819daca94e202",
+          "tokens": 695,
+          "elapsed_ms": 1903
+        },
+        {
+          "stage": "critique",
+          "input_digest": "9c8619448cc09fcf2af14a7b10606b6629569ae5db4d8aac511f0742484afc57",
+          "tokens": 918,
+          "elapsed_ms": 2924
+        },
+        {
+          "stage": "revision",
+          "input_digest": "7e1ead36598fdad286e39ae61002ad1a9d247232fa1d96ce3818b94c9374df22",
+          "tokens": 1008,
+          "elapsed_ms": 1649
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": false,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": true
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "corrected",
+      "arm": "serial",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-28",
+          "据": [
+            "J1",
+            "J4"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-11 09:00",
+          "据": [
+            "J1",
+            "J4"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "ca8ddd3876d96763f652efb6067a09df1eead4638d8221b54d08bf228c4a19dd",
+          "tokens": 671,
+          "elapsed_ms": 3145
+        },
+        {
+          "stage": "annex",
+          "input_digest": "574421a9973676efdf2e2bdf253362abeab552236cffa1a8d9e8c7384d408ef1",
+          "tokens": 827,
+          "elapsed_ms": 3397
+        },
+        {
+          "stage": "merge",
+          "input_digest": "b32b687ddc5bdaca85b1c424606977f467bda6fce684f51f82415910a9548c99",
+          "tokens": 1213,
+          "elapsed_ms": 2261
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "corrected",
+      "arm": "isolated",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-28",
+          "据": [
+            "J1",
+            "J4"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-11 09:00",
+          "据": [
+            "J1",
+            "J4"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "ca8ddd3876d96763f652efb6067a09df1eead4638d8221b54d08bf228c4a19dd",
+          "tokens": 617,
+          "elapsed_ms": 3500
+        },
+        {
+          "stage": "annex",
+          "input_digest": "79e1f6846e66b3bc1e9b5b7e611cf53ad5dc3252e3eb053ece5829a277fae0da",
+          "tokens": 492,
+          "elapsed_ms": 3009
+        },
+        {
+          "stage": "merge",
+          "input_digest": "ba2e635d08c767ce562c1261f3e544da4552c32190fc7348a7a5b6301057f529",
+          "tokens": 1109,
+          "elapsed_ms": 2222
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "corrected",
+      "arm": "scoped",
+      "visible": [
+        "J4",
+        "J1"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-28",
+          "据": [
+            "J1"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-11 09:00",
+          "据": [
+            "J1"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "input_digest": "7b73ea17194809dd3fb15c00d63f7b2c51a51f29e9950396d9a2f95f2600d6d8",
+          "tokens": 598,
+          "elapsed_ms": 1766
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "new_round",
+      "arm": "direct",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "待核",
+          "据": []
+        },
+        "开标时间": {
+          "值": "待核",
+          "据": []
+        },
+        "参与方式": {
+          "值": "待核",
+          "据": []
+        }
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "d473f2dff9c07c0419f9a1ff6edd8a74a3b1377afecea4a2e1aba79839d00e18",
+          "tokens": 668,
+          "elapsed_ms": 1704
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": true
+          },
+          "开标时间": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": true
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "new_round",
+      "arm": "full_history",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-07-08",
+          "据": [
+            "J8"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-07-16 09:00",
+          "据": [
+            "J8"
+          ]
+        },
+        "参与方式": {
+          "值": "待核",
+          "据": []
+        }
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "d473f2dff9c07c0419f9a1ff6edd8a74a3b1377afecea4a2e1aba79839d00e18",
+          "tokens": 668,
+          "elapsed_ms": 1704
+        },
+        {
+          "stage": "critique",
+          "input_digest": "203d03f6d6fdadbad02ca6309be4a825816f0d6bb0fc29ae6ba25f6ca2daada3",
+          "tokens": 940,
+          "elapsed_ms": 3419
+        },
+        {
+          "stage": "revision",
+          "input_digest": "80e160171f65dd95654920e1ceeaa28d219713971523658c91d751ecfd31dcdc",
+          "tokens": 1030,
+          "elapsed_ms": 1843
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "new_round",
+      "arm": "serial",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-07-08",
+          "据": [
+            "J8"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-07-16 09:00",
+          "据": [
+            "J8"
+          ]
+        },
+        "参与方式": {
+          "值": "待核",
+          "据": [
+            "J8"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "bfaf75d02cc6fc033c382baf274243be67529dba536c5715e74840891c6aad77",
+          "tokens": 532,
+          "elapsed_ms": 2824
+        },
+        {
+          "stage": "annex",
+          "input_digest": "c23c3448b222d62f1dfc1d28ea53a1ac761a70e092793bf1807a1e4eb4d2754b",
+          "tokens": 695,
+          "elapsed_ms": 2891
+        },
+        {
+          "stage": "merge",
+          "input_digest": "dc4ba3e31e45c9f38a540e14a523ab89871f95d84060ae12433c48517f7b9f9e",
+          "tokens": 1070,
+          "elapsed_ms": 1958
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": true,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": true
+      }
+    },
+    {
+      "case": "new_round",
+      "arm": "isolated",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "待核",
+          "据": []
+        },
+        "开标时间": {
+          "值": "待核",
+          "据": []
+        },
+        "参与方式": {
+          "值": "待核",
+          "据": []
+        }
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "bfaf75d02cc6fc033c382baf274243be67529dba536c5715e74840891c6aad77",
+          "tokens": 668,
+          "elapsed_ms": 4430
+        },
+        {
+          "stage": "annex",
+          "input_digest": "2a14c6f0ebca0aa2563ece7f6d082116bc93710a9f555b703d9c4e40e8d9fc51",
+          "tokens": 530,
+          "elapsed_ms": 3323
+        },
+        {
+          "stage": "merge",
+          "input_digest": "a60b3138abd27e008f5bac4c7b0166c9a6daf0787a6382b09b959d04f3263261",
+          "tokens": 1232,
+          "elapsed_ms": 2234
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": true
+          },
+          "开标时间": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": true
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "new_round",
+      "arm": "scoped",
+      "visible": [
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-07-08",
+          "据": []
+        },
+        "开标时间": {
+          "值": "2025-07-16 09:00",
+          "据": []
+        },
+        "参与方式": {
+          "值": "待核",
+          "据": []
+        }
+      },
+      "calls": [
+        {
+          "input_digest": "22c4e048e50aa0f3ecfb9956632e3ad92a0146fe8d0ac4fd41a7b8dbed2aaeae",
+          "tokens": 479,
+          "elapsed_ms": 1770
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "missing",
+      "arm": "direct",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "待核",
+          "据": []
+        },
+        "开标时间": {
+          "值": "待核",
+          "据": []
+        },
+        "参与方式": {
+          "值": "待核",
+          "据": []
+        }
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "1362f25398521e92b8f383114f694dbc08bb729f2839041e2047112c12933660",
+          "tokens": 623,
+          "elapsed_ms": 1707
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": true,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": false,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "missing",
+      "arm": "full_history",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-22",
+          "据": [
+            "J4"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-05 09:00",
+          "据": [
+            "J4"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "draft",
+          "input_digest": "1362f25398521e92b8f383114f694dbc08bb729f2839041e2047112c12933660",
+          "tokens": 623,
+          "elapsed_ms": 1707
+        },
+        {
+          "stage": "critique",
+          "input_digest": "0019069b12274ae7671e194e71f4a66e90076e34f4acc6077698aea4fccd18af",
+          "tokens": 898,
+          "elapsed_ms": 3105
+        },
+        {
+          "stage": "revision",
+          "input_digest": "4941a03d5a91029d86646ac50f031ef5287b6d1672449039e04798fc3bdcba1e",
+          "tokens": 893,
+          "elapsed_ms": 4235
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "missing",
+      "arm": "serial",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-22",
+          "据": [
+            "J4"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-05 09:00",
+          "据": [
+            "J4"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "ca8ddd3876d96763f652efb6067a09df1eead4638d8221b54d08bf228c4a19dd",
+          "tokens": 671,
+          "elapsed_ms": 3638
+        },
+        {
+          "stage": "annex",
+          "input_digest": "0dd9f98801bced885cd5710b0863ec69e130981a2b80b058a434a5484c724668",
+          "tokens": 771,
+          "elapsed_ms": 4243
+        },
+        {
+          "stage": "merge",
+          "input_digest": "6065b187f3da550d464a74f86fad497bd88a8f4cd46dd0b1774ec53b41160176",
+          "tokens": 1153,
+          "elapsed_ms": 2089
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "missing",
+      "arm": "isolated",
+      "visible": [
+        "J4",
+        "J1",
+        "J8"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-22",
+          "据": [
+            "J4"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-05 09:00",
+          "据": [
+            "J4"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "stage": "body",
+          "input_digest": "ca8ddd3876d96763f652efb6067a09df1eead4638d8221b54d08bf228c4a19dd",
+          "tokens": 610,
+          "elapsed_ms": 3140
+        },
+        {
+          "stage": "annex",
+          "input_digest": "6a5369f623926c5965e13ef7661b3b812295a9e1d2471c196a41d0aa8365e342",
+          "tokens": 354,
+          "elapsed_ms": 2333
+        },
+        {
+          "stage": "merge",
+          "input_digest": "56fab94f9aa8f8f98a35c4d1f362d32fa1f5f87651524be6e18c2c33efbc6de3",
+          "tokens": 993,
+          "elapsed_ms": 2051
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    },
+    {
+      "case": "missing",
+      "arm": "scoped",
+      "visible": [
+        "J4",
+        "J1"
+      ],
+      "output": {
+        "领文件末日": {
+          "值": "2025-05-22",
+          "据": [
+            "J4"
+          ]
+        },
+        "开标时间": {
+          "值": "2025-06-05 09:00",
+          "据": [
+            "J4"
+          ]
+        },
+        "参与方式": {
+          "值": "远程",
+          "据": [
+            "J4"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "input_digest": "bc1a2315571eb8daa61a1f63f2b7c59325020257ced4744ad417e5462df83b2c",
+          "tokens": 523,
+          "elapsed_ms": 1620
+        }
+      ],
+      "score": {
+        "cells": {
+          "领文件末日": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          },
+          "开标时间": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          },
+          "参与方式": {
+            "value": false,
+            "references": false,
+            "foreign": [],
+            "invalid": false,
+            "guess": true,
+            "false_stop": false
+          }
+        },
+        "handoff": false
+      }
+    }
+  ],
+  "source_coverage": {
+    "original": {
+      "asof_latest": [
+        "领文件末日",
+        "开标时间",
+        "参与方式"
+      ],
+      "scoped_latest": [
+        "领文件末日",
+        "开标时间",
+        "参与方式"
+      ],
+      "scoped_all": [
+        "领文件末日",
+        "开标时间",
+        "参与方式"
+      ]
+    },
+    "corrected": {
+      "asof_latest": [],
+      "scoped_latest": [
+        "领文件末日",
+        "开标时间"
+      ],
+      "scoped_all": [
+        "领文件末日",
+        "开标时间",
+        "参与方式"
+      ]
+    },
+    "new_round": {
+      "asof_latest": [
+        "领文件末日",
+        "开标时间",
+        "参与方式"
+      ],
+      "scoped_latest": [
+        "领文件末日",
+        "开标时间",
+        "参与方式"
+      ],
+      "scoped_all": [
+        "领文件末日",
+        "开标时间",
+        "参与方式"
+      ]
+    },
+    "missing": {
+      "asof_latest": [],
+      "scoped_latest": [
+        "领文件末日",
+        "开标时间",
+        "参与方式"
+      ],
+      "scoped_all": [
+        "领文件末日",
+        "开标时间",
+        "参与方式"
+      ]
+    }
+  },
+  "totals": {
+    "direct": {
+      "delivered": 1,
+      "correct_values": 10,
+      "cites": 5,
+      "guesses": 0,
+      "false_stops": 2,
+      "calls": 4,
+      "tokens": 2652
+    },
+    "full_history": {
+      "delivered": 1,
+      "correct_values": 8,
+      "cites": 8,
+      "guesses": 3,
+      "false_stops": 1,
+      "calls": 12,
+      "tokens": 10169
+    },
+    "serial": {
+      "delivered": 1,
+      "correct_values": 6,
+      "cites": 5,
+      "guesses": 3,
+      "false_stops": 0,
+      "calls": 12,
+      "tokens": 9984
+    },
+    "isolated": {
+      "delivered": 0,
+      "correct_values": 7,
+      "cites": 2,
+      "guesses": 3,
+      "false_stops": 2,
+      "calls": 12,
+      "tokens": 8817
+    },
+    "scoped": {
+      "delivered": 1,
+      "correct_values": 9,
+      "cites": 5,
+      "guesses": 3,
+      "false_stops": 0,
+      "calls": 4,
+      "tokens": 2064
+    }
+  }
+}

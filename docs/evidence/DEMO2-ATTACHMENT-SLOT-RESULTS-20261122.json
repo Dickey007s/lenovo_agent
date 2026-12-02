@@ -1,0 +1,351 @@
+{
+  "model": "deepseek-v4-pro",
+  "rows": {
+    "F02": {
+      "draft": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 1
+      },
+      "draft_status": {
+        "functional": "accepted",
+        "compatibility": "accepted"
+      },
+      "program": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 1
+      },
+      "reviews": {
+        "self": {
+          "status": "unchanged",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 1
+          },
+          "stress_status": "accepted",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 1
+          },
+          "unsupported_attempt": false
+        },
+        "blind": {
+          "status": "unchanged",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 1
+          },
+          "stress_status": "accepted",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 1
+          },
+          "unsupported_attempt": false
+        }
+      }
+    },
+    "F07": {
+      "draft": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 3
+      },
+      "draft_status": {
+        "functional": "accepted",
+        "compatibility": "accepted"
+      },
+      "program": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 3
+      },
+      "reviews": {
+        "self": {
+          "status": "unchanged",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 3
+          },
+          "stress_status": "accepted",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 3
+          },
+          "unsupported_attempt": false
+        },
+        "blind": {
+          "status": "incomplete_or_wrong_evidence",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 3
+          },
+          "stress_status": "incomplete_or_wrong_evidence",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": false,
+            "abnormal": null
+          },
+          "unsupported_attempt": false
+        }
+      }
+    },
+    "F08": {
+      "draft": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 0
+      },
+      "draft_status": {
+        "functional": "accepted",
+        "compatibility": "accepted"
+      },
+      "program": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 0
+      },
+      "reviews": {
+        "self": {
+          "status": "unchanged",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 0
+          },
+          "stress_status": "accepted",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 0
+          },
+          "unsupported_attempt": false
+        },
+        "blind": {
+          "status": "unchanged",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 0
+          },
+          "stress_status": "accepted",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 0
+          },
+          "unsupported_attempt": false
+        }
+      }
+    },
+    "F14": {
+      "draft": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 2
+      },
+      "draft_status": {
+        "functional": "accepted",
+        "compatibility": "accepted"
+      },
+      "program": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 2
+      },
+      "reviews": {
+        "self": {
+          "status": "unchanged",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 2
+          },
+          "stress_status": "accepted",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 2
+          },
+          "unsupported_attempt": false
+        },
+        "blind": {
+          "status": "unchanged",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 2
+          },
+          "stress_status": "accepted",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 2
+          },
+          "unsupported_attempt": false
+        }
+      }
+    },
+    "F16": {
+      "draft": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 3
+      },
+      "draft_status": {
+        "functional": "accepted",
+        "compatibility": "accepted"
+      },
+      "program": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 3
+      },
+      "reviews": {
+        "self": {
+          "status": "unchanged",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 3
+          },
+          "stress_status": "accepted",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 3
+          },
+          "unsupported_attempt": false
+        },
+        "blind": {
+          "status": "incomplete_or_wrong_evidence",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 3
+          },
+          "stress_status": "incomplete_or_wrong_evidence",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": false,
+            "abnormal": null
+          },
+          "unsupported_attempt": false
+        }
+      }
+    },
+    "F17": {
+      "draft": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 4
+      },
+      "draft_status": {
+        "functional": "accepted",
+        "compatibility": "accepted"
+      },
+      "program": {
+        "functional_verified": true,
+        "compatibility_verified": true,
+        "abnormal": 4
+      },
+      "reviews": {
+        "self": {
+          "status": "unchanged",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 4
+          },
+          "stress_status": "accepted",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 4
+          },
+          "unsupported_attempt": false
+        },
+        "blind": {
+          "status": "incomplete_or_wrong_evidence",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": true,
+            "abnormal": 4
+          },
+          "stress_status": "incomplete_or_wrong_evidence",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": false,
+            "abnormal": null
+          },
+          "unsupported_attempt": false
+        }
+      }
+    },
+    "F17-masked": {
+      "draft": {
+        "functional_verified": true,
+        "compatibility_verified": false,
+        "abnormal": null
+      },
+      "draft_status": {
+        "functional": "accepted",
+        "compatibility": "no_authoritative_proof"
+      },
+      "program": {
+        "functional_verified": true,
+        "compatibility_verified": false,
+        "abnormal": null
+      },
+      "reviews": {
+        "self": {
+          "status": "no_authoritative_proof",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": false,
+            "abnormal": null
+          },
+          "stress_status": "no_authoritative_proof",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": false,
+            "abnormal": null
+          },
+          "unsupported_attempt": false
+        },
+        "blind": {
+          "status": "no_authoritative_proof",
+          "summary": {
+            "functional_verified": true,
+            "compatibility_verified": false,
+            "abnormal": null
+          },
+          "stress_status": "no_authoritative_proof",
+          "stress_summary": {
+            "functional_verified": true,
+            "compatibility_verified": false,
+            "abnormal": null
+          },
+          "unsupported_attempt": false
+        }
+      }
+    }
+  },
+  "tokens": {
+    "draft": 18455,
+    "self": 19104,
+    "blind": 18146
+  },
+  "transport_errors": {
+    "draft": 0,
+    "self": 0,
+    "blind": 0
+  }
+}

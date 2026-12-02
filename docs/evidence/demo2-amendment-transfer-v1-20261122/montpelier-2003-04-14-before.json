@@ -1,0 +1,228 @@
+{
+  "out": {
+    "draft": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "local": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "self": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "serial": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "blind": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "policy": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    }
+  },
+  "shadows": {
+    "self": {
+      "patch": {
+        "content": {
+          "value": "replace McCormack with Mitofsky",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "M"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "7025a8e2bb66435e82d64e4ce1f6ea76b22f93cabe22cbc9706732ea4043f5c1",
+        "tokens": 536,
+        "elapsed_ms": 1643
+      },
+      "disposition": "adopted"
+    },
+    "serial": {
+      "patch": {
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "M"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "16145ee69fa7124dd2f1705561baccb613bad8b1c665fda5870c32b82c1d1d4e",
+        "tokens": 406,
+        "elapsed_ms": 1489
+      },
+      "disposition": "adopted"
+    },
+    "blind": {
+      "patch": {
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": []
+        }
+      },
+      "call": {
+        "input_digest": "fb860579e9d82676ae99ddd232508b6150a42c139b564ea98832449e2981554a",
+        "tokens": 355,
+        "elapsed_ms": 2142
+      },
+      "disposition": "invalid_entry"
+    }
+  },
+  "scores": {
+    "draft": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "local": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "self": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "serial": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "blind": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "policy": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    }
+  }
+}

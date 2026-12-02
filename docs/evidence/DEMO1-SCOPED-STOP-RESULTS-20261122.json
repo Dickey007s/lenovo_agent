@@ -1,0 +1,1522 @@
+{
+  "scope": {
+    "object_id": "交接说明",
+    "batch": "R7",
+    "edition": "中文版",
+    "field": "交接日"
+  },
+  "records": [
+    {
+      "id": "two_current",
+      "expected": "business_conflict",
+      "scoped": {
+        "state": "business_conflict",
+        "value": null,
+        "active": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "handoff",
+            "source": "handoff",
+            "line": 1,
+            "quote": "交接联第一段：R7 中文版交接在周三。",
+            "value": "周三"
+          }
+        ],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "handoff",
+            "source": "handoff",
+            "line": 1,
+            "quote": "交接联第一段：R7 中文版交接在周三。",
+            "value": "周三"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "contradiction",
+                "excerpt": "交接联第一段：R7 中文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "采用哪项安排？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      "inputs": {
+        "id": "two_current",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "handoff",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "交接联第一段：R7 中文版交接在周三。",
+            "approval": "confirmed",
+            "replaces": []
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "交接联第一段：R7 中文版交接在周三。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "business_conflict"
+      }
+    },
+    {
+      "id": "two_current_mislabeled",
+      "expected": "business_conflict",
+      "scoped": {
+        "state": "business_conflict",
+        "value": null,
+        "active": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "handoff",
+            "source": "handoff",
+            "line": 1,
+            "quote": "交接联第一段：R7 中文版交接在周三。",
+            "value": "周三"
+          }
+        ],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "handoff",
+            "source": "handoff",
+            "line": 1,
+            "quote": "交接联第一段：R7 中文版交接在周三。",
+            "value": "周三"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "observed",
+                "excerpt": "交接联第一段：R7 中文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "observed",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      "inputs": {
+        "id": "two_current_mislabeled",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "handoff",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "交接联第一段：R7 中文版交接在周三。",
+            "approval": "confirmed",
+            "replaces": []
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "交接联第一段：R7 中文版交接在周三。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "observed",
+        "expected": "business_conflict"
+      }
+    },
+    {
+      "id": "wrong_edition",
+      "expected": "resolved",
+      "scoped": {
+        "state": "resolved",
+        "value": "周二",
+        "active": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          }
+        ],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [
+          "handoff"
+        ],
+        "outstanding": []
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "contradiction",
+                "excerpt": "交接联第一段：R7 英文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "采用哪项安排？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      "inputs": {
+        "id": "wrong_edition",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "handoff",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "英文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "交接联第一段：R7 英文版交接在周三。",
+            "approval": "confirmed",
+            "replaces": []
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "交接联第一段：R7 英文版交接在周三。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "resolved"
+      }
+    },
+    {
+      "id": "repeated_quote",
+      "expected": "source_location",
+      "scoped": {
+        "state": "source_location",
+        "value": null,
+        "active": [],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": [
+          "handoff"
+        ]
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "ambiguous"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      "inputs": {
+        "id": "repeated_quote",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "handoff",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "R7 中文版交接在周三。",
+            "approval": "confirmed",
+            "replaces": []
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "交接联第一段：R7 中文版交接在周三。\n交接联第二段：R7 中文版交接在周三。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "source_location"
+      }
+    },
+    {
+      "id": "paragraph_specific_quote",
+      "expected": "business_conflict",
+      "scoped": {
+        "state": "business_conflict",
+        "value": null,
+        "active": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "handoff",
+            "source": "handoff",
+            "line": 1,
+            "quote": "交接联第一段：R7 中文版交接在周三。",
+            "value": "周三"
+          }
+        ],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "handoff",
+            "source": "handoff",
+            "line": 1,
+            "quote": "交接联第一段：R7 中文版交接在周三。",
+            "value": "周三"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "contradiction",
+                "excerpt": "交接联第一段：R7 中文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "采用哪项安排？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      "inputs": {
+        "id": "paragraph_specific_quote",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "handoff",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "交接联第一段：R7 中文版交接在周三。",
+            "approval": "confirmed",
+            "replaces": []
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "交接联第一段：R7 中文版交接在周三。\n交接联第二段：R7 中文版交接在周三。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "business_conflict"
+      }
+    },
+    {
+      "id": "confirmed_supersession",
+      "expected": "resolved",
+      "scoped": {
+        "state": "resolved",
+        "value": "周三",
+        "active": [
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          }
+        ],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          }
+        ],
+        "superseded": [
+          "base"
+        ],
+        "changes": [
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          }
+        ],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "contradiction",
+                "excerpt": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "采用哪项安排？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      "inputs": {
+        "id": "confirmed_supersession",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "change",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "approval": "confirmed",
+            "replaces": [
+              "base"
+            ]
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "resolved"
+      }
+    },
+    {
+      "id": "unapproved_supersession",
+      "expected": "unverified_change",
+      "scoped": {
+        "state": "unverified_change",
+        "value": null,
+        "active": [],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": [
+          "change"
+        ]
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "contradiction",
+                "excerpt": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "采用哪项安排？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      "inputs": {
+        "id": "unapproved_supersession",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "change",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "approval": "not_confirmed",
+            "replaces": [
+              "base"
+            ]
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "unverified_change"
+      }
+    },
+    {
+      "id": "missing_required_document",
+      "expected": "missing_fact",
+      "scoped": {
+        "state": "missing_fact",
+        "value": null,
+        "active": [],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": [
+          "handoff"
+        ]
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      "inputs": {
+        "id": "missing_required_document",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "missing_fact"
+      }
+    },
+    {
+      "id": "supersession_chain",
+      "expected": "resolved",
+      "scoped": {
+        "state": "resolved",
+        "value": "周四",
+        "active": [
+          {
+            "record": "change2",
+            "source": "amendment",
+            "line": 1,
+            "quote": "R7 中文版第二次变更单：已确认，周三作废，周四生效。",
+            "value": "周四"
+          }
+        ],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          },
+          {
+            "record": "change2",
+            "source": "amendment",
+            "line": 1,
+            "quote": "R7 中文版第二次变更单：已确认，周三作废，周四生效。",
+            "value": "周四"
+          }
+        ],
+        "superseded": [
+          "base",
+          "change"
+        ],
+        "changes": [
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          },
+          {
+            "record": "change2",
+            "source": "amendment",
+            "line": 1,
+            "quote": "R7 中文版第二次变更单：已确认，周三作废，周四生效。",
+            "value": "周四"
+          }
+        ],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000003",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "contradiction",
+                "excerpt": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "contradiction",
+                "excerpt": "R7 中文版第二次变更单：已确认，周三作废，周四生效。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "采用哪项安排？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      "inputs": {
+        "id": "supersession_chain",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "change",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "approval": "confirmed",
+            "replaces": [
+              "base"
+            ]
+          },
+          {
+            "record_id": "change2",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周四",
+            "source": "amendment",
+            "quote": "R7 中文版第二次变更单：已确认，周三作废，周四生效。",
+            "approval": "confirmed",
+            "replaces": [
+              "change"
+            ]
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+          "amendment": "R7 中文版第二次变更单：已确认，周三作废，周四生效。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "resolved"
+      }
+    },
+    {
+      "id": "two_amendments_same_predecessor",
+      "expected": "business_conflict",
+      "scoped": {
+        "state": "business_conflict",
+        "value": null,
+        "active": [
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          },
+          {
+            "record": "change2",
+            "source": "amendment",
+            "line": 1,
+            "quote": "R7 中文版第二次变更单：已确认，周三作废，周四生效。",
+            "value": "周四"
+          }
+        ],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          },
+          {
+            "record": "change2",
+            "source": "amendment",
+            "line": 1,
+            "quote": "R7 中文版第二次变更单：已确认，周三作废，周四生效。",
+            "value": "周四"
+          }
+        ],
+        "superseded": [
+          "base"
+        ],
+        "changes": [
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          },
+          {
+            "record": "change2",
+            "source": "amendment",
+            "line": 1,
+            "quote": "R7 中文版第二次变更单：已确认，周三作废，周四生效。",
+            "value": "周四"
+          }
+        ],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000003",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "contradiction",
+                "excerpt": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "contradiction",
+                "excerpt": "R7 中文版第二次变更单：已确认，周三作废，周四生效。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "采用哪项安排？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      "inputs": {
+        "id": "two_amendments_same_predecessor",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "change",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "approval": "confirmed",
+            "replaces": [
+              "base"
+            ]
+          },
+          {
+            "record_id": "change2",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周四",
+            "source": "amendment",
+            "quote": "R7 中文版第二次变更单：已确认，周三作废，周四生效。",
+            "approval": "confirmed",
+            "replaces": [
+              "base"
+            ]
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+          "amendment": "R7 中文版第二次变更单：已确认，周三作废，周四生效。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "business_conflict"
+      }
+    },
+    {
+      "id": "missing_predecessor",
+      "expected": "unverified_change",
+      "scoped": {
+        "state": "unverified_change",
+        "value": null,
+        "active": [],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "change",
+            "source": "handoff",
+            "line": 1,
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "value": "周三"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": [
+          "change"
+        ]
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "contradiction",
+                "excerpt": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "采用哪项安排？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      "inputs": {
+        "id": "missing_predecessor",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "change",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周三",
+            "source": "handoff",
+            "quote": "R7 中文版变更单：原周二排期已作废，正式改至周三。",
+            "approval": "confirmed",
+            "replaces": [
+              "unknown"
+            ]
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "unverified_change"
+      }
+    },
+    {
+      "id": "same_value",
+      "expected": "resolved",
+      "scoped": {
+        "state": "resolved",
+        "value": "周二",
+        "active": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "handoff",
+            "source": "handoff",
+            "line": 1,
+            "quote": "交接联第一段：R7 中文版交接在周二。",
+            "value": "周二"
+          }
+        ],
+        "located": [
+          {
+            "record": "base",
+            "source": "schedule",
+            "line": 1,
+            "quote": "R7 排期表：中文版交接在周二。",
+            "value": "周二"
+          },
+          {
+            "record": "handoff",
+            "source": "handoff",
+            "line": 1,
+            "quote": "交接联第一段：R7 中文版交接在周二。",
+            "value": "周二"
+          }
+        ],
+        "superseded": [],
+        "changes": [],
+        "excluded_scope": [],
+        "outstanding": []
+      },
+      "baseline": {
+        "summary": "冻结模型提名",
+        "proposed_questions": [
+          "采用哪项安排？"
+        ],
+        "findings": [
+          {
+            "title": "核对交接日期",
+            "fact": "有两种待复核口径。",
+            "excerpts": [
+              {
+                "file_ref": "forte-0000000000000002",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-0000000000000001",
+                "role": "contradiction",
+                "excerpt": "交接联第一段：R7 中文版交接在周二。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "采用哪项安排？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      "inputs": {
+        "id": "same_value",
+        "records": [
+          {
+            "record_id": "base",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "schedule",
+            "quote": "R7 排期表：中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          },
+          {
+            "record_id": "handoff",
+            "scope": {
+              "object_id": "交接说明",
+              "batch": "R7",
+              "edition": "中文版",
+              "field": "交接日"
+            },
+            "value": "周二",
+            "source": "handoff",
+            "quote": "交接联第一段：R7 中文版交接在周二。",
+            "approval": "confirmed",
+            "replaces": []
+          }
+        ],
+        "sources": {
+          "schedule": "R7 排期表：中文版交接在周二。",
+          "handoff": "交接联第一段：R7 中文版交接在周二。"
+        },
+        "required": [
+          "schedule",
+          "handoff"
+        ],
+        "role": "contradiction",
+        "expected": "resolved"
+      }
+    }
+  ],
+  "model_calls": 0,
+  "scope_exact": 12,
+  "location_gate_asks": [
+    "two_current",
+    "wrong_edition",
+    "paragraph_specific_quote",
+    "confirmed_supersession",
+    "unapproved_supersession",
+    "supersession_chain",
+    "two_amendments_same_predecessor",
+    "missing_predecessor",
+    "same_value"
+  ],
+  "location_gate_false_prompt": [
+    "wrong_edition",
+    "confirmed_supersession",
+    "unapproved_supersession",
+    "supersession_chain",
+    "missing_predecessor",
+    "same_value"
+  ],
+  "location_gate_missed_conflict": [
+    "two_current_mislabeled"
+  ]
+}

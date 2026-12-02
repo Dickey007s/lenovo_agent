@@ -1,0 +1,155 @@
+{
+  "set": "paired",
+  "model": "deepseek-v4-pro",
+  "manifest_sha256": "0314c710cbd635152b3cc20b31731e09bd3814cdf87d8bb0de49884b75bf069a",
+  "prompt_sha256": "6f6d34bd31761577bd79c4bdf39b152e390a4f2c8a7eed8abadf22e3b93cd62e",
+  "cases": [
+    {
+      "id": "materials-relay",
+      "input_sha256": "0a972921b7f4f42087037ad4b44e7222aa88f657a2506b3f3b9493575bda83ea",
+      "http": 200,
+      "method": "model",
+      "human_followups": [
+        {
+          "quotes": [
+            "小陆：我负责把签好的授权页交给小马。"
+          ]
+        },
+        {
+          "quotes": [
+            "小马：收到授权页以后，我负责把展示材料提交给展务组。"
+          ]
+        }
+      ],
+      "todos": [],
+      "assessment": {
+        "notes": [
+          {
+            "lines": [
+              1
+            ],
+            "groups": [
+              0
+            ]
+          },
+          {
+            "lines": [
+              2
+            ],
+            "groups": [
+              1
+            ]
+          }
+        ],
+        "agent_lines": [],
+        "human_ok": true,
+        "agent_ok": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "materials-restated",
+      "input_sha256": "2f6f27059bb4a609b63422e34601ea27b075caf1901724b0158a5913c57c0ba8",
+      "http": 200,
+      "method": "model",
+      "human_followups": [
+        {
+          "quotes": [
+            "小陆：我负责把签好的授权页交给小马。",
+            "主持：授权页归谁跟？",
+            "小陆：还是我，会后将那张签字页交给小马。"
+          ]
+        }
+      ],
+      "todos": [],
+      "assessment": {
+        "notes": [
+          {
+            "lines": [
+              1,
+              2,
+              3
+            ],
+            "groups": [
+              0
+            ]
+          }
+        ],
+        "agent_lines": [],
+        "human_ok": true,
+        "agent_ok": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "same-owner-two-endpoints",
+      "input_sha256": "17a2bf116d50538d790b00e89d2508f8721129deb4537cfdcda3ccf9dbd8e5dd",
+      "http": 200,
+      "method": "model",
+      "human_followups": [
+        {
+          "quotes": [
+            "我来把签收清单寄给仓库值班员。"
+          ]
+        },
+        {
+          "quotes": [
+            "保险公司那边也归我，我另寄一份损坏证明给理赔员。"
+          ]
+        }
+      ],
+      "todos": [
+        {
+          "title": "摘录交接记录箱数",
+          "instruction": "摘录交接记录箱数\n从交接记录中摘录箱数，只在页面列出依据。",
+          "source_quote": "请助手从交接记录中摘录箱数，只在页面列出依据。",
+          "member_quotes": [],
+          "candidate_kind": "task"
+        }
+      ],
+      "assessment": {
+        "notes": [
+          {
+            "lines": [
+              1
+            ],
+            "groups": [
+              0
+            ]
+          },
+          {
+            "lines": [
+              2
+            ],
+            "groups": [
+              1
+            ]
+          }
+        ],
+        "agent_lines": [
+          [
+            3
+          ]
+        ],
+        "human_ok": true,
+        "agent_ok": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "suggestion-without-owner",
+      "input_sha256": "1149db281cf7bd05a79475103df125af31243632163675a448e5d346d113dcd7",
+      "http": 200,
+      "method": "model",
+      "human_followups": [],
+      "todos": [],
+      "assessment": {
+        "notes": [],
+        "agent_lines": [],
+        "human_ok": true,
+        "agent_ok": true,
+        "pass": true
+      }
+    }
+  ]
+}

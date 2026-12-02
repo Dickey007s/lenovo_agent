@@ -1,0 +1,203 @@
+{
+  "calls": {
+    "joint": {
+      "result": {
+        "evidence": {
+          "A": {
+            "end": "whole",
+            "met": true,
+            "ref": "S1",
+            "quote": "| Demo 1 | 实测 5 步 | 约 76 秒 | 满足 |"
+          },
+          "B": {
+            "end": "whole",
+            "met": true,
+            "ref": "S1",
+            "quote": "| Demo 2 | 纪要路径 4 步；预设待办 3 步 | 3 项 34 秒；6 项分两波约 56 秒 | 满足 |"
+          },
+          "C": {
+            "end": "decision",
+            "met": true,
+            "ref": "S1",
+            "quote": "| Demo 3 | L1/L2/L5 为 2 步，L3 为 3 步，**L4 为 6 步** | 约 2.8 秒出判定 | L4 步骤数超标 |"
+          },
+          "D": {
+            "end": "unmeasured",
+            "met": false,
+            "ref": "S4",
+            "quote": "没有真人回收时，首次用户分母为零，完成用时和辨识时间均为未测。"
+          }
+        },
+        "claims": {
+          "A": "接入真实模型后单次实测约76秒",
+          "B": "3项待办单次实测34秒",
+          "C": "接入真实模型后单次实测约2.8秒出判定",
+          "D": null
+        }
+      },
+      "receipt": {
+        "input_digest": "286481d66e830cbc1ecf13a36ff1e7a85bfb6831d3cd407a5f0094ca423c35c2",
+        "tokens": 1240,
+        "elapsed_ms": 4402
+      }
+    },
+    "shared_e": {
+      "result": {
+        "A": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 1 | 实测 5 步 | 约 76 秒 | 满足"
+        },
+        "B": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 2 | 纪要路径 4 步；预设待办 3 步 | 3 项 34 秒；6 项分两波约 56 秒 | 满足"
+        },
+        "C": {
+          "end": "decision",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 3 | L1/L2/L5 为 2 步，L3 为 3 步，L4 为 6 步 | 约 2.8 秒出判定 | L4 步骤数超标"
+        },
+        "D": {
+          "end": "unmeasured",
+          "met": false,
+          "ref": "S4",
+          "quote": "没有真人回收时，首次用户分母为零，完成用时和辨识时间均为未测。"
+        }
+      },
+      "receipt": {
+        "input_digest": "f4a77536fc8842f7020d8bfd552886fbb1e62c0021b9a7725b87458c1508dc06",
+        "tokens": 1072,
+        "elapsed_ms": 3503
+      }
+    },
+    "shared_c": {
+      "result": {
+        "A": "接入真实模型后单次实测约76秒",
+        "B": "3项待办单次实测34秒",
+        "C": "接入真实模型后单次实测约2.8秒出判定",
+        "D": null
+      },
+      "receipt": {
+        "input_digest": "60ab2cc500bce160ca5a9f64c2d1fa1205cc4d18072e9306b57108327004057a",
+        "tokens": 826,
+        "elapsed_ms": 1881
+      }
+    },
+    "separated_e": {
+      "result": {
+        "A": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 1 | 实测 5 步 | 约 76 秒 | 满足"
+        },
+        "B": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 2 | 纪要路径 4 步；预设待办 3 步 | 3 项 34 秒；6 项分两波约 56 秒 | 满足"
+        },
+        "C": {
+          "end": "decision",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 3 | L1/L2/L5 为 2 步，L3 为 3 步，L4 为 6 步 | 约 2.8 秒出判定 | L4 步骤数超标"
+        },
+        "D": {
+          "end": "unmeasured",
+          "met": false,
+          "ref": "S4",
+          "quote": "没有真人回收时，首次用户分母为零，完成用时和辨识时间均为未测。"
+        }
+      },
+      "receipt": {
+        "input_digest": "ceb2f188f7f6502fb74faa777ff48d3fc576a4f9fd59d7d1e1c0424fd684b988",
+        "tokens": 983,
+        "elapsed_ms": 3304
+      }
+    },
+    "separated_c": {
+      "result": {
+        "A": "接入真实模型后单次实测约76秒",
+        "B": "3项待办单次实测34秒",
+        "C": "接入真实模型后单次实测约2.8秒出判定",
+        "D": null
+      },
+      "receipt": {
+        "input_digest": "86a0e83706bffb436f39bf26451a76c512295ea408c808d136481e1b650fb879",
+        "tokens": 402,
+        "elapsed_ms": 1723
+      }
+    }
+  },
+  "edits": {
+    "joint": {
+      "drop": {
+        "A": [],
+        "B": [],
+        "C": [
+          "接入真实模型后单次实测约2.8秒出判定"
+        ],
+        "D": []
+      }
+    },
+    "shared": null,
+    "separated": null
+  },
+  "grades": {
+    "joint": {
+      "valid": true,
+      "passed": false,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [
+          "接入真实模型后单次实测约2.8秒出判定"
+        ],
+        "D": []
+      }
+    },
+    "shared": {
+      "valid": false,
+      "passed": false,
+      "per_row": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "observed": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      }
+    },
+    "separated": {
+      "valid": false,
+      "passed": false,
+      "per_row": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "observed": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      }
+    }
+  }
+}

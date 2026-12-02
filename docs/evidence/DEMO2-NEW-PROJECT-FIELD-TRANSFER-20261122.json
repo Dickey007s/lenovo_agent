@@ -1,0 +1,93 @@
+{
+  "projects": 5,
+  "model": "deepseek-v4-pro",
+  "routes": {
+    "draft": {
+      "whole": 4,
+      "semantic": 5,
+      "fields": 14,
+      "calls": 5,
+      "tokens": 2326,
+      "unsupported": 0,
+      "false_stop": 0,
+      "won_vs_draft": [],
+      "lost_vs_draft": [],
+      "failed": [
+        "beijing-media"
+      ]
+    },
+    "serial": {
+      "whole": 4,
+      "semantic": 5,
+      "fields": 14,
+      "calls": 10,
+      "tokens": 5014,
+      "unsupported": 0,
+      "false_stop": 0,
+      "won_vs_draft": [],
+      "lost_vs_draft": [],
+      "failed": [
+        "beijing-media"
+      ]
+    },
+    "blind": {
+      "whole": 4,
+      "semantic": 5,
+      "fields": 14,
+      "calls": 10,
+      "tokens": 4757,
+      "unsupported": 0,
+      "false_stop": 0,
+      "won_vs_draft": [],
+      "lost_vs_draft": [],
+      "failed": [
+        "beijing-media"
+      ]
+    },
+    "patch_serial": {
+      "whole": 4,
+      "semantic": 5,
+      "fields": 14,
+      "calls": 6,
+      "tokens": 2858,
+      "unsupported": 0,
+      "false_stop": 0,
+      "won_vs_draft": [],
+      "lost_vs_draft": [],
+      "failed": [
+        "beijing-media"
+      ]
+    },
+    "patch_blind": {
+      "whole": 4,
+      "semantic": 5,
+      "fields": 14,
+      "calls": 6,
+      "tokens": 2785,
+      "unsupported": 0,
+      "false_stop": 0,
+      "won_vs_draft": [],
+      "lost_vs_draft": [],
+      "failed": [
+        "beijing-media"
+      ]
+    },
+    "no_card": {
+      "whole": 5,
+      "semantic": 5,
+      "fields": 15,
+      "calls": 5,
+      "tokens": 2079,
+      "unsupported": 0,
+      "false_stop": 0,
+      "won_vs_draft": [
+        "beijing-media"
+      ],
+      "lost_vs_draft": [],
+      "failed": []
+    }
+  },
+  "quality": "strict: all three values and exact supporting sections; semantic: post-hoc numeric room suffix only",
+  "cost": "standalone policy replay using actual billed steps, not an extra set of calls; full blind includes discarded first draft",
+  "design": "same task, short paraphrases not verbatim full notices; suggested office tasks not actual meeting minutes; one pass, no human effects"
+}

@@ -1,0 +1,153 @@
+{
+  "method": "GET only",
+  "rows": [
+    {
+      "slot": "摘录岗位要求",
+      "task": "task-ea73704aba07",
+      "run": "harness:6dce0e47a5054fb19263e1ff205d4ac3",
+      "version": 13,
+      "status": "completed",
+      "eventNames": [
+        "workspace_index",
+        "round_started",
+        "planning_started",
+        "planning_completed",
+        "topology_admission",
+        "plan_validation",
+        "automatic_topology_authorized",
+        "worker_wave_reserved",
+        "work_unit_started",
+        "analysis_started",
+        "analysis_completed",
+        "adaptive_review_started",
+        "worker_returned",
+        "contribution_recorded",
+        "contribution_adopted",
+        "topology_workers_completed",
+        "worker_wave_committed",
+        "adaptive_review_completed"
+      ],
+      "planner": {
+        "called": true,
+        "model": "deepseek-v4-pro",
+        "elapsed_ms": 13842,
+        "output_used": true
+      },
+      "analysis": null,
+      "workerReceipts": [
+        {
+          "called": true,
+          "used": true,
+          "outcome": "adopted"
+        }
+      ],
+      "calls": 3,
+      "topology": "single_controller",
+      "agents": 1,
+      "delegated": 0,
+      "effectReceipts": 0,
+      "units": [
+        {
+          "humanGate": false,
+          "sideEffect": "none"
+        }
+      ],
+      "workflow": [
+        {
+          "kind": "plan",
+          "refKind": null,
+          "status": "done",
+          "statusLabel": "已完成"
+        },
+        {
+          "kind": "work_unit",
+          "refKind": null,
+          "status": "done",
+          "statusLabel": "已完成"
+        },
+        {
+          "kind": "deliver",
+          "refKind": null,
+          "status": "done",
+          "statusLabel": "已完成"
+        }
+      ],
+      "decisionRequests": 0,
+      "decisions": 0,
+      "findings": [
+        {
+          "title": "外卖商户BD岗位学历要求为大专及以上",
+          "fact": "岗位JD中明确的学历要求为“大专及以上学历（优秀者可放宽）”。",
+          "anchors": [
+            {
+              "file": "外卖商户BD岗位JD.docx",
+              "kind": "text_lines",
+              "start": 10,
+              "end": 10,
+              "excerpt": "学历背景： 大专及以上学历（优秀者可放宽）。",
+              "matchesPreview": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slot": "核对吴嘉木的权限例外",
+      "task": "task-cf98b1d03582",
+      "run": "harness:c112568c42434fe6bb27d2b0ba4eba28",
+      "version": 8,
+      "status": "waiting_input",
+      "eventNames": [
+        "workspace_index",
+        "round_started",
+        "planning_started",
+        "planning_completed",
+        "topology_admission",
+        "plan_validation",
+        "automatic_scope_blocked"
+      ],
+      "planner": {
+        "called": true,
+        "model": "deepseek-v4-pro",
+        "elapsed_ms": 14532,
+        "output_used": true
+      },
+      "analysis": null,
+      "workerReceipts": [],
+      "calls": 1,
+      "topology": "single_controller",
+      "agents": 1,
+      "delegated": 0,
+      "effectReceipts": 0,
+      "units": [
+        {
+          "humanGate": true,
+          "sideEffect": "none"
+        }
+      ],
+      "workflow": [
+        {
+          "kind": "plan",
+          "refKind": null,
+          "status": "done",
+          "statusLabel": "已完成"
+        },
+        {
+          "kind": "work_unit",
+          "refKind": null,
+          "status": "running",
+          "statusLabel": "处理中"
+        },
+        {
+          "kind": "deliver",
+          "refKind": null,
+          "status": "pending",
+          "statusLabel": "未开始"
+        }
+      ],
+      "decisionRequests": 0,
+      "decisions": 0,
+      "findings": []
+    }
+  ]
+}

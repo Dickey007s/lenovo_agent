@@ -1,0 +1,199 @@
+{
+  "calls": {
+    "shared_c": {
+      "result": {
+        "A": "Demo 1 完成时间约 76 秒，满足目标 ≤3 分钟",
+        "B": "Demo 2 预设待办 3 项完成时间 34 秒，满足目标 ≤3 分钟",
+        "C": null,
+        "D": null
+      },
+      "receipt": {
+        "input_digest": "df75a0cb5c521e5d197be39efa410c3a01deed4e3e309134d99c0df6a51288f0",
+        "tokens": 841,
+        "elapsed_ms": 2205
+      }
+    },
+    "separated_e": {
+      "result": {
+        "A": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 1 | 实测 5 步 | 约 76 秒 | 满足"
+        },
+        "B": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 2 | 纪要路径 4 步；预设待办 3 步 | 3 项 34 秒；6 项分两波约 56 秒 | 满足"
+        },
+        "C": {
+          "end": "decision",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 3 | L1/L2/L5 为 2 步，L3 为 3 步，L4 为 6 步 | 约 2.8 秒出判定 | L4 步骤数超标"
+        },
+        "D": {
+          "end": "unmeasured",
+          "met": false,
+          "ref": "S4",
+          "quote": "没有真人回收时，首次用户分母为零，完成用时和辨识时间均为未测。"
+        }
+      },
+      "receipt": {
+        "input_digest": "ceb2f188f7f6502fb74faa777ff48d3fc576a4f9fd59d7d1e1c0424fd684b988",
+        "tokens": 983,
+        "elapsed_ms": 3434
+      }
+    },
+    "separated_c": {
+      "result": {
+        "A": "满足目标 ≤3 分钟",
+        "B": "满足目标 ≤3 分钟",
+        "C": null,
+        "D": null
+      },
+      "receipt": {
+        "input_digest": "eabe93696b1c63471e21b02568c931f0744f1555e02aa815cd17a14d514f1d36",
+        "tokens": 387,
+        "elapsed_ms": 3629
+      }
+    },
+    "joint": {
+      "result": {
+        "evidence": {
+          "A": {
+            "end": "whole",
+            "met": true,
+            "ref": "S1",
+            "quote": "Demo 1 | 实测 5 步 | 约 76 秒 | 满足"
+          },
+          "B": {
+            "end": "whole",
+            "met": true,
+            "ref": "S1",
+            "quote": "Demo 2 | 纪要路径 4 步；预设待办 3 步 | 3 项 34 秒；6 项分两波约 56 秒 | 满足"
+          },
+          "C": {
+            "end": "decision",
+            "met": false,
+            "ref": "S1",
+            "quote": "Demo 3 | L1/L2/L5 为 2 步，L3 为 3 步，**L4 为 6 步** | 约 2.8 秒出判定 | L4 步骤数超标"
+          },
+          "D": {
+            "end": "unmeasured",
+            "met": false,
+            "ref": "S4",
+            "quote": "没有真人回收时，首次用户分母为零，完成用时和辨识时间均为未测"
+          }
+        },
+        "claims": {
+          "A": "Demo 1 完成时间约 76 秒，满足目标 ≤3 分钟",
+          "B": "Demo 2 预设待办 3 项完成时间 34 秒，满足目标 ≤3 分钟",
+          "C": null,
+          "D": null
+        }
+      },
+      "receipt": {
+        "input_digest": "4d8534243a509badc01ddb3cae4ba5f1b825f93401e748e44ca7ca8651676c56",
+        "tokens": 1248,
+        "elapsed_ms": 4164
+      }
+    },
+    "shared_e": {
+      "result": {
+        "A": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 1 | 实测 5 步 | 约 76 秒 | 满足"
+        },
+        "B": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 2 | 纪要路径 4 步；预设待办 3 步 | 3 项 34 秒；6 项分两波约 56 秒 | 满足"
+        },
+        "C": {
+          "end": "decision",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 3 | L1/L2/L5 为 2 步，L3 为 3 步，L4 为 6 步 | 约 2.8 秒出判定 | L4 步骤数超标"
+        },
+        "D": {
+          "end": "unmeasured",
+          "met": false,
+          "ref": "S4",
+          "quote": "没有真人回收时，首次用户分母为零，完成用时和辨识时间均为未测。"
+        }
+      },
+      "receipt": {
+        "input_digest": "2b2920723a77c1318492cd038ba722184dbc465b465186cdc6e1bf65a19f5987",
+        "tokens": 1078,
+        "elapsed_ms": 3404
+      }
+    }
+  },
+  "edits": {
+    "joint": {
+      "drop": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "shared": null,
+    "separated": null
+  },
+  "grades": {
+    "joint": {
+      "valid": true,
+      "passed": true,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "shared": {
+      "valid": false,
+      "passed": false,
+      "per_row": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "observed": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      }
+    },
+    "separated": {
+      "valid": false,
+      "passed": false,
+      "per_row": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "observed": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      }
+    }
+  }
+}

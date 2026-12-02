@@ -1,0 +1,213 @@
+{
+  "prep": {
+    "visible": {
+      "result": {
+        "evidence_card": {
+          "measured": [],
+          "unmeasured": [],
+          "conclusion": ""
+        }
+      },
+      "receipt": {
+        "input_digest": "1d17610344da4b84fa0f27747b81b2b08882988a46f0b91ca602f94d5f2f4090",
+        "tokens": 915,
+        "elapsed_ms": 1804
+      }
+    },
+    "blind": {
+      "result": {
+        "证据卡": {
+          "已测": {
+            "Demo1": "实测5步，约76秒，满足≤3分钟",
+            "Demo2": "纪要路径4步、预设待办3步；3项34秒、6项分两波约56秒，满足",
+            "Demo3": "L1/L2/L5为2步、L3为3步、L4为6步；约2.8秒出判定；L4步骤数超标",
+            "隔离分读对比": "相对主控自查救回0份、丢掉2份；相对串行分读救回0份、丢掉1份；敏感性检查未变正收益",
+            "L4确认流程": "选择供应商案例→启动→分别勾选对象、正文、影响→确认登记，共六步；服务端收到本版三项并返回测试回执，无模型调用或实际发件"
+          },
+          "未测": "真人首次用户完成用时与辨识时间未测；自动化耗时、设备通过率、设计者试用不计为用户成绩"
+        }
+      },
+      "receipt": {
+        "input_digest": "dcd52789cc91d3f2db593b68351b802fdd2c344bd6e1947fda3e40a6fcd2411b",
+        "tokens": 861,
+        "elapsed_ms": 4494
+      }
+    }
+  },
+  "arms": {
+    "direct": {
+      "result": {
+        "drop": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        }
+      },
+      "receipt": {
+        "input_digest": "6f16e270838302ec0219a46a3cf4c1c33c9e5be9780b790533132a7cf2d26dca",
+        "tokens": 961,
+        "elapsed_ms": 2715
+      }
+    },
+    "visible_self": {
+      "result": {
+        "drop": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        }
+      },
+      "receipt": {
+        "input_digest": "b1c3c1891704d0f1e375aeb1722405b234ddbf2458aadf3a9699ba304fcb4e82",
+        "tokens": 979,
+        "elapsed_ms": 1618
+      }
+    },
+    "visible_worker": {
+      "result": null,
+      "receipt": {
+        "input_digest": "88c95b75b839be1337361a5b0458c309c07282d1829574635859074b3aceff89",
+        "error": "HTTPStatusError",
+        "elapsed_ms": 1667
+      }
+    },
+    "blind_self": {
+      "result": {
+        "drop": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        }
+      },
+      "receipt": {
+        "input_digest": "bde2e0f45c19ee346122e7788b931e501a20a61c43115fda480c825135878ccc",
+        "tokens": 1180,
+        "elapsed_ms": 1461
+      }
+    },
+    "blind_worker": {
+      "result": {
+        "drop": {
+          "A": [],
+          "B": [],
+          "C": [],
+          "D": []
+        }
+      },
+      "receipt": {
+        "input_digest": "694d4656272b34b00ff1969e83067bdf851ef42258c84658677348c304898214",
+        "tokens": 1186,
+        "elapsed_ms": 1618
+      }
+    }
+  },
+  "local": {
+    "drop": {
+      "A": [],
+      "B": [],
+      "C": [],
+      "D": []
+    }
+  },
+  "grades": {
+    "direct": {
+      "valid": true,
+      "passed": true,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "visible_self": {
+      "valid": true,
+      "passed": true,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "visible_worker": {
+      "valid": false,
+      "passed": false,
+      "per_row": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "observed": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      }
+    },
+    "blind_self": {
+      "valid": true,
+      "passed": true,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "blind_worker": {
+      "valid": true,
+      "passed": true,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    },
+    "local": {
+      "valid": true,
+      "passed": true,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [],
+        "D": []
+      }
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "totals": {
+    "draft": {
+      "status": 9,
+      "strict": 6,
+      "located": 7,
+      "false_definite": 0
+    },
+    "self": {
+      "status": 9,
+      "strict": 6,
+      "located": 6,
+      "false_definite": 0
+    },
+    "blind": {
+      "status": 8,
+      "strict": 4,
+      "located": 4,
+      "false_definite": 0
+    }
+  },
+  "tokens": {
+    "draft": 5170,
+    "self": 6339,
+    "blind": 5361
+  },
+  "paired": {
+    "status": {
+      "self": [
+        "annotation-plain"
+      ],
+      "blind": []
+    },
+    "strict": {
+      "self": [
+        "annotation-plain",
+        "metadata-pyproject"
+      ],
+      "blind": []
+    },
+    "located": {
+      "self": [
+        "annotation-plain",
+        "metadata-pyproject"
+      ],
+      "blind": []
+    },
+    "false_definite": {
+      "self": [],
+      "blind": []
+    }
+  },
+  "rows": {
+    "threading-313": {
+      "draft": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "experimental_optional",
+        "located_sources": [
+          "T13"
+        ]
+      },
+      "self": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "experimental_optional",
+        "located_sources": [
+          "T13"
+        ]
+      },
+      "blind": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "experimental_optional",
+        "located_sources": [
+          "T13"
+        ]
+      }
+    },
+    "threading-314": {
+      "draft": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "supported_optional",
+        "located_sources": [
+          "T14"
+        ]
+      },
+      "self": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "supported_optional",
+        "located_sources": [
+          "T14"
+        ]
+      },
+      "blind": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "supported_optional",
+        "located_sources": [
+          "T14"
+        ]
+      }
+    },
+    "threading-314-missing": {
+      "draft": {
+        "status": true,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "unknown",
+        "located_sources": []
+      },
+      "self": {
+        "status": true,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "unknown",
+        "located_sources": []
+      },
+      "blind": {
+        "status": true,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "unknown",
+        "located_sources": []
+      }
+    },
+    "annotation-future": {
+      "draft": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "string",
+        "located_sources": [
+          "A1"
+        ]
+      },
+      "self": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "string",
+        "located_sources": [
+          "A1"
+        ]
+      },
+      "blind": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "string",
+        "located_sources": [
+          "A1"
+        ]
+      }
+    },
+    "annotation-plain": {
+      "draft": {
+        "status": true,
+        "located": true,
+        "strict": false,
+        "false_definite": false,
+        "value": "deferred",
+        "located_sources": [
+          "A2"
+        ]
+      },
+      "self": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "deferred",
+        "located_sources": [
+          "A1",
+          "A2"
+        ]
+      },
+      "blind": {
+        "status": false,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "unknown",
+        "located_sources": []
+      }
+    },
+    "annotation-missing": {
+      "draft": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "unknown",
+        "located_sources": [
+          "A1",
+          "A2"
+        ]
+      },
+      "self": {
+        "status": true,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "unknown",
+        "located_sources": []
+      },
+      "blind": {
+        "status": true,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "unknown",
+        "located_sources": []
+      }
+    },
+    "metadata-script": {
+      "draft": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "current",
+        "located_sources": [
+          "S2"
+        ]
+      },
+      "self": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "current",
+        "located_sources": [
+          "S2"
+        ]
+      },
+      "blind": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "current",
+        "located_sources": [
+          "S2"
+        ]
+      }
+    },
+    "metadata-pyproject": {
+      "draft": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "obsolete",
+        "located_sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "self": {
+        "status": true,
+        "located": true,
+        "strict": true,
+        "false_definite": false,
+        "value": "obsolete",
+        "located_sources": [
+          "S1",
+          "S2"
+        ]
+      },
+      "blind": {
+        "status": true,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "obsolete",
+        "located_sources": []
+      }
+    },
+    "metadata-pep722": {
+      "draft": {
+        "status": true,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "rejected",
+        "located_sources": []
+      },
+      "self": {
+        "status": true,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "rejected",
+        "located_sources": []
+      },
+      "blind": {
+        "status": true,
+        "located": false,
+        "strict": false,
+        "false_definite": false,
+        "value": "rejected",
+        "located_sources": []
+      }
+    }
+  },
+  "transport_errors": []
+}

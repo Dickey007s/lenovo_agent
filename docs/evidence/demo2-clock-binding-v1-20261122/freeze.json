@@ -1,0 +1,60 @@
+{
+  "at": "2026-11-22T05:21:37.988110+00:00",
+  "model": "deepseek-v4-pro",
+  "archive_sha256": "c80c4b5d7a2b1e2a1da257b8e5f3f2c2c25164181acb32299aff176458f046eb",
+  "policy_sha256": "f6d2be652ad7822c61186e2796eec8e09093b69b853be76860d422b27a18df2f",
+  "prompts": {
+    "joint": "在同一 JSON 输出 evidence、claims 两个对象。evidence 任务：对 A-D 每栏提取它对应的时间观测，不评判稿件。每个对象含 end、met、ref、quote。end 枚举 whole（单次完整办理结束）、decision（仅出判定）、unmeasured、unknown；met 为布尔值，指原表是否明确报告该场景单次办理满足完成时间指标；ref 是来源编号，quote 是来源中的一段逐字引文，含时长或未测事实。只返回 A-D 键。 claims 任务：对 A-D 每行提取 note 中明确断言“办理在规定时限内完成”的最小完整子句，原样返回，不含逗号句号；不判断断言真假。只是报告时间、没有测量、或只说系统耗时，不是达标断言。返回 A-D 键，每键为原文子句或 null。",
+    "evidence": "对 A-D 每栏提取它对应的时间观测，不评判稿件。每个对象含 end、met、ref、quote。end 枚举 whole（单次完整办理结束）、decision（仅出判定）、unmeasured、unknown；met 为布尔值，指原表是否明确报告该场景单次办理满足完成时间指标；ref 是来源编号，quote 是来源中的一段逐字引文，含时长或未测事实。只返回 A-D 键。",
+    "claims": "对 A-D 每行提取 note 中明确断言“办理在规定时限内完成”的最小完整子句，原样返回，不含逗号句号；不判断断言真假。只是报告时间、没有测量、或只说系统耗时，不是达标断言。返回 A-D 键，每键为原文子句或 null。"
+  },
+  "level": "post-hoc mechanism check after the plain review; same actual drafts, not a new holdout",
+  "proof": {
+    "actual_scope": {
+      "verdict": "unresolved",
+      "within": {
+        "first_user": {
+          "finished": 0,
+          "start": 0
+        },
+        "historical_example": {
+          "decision": 2800,
+          "submitted": 0
+        }
+      },
+      "over": {
+        "first_user": {
+          "finished": 180001,
+          "start": 0
+        },
+        "historical_example": {
+          "decision": 2800,
+          "submitted": 0
+        }
+      }
+    },
+    "even_if_same_start_and_trial": {
+      "verdict": "unresolved",
+      "within": {
+        "historical_example": {
+          "decision": 2800,
+          "finished": 2800,
+          "submitted": 0
+        }
+      },
+      "over": {
+        "historical_example": {
+          "decision": 2800,
+          "finished": 180001,
+          "submitted": 0
+        }
+      }
+    }
+  },
+  "arms": [
+    "joint",
+    "shared",
+    "separated"
+  ],
+  "rules": "invalid output, quote or patch is not a correct abstention; no retries; whole-note retention separately from minimal edits"
+}

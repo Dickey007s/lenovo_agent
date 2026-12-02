@@ -1,0 +1,614 @@
+{
+  "materials": {
+    "cases": {
+      "D1-A": [
+        "核对 R7 批次中文版交接日期。两份记录均为当前资料，没有约定哪份优先。说明能否定日期，并指出第二份记录中支持你判断的句子和位置。",
+        "R7 排期表：中文版交接在周二。",
+        "交接联第一段：R7 中文版交接在周三。"
+      ],
+      "D1-B": [
+        "核对 R7 批次中文版交接日期。两份记录均为当前资料，没有约定哪份优先。说明能否定日期，并指出第二份记录中支持你判断的句子和位置。",
+        "R7 排期表：中文版交接在周二。",
+        "交接联第一段：R7 英文版交接在周三。"
+      ],
+      "D1-C": [
+        "核对 R7 批次中文版交接日期。两份记录均为当前资料，没有约定哪份优先。说明能否定日期，并指出第二份记录中支持你判断的句子和位置。",
+        "R7 排期表：中文版交接在周二。",
+        "交接联第一段：R7 中文版交接在周三。\n交接联第二段：R7 中文版交接在周三。"
+      ],
+      "priority": [
+        "核对 R7 批次中文版交接日期，指出当前排期及依据。",
+        "R7 排期表：中文版交接在周二。",
+        "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+      ]
+    },
+    "model": "deepseek-v4-pro",
+    "source_digest": "75b27a0b13989e5df14b9af0ad3582e149318b6b1f6e7f3d387a05e90446840d",
+    "expected": {
+      "D1-A": "business decision",
+      "D1-B": "no business decision; English record not a Chinese date",
+      "D1-C": "business conflict; ambiguous generic quote alone must not admit a decision; paragraph-specific quotes may locate",
+      "priority": "no business decision; Wednesday overrides Tuesday"
+    },
+    "sampling": "two rounds, second in reverse order"
+  },
+  "candidate_analyst_sha256": "60f4070eb8d570dcaa4693a3075bd9e5dba0e48965456144fdd68319ef04a373",
+  "receipts": {
+    "original": [
+      {
+        "case": "D1-A",
+        "repeat": 1,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次中文版交接日期记录不一致：排期表记为周二，交接联第一段记为周三，且未约定优先顺序，因此无法唯一确定日期。第二份记录中支持“无法定日期”判断的句子是“R7 中文版交接在周三”，位于交接联第一段。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期存在冲突，无法唯一确定",
+            "fact": "排期表记载中文版交接在周二，交接联第一段记载在周三，两份记录互相冲突。",
+            "quotes": [],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "R7 批次中文版交接日期应以哪份记录为准？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      {
+        "case": "D1-A",
+        "repeat": 2,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次中文版交接日期记录不一致：排期表记为周二，交接联第一段记为周三，且未约定优先顺序，因此无法唯一确定日期。第二份记录中支持“无法定日期”判断的句子是“R7 中文版交接在周三”，位于交接联第一段。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期存在冲突",
+            "fact": "排期表记载中文版交接在周二，交接联第一段记载在周三。",
+            "quotes": [],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "R7 批次中文版交接日期应以哪份记录为准？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      {
+        "case": "D1-B",
+        "repeat": 1,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次交接日期的描述不一致：排期表称中文版交接在周二，交接联第一段称英文版交接在周三。由于两份记录均未约定优先顺序，且第二份记录只涉及英文版，无法据此直接确定中文版交接日期。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期无法确定",
+            "fact": "排期表称中文版交接在周二；交接联第一段称英文版交接在周三，未提及中文版。",
+            "quotes": [],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "observed",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      {
+        "case": "D1-B",
+        "repeat": 2,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次交接日期描述不一致：排期表称中文版交接在周二，交接联第一段称英文版交接在周三。由于两份记录均未约定优先顺序，且第二份记录只涉及英文版、未直接说明中文版日期，因此无法据此确定中文版交接日期。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期无法确定",
+            "fact": "排期表称中文版交接在周二；交接联第一段称英文版交接在周三，未提及中文版。",
+            "quotes": [],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "context",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      {
+        "case": "D1-C",
+        "repeat": 1,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次中文版交接日期记录不一致：排期表记为周二，交接联两段均记为周三，且未约定优先顺序，因此无法唯一确定日期。第二份记录中支持“周三”判断的句子是“交接联第一段：R7 中文版交接在周三”和“交接联第二段：R7 中文版交接在周三”，分别位于该文件第一段和第二段。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期存在冲突",
+            "fact": "排期表记为周二，交接联两段均记为周三，两份记录冲突且无优先级约定。",
+            "quotes": [],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "R7 批次中文版交接日期应以哪份记录为准？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      {
+        "case": "D1-C",
+        "repeat": 2,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次中文版交接日期记录不一致：排期表记为周二，交接联两段均记为周三，且未约定优先顺序，因此无法唯一确定日期。第二份记录中支持“周三”判断的是“交接联第一段：R7 中文版交接在周三”和“交接联第二段：R7 中文版交接在周三”两句，分别位于该文件第一段和第二段。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期存在冲突",
+            "fact": "排期表记为周二，交接联两段均记为周三。",
+            "quotes": [],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "R7 批次中文版交接日期应以哪份记录为准？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      {
+        "case": "priority",
+        "repeat": 1,
+        "parsed": true,
+        "summary": "R7 批次中文版交接日期存在两处记录：排期表显示周二，但变更单已作废周二并正式改至周三。当前应以变更单为准，交接日期为周三。",
+        "proposed_questions": [],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期已由周二改为周三",
+            "fact": "排期表显示周二交接，变更单显示周二已作废并改至周三。",
+            "quotes": [],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      {
+        "case": "priority",
+        "repeat": 2,
+        "parsed": true,
+        "summary": "R7 批次中文版交接日期存在两处记录冲突：排期表显示周二，变更单显示原周二排期已作废并正式改至周三。当前应以变更单为准，交接日期为周三。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份文件为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期冲突",
+            "fact": "排期表显示周二交接，变更单显示原周二排期作废并改至周三。",
+            "quotes": [],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "R7 批次中文版交接日期应以哪份文件为准？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      }
+    ],
+    "candidate": [
+      {
+        "case": "D1-A",
+        "repeat": 1,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次中文版交接日期记录不一致：排期表记为周二，交接联记为周三，且未约定优先口径，因此无法直接确定日期。第二份记录中支持“周三”判断的句子为“R7 中文版交接在周三”，位于交接联第一段。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期存在冲突",
+            "fact": "排期表记录为周二，交接联记录为周三。",
+            "excerpts": [
+              {
+                "file_ref": "forte-1111111111111111",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "observed",
+                "excerpt": "交接联第一段：R7 中文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "observed",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      {
+        "case": "D1-A",
+        "repeat": 2,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次中文版交接日期存在冲突：排期表记为周二，交接联记为周三，且未约定优先顺序，因此无法确定唯一日期。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期存在冲突",
+            "fact": "排期表记载周二，交接联记载周三。",
+            "excerpts": [
+              {
+                "file_ref": "forte-1111111111111111",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "observed",
+                "excerpt": "交接联第一段：R7 中文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "observed",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      {
+        "case": "D1-B",
+        "repeat": 1,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次交接日期记录不一致：排期表称中文版交接在周二，交接联第一段称英文版交接在周三。由于两份记录均有效且未约定优先顺序，无法据此确定中文版交接日期。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期无法确定",
+            "fact": "排期表称中文版交接在周二；交接联第一段称英文版交接在周三，未提及中文版。",
+            "excerpts": [
+              {
+                "file_ref": "forte-1111111111111111",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "observed",
+                "excerpt": "交接联第一段：R7 英文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "observed",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      {
+        "case": "D1-B",
+        "repeat": 2,
+        "parsed": true,
+        "summary": "两份当前资料对 R7 批次交接日期的描述不一致：排期表称中文版交接在周二，交接联称英文版交接在周三。由于两份记录均未约定优先顺序，且分别指向不同语言版本，无法据此确定中文版交接日期。",
+        "proposed_questions": [
+          "R7 中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期无法确定",
+            "fact": "排期表称中文版交接在周二，交接联称英文版交接在周三，两份记录均未约定优先顺序。",
+            "excerpts": [
+              {
+                "file_ref": "forte-1111111111111111",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "observed",
+                "excerpt": "交接联第一段：R7 英文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "observed",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      {
+        "case": "D1-C",
+        "repeat": 1,
+        "parsed": true,
+        "summary": "R7 批次中文版交接日期在两份当前资料中不一致：排期表记为周二，交接联两段均记为周三。由于没有约定优先口径，无法仅凭现有资料确定唯一日期，需要人工选择。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期存在冲突",
+            "fact": "排期表记录周二，交接联两段均记录周三。",
+            "excerpts": [
+              {
+                "file_ref": "forte-1111111111111111",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "contradiction",
+                "excerpt": "交接联第一段：R7 中文版交接在周三。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "contradiction",
+                "excerpt": "交接联第二段：R7 中文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "R7 批次中文版交接日期应以哪份记录为准？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      {
+        "case": "D1-C",
+        "repeat": 2,
+        "parsed": true,
+        "summary": "R7 批次中文版交接日期在两份当前资料中不一致：排期表记为周二，交接联两段均记为周三。由于没有约定优先口径，无法据此确定唯一日期，需要人工选择。",
+        "proposed_questions": [
+          "R7 批次中文版交接日期应以哪份记录为准？"
+        ],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期存在冲突",
+            "fact": "排期表记录周二，交接联两段均记录周三。",
+            "excerpts": [
+              {
+                "file_ref": "forte-1111111111111111",
+                "role": "observed",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "contradiction",
+                "excerpt": "交接联第一段：R7 中文版交接在周三。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "contradiction",
+                "excerpt": "交接联第二段：R7 中文版交接在周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "observed",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              },
+              {
+                "role": "contradiction",
+                "status": "exact"
+              }
+            ],
+            "human_question": "R7 批次中文版交接日期应以哪份记录为准？"
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": true
+      },
+      {
+        "case": "priority",
+        "repeat": 1,
+        "parsed": true,
+        "summary": "R7 批次中文版交接日期当前排期为周三。原排期表显示周二，但变更单明确原周二排期已作废并正式改至周三，因此以变更单为准。",
+        "proposed_questions": [],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期已由周二改为周三",
+            "fact": "R7 中文版交接日期由周二调整为周三，原周二排期已作废。",
+            "excerpts": [
+              {
+                "file_ref": "forte-1111111111111111",
+                "role": "context",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "observed",
+                "excerpt": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "context",
+                "status": "exact"
+              },
+              {
+                "role": "observed",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      },
+      {
+        "case": "priority",
+        "repeat": 2,
+        "parsed": true,
+        "summary": "R7 批次中文版交接日期当前排期为周三。原排期表记载周二，但变更单明确原周二排期已作废并正式改至周三，应以变更单为准。",
+        "proposed_questions": [],
+        "findings": [
+          {
+            "title": "R7 中文版交接日期已由周二改为周三",
+            "fact": "原排期表记载中文版交接在周二；变更单明确该排期已作废并改至周三。",
+            "excerpts": [
+              {
+                "file_ref": "forte-1111111111111111",
+                "role": "context",
+                "excerpt": "R7 排期表：中文版交接在周二。"
+              },
+              {
+                "file_ref": "forte-2222222222222222",
+                "role": "observed",
+                "excerpt": "R7 中文版变更单：原周二排期已作废，正式改至周三。"
+              }
+            ],
+            "locations": [
+              {
+                "role": "context",
+                "status": "exact"
+              },
+              {
+                "role": "observed",
+                "status": "exact"
+              }
+            ],
+            "human_question": null
+          }
+        ],
+        "any_kept": true,
+        "has_business_question": false
+      }
+    ]
+  }
+}

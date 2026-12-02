@@ -1,0 +1,147 @@
+{
+  "scope": "retrospective_value_and_reference_judgments_not_independent_samples",
+  "equal_input": "demo2-equal-calls-20261121T143547497784Z",
+  "holdout_input": "demo2-split-exception-20261121T141524008360Z.json",
+  "equal_calls": {
+    "full_history": {
+      "counts": {
+        "both_pass": 19,
+        "both_fail": 1,
+        "gain": 0,
+        "loss": 4
+      },
+      "changes": [
+        {
+          "case": "archive",
+          "variant": 2,
+          "field": "介质",
+          "criterion": "refs",
+          "isolated": "loss"
+        },
+        {
+          "case": "labels",
+          "variant": 1,
+          "field": "底色",
+          "criterion": "refs",
+          "isolated": "loss"
+        },
+        {
+          "case": "loan",
+          "variant": 2,
+          "field": "日期",
+          "criterion": "refs",
+          "isolated": "loss"
+        },
+        {
+          "case": "loan",
+          "variant": 2,
+          "field": "日期",
+          "criterion": "value",
+          "isolated": "loss"
+        }
+      ]
+    },
+    "serial": {
+      "counts": {
+        "both_pass": 19,
+        "both_fail": 2,
+        "gain": 0,
+        "loss": 3
+      },
+      "changes": [
+        {
+          "case": "labels",
+          "variant": 1,
+          "field": "底色",
+          "criterion": "value",
+          "isolated": "loss"
+        },
+        {
+          "case": "loan",
+          "variant": 2,
+          "field": "日期",
+          "criterion": "refs",
+          "isolated": "loss"
+        },
+        {
+          "case": "loan",
+          "variant": 2,
+          "field": "日期",
+          "criterion": "value",
+          "isolated": "loss"
+        }
+      ]
+    }
+  },
+  "holdout": {
+    "direct": {
+      "counts": {
+        "both_pass": 19,
+        "both_fail": 0,
+        "gain": 4,
+        "loss": 1
+      },
+      "changes": [
+        {
+          "case": "locker",
+          "variant": 1,
+          "field": "归还地点",
+          "criterion": "refs",
+          "isolated": "gain"
+        },
+        {
+          "case": "locker",
+          "variant": 1,
+          "field": "归还地点",
+          "criterion": "value",
+          "isolated": "gain"
+        },
+        {
+          "case": "proof",
+          "variant": 1,
+          "field": "样张",
+          "criterion": "refs",
+          "isolated": "loss"
+        },
+        {
+          "case": "showroom",
+          "variant": 1,
+          "field": "车辆入口",
+          "criterion": "refs",
+          "isolated": "gain"
+        },
+        {
+          "case": "showroom",
+          "variant": 1,
+          "field": "车辆入口",
+          "criterion": "value",
+          "isolated": "gain"
+        }
+      ]
+    },
+    "serial": {
+      "counts": {
+        "both_pass": 22,
+        "both_fail": 0,
+        "gain": 1,
+        "loss": 1
+      },
+      "changes": [
+        {
+          "case": "proof",
+          "variant": 1,
+          "field": "样张",
+          "criterion": "refs",
+          "isolated": "loss"
+        },
+        {
+          "case": "showroom",
+          "variant": 2,
+          "field": "车辆入口",
+          "criterion": "refs",
+          "isolated": "gain"
+        }
+      ]
+    }
+  }
+}

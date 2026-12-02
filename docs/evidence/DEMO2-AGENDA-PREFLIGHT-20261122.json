@@ -1,0 +1,105 @@
+{
+  "model": "deepseek-v4-pro",
+  "per_task": [
+    {
+      "task": "charter",
+      "chosen": "full_history",
+      "reason": "one_or_unknown_packet",
+      "outcomes": {
+        "full_history": true,
+        "serial": true,
+        "isolated": true,
+        "direct": true
+      }
+    },
+    {
+      "task": "two_updates",
+      "chosen": "isolated",
+      "reason": "separate_fields",
+      "outcomes": {
+        "full_history": true,
+        "serial": true,
+        "isolated": true,
+        "direct": true
+      }
+    },
+    {
+      "task": "version",
+      "chosen": "serial",
+      "reason": "joint_field",
+      "outcomes": {
+        "full_history": true,
+        "serial": true,
+        "isolated": true,
+        "direct": true
+      }
+    },
+    {
+      "task": "joint_claim",
+      "chosen": "serial",
+      "reason": "joint_field",
+      "outcomes": {
+        "full_history": true,
+        "serial": true,
+        "isolated": true,
+        "direct": true
+      }
+    }
+  ],
+  "totals": {
+    "full_history": {
+      "delivered": 4,
+      "calls": 12,
+      "values_correct": 4,
+      "tokens": 8582
+    },
+    "serial": {
+      "delivered": 4,
+      "calls": 12,
+      "values_correct": 4,
+      "tokens": 6162
+    },
+    "isolated": {
+      "delivered": 4,
+      "calls": 12,
+      "values_correct": 4,
+      "tokens": 5878
+    },
+    "direct": {
+      "delivered": 4,
+      "calls": 4,
+      "values_correct": 4,
+      "tokens": 2370
+    },
+    "locked": {
+      "delivered": 4,
+      "calls": 12,
+      "values_correct": 4,
+      "tokens": 6703
+    }
+  },
+  "locked_vs": {
+    "full_history": {
+      "rescued": 0,
+      "spoiled": 0,
+      "net": 0
+    },
+    "serial": {
+      "rescued": 0,
+      "spoiled": 0,
+      "net": 0
+    },
+    "isolated": {
+      "rescued": 0,
+      "spoiled": 0,
+      "net": 0
+    },
+    "direct": {
+      "rescued": 0,
+      "spoiled": 0,
+      "net": 0
+    }
+  },
+  "hindsight_possible": 4,
+  "requests_excluding_reused_drafts": 36
+}

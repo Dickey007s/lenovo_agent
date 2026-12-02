@@ -1,0 +1,82 @@
+{
+  "input_sha256": "79195f65fcdad8b46cfba50b32c38fa807e8f4c2fbdd7f185fb866e96d228198",
+  "splitter_sha256": "e5d0e53a70471e10a5b09828ec26ebdb7a057a65275726aa38774b54bbc7d972",
+  "model": "deepseek-v4-pro",
+  "attempts": [
+    {
+      "condition": "configured provider, untouched source",
+      "http": 200,
+      "public_response": {
+        "is_multi": true,
+        "method": "model",
+        "summary": "模型拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "周会交接摘要",
+            "instruction": "周会交接摘要\n交付时，前三项合成一份周会交接摘要，三项各附自己的依据，秘书只验收这份摘要\n从《3月20日-4月20日入职时间表.csv》查吴嘉木的入职日期。\n从《文本评测岗位JD.docx》摘出必要的工作经验，保留原文给出的选择。\n从《2026往来明细.xlsx》核对绵阳长城发展融资担保有限公司在其他应收往来科目下的期末余额。\n仅在页面整理，勿发送或更改原件。",
+            "source_quote": "交付时，前三项合成一份周会交接摘要，三项各附自己的依据，秘书只验收这份摘要",
+            "member_quotes": [
+              "从《3月20日-4月20日入职时间表.csv》查吴嘉木的入职日期。",
+              "从《文本评测岗位JD.docx》摘出必要的工作经验，保留原文给出的选择。",
+              "从《2026往来明细.xlsx》核对绵阳长城发展融资担保有限公司在其他应收往来科目下的期末余额。"
+            ],
+            "candidate_kind": "task"
+          },
+          {
+            "title": "学历摘录",
+            "instruction": "学历摘录\n从《外卖商户BD岗位JD.docx》摘录学历要求及例外条件，附原句，另交招聘负责人。",
+            "source_quote": "从《外卖商户BD岗位JD.docx》摘录学历要求及例外条件。",
+            "member_quotes": [],
+            "candidate_kind": "task"
+          }
+        ],
+        "correction_quote": null,
+        "human_followups": []
+      }
+    },
+    {
+      "condition": "fixed complete proposal",
+      "http": 200,
+      "public_response": {
+        "is_multi": true,
+        "method": "model",
+        "summary": "模型拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "周会交接摘要",
+            "instruction": "周会交接摘要\n交付时，前三项合成一份周会交接摘要，三项各附自己的依据，秘书只验收这份摘要\n从《3月20日-4月20日入职时间表.csv》查吴嘉木的入职日期。\n从《文本评测岗位JD.docx》摘出必要的工作经验，保留原文给出的选择。\n从《2026往来明细.xlsx》核对绵阳长城发展融资担保有限公司在其他应收往来科目下的期末余额。\n仅在页面整理，勿发送或更改原件。",
+            "source_quote": "交付时，前三项合成一份周会交接摘要，三项各附自己的依据，秘书只验收这份摘要",
+            "member_quotes": [
+              "从《3月20日-4月20日入职时间表.csv》查吴嘉木的入职日期。",
+              "从《文本评测岗位JD.docx》摘出必要的工作经验，保留原文给出的选择。",
+              "从《2026往来明细.xlsx》核对绵阳长城发展融资担保有限公司在其他应收往来科目下的期末余额。"
+            ],
+            "candidate_kind": "task"
+          },
+          {
+            "title": "招聘学历摘录",
+            "instruction": "从《外卖商户BD岗位JD.docx》摘录学历要求及例外条件。",
+            "source_quote": "从《外卖商户BD岗位JD.docx》摘录学历要求及例外条件。",
+            "member_quotes": [],
+            "candidate_kind": "task"
+          }
+        ],
+        "correction_quote": null,
+        "human_followups": []
+      }
+    },
+    {
+      "condition": "same proposal minus independent item",
+      "http": 422,
+      "public_response": {
+        "detail": "合交范围已定位，但原文另交的一项未能单独核清。请核对各份交付物后再拆分；未启动任务。"
+      }
+    }
+  ],
+  "before": {
+    "runs": []
+  },
+  "after": {
+    "runs": []
+  }
+}

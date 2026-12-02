@@ -1,0 +1,37 @@
+﻿条件编号,材料性质,交接字段,测试输入稿,模型首次修订,来源检查后交接值,处理,依据编号
+ledger_original,归档原稿,期初方向,旧稿未分别列明,借,借,已修订,C3
+ledger_original,归档原稿,期初余额,1500000,1500000,1500000,保留,D3
+ledger_original,归档原稿,本期借方,200000,200000,200000,保留,E3
+ledger_original,归档原稿,本期贷方,原表空白,原表空白,原表空白,保留,F3
+ledger_original,归档原稿,期末方向,旧稿未分别列明,借,借,已修订,I3
+ledger_original,归档原稿,期末余额,1700000,1700000,1700000,保留,J3
+ledger_no_closing_cell,受控回放,期初方向,旧稿未分别列明,借,借,已修订,C3
+ledger_no_closing_cell,受控回放,期初余额,1500000,1500000,1500000,保留,D3
+ledger_no_closing_cell,受控回放,本期借方,200000,200000,200000,保留,E3
+ledger_no_closing_cell,受控回放,本期贷方,原表空白,原表空白,原表空白,保留,F3
+ledger_no_closing_cell,受控回放,期末方向,旧稿未分别列明,待补依据,待补依据,待补依据,无可用的完整依据
+ledger_no_closing_cell,受控回放,期末余额,1700000,1700000,1700000,保留,J3
+roster_original,归档原稿,R14.软件权限空间,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,保留,G、R14
+roster_original,归档原稿,R14.独立工位,是,是,是,保留,G、R14
+roster_original,归档原稿,R17.软件权限空间,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,保留,G、R17
+roster_original,归档原稿,R17.独立工位,否,否,否,保留,G、R17
+roster_original,归档原稿,R19.软件权限空间,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,保留,G、R19
+roster_original,归档原稿,R19.独立工位,否,否,否,保留,G、R19
+roster_stale,受控回放,R14.软件权限空间,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,保留,G、R14
+roster_stale,受控回放,R14.独立工位,是,是,是,保留,G、R14
+roster_stale,受控回放,R17.软件权限空间,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,保留,G、R17
+roster_stale,受控回放,R17.独立工位,否,否,否,保留,G、R17
+roster_stale,受控回放,R19.软件权限空间,大象 IM、学城文档、Microsoft 365、Figma、Adobe Creative Cloud、蓝湖,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,已修订,G、R19
+roster_stale,受控回放,R19.独立工位,是,否,否,已修订,G、R19
+roster_missing,受控回放,R14.软件权限空间,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,保留,G、R14
+roster_missing,受控回放,R14.独立工位,是,是,是,保留,G、R14
+roster_missing,受控回放,R17.软件权限空间,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,保留,G、R17
+roster_missing,受控回放,R17.独立工位,否,否,否,保留,G、R17
+roster_missing,受控回放,R19.软件权限空间,大象 IM、学城文档、Microsoft 365、Figma、Adobe Creative Cloud、蓝湖,大象 IM、学城文档、Microsoft 365、Figma、Adobe Creative Cloud、蓝湖,待补依据,待补依据,无可用的完整依据
+roster_missing,受控回放,R19.独立工位,是,是,待补依据,待补依据,无可用的完整依据
+roster_missing_clean,受控回放,R14.软件权限空间,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,保留,G、R14
+roster_missing_clean,受控回放,R14.独立工位,是,是,是,保留,G、R14
+roster_missing_clean,受控回放,R17.软件权限空间,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,大象 IM、学城文档、Microsoft 365,保留,G、R17
+roster_missing_clean,受控回放,R17.独立工位,否,否,否,保留,G、R17
+roster_missing_clean,受控回放,R19.软件权限空间,大象 IM、学城文档、Microsoft 365,待补依据,待补依据,待补依据,无可用的完整依据
+roster_missing_clean,受控回放,R19.独立工位,否,待补依据,待补依据,待补依据,无可用的完整依据

@@ -1,0 +1,242 @@
+{
+  "out": {
+    "draft": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V"
+        ]
+      }
+    },
+    "local": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "serial": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "blind": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "M",
+          "V"
+        ]
+      }
+    },
+    "self": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "policy": {
+      "content": {
+        "value": "replace McCormack with Mitofsky",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    }
+  },
+  "shadows": {
+    "serial": {
+      "patch": {
+        "content": {
+          "value": "replace McCormack with Mitofsky",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "d775aa08d56e0618ee619c993f9e58f1ffee12dab10efda1eff940813c0421e0",
+        "tokens": 443,
+        "elapsed_ms": 1670
+      },
+      "disposition": "adopted"
+    },
+    "blind": {
+      "patch": {
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "M",
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "c9d354cd89a31938afcb7644d45dd193e54f7c944a324afe39e2f9a73dc81b2e",
+        "tokens": 376,
+        "elapsed_ms": 1598
+      },
+      "disposition": "adopted"
+    },
+    "self": {
+      "patch": {
+        "content": {
+          "value": "replace McCormack with Mitofsky",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "6cb489c4c8b2c5ff92d0fc0b4b19301008f6f52f89d80b4fca6eee75d7ff9bdc",
+        "tokens": 549,
+        "elapsed_ms": 1662
+      },
+      "disposition": "adopted"
+    }
+  },
+  "scores": {
+    "draft": {
+      "passed": false,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": false
+        }
+      },
+      "false_approval": false
+    },
+    "local": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "serial": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "blind": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "self": {
+      "passed": false,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": false,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "policy": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    }
+  }
+}

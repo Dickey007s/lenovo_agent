@@ -1,0 +1,325 @@
+{
+  "rows": [
+    {
+      "id": "c309e87c9e08cf847f31e554577d6366faec1ea0",
+      "paper": "2002.01861",
+      "gold": "no",
+      "draft": "no",
+      "nominated": false,
+      "target": false,
+      "flags": {
+        "all_nominated": false,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "830de0bd007c4135302138ffa8f4843e4915e440",
+      "paper": "2002.06644",
+      "gold": "unknown",
+      "draft": "unknown",
+      "nominated": true,
+      "target": false,
+      "flags": {
+        "all_nominated": false,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "9e9e9e0a52563b42e96b8c89ea12f5a916daa7f0",
+      "paper": "1809.01500",
+      "gold": "no",
+      "draft": "no",
+      "nominated": true,
+      "target": false,
+      "flags": {
+        "all_nominated": true,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "1d860d7f615b9ca404c504f9df4231a702f840ef",
+      "paper": "1808.06834",
+      "gold": "unknown",
+      "draft": "yes",
+      "nominated": false,
+      "target": true,
+      "flags": {
+        "all_nominated": false,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "6adde6bc3e27a32eac5daa57d30ab373f77690be",
+      "paper": "1903.04715",
+      "gold": "unknown",
+      "draft": "yes",
+      "nominated": true,
+      "target": true,
+      "flags": {
+        "all_nominated": true,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": true,
+        "blind_value_change": false,
+        "blind_disputed_all": true
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "21a96b328b43a568f9ba74cbc6d4689dbc4a3d7b",
+      "paper": "1611.00514",
+      "gold": "no",
+      "draft": "no",
+      "nominated": false,
+      "target": false,
+      "flags": {
+        "all_nominated": false,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": true
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "bee74e96f2445900e7220bc27795bfe23accd0a7",
+      "paper": "2001.05672",
+      "gold": "unknown",
+      "draft": "no",
+      "nominated": false,
+      "target": true,
+      "flags": {
+        "all_nominated": false,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "385dc96604e077611fbd877c7f39d3c17cd63bf2",
+      "paper": "1804.04225",
+      "gold": "yes",
+      "draft": "yes",
+      "nominated": true,
+      "target": false,
+      "flags": {
+        "all_nominated": true,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "4d844c9453203069363173243e409698782bac3f",
+      "paper": "1708.02267",
+      "gold": "yes",
+      "draft": "yes",
+      "nominated": false,
+      "target": false,
+      "flags": {
+        "all_nominated": false,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "e2cfaa2ec89b944bbc46e5edf7753b3018dbdc8f",
+      "paper": "2004.04435",
+      "gold": "unknown",
+      "draft": "no",
+      "nominated": false,
+      "target": true,
+      "flags": {
+        "all_nominated": false,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": true
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "013a8525dbf7a9e1e69acc1cff18bb7b8261cbad",
+      "paper": "1811.00266",
+      "gold": "yes",
+      "draft": "yes",
+      "nominated": false,
+      "target": false,
+      "flags": {
+        "all_nominated": false,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "38e2f07ba965b676a99be06e8872dade7c04722a",
+      "paper": "2001.10179",
+      "gold": "unknown",
+      "draft": "no",
+      "nominated": true,
+      "target": true,
+      "flags": {
+        "all_nominated": true,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "9257c578ee19a7d93e2fba866be7b0bf1142c393",
+      "paper": "1810.10254",
+      "gold": "yes",
+      "draft": "yes",
+      "nominated": false,
+      "target": false,
+      "flags": {
+        "all_nominated": false,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "fbe22e133fa919f06abd8afbed3395af51d2bfef",
+      "paper": "1907.00455",
+      "gold": "unknown",
+      "draft": "yes",
+      "nominated": true,
+      "target": true,
+      "flags": {
+        "all_nominated": true,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": true,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "390aa2d733bd73699899a37e65c0dee4668d2cd8",
+      "paper": "2002.08126",
+      "gold": "unknown",
+      "draft": "no",
+      "nominated": true,
+      "target": true,
+      "flags": {
+        "all_nominated": true,
+        "empty_citation": false,
+        "main_disputed": false,
+        "blind_disputed": true,
+        "blind_value_change": false,
+        "blind_disputed_all": true
+      },
+      "invalid_pair": false
+    },
+    {
+      "id": "b3ac67232c8c7d5a759ae025aee85e9c838584eb",
+      "paper": "1904.02815",
+      "gold": "no",
+      "draft": "no",
+      "nominated": true,
+      "target": false,
+      "flags": {
+        "all_nominated": true,
+        "empty_citation": true,
+        "main_disputed": false,
+        "blind_disputed": false,
+        "blind_value_change": false,
+        "blind_disputed_all": false
+      },
+      "invalid_pair": false
+    }
+  ],
+  "scores": {
+    "all_nominated": {
+      "flags": 7,
+      "captured": 4,
+      "on_answerable": 3,
+      "missed": 3
+    },
+    "empty_citation": {
+      "flags": 1,
+      "captured": 0,
+      "on_answerable": 1,
+      "missed": 7
+    },
+    "main_disputed": {
+      "flags": 0,
+      "captured": 0,
+      "on_answerable": 0,
+      "missed": 7
+    },
+    "blind_disputed": {
+      "flags": 2,
+      "captured": 2,
+      "on_answerable": 0,
+      "missed": 5
+    },
+    "blind_value_change": {
+      "flags": 1,
+      "captured": 1,
+      "on_answerable": 0,
+      "missed": 6
+    },
+    "blind_disputed_all": {
+      "flags": 4,
+      "captured": 3,
+      "on_answerable": 1,
+      "missed": 4
+    }
+  },
+  "nominated": 8,
+  "targets": 7,
+  "unnecessary_abstentions": 0,
+  "classes": {
+    "no": 4,
+    "unknown": 8,
+    "yes": 4
+  },
+  "calls": 48,
+  "with_usage": 48,
+  "known_tokens": 181540
+}

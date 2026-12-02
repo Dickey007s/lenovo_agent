@@ -1,0 +1,172 @@
+{
+  "meeting": "winchester-2002-11-12",
+  "version": "after",
+  "arms": {
+    "draft": {
+      "out": {
+        "content": {
+          "value": "attribute to Butler rather than Coyne",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "99cadb979f26b979693e4caa34a2c8539bd0ea955d8e7b60249a35bf74510f25",
+        "tokens": 434,
+        "elapsed_ms": 2030
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": true,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    },
+    "self": {
+      "out": {
+        "content": {
+          "value": "attribute to Butler rather than Coyne",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "patch": {
+        "content": {
+          "value": "attribute to Butler rather than Coyne",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "d4683b7255f48319e3bbb2cebd9c9760bfb4e57bb8f5086502a293167158f89b",
+        "tokens": 561,
+        "elapsed_ms": 1985
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": true,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    },
+    "serial": {
+      "out": {
+        "content": {
+          "value": "attribute to Butler rather than Coyne",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "patch": {
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "612738cd4dcc2436cf3da4dd708c18891276fe6a7423f56b6ee6cd1134f0ab5e",
+        "tokens": 430,
+        "elapsed_ms": 1518
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": true,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    },
+    "blind": {
+      "out": {
+        "content": {
+          "value": "attribute to Butler rather than Coyne",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": []
+        }
+      },
+      "patch": {
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": []
+        }
+      },
+      "call": {
+        "input_digest": "976d0f8cba39b1afd0082c110528d3dcd8ab6b3ebe5cb1c61cad73f953dcf0bb",
+        "tokens": 387,
+        "elapsed_ms": 1704
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": false,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    }
+  }
+}

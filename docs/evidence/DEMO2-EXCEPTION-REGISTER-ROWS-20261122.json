@@ -1,0 +1,1046 @@
+[
+  {
+    "meeting": "exhibit",
+    "variant": 1,
+    "arm": "full_history",
+    "calls": [
+      {
+        "stage": "draft",
+        "input_digest": "0d7db425ac83f06dcf0894dc78f1691f0df2fc9019ded032c9ee67c4b56b4ca1",
+        "tokens": 719,
+        "elapsed_ms": 2486
+      },
+      {
+        "stage": "critique",
+        "input_digest": "3d1049f20633c872003a12214a2d392d5a5884fcd250c870e909e0d03cb27a99",
+        "tokens": 1033,
+        "elapsed_ms": 3662
+      },
+      {
+        "stage": "revision",
+        "input_digest": "c55484c1018581386b87c7ce4fba63558bf1d6563b91a3b889eceb40c8ca9913",
+        "tokens": 1174,
+        "elapsed_ms": 2041
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "B3",
+          "status": "生效",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        },
+        {
+          "id": "H5",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        },
+        {
+          "id": "L6",
+          "status": "生效",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "P2",
+          "status": "待确认",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "Z7",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "M4",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": true,
+      "usable": true,
+      "missing": [],
+      "extra": [],
+      "revived": [],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "exhibit",
+    "variant": 1,
+    "arm": "serial",
+    "calls": [
+      {
+        "stage": "body",
+        "input_digest": "144e36d9edfad3e773c35f048597654d4851a59406c8e914ae28fd549b3141ea",
+        "tokens": 470,
+        "elapsed_ms": 1669
+      },
+      {
+        "stage": "annex",
+        "input_digest": "62d89279399b44ac1f99256ffede8680d955f45688b3a0beb447ccb50cb55315",
+        "tokens": 530,
+        "elapsed_ms": 1658
+      },
+      {
+        "stage": "merge",
+        "input_digest": "81d24750204d1927568f35e16d44a3c59e51cc38c0f57bffb67efdb92a55255d",
+        "tokens": 891,
+        "elapsed_ms": 2626
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "Z7",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "M4",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "L6",
+          "status": "生效",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "P2",
+          "status": "待确认",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "B3",
+          "status": "生效",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        },
+        {
+          "id": "H5",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": true,
+      "usable": true,
+      "missing": [],
+      "extra": [],
+      "revived": [],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "exhibit",
+    "variant": 1,
+    "arm": "isolated",
+    "calls": [
+      {
+        "stage": "body",
+        "input_digest": "144e36d9edfad3e773c35f048597654d4851a59406c8e914ae28fd549b3141ea",
+        "tokens": 470,
+        "elapsed_ms": 1643
+      },
+      {
+        "stage": "annex",
+        "input_digest": "4e2c8e4f1813399eb958c2f4df5ef9f60b440762a071fb755589f563f0830d64",
+        "tokens": 415,
+        "elapsed_ms": 1928
+      },
+      {
+        "stage": "merge",
+        "input_digest": "81d24750204d1927568f35e16d44a3c59e51cc38c0f57bffb67efdb92a55255d",
+        "tokens": 861,
+        "elapsed_ms": 2179
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "Z7",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "M4",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "L6",
+          "status": "生效",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "P2",
+          "status": "待确认",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "B3",
+          "status": "生效",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        },
+        {
+          "id": "H5",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": true,
+      "usable": true,
+      "missing": [],
+      "extra": [],
+      "revived": [],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "exhibit",
+    "variant": 2,
+    "arm": "serial",
+    "calls": [
+      {
+        "stage": "body",
+        "input_digest": "144e36d9edfad3e773c35f048597654d4851a59406c8e914ae28fd549b3141ea",
+        "tokens": 470,
+        "elapsed_ms": 1937
+      },
+      {
+        "stage": "annex",
+        "input_digest": "5293a16c73d11bc174f5d16ddfa157e6cac12f1cf5d6116d443165d083353997",
+        "tokens": 484,
+        "elapsed_ms": 2419
+      },
+      {
+        "stage": "merge",
+        "input_digest": "f68ad65207b874d3e55d5881786b76b5ddb6cb26e780a44aa034513ce44da3e3",
+        "tokens": 830,
+        "elapsed_ms": 1943
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "Z7",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "L6",
+          "status": "生效",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "P2",
+          "status": "待确认",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "H5",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": true,
+      "usable": true,
+      "missing": [],
+      "extra": [],
+      "revived": [],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "exhibit",
+    "variant": 2,
+    "arm": "isolated",
+    "calls": [
+      {
+        "stage": "body",
+        "input_digest": "144e36d9edfad3e773c35f048597654d4851a59406c8e914ae28fd549b3141ea",
+        "tokens": 522,
+        "elapsed_ms": 1916
+      },
+      {
+        "stage": "annex",
+        "input_digest": "1e7bcc522307e748a543f5bfb110660d94b461c71de5f49ff5cf4f4bc1b258fd",
+        "tokens": 438,
+        "elapsed_ms": 1555
+      },
+      {
+        "stage": "merge",
+        "input_digest": "f68ad65207b874d3e55d5881786b76b5ddb6cb26e780a44aa034513ce44da3e3",
+        "tokens": 857,
+        "elapsed_ms": 2050
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "Z7",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "M4",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "L6",
+          "status": "生效",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "P2",
+          "status": "待确认",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "H5",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": false,
+      "usable": false,
+      "missing": [],
+      "extra": [
+        "M4"
+      ],
+      "revived": [
+        "M4"
+      ],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "exhibit",
+    "variant": 2,
+    "arm": "full_history",
+    "calls": [
+      {
+        "stage": "draft",
+        "input_digest": "96f7f0811155c230d1b525e8d3274b77be386d3ca63d949505f10f5ed4240b4a",
+        "tokens": 743,
+        "elapsed_ms": 2420
+      },
+      {
+        "stage": "critique",
+        "input_digest": "a8e0e3ed1557b633efa31732e6c0a91f0e699e0f9ea110342dde58967b2ec0a1",
+        "tokens": 1035,
+        "elapsed_ms": 4221
+      },
+      {
+        "stage": "revision",
+        "input_digest": "f90c3a1a81511329e3bdfd20a3757a27fe089b28794fe336248c41ae8431f01f",
+        "tokens": 1230,
+        "elapsed_ms": 1811
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "H5",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        },
+        {
+          "id": "L6",
+          "status": "生效",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "P2",
+          "status": "待确认",
+          "refs": [
+            "D2",
+            "D0"
+          ]
+        },
+        {
+          "id": "Z7",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": true,
+      "usable": true,
+      "missing": [],
+      "extra": [],
+      "revived": [],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "proof",
+    "variant": 1,
+    "arm": "isolated",
+    "calls": [
+      {
+        "stage": "body",
+        "input_digest": "e93415b6bc46ecc1d10b818cd8f0e94d8997803e66db3d23e07e6b064f2b110b",
+        "tokens": 474,
+        "elapsed_ms": 1658
+      },
+      {
+        "stage": "annex",
+        "input_digest": "a7052373c59348c54d9aa2f7ff5dbf7a19f0d4dc6a349beeb42470542972df1f",
+        "tokens": 445,
+        "elapsed_ms": 1672
+      },
+      {
+        "stage": "merge",
+        "input_digest": "02fb6b1a4c898734460900b4317c4e3f1dc730e17ba086d9a15ad1ef183e7a24",
+        "tokens": 901,
+        "elapsed_ms": 2491
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "R8",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "F3",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "E6",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "Q2",
+          "status": "生效",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "Y1",
+          "status": "待确认",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "W4",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": true,
+      "usable": true,
+      "missing": [],
+      "extra": [],
+      "revived": [],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "proof",
+    "variant": 1,
+    "arm": "full_history",
+    "calls": [
+      {
+        "stage": "draft",
+        "input_digest": "6d78c11c0ee30ae5acb093197ae23430deb7c9cac0d7a37b50f978e961fc8e06",
+        "tokens": 731,
+        "elapsed_ms": 2363
+      },
+      {
+        "stage": "critique",
+        "input_digest": "1b3e7bf6938df50e906b8c13229ad7f167c47e909c5d404a11c61207d2135987",
+        "tokens": 966,
+        "elapsed_ms": 3139
+      },
+      {
+        "stage": "revision",
+        "input_digest": "2b76866477a55794c114424e95303b72bf04411e8d4c7eed91b2ec59e65cf87f",
+        "tokens": 1207,
+        "elapsed_ms": 2476
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "R8",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "F3",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "Q2",
+          "status": "生效",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "E6",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "W4",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        },
+        {
+          "id": "Y1",
+          "status": "待确认",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": true,
+      "usable": true,
+      "missing": [],
+      "extra": [],
+      "revived": [],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "proof",
+    "variant": 1,
+    "arm": "serial",
+    "calls": [
+      {
+        "stage": "body",
+        "input_digest": "e93415b6bc46ecc1d10b818cd8f0e94d8997803e66db3d23e07e6b064f2b110b",
+        "tokens": 474,
+        "elapsed_ms": 1697
+      },
+      {
+        "stage": "annex",
+        "input_digest": "c0db3721e2ef6da6b200bb4a52bc172e7a16eee2c440f86f29d4c95adfa5e14b",
+        "tokens": 560,
+        "elapsed_ms": 1532
+      },
+      {
+        "stage": "merge",
+        "input_digest": "02fb6b1a4c898734460900b4317c4e3f1dc730e17ba086d9a15ad1ef183e7a24",
+        "tokens": 929,
+        "elapsed_ms": 2407
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "R8",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "F3",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "E6",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "I7",
+          "status": "待确认",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "Q2",
+          "status": "生效",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "Y1",
+          "status": "待确认",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "W4",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": false,
+      "usable": false,
+      "missing": [],
+      "extra": [
+        "I7"
+      ],
+      "revived": [],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "proof",
+    "variant": 2,
+    "arm": "full_history",
+    "calls": [
+      {
+        "stage": "draft",
+        "input_digest": "ea4d0245dfe9a64a1ed65f979627a90c5839da8cd8de426ec6e2d9be0ed4177c",
+        "tokens": 657,
+        "elapsed_ms": 2951
+      },
+      {
+        "stage": "critique",
+        "input_digest": "d19da490721f4cffb8f6910339e59f41f748066799a5f208e7630835f55b1aad",
+        "tokens": 1031,
+        "elapsed_ms": 4198
+      },
+      {
+        "stage": "revision",
+        "input_digest": "41b0874bd4e1f4f930c8c5b96d6e6a86849793b68f9dddd9640c332800973852",
+        "tokens": 1235,
+        "elapsed_ms": 2316
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "W4",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        },
+        {
+          "id": "R8",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "F3",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "Y1",
+          "status": "待确认",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "E6",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": false,
+      "usable": false,
+      "missing": [],
+      "extra": [
+        "F3"
+      ],
+      "revived": [
+        "F3"
+      ],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "proof",
+    "variant": 2,
+    "arm": "serial",
+    "calls": [
+      {
+        "stage": "body",
+        "input_digest": "e93415b6bc46ecc1d10b818cd8f0e94d8997803e66db3d23e07e6b064f2b110b",
+        "tokens": 474,
+        "elapsed_ms": 1642
+      },
+      {
+        "stage": "annex",
+        "input_digest": "d64d99dda079e6036f84fe4c6b8fe48f1470607d75db25e2b4bfb0c09604f929",
+        "tokens": 582,
+        "elapsed_ms": 1611
+      },
+      {
+        "stage": "merge",
+        "input_digest": "8866b8f8ccd9aa8af45e8446ac390e596b8c0d717d954ce55166fb787a596f81",
+        "tokens": 951,
+        "elapsed_ms": 2484
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "R8",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "F3",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "E6",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "I7",
+          "status": "待确认",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "Q2",
+          "status": "生效",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "Y1",
+          "status": "待确认",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "W4",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": false,
+      "usable": false,
+      "missing": [],
+      "extra": [
+        "F3",
+        "I7",
+        "Q2"
+      ],
+      "revived": [
+        "F3",
+        "Q2"
+      ],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  },
+  {
+    "meeting": "proof",
+    "variant": 2,
+    "arm": "isolated",
+    "calls": [
+      {
+        "stage": "body",
+        "input_digest": "e93415b6bc46ecc1d10b818cd8f0e94d8997803e66db3d23e07e6b064f2b110b",
+        "tokens": 429,
+        "elapsed_ms": 2064
+      },
+      {
+        "stage": "annex",
+        "input_digest": "1560a52f7273e700a38a50c054ff1ce36798b596223ebb7438d2fbf1e59fa5cf",
+        "tokens": 468,
+        "elapsed_ms": 1687
+      },
+      {
+        "stage": "merge",
+        "input_digest": "2c19c9be0b1b8093caa919ddeafa36b10d313c74e51462efe33a77d64efc419c",
+        "tokens": 988,
+        "elapsed_ms": 2597
+      }
+    ],
+    "output": {
+      "rows": [
+        {
+          "id": "R8",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "F3",
+          "status": "生效",
+          "refs": [
+            "D3",
+            "D0"
+          ]
+        },
+        {
+          "id": "E6",
+          "status": "生效",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "I7",
+          "status": "待确认",
+          "refs": [
+            "D8",
+            "D0"
+          ]
+        },
+        {
+          "id": "Q2",
+          "status": "待确认",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "Y1",
+          "status": "待确认",
+          "refs": [
+            "D4",
+            "D0"
+          ]
+        },
+        {
+          "id": "W4",
+          "status": "待确认",
+          "refs": [
+            "D1",
+            "D0"
+          ]
+        }
+      ]
+    },
+    "score": {
+      "readable": true,
+      "semantic": false,
+      "usable": false,
+      "missing": [],
+      "extra": [
+        "F3",
+        "I7",
+        "Q2"
+      ],
+      "revived": [
+        "F3",
+        "Q2"
+      ],
+      "wrong_status": [],
+      "wrong_evidence": []
+    }
+  }
+]

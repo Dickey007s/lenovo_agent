@@ -1,0 +1,111 @@
+{
+  "totals": {
+    "CC": {
+      "passed": 4,
+      "calls": 4,
+      "tokens": 5031,
+      "rescued": 0,
+      "spoiled": 0,
+      "critical": 0,
+      "ungradable": 0
+    },
+    "NC": {
+      "passed": 4,
+      "calls": 8,
+      "tokens": 7891,
+      "rescued": 0,
+      "spoiled": 0,
+      "critical": 0,
+      "ungradable": 0
+    },
+    "CN": {
+      "passed": 4,
+      "calls": 8,
+      "tokens": 8079,
+      "rescued": 0,
+      "spoiled": 0,
+      "critical": 0,
+      "ungradable": 0
+    },
+    "NN": {
+      "passed": 4,
+      "calls": 12,
+      "tokens": 10945,
+      "rescued": 0,
+      "spoiled": 0,
+      "critical": 0,
+      "ungradable": 0
+    },
+    "serial": {
+      "passed": 4,
+      "calls": 12,
+      "tokens": 11049,
+      "rescued": 0,
+      "spoiled": 0,
+      "critical": 0,
+      "ungradable": 0
+    },
+    "self": {
+      "passed": 4,
+      "calls": 12,
+      "tokens": 16277,
+      "rescued": 0,
+      "spoiled": 0,
+      "critical": 0,
+      "ungradable": 0
+    },
+    "transition": {
+      "passed": 4,
+      "calls": 6,
+      "tokens": 6544,
+      "rescued": 0,
+      "spoiled": 0,
+      "critical": 0,
+      "ungradable": 0
+    }
+  },
+  "tasks": {
+    "release_change": {
+      "chosen": "CN",
+      "source_rows": 55,
+      "witness": [
+        "09:141",
+        "10:8"
+      ],
+      "required_groups_found": 2,
+      "required_groups": 2
+    },
+    "release_lookup": {
+      "chosen": "CC",
+      "source_rows": 55,
+      "witness": [],
+      "required_groups_found": 0,
+      "required_groups": 2
+    },
+    "sprint_change": {
+      "chosen": "CN",
+      "source_rows": 54,
+      "witness": [
+        "10:113",
+        "10:83"
+      ],
+      "required_groups_found": 2,
+      "required_groups": 2
+    },
+    "sprint_lookup": {
+      "chosen": "CC",
+      "source_rows": 54,
+      "witness": [],
+      "required_groups_found": 0,
+      "required_groups": 2
+    }
+  },
+  "actual_calls": 40,
+  "actual_tokens": 45714,
+  "source_hashes": {
+    "2024-09": "0be9b041bab9ee2641e5f4ab226273708ded460394a79d8ff6be8ea4c7214c28",
+    "2024-10": "3d0e6867f1c32d6c9f025e4caa5a1068032c8ed9f9bbbdbb6251665a50cd3cb5"
+  },
+  "model": "deepseek-v4-pro",
+  "scope": "shadow proposal, not calibrated deployment; whole selected meeting dates; researcher annotated; one draw each, no retry"
+}

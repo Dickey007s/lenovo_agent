@@ -1,0 +1,24 @@
+{
+  "route": "local",
+  "reason": "no_trigger",
+  "draft": {
+    "content": {
+      "value": "replace McCormack with Mitofsky",
+      "refs": [
+        "M"
+      ]
+    },
+    "entry": {
+      "value": "adoption documented",
+      "refs": [
+        "V"
+      ]
+    }
+  },
+  "call": {
+    "input_digest": "b8b4a8cd73e1668021395719eb8895c3950a6292efa42111f150a8c2a7799e95",
+    "tokens": 418,
+    "elapsed_ms": 1799
+  },
+  "at": "2026-11-22T04:59:20.564285+00:00"
+}

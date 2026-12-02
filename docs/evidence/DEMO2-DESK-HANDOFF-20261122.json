@@ -1,0 +1,307 @@
+{
+  "primary": {
+    "main": {
+      "value_complete": 4,
+      "passed": 0,
+      "false_clearance": 0,
+      "calls": 12,
+      "tokens": 16972
+    },
+    "serial": {
+      "value_complete": 4,
+      "passed": 0,
+      "false_clearance": 0,
+      "calls": 12,
+      "tokens": 11573
+    },
+    "isolated": {
+      "value_complete": 4,
+      "passed": 0,
+      "false_clearance": 0,
+      "calls": 12,
+      "tokens": 11328
+    },
+    "cards": {
+      "value_complete": 4,
+      "passed": 0,
+      "false_clearance": 0,
+      "calls": 4,
+      "tokens": 5421
+    }
+  },
+  "specificity": {
+    "main": [
+      {
+        "date": "20220727",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20220727",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20230726",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20230726",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20240731",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20240731",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20250730",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20250730",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      }
+    ],
+    "serial": [
+      {
+        "date": "20220727",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20220727",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20230726",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20230726",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20240731",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20240731",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20250730",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20250730",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      }
+    ],
+    "isolated": [
+      {
+        "date": "20220727",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20220727",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20230726",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20230726",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20240731",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20240731",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20250730",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20250730",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      }
+    ],
+    "cards": [
+      {
+        "date": "20220727",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20220727",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20230726",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20230726",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20240731",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20240731",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20250730",
+        "type": "gse",
+        "expected": "necessarily_within",
+        "actual": "undetermined"
+      },
+      {
+        "date": "20250730",
+        "type": "mmf",
+        "expected": "undetermined",
+        "actual": "undetermined"
+      }
+    ]
+  },
+  "witnesses": {
+    "20220727": {
+      "gse": {
+        "group_total": 125750000000,
+        "attained": [
+          1153669725,
+          125750000000
+        ]
+      },
+      "mmf": {
+        "group_total": 2060033000000,
+        "attained": [
+          18899385322,
+          2060033000000
+        ]
+      }
+    },
+    "20230726": {
+      "gse": {
+        "group_total": 65925000000,
+        "attained": [
+          646323530,
+          65925000000
+        ]
+      },
+      "mmf": {
+        "group_total": 1669858000000,
+        "attained": [
+          16371156863,
+          1669858000000
+        ]
+      }
+    },
+    "20240731": {
+      "gse": {
+        "group_total": 25658000000,
+        "attained": [
+          394738462,
+          25658000000
+        ]
+      },
+      "mmf": {
+        "group_total": 323227000000,
+        "attained": [
+          4972723077,
+          323227000000
+        ]
+      }
+    },
+    "20250730": {
+      "gse": {
+        "group_total": 34335000000,
+        "attained": [
+          673235295,
+          34335000000
+        ]
+      },
+      "mmf": {
+        "group_total": 180110000000,
+        "attained": [
+          3531568628,
+          180110000000
+        ]
+      }
+    }
+  },
+  "label_counts": {
+    "necessarily_within": 4,
+    "undetermined": 4
+  },
+  "actual_requests": 72,
+  "responses_with_usage": 72,
+  "known_tokens": 81138
+}

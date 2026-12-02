@@ -1,0 +1,344 @@
+{
+  "word_sha256": "0934dbd17b7816b054ad090bee19f679de5edd7a66ed22909fe61604bbe50c4d",
+  "pdf_sha256": "54fe41415ae133ab73b168b9407cdaaddc98101e90daa6acd731b51d8d4497fd",
+  "sections": {
+    "场景需求说明书": [
+      9,
+      18,
+      25
+    ],
+    "用户流程图": [
+      12,
+      21,
+      28
+    ],
+    "交互原型图": [
+      13,
+      22,
+      29
+    ],
+    "技术实现路径": [
+      16,
+      23,
+      32
+    ],
+    "创新点与亮点": [
+      17,
+      24,
+      33
+    ],
+    "用户体验指标": [
+      17,
+      25,
+      33
+    ]
+  },
+  "figures": [
+    {
+      "number": 1,
+      "title": "总体框架：一个入口，三类协作",
+      "asset": "f01_overview",
+      "image_page": 5,
+      "caption_page": 5,
+      "original_sha256": "c5fc0128081a38bbf9e82272afaeb5adaeebe1b0aacc25a850a885914e157a4a",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 18.4099
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0664,
+        "next_error": 18.3913
+      }
+    },
+    {
+      "number": 2,
+      "title": "技术架构：模型提议，服务端决定",
+      "asset": "f02_arch",
+      "image_page": 8,
+      "caption_page": 8,
+      "original_sha256": "6409dab5b991806ce25a315baaf0bf8460a7ade748019beb4c7aab0e11cd3436",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 16.7057
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0798,
+        "next_error": 16.6903
+      }
+    },
+    {
+      "number": 3,
+      "title": "Demo 1 用户流程：有依据才往下做",
+      "asset": "f03_demo1_flow",
+      "image_page": 12,
+      "caption_page": 12,
+      "original_sha256": "dc0547ff91e58e0ad3cb9b83a810b64de76c2eed49b42e1bd9ad083858cdb9e2",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 13.877
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0644,
+        "next_error": 13.8647
+      }
+    },
+    {
+      "number": 4,
+      "title": "统一入口：一个输入框承接三类协作",
+      "asset": "p_b1_entry",
+      "image_page": 13,
+      "caption_page": 13,
+      "original_sha256": "bcea876d95764812de085c3e16b61bb3310a23e6fa2681c03f572b4e3cdf080d",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 8.9749
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.6551,
+        "next_error": 9.2688
+      }
+    },
+    {
+      "number": 5,
+      "title": "Demo 1 任务详情：流程走到哪、此刻谁处理",
+      "asset": "p_b2_stop",
+      "image_page": 14,
+      "caption_page": 14,
+      "original_sha256": "8f2651d706f9f9560f3a6aa11e62773c326ed15250af715fb7dc24b5a63165e6",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 7.9084
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.629,
+        "next_error": 8.2624
+      }
+    },
+    {
+      "number": 6,
+      "title": "Demo 1 问题审查页：先看事实，再看影响，最后决定",
+      "asset": "p_b3_review",
+      "image_page": 15,
+      "caption_page": 15,
+      "original_sha256": "6c2f093cfe7c299fe0f8d9738de59cf2f15aa90d780ff7fb69a11a8ffcc51d0a",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 11.3392
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0709,
+        "next_error": 11.3474
+      }
+    },
+    {
+      "number": 7,
+      "title": "Demo 1 决断区：先形成自己的判断，再对照建议",
+      "asset": "p_b3_decide",
+      "image_page": 15,
+      "caption_page": 15,
+      "original_sha256": "415464c86f5eb6425f48f130cf5736c1ae62aa9c6f37ebdab604563c23b6a2af",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 11.3392
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0677,
+        "next_error": 11.346
+      }
+    },
+    {
+      "number": 8,
+      "title": "Demo 1 技术路径：上下文收束 + Agent 循环 + 服务端校验",
+      "asset": "f04_demo1_tech",
+      "image_page": 16,
+      "caption_page": 16,
+      "original_sha256": "ca44e2974448533b636dfea412380ccdebb1ed3f3d88087069525ee27c84a542",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 21.1156
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0812,
+        "next_error": 21.1006
+      }
+    },
+    {
+      "number": 9,
+      "title": "Demo 2 用户流程：从会议纪要到并行交付",
+      "asset": "f05_demo2_flow",
+      "image_page": 21,
+      "caption_page": 21,
+      "original_sha256": "211dcce269e5dca9d89b3134dffb441182b64f12b4a5dfee7d447630f157d446",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 13.877
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0527,
+        "next_error": 13.8653
+      }
+    },
+    {
+      "number": 10,
+      "title": "Demo 2 纪要拆待办：拆完先给人看",
+      "asset": "p_b4_todos",
+      "image_page": 22,
+      "caption_page": 22,
+      "original_sha256": "0e5c7ea1c3e907d248ea2414ddec6a8f270c61e5b40125679aacc6c484765126",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 8.4302
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.5744,
+        "next_error": 8.7801
+      }
+    },
+    {
+      "number": 11,
+      "title": "Demo 2 工作流树：一波波并行，状态一眼可见",
+      "asset": "p_b5_tree",
+      "image_page": 23,
+      "caption_page": 23,
+      "original_sha256": "8046c0b2ffd6168fcd265f85eb1b971fd695f84f3c2a06377cc88105fd448943",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 7.9084
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0499,
+        "next_error": 7.9149
+      }
+    },
+    {
+      "number": 12,
+      "title": "Demo 2 技术路径：委派判定与分波执行",
+      "asset": "f06_demo2_tech",
+      "image_page": 23,
+      "caption_page": 23,
+      "original_sha256": "d8d82abf4a9495137bd69ec33ef9984348224dc5ce8708f609f3735862ce5790",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 14.4909
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.066,
+        "next_error": 14.4774
+      }
+    },
+    {
+      "number": 13,
+      "title": "Demo 3 用户流程：每个动作先判定，再决定谁来做",
+      "asset": "f07_demo3_flow",
+      "image_page": 28,
+      "caption_page": 28,
+      "original_sha256": "27e62fa2cd025187cc8ed71c46eacf5a6c1c4bbc3ef2559b4b427587033a90b8",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 21.7703
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.1014,
+        "next_error": 21.7502
+      }
+    },
+    {
+      "number": 14,
+      "title": "Demo 3 事项入口：五个等级各一个真实案例",
+      "asset": "p_b6_entry",
+      "image_page": 30,
+      "caption_page": 30,
+      "original_sha256": "bdd6c5b452311ca303f3484cc4a761a3227133de7532a407dd782e276e4a979c",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 8.421
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.6,
+        "next_error": 8.7357
+      }
+    },
+    {
+      "number": 15,
+      "title": "Demo 3 Risk Lens：判定过程摊开给人看",
+      "asset": "p_b6_lens",
+      "image_page": 30,
+      "caption_page": 30,
+      "original_sha256": "172498bc48af29c4cd0a9fca56ffd06c17b89e01fafb7d4f4248f2a3e8cc18d0",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 9.5294
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0588,
+        "next_error": 9.5349
+      }
+    },
+    {
+      "number": 16,
+      "title": "Demo 3 澄清后重判：“交给王工”从 L4 降到 L3",
+      "asset": "p_b8_c06",
+      "image_page": 31,
+      "caption_page": 31,
+      "original_sha256": "bc75f261020f9698c349a697405462d2a42ea93515ef0970acb9f542b9e0e3c6",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 14.4909
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.7481,
+        "next_error": 14.6022
+      }
+    },
+    {
+      "number": 17,
+      "title": "Demo 3 移动端：手机上保留做决定所需的信息",
+      "asset": "p_b7_mobile",
+      "image_page": 31,
+      "caption_page": 32,
+      "original_sha256": "23ae947920b11fc8e79bedcbfbdee743f417b8931218dd6f2d3b594b4c8a9b97",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 20.0031
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.0859,
+        "next_error": 19.9907
+      }
+    },
+    {
+      "number": 18,
+      "title": "Demo 3 技术路径：五因子判定引擎",
+      "asset": "f08_demo3_tech",
+      "image_page": 32,
+      "caption_page": 32,
+      "original_sha256": "3509c4a6c468b96a9071f31fa092974938096f8c0ef15d014b502e479c2d8514",
+      "word_bytes_identical": true,
+      "word_match": {
+        "mean_byte_error": 0.0,
+        "next_error": 14.8326
+      },
+      "pdf_match": {
+        "mean_byte_error": 0.7245,
+        "next_error": 15.0541
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "material": "docs/设计方案/用户验收/三场景竞品同题-v1/受试材料.md",
+  "sha256": "45adb171de718c468af66219dab647d8084ca8df7478260469509d1f71b0fe02",
+  "file_count": 97,
+  "named_file_matches": [
+    [
+      "青枫画册清单",
+      []
+    ],
+    [
+      "海棠展签说明",
+      []
+    ]
+  ],
+  "mode": "one operator, actual UI and API, no participant, no Teams tenant, no business delivery score"
+}

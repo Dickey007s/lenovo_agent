@@ -1,0 +1,5406 @@
+{
+  "scope": "selected local OOXML bodies, slides, note parts and their embedded raster pictures; not meeting attribution",
+  "documents": {
+    "docs/final-reference/0716-v2.pptx": {
+      "sha256": "a768efa7412f35fd65fcfde61da4da616066999e157dec64ae3dd79f6c5e0b8b",
+      "units": [
+        {
+          "location": "slide-1",
+          "text_chars": 72,
+          "text_hits": {},
+          "images": [
+            "67fcbd02386d8abc3099dff995be417e82aa079b6d8c3fcb40bcfd05ca6d8fa5",
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "notes-1",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "slide-2",
+          "text_chars": 67,
+          "text_hits": {},
+          "images": [
+            "66f2324cb979c31aeae39d59c7a9261cdf22109612ad7d2010aaea04b71569c4",
+            "f7028756cec7d8b8db7c6ab7278b2445162b4ffadf49a27cb18813eef67ad5d8",
+            "ab7b8dcab995b8fb49f70c9135ca778eecabd4857cffb23489f8c6d1163ca1a3"
+          ]
+        },
+        {
+          "location": "notes-2",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "slide-3",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "7795e84f193c13ca4f5150c488017f15002b071e9687050ecaf9cec6670b46e1"
+          ]
+        },
+        {
+          "location": "slide-4",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "3a6815d35eb277e28e8eab3c81cd65cf7241801dd8aeb7d781293cb5eb3a54dc"
+          ]
+        },
+        {
+          "location": "slide-5",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "84425fe057df5a2143517fff6ca2b9c76e53f47b3e7565cd91cae5996968a7bc"
+          ]
+        },
+        {
+          "location": "slide-6",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "34f7cb11f5174a3c7f90444c4b9e2e1a64b80d96293d49805cd5d93163beb2c8"
+          ]
+        },
+        {
+          "location": "slide-7",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "17ab704fc4301ec87ccdda776ea22612114ef4e171c4f922d062c0bc40536804"
+          ]
+        },
+        {
+          "location": "slide-8",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "a146b28dcf095f7b28621c435e93080eefe432dbf7c8ab423d84c8893e3bdf3d"
+          ]
+        },
+        {
+          "location": "slide-9",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "0afc66ccc591fa99ce208d522a531fd7715c13f9849dc32b8e5f9c163ec2a1a3"
+          ]
+        },
+        {
+          "location": "slide-10",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "8f51a382bc5b9b31ea77909c468b68889fc4fd5c7c513288008047113769b958"
+          ]
+        },
+        {
+          "location": "slide-11",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "fb8c6c43fcae6b15808e3939ba1b070dd2818f110bd8880f0c532f736de1cf0f"
+          ]
+        },
+        {
+          "location": "slide-12",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "2a161b95d9b9a48c9d04b5387c82b96a33745d4cf456171a1eb1244c7d255892"
+          ]
+        },
+        {
+          "location": "slide-13",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "74562d9ca7e90233f3412c757ca944502408a1a5bd18f59f86ff7c628b7ca35f"
+          ]
+        },
+        {
+          "location": "slide-14",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "f2dd19ccab983309c080bf81cfc22e64e99f6b001e4d5371cde3d962a2e2a513"
+          ]
+        },
+        {
+          "location": "slide-15",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "7d8c9a102da478da4bbaf56379803e2216dd0d90aeecb1ea0697d92d8c42b2b5"
+          ]
+        },
+        {
+          "location": "slide-16",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "bf7c75ff0e6c14aa353de193484c986feedf52edad5e88bf5b71cb9cbb037fe5"
+          ]
+        },
+        {
+          "location": "slide-17",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "60ea0ce114673ffa9d55187e262bfd55330f66c92ef5b578bc531ac73daa72fb"
+          ]
+        },
+        {
+          "location": "slide-18",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "ae1c2e35b96de7ab8e06c307ff73c1f1d68040b4bb35c47a07e5f4c7ef80dc82"
+          ]
+        },
+        {
+          "location": "slide-19",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "a7ff01db9e062a0d0a2f19cb08f3d607fde3c638d9989c43027c8c3c6e511491"
+          ]
+        },
+        {
+          "location": "slide-20",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "0dc5e416d418fd1320728470d96d878c4e93c91ef00d4a75f3a55222954b987a"
+          ]
+        },
+        {
+          "location": "slide-21",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "73b8c5b9551d8a9303bf04de53c49131f983fee460e51100e9414ec058a017fc"
+          ]
+        },
+        {
+          "location": "slide-22",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "fb9d71453cfd91ad997934dba245f3e9021a6bcec328cf0e13aae341f5dca130"
+          ]
+        },
+        {
+          "location": "slide-23",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "557c836fb919045dff15bbf112d407e9209c2bcfa2e013b3230794f5258253eb"
+          ]
+        },
+        {
+          "location": "slide-24",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "d2d64367e0a0c654bceb58633c9e947152372dfe5a5e5fe66f397d759a04091f"
+          ]
+        },
+        {
+          "location": "slide-25",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "5354a1bb4b3dbabe25da792a90a88844832b0bdd86f4dd6fb64e4f73070f64f1"
+          ]
+        },
+        {
+          "location": "slide-26",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "4e3cf4ec99b836fa678401623fefa11ed043ddd866bd6be0d33f2e073c836140"
+          ]
+        },
+        {
+          "location": "slide-27",
+          "text_chars": 67,
+          "text_hits": {},
+          "images": [
+            "66f2324cb979c31aeae39d59c7a9261cdf22109612ad7d2010aaea04b71569c4",
+            "f7028756cec7d8b8db7c6ab7278b2445162b4ffadf49a27cb18813eef67ad5d8",
+            "ab7b8dcab995b8fb49f70c9135ca778eecabd4857cffb23489f8c6d1163ca1a3"
+          ]
+        },
+        {
+          "location": "notes-27",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "slide-28",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "fff11b713a9d896e1cb51c09065b16b9f548032ef44771411d8ca011494b00a7",
+            "fff11b713a9d896e1cb51c09065b16b9f548032ef44771411d8ca011494b00a7",
+            "223252899e4a80d879b90ad75707003f188ec7626ae9a7193c955dbda325fef7",
+            "fff11b713a9d896e1cb51c09065b16b9f548032ef44771411d8ca011494b00a7",
+            "fff11b713a9d896e1cb51c09065b16b9f548032ef44771411d8ca011494b00a7",
+            "fff11b713a9d896e1cb51c09065b16b9f548032ef44771411d8ca011494b00a7"
+          ]
+        },
+        {
+          "location": "slide-29",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "a534d32d9a92da2801f6bd03559f652fa9a4214befa3046ae5d4d69571dc47d2",
+            "a534d32d9a92da2801f6bd03559f652fa9a4214befa3046ae5d4d69571dc47d2",
+            "a534d32d9a92da2801f6bd03559f652fa9a4214befa3046ae5d4d69571dc47d2"
+          ]
+        },
+        {
+          "location": "slide-30",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "fb65d5a846d7043c53eefa895c4ac37b467d7a386a8e342b5b12ed33d7f38b09"
+          ]
+        },
+        {
+          "location": "slide-31",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "374327e386142a89d465006bc8c594b9fa756c1e15d55cb5505050efead097fc",
+            "7c4cc1453702dc11b4be2940b880d52e67ce0a895eccbd671282697f57aaeb79"
+          ]
+        },
+        {
+          "location": "slide-32",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "09cd1c892330936310b994d8ca35f412e3de7f0feac1bfae6fcd5cd62ee194c5"
+          ]
+        },
+        {
+          "location": "slide-33",
+          "text_chars": 15,
+          "text_hits": {},
+          "images": [
+            "bd437d6c0ef73318b7e6aa88864cf36aa1bf61d048420490c9a363629633613c",
+            "bd437d6c0ef73318b7e6aa88864cf36aa1bf61d048420490c9a363629633613c",
+            "78bf2d97390483e18e5048f32737fda94dfdaaf5f5834d4dcf65ab6e56893892",
+            "9aa21a0c58a3b6e894c7ce5d3d69f7d8dfd7090a814fab6ce7ca76047ba5f17c"
+          ]
+        },
+        {
+          "location": "slide-34",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "b41741683da9fd71fe1a8a3dc58d5995c198c533777a903ccd3c64c773e3ba44"
+          ]
+        },
+        {
+          "location": "slide-35",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": [
+            "8505c5592d4e66ff0ccd0075aea9ac024b7516b459c71917c719ab55448513a6",
+            "d70dd0f447378e83d97423250d44654fd50f966a0362f866cecc5d534fa3b3fd",
+            "4c2b84c078b519149b9d69746f932b8bde5a45d618fd45c990f0255c6ef3e874",
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7",
+            "8505c5592d4e66ff0ccd0075aea9ac024b7516b459c71917c719ab55448513a6"
+          ]
+        },
+        {
+          "location": "slide-36",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": [
+            "aa522d098a5374e634dc635eb4c749e2d4caf5f98c7b6b1413ca10ea797ca1dc",
+            "be25c6862e14c003b82461af38fed5daa0bc3c75d5be27d58f0d445fb2c807bf",
+            "8e4774e0b60a3067001760b3ab52ce815f6f5f0c1e01437288ff01130cb843b8",
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        }
+      ]
+    },
+    "docs/presentations/copilot-unified-20261026/sources/人机共驾手册汇报.pptx": {
+      "sha256": "7c42d6344140369c039df98121e09138f7499966337484369f5e8f6dd0b6d774",
+      "units": [
+        {
+          "location": "slide-1",
+          "text_chars": 105,
+          "text_hits": {},
+          "images": [
+            "67fcbd02386d8abc3099dff995be417e82aa079b6d8c3fcb40bcfd05ca6d8fa5",
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-2",
+          "text_chars": 252,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-3",
+          "text_chars": 390,
+          "text_hits": {
+            "eight-questions": "方法|用8个问题描述一个动作把一个动作问清楚,再决定边界1动作和对象做什么,作用于谁预览显示完整对象,不只写“已处理"
+          },
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-4",
+          "text_chars": 301,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-5",
+          "text_chars": 378,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-6",
+          "text_chars": 454,
+          "text_hits": {
+            "sixteen-rules": "规则|16条可复用设计规则16条规则里,这4条最容易改变界面设计任务开始与内容准备R01R02R03R04R05核对、确认与执"
+          },
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        }
+      ]
+    },
+    "docs/presentations/copilot-unified-20261026/sources/案例库汇报.pptx": {
+      "sha256": "9682f877ffddde7711969e6e747fabc5269ed050c83cd5246e9b96aa7341a47d",
+      "units": [
+        {
+          "location": "slide-1",
+          "text_chars": 88,
+          "text_hits": {},
+          "images": [
+            "67fcbd02386d8abc3099dff995be417e82aa079b6d8c3fcb40bcfd05ca6d8fa5",
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-2",
+          "text_chars": 307,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-3",
+          "text_chars": 434,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-4",
+          "text_chars": 334,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-5",
+          "text_chars": 323,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-6",
+          "text_chars": 402,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-7",
+          "text_chars": 333,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        },
+        {
+          "location": "slide-8",
+          "text_chars": 267,
+          "text_hits": {},
+          "images": [
+            "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7"
+          ]
+        }
+      ]
+    },
+    "docs/设计方案/个人办公及移动办公场景交互设计方案_v2.0.docx": {
+      "sha256": "0934dbd17b7816b054ad090bee19f679de5edd7a66ed22909fe61604bbe50c4d",
+      "units": [
+        {
+          "location": "paragraph-1",
+          "text_chars": 41,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-2",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-3",
+          "text_chars": 29,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-4",
+          "text_chars": 20,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-5",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-6",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-7",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-8",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-9",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-10",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-11",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-12",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-13",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-14",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-16",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-17",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-18",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-19",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-20",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-21",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-22",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-23",
+          "text_chars": 20,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-24",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-25",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-26",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-27",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-28",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-29",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-30",
+          "text_chars": 20,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-31",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-32",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-33",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-34",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-35",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-36",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-37",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-38",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-39",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-40",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-41",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-42",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-43",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-44",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-45",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-46",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-47",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-48",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-49",
+          "text_chars": 18,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-51",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-52",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-53",
+          "text_chars": 199,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-54",
+          "text_chars": 113,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-55",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-56",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-57",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-58",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-59",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-60",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-61",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-62",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-63",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-64",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-65",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-66",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-67",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-68",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-69",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-70",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-71",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-72",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-73",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-74",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-75",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-76",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-77",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-78",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-79",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-80",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-81",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-82",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-83",
+          "text_chars": 116,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-84",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-85",
+          "text_chars": 107,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-86",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "c5fc0128081a38bbf9e82272afaeb5adaeebe1b0aacc25a850a885914e157a4a"
+          ]
+        },
+        {
+          "location": "paragraph-87",
+          "text_chars": 18,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-88",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-89",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-90",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-91",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-92",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-93",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-94",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-95",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-96",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-97",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-98",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-99",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-100",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-101",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-102",
+          "text_chars": 21,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-103",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-104",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-105",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-106",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-107",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-108",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-109",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-110",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-111",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-112",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-113",
+          "text_chars": 25,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-114",
+          "text_chars": 22,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-115",
+          "text_chars": 22,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-116",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-117",
+          "text_chars": 54,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-118",
+          "text_chars": 63,
+          "text_hits": {
+            "eight-questions": "描述动作:用8个问题描述一个动作,即动作和对象、数据流向、状态变化、影响范围、恢复能力、意图和证据、权限和制度、使用环境"
+          },
+          "images": []
+        },
+        {
+          "location": "paragraph-119",
+          "text_chars": 62,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-120",
+          "text_chars": 86,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-121",
+          "text_chars": 75,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-122",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-123",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-124",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-125",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-126",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-127",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-128",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-129",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-130",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-131",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-132",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-133",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-134",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-135",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-136",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-137",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-138",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-139",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-140",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-141",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-142",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-143",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-144",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-145",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-146",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-147",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-148",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-149",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-150",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-151",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-152",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-153",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-154",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-155",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-156",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-157",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-158",
+          "text_chars": 20,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-159",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-160",
+          "text_chars": 18,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-161",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-162",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-163",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-164",
+          "text_chars": 24,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-165",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-166",
+          "text_chars": 113,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-167",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "6409dab5b991806ce25a315baaf0bf8460a7ade748019beb4c7aab0e11cd3436"
+          ]
+        },
+        {
+          "location": "paragraph-168",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-169",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-170",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-171",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-172",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-173",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-174",
+          "text_chars": 42,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-175",
+          "text_chars": 40,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-176",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-177",
+          "text_chars": 28,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-178",
+          "text_chars": 44,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-179",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-180",
+          "text_chars": 23,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-181",
+          "text_chars": 42,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-182",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-183",
+          "text_chars": 31,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-184",
+          "text_chars": 41,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-185",
+          "text_chars": 115,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-186",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-187",
+          "text_chars": 49,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-188",
+          "text_chars": 89,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-189",
+          "text_chars": 43,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-190",
+          "text_chars": 98,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-191",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-192",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-193",
+          "text_chars": 60,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-194",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-195",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-196",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-197",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-198",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-199",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-200",
+          "text_chars": 24,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-201",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-202",
+          "text_chars": 34,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-203",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-204",
+          "text_chars": 43,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-205",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-206",
+          "text_chars": 31,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-207",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-208",
+          "text_chars": 263,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-209",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-210",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-211",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-212",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-213",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-214",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-215",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-216",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-217",
+          "text_chars": 35,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-218",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-219",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-220",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-221",
+          "text_chars": 31,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-222",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-223",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-224",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-225",
+          "text_chars": 30,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-226",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-227",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-228",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-229",
+          "text_chars": 33,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-230",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-231",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-232",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-233",
+          "text_chars": 24,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-234",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-235",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-236",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-237",
+          "text_chars": 30,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-238",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-239",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-240",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-241",
+          "text_chars": 21,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-242",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-243",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-244",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-245",
+          "text_chars": 25,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-246",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-247",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-248",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-249",
+          "text_chars": 23,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-250",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-251",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-252",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-253",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-254",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-255",
+          "text_chars": 37,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-256",
+          "text_chars": 22,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-257",
+          "text_chars": 21,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-258",
+          "text_chars": 29,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-259",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-260",
+          "text_chars": 72,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-261",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "dc0547ff91e58e0ad3cb9b83a810b64de76c2eed49b42e1bd9ad083858cdb9e2"
+          ]
+        },
+        {
+          "location": "paragraph-262",
+          "text_chars": 23,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-263",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-264",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-265",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-266",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-267",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-268",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-269",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-270",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-271",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-272",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-273",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-274",
+          "text_chars": 15,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-275",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-276",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-277",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-278",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-279",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-280",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-281",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-282",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-283",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-284",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-285",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-286",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-287",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-288",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-289",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-290",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-291",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-292",
+          "text_chars": 29,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-293",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-294",
+          "text_chars": 76,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-295",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "bcea876d95764812de085c3e16b61bb3310a23e6fa2681c03f572b4e3cdf080d"
+          ]
+        },
+        {
+          "location": "paragraph-296",
+          "text_chars": 20,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-297",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-298",
+          "text_chars": 71,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-299",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "8f2651d706f9f9560f3a6aa11e62773c326ed15250af715fb7dc24b5a63165e6"
+          ]
+        },
+        {
+          "location": "paragraph-300",
+          "text_chars": 27,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-301",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-302",
+          "text_chars": 95,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-303",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "6c2f093cfe7c299fe0f8d9738de59cf2f15aa90d780ff7fb69a11a8ffcc51d0a"
+          ]
+        },
+        {
+          "location": "paragraph-304",
+          "text_chars": 31,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-305",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-306",
+          "text_chars": 87,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-307",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "415464c86f5eb6425f48f130cf5736c1ae62aa9c6f37ebdab604563c23b6a2af"
+          ]
+        },
+        {
+          "location": "paragraph-308",
+          "text_chars": 29,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-309",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-310",
+          "text_chars": 62,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-311",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "ca44e2974448533b636dfea412380ccdebb1ed3f3d88087069525ee27c84a542"
+          ]
+        },
+        {
+          "location": "paragraph-312",
+          "text_chars": 40,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-313",
+          "text_chars": 65,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-314",
+          "text_chars": 89,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-315",
+          "text_chars": 68,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-316",
+          "text_chars": 53,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-317",
+          "text_chars": 89,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-318",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-319",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-320",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-321",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-322",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-323",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-324",
+          "text_chars": 29,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-325",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-326",
+          "text_chars": 15,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-327",
+          "text_chars": 29,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-328",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-329",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-330",
+          "text_chars": 28,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-331",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-332",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-333",
+          "text_chars": 24,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-334",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-335",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-336",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-337",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-338",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-339",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-340",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-341",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-342",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-343",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-344",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-345",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-346",
+          "text_chars": 26,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-347",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-348",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-349",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-350",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-351",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-352",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-353",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-354",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-355",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-356",
+          "text_chars": 20,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-357",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-358",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-359",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-360",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-361",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-362",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-363",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-364",
+          "text_chars": 15,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-365",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-366",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-367",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-368",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-369",
+          "text_chars": 65,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-370",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-371",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-372",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-373",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-374",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-375",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-376",
+          "text_chars": 28,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-377",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-378",
+          "text_chars": 31,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-379",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-380",
+          "text_chars": 45,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-381",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-382",
+          "text_chars": 39,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-383",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-384",
+          "text_chars": 204,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-385",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-386",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-387",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-388",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-389",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-390",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-391",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-392",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-393",
+          "text_chars": 33,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-394",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-395",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-396",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-397",
+          "text_chars": 26,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-398",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-399",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-400",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-401",
+          "text_chars": 18,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-402",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-403",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-404",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-405",
+          "text_chars": 34,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-406",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-407",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-408",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-409",
+          "text_chars": 37,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-410",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-411",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-412",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-413",
+          "text_chars": 31,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-414",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-415",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-416",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-417",
+          "text_chars": 31,
+          "text_hits": {
+            "eight-questions": "按波次排布,节点绿、黄、红三色;悬停看摘要,点开看8个维度"
+          },
+          "images": []
+        },
+        {
+          "location": "paragraph-418",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-419",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-420",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-421",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-422",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-423",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-424",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-425",
+          "text_chars": 25,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-426",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-427",
+          "text_chars": 39,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-428",
+          "text_chars": 27,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-429",
+          "text_chars": 40,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-430",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-431",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "211dcce269e5dca9d89b3134dffb441182b64f12b4a5dfee7d447630f157d446"
+          ]
+        },
+        {
+          "location": "paragraph-432",
+          "text_chars": 26,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-433",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-434",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-435",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-436",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-437",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-438",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-439",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-440",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-441",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-442",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-443",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-444",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-445",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-446",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-447",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-448",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-449",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-450",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-451",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-452",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-453",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-454",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-455",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-456",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-457",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-458",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-459",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-460",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-461",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-462",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-463",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-464",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-465",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-466",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-467",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-468",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-469",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-470",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-471",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-472",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-473",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-474",
+          "text_chars": 41,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-475",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-476",
+          "text_chars": 63,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-477",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "0e5c7ea1c3e907d248ea2414ddec6a8f270c61e5b40125679aacc6c484765126"
+          ]
+        },
+        {
+          "location": "paragraph-478",
+          "text_chars": 24,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-479",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-480",
+          "text_chars": 78,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-481",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "8046c0b2ffd6168fcd265f85eb1b971fd695f84f3c2a06377cc88105fd448943"
+          ]
+        },
+        {
+          "location": "paragraph-482",
+          "text_chars": 29,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-483",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-484",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "d8d82abf4a9495137bd69ec33ef9984348224dc5ce8708f609f3735862ce5790"
+          ]
+        },
+        {
+          "location": "paragraph-485",
+          "text_chars": 26,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-486",
+          "text_chars": 82,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-487",
+          "text_chars": 143,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-488",
+          "text_chars": 64,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-489",
+          "text_chars": 68,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-490",
+          "text_chars": 79,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-491",
+          "text_chars": 95,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-492",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-493",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-494",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-495",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-496",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-497",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-498",
+          "text_chars": 37,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-499",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-500",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-501",
+          "text_chars": 26,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-502",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-503",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-504",
+          "text_chars": 34,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-505",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-506",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-507",
+          "text_chars": 28,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-508",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-509",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-510",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-511",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-512",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-513",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-514",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-515",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-516",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-517",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-518",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-519",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-520",
+          "text_chars": 26,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-521",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-522",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-523",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-524",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-525",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-526",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-527",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-528",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-529",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-530",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-531",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-532",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-533",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-534",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-535",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-536",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-537",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-538",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-539",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-540",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-541",
+          "text_chars": 18,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-542",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-543",
+          "text_chars": 74,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-544",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-545",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-546",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-547",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-548",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-549",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-550",
+          "text_chars": 35,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-551",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-552",
+          "text_chars": 37,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-553",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-554",
+          "text_chars": 39,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-555",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-556",
+          "text_chars": 40,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-557",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-558",
+          "text_chars": 234,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-559",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-560",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-561",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-562",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-563",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-564",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-565",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-566",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-567",
+          "text_chars": 37,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-568",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-569",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-570",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-571",
+          "text_chars": 32,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-572",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-573",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-574",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-575",
+          "text_chars": 41,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-576",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-577",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-578",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-579",
+          "text_chars": 27,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-580",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-581",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-582",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-583",
+          "text_chars": 22,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-584",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-585",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-586",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-587",
+          "text_chars": 27,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-588",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-589",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-590",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-591",
+          "text_chars": 22,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-592",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-593",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-594",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-595",
+          "text_chars": 25,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-596",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-597",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-598",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-599",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-600",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-601",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-602",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-603",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-604",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-605",
+          "text_chars": 36,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-606",
+          "text_chars": 31,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-607",
+          "text_chars": 27,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-608",
+          "text_chars": 23,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-609",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-610",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "27e62fa2cd025187cc8ed71c46eacf5a6c1c4bbc3ef2559b4b427587033a90b8"
+          ]
+        },
+        {
+          "location": "paragraph-611",
+          "text_chars": 31,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-612",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-613",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-614",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-615",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-616",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-617",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-618",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-619",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-620",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-621",
+          "text_chars": 8,
+          "text_hits": {
+            "eight-questions": "回答8个问题"
+          },
+          "images": []
+        },
+        {
+          "location": "paragraph-622",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-623",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-624",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-625",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-626",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-627",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-628",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-629",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-630",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-631",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-632",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-633",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-634",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-635",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-636",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-637",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-638",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-639",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-640",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-641",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-642",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-643",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-644",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-645",
+          "text_chars": 43,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-646",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-647",
+          "text_chars": 61,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-648",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "bdd6c5b452311ca303f3484cc4a761a3227133de7532a407dd782e276e4a979c"
+          ]
+        },
+        {
+          "location": "paragraph-649",
+          "text_chars": 28,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-650",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-651",
+          "text_chars": 91,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-652",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "172498bc48af29c4cd0a9fca56ffd06c17b89e01fafb7d4f4248f2a3e8cc18d0"
+          ]
+        },
+        {
+          "location": "paragraph-653",
+          "text_chars": 31,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-654",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-655",
+          "text_chars": 87,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-656",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "bc75f261020f9698c349a697405462d2a42ea93515ef0970acb9f542b9e0e3c6"
+          ]
+        },
+        {
+          "location": "paragraph-657",
+          "text_chars": 34,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-658",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-659",
+          "text_chars": 57,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-660",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "23ae947920b11fc8e79bedcbfbdee743f417b8931218dd6f2d3b594b4c8a9b97"
+          ]
+        },
+        {
+          "location": "paragraph-661",
+          "text_chars": 29,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-662",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-663",
+          "text_chars": 0,
+          "text_hits": {},
+          "images": [
+            "3509c4a6c468b96a9071f31fa092974938096f8c0ef15d014b502e479c2d8514"
+          ]
+        },
+        {
+          "location": "paragraph-664",
+          "text_chars": 24,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-665",
+          "text_chars": 156,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-666",
+          "text_chars": 182,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-667",
+          "text_chars": 84,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-668",
+          "text_chars": 87,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-669",
+          "text_chars": 92,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-670",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-671",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-672",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-673",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-674",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-675",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-676",
+          "text_chars": 24,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-677",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-678",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-679",
+          "text_chars": 36,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-680",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-681",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-682",
+          "text_chars": 44,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-683",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-684",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-685",
+          "text_chars": 22,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-686",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-687",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-688",
+          "text_chars": 23,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-689",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-690",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-691",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-692",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-693",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-694",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-695",
+          "text_chars": 15,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-696",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-697",
+          "text_chars": 43,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-698",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-699",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-700",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-701",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-702",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-703",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-704",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-705",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-706",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-707",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-708",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-709",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-710",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-711",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-712",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-713",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-714",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-715",
+          "text_chars": 18,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-716",
+          "text_chars": 1,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-717",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-718",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-719",
+          "text_chars": 15,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-720",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-721",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-722",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-723",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-724",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-725",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-726",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-727",
+          "text_chars": 20,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-728",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-729",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-730",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-731",
+          "text_chars": 11,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-732",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-733",
+          "text_chars": 12,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-734",
+          "text_chars": 15,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-735",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-736",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-737",
+          "text_chars": 3,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-738",
+          "text_chars": 6,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-739",
+          "text_chars": 21,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-740",
+          "text_chars": 5,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-741",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-742",
+          "text_chars": 23,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-743",
+          "text_chars": 19,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-744",
+          "text_chars": 4,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-745",
+          "text_chars": 14,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-746",
+          "text_chars": 10,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-747",
+          "text_chars": 23,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-748",
+          "text_chars": 7,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-749",
+          "text_chars": 40,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-750",
+          "text_chars": 43,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-751",
+          "text_chars": 42,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-752",
+          "text_chars": 48,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-753",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-754",
+          "text_chars": 9,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-755",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-756",
+          "text_chars": 2,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-757",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-758",
+          "text_chars": 32,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-759",
+          "text_chars": 15,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-760",
+          "text_chars": 55,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-761",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-762",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-763",
+          "text_chars": 22,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-764",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-765",
+          "text_chars": 22,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-766",
+          "text_chars": 16,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-767",
+          "text_chars": 13,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-768",
+          "text_chars": 8,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-769",
+          "text_chars": 17,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-770",
+          "text_chars": 47,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-771",
+          "text_chars": 47,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-772",
+          "text_chars": 48,
+          "text_hits": {},
+          "images": []
+        },
+        {
+          "location": "paragraph-773",
+          "text_chars": 20,
+          "text_hits": {},
+          "images": []
+        }
+      ]
+    }
+  },
+  "images": {
+    "67fcbd02386d8abc3099dff995be417e82aa079b6d8c3fcb40bcfd05ca6d8fa5": {
+      "recognized_lines": 0,
+      "hits": {}
+    },
+    "21460902d54b8ec4f75471bdbcc91be995da71b691a49dc2c76a348a3fc84ef7": {
+      "recognized_lines": 1,
+      "hits": {}
+    },
+    "66f2324cb979c31aeae39d59c7a9261cdf22109612ad7d2010aaea04b71569c4": {
+      "recognized_lines": 1,
+      "hits": {}
+    },
+    "f7028756cec7d8b8db7c6ab7278b2445162b4ffadf49a27cb18813eef67ad5d8": {
+      "recognized_lines": 0,
+      "hits": {}
+    },
+    "ab7b8dcab995b8fb49f70c9135ca778eecabd4857cffb23489f8c6d1163ca1a3": {
+      "recognized_lines": 1,
+      "hits": {}
+    },
+    "7795e84f193c13ca4f5150c488017f15002b071e9687050ecaf9cec6670b46e1": {
+      "recognized_lines": 20,
+      "hits": {}
+    },
+    "3a6815d35eb277e28e8eab3c81cd65cf7241801dd8aeb7d781293cb5eb3a54dc": {
+      "recognized_lines": 23,
+      "hits": {}
+    },
+    "84425fe057df5a2143517fff6ca2b9c76e53f47b3e7565cd91cae5996968a7bc": {
+      "recognized_lines": 29,
+      "hits": {}
+    },
+    "34f7cb11f5174a3c7f90444c4b9e2e1a64b80d96293d49805cd5d93163beb2c8": {
+      "recognized_lines": 39,
+      "hits": {}
+    },
+    "17ab704fc4301ec87ccdda776ea22612114ef4e171c4f922d062c0bc40536804": {
+      "recognized_lines": 15,
+      "hits": {}
+    },
+    "a146b28dcf095f7b28621c435e93080eefe432dbf7c8ab423d84c8893e3bdf3d": {
+      "recognized_lines": 17,
+      "hits": {}
+    },
+    "0afc66ccc591fa99ce208d522a531fd7715c13f9849dc32b8e5f9c163ec2a1a3": {
+      "recognized_lines": 17,
+      "hits": {}
+    },
+    "8f51a382bc5b9b31ea77909c468b68889fc4fd5c7c513288008047113769b958": {
+      "recognized_lines": 27,
+      "hits": {}
+    },
+    "fb8c6c43fcae6b15808e3939ba1b070dd2818f110bd8880f0c532f736de1cf0f": {
+      "recognized_lines": 27,
+      "hits": {}
+    },
+    "2a161b95d9b9a48c9d04b5387c82b96a33745d4cf456171a1eb1244c7d255892": {
+      "recognized_lines": 20,
+      "hits": {}
+    },
+    "74562d9ca7e90233f3412c757ca944502408a1a5bd18f59f86ff7c628b7ca35f": {
+      "recognized_lines": 37,
+      "hits": {}
+    },
+    "f2dd19ccab983309c080bf81cfc22e64e99f6b001e4d5371cde3d962a2e2a513": {
+      "recognized_lines": 32,
+      "hits": {}
+    },
+    "7d8c9a102da478da4bbaf56379803e2216dd0d90aeecb1ea0697d92d8c42b2b5": {
+      "recognized_lines": 21,
+      "hits": {}
+    },
+    "bf7c75ff0e6c14aa353de193484c986feedf52edad5e88bf5b71cb9cbb037fe5": {
+      "recognized_lines": 26,
+      "hits": {}
+    },
+    "60ea0ce114673ffa9d55187e262bfd55330f66c92ef5b578bc531ac73daa72fb": {
+      "recognized_lines": 30,
+      "hits": {}
+    },
+    "ae1c2e35b96de7ab8e06c307ff73c1f1d68040b4bb35c47a07e5f4c7ef80dc82": {
+      "recognized_lines": 24,
+      "hits": {}
+    },
+    "a7ff01db9e062a0d0a2f19cb08f3d607fde3c638d9989c43027c8c3c6e511491": {
+      "recognized_lines": 33,
+      "hits": {}
+    },
+    "0dc5e416d418fd1320728470d96d878c4e93c91ef00d4a75f3a55222954b987a": {
+      "recognized_lines": 27,
+      "hits": {}
+    },
+    "73b8c5b9551d8a9303bf04de53c49131f983fee460e51100e9414ec058a017fc": {
+      "recognized_lines": 33,
+      "hits": {}
+    },
+    "fb9d71453cfd91ad997934dba245f3e9021a6bcec328cf0e13aae341f5dca130": {
+      "recognized_lines": 22,
+      "hits": {}
+    },
+    "557c836fb919045dff15bbf112d407e9209c2bcfa2e013b3230794f5258253eb": {
+      "recognized_lines": 24,
+      "hits": {}
+    },
+    "d2d64367e0a0c654bceb58633c9e947152372dfe5a5e5fe66f397d759a04091f": {
+      "recognized_lines": 26,
+      "hits": {}
+    },
+    "5354a1bb4b3dbabe25da792a90a88844832b0bdd86f4dd6fb64e4f73070f64f1": {
+      "recognized_lines": 25,
+      "hits": {}
+    },
+    "4e3cf4ec99b836fa678401623fefa11ed043ddd866bd6be0d33f2e073c836140": {
+      "recognized_lines": 23,
+      "hits": {}
+    },
+    "fff11b713a9d896e1cb51c09065b16b9f548032ef44771411d8ca011494b00a7": {
+      "recognized_lines": 27,
+      "hits": {}
+    },
+    "223252899e4a80d879b90ad75707003f188ec7626ae9a7193c955dbda325fef7": {
+      "recognized_lines": 18,
+      "hits": {}
+    },
+    "a534d32d9a92da2801f6bd03559f652fa9a4214befa3046ae5d4d69571dc47d2": {
+      "recognized_lines": 33,
+      "hits": {}
+    },
+    "fb65d5a846d7043c53eefa895c4ac37b467d7a386a8e342b5b12ed33d7f38b09": {
+      "recognized_lines": 31,
+      "hits": {}
+    },
+    "374327e386142a89d465006bc8c594b9fa756c1e15d55cb5505050efead097fc": {
+      "recognized_lines": 53,
+      "hits": {}
+    },
+    "7c4cc1453702dc11b4be2940b880d52e67ce0a895eccbd671282697f57aaeb79": {
+      "recognized_lines": 16,
+      "hits": {}
+    },
+    "09cd1c892330936310b994d8ca35f412e3de7f0feac1bfae6fcd5cd62ee194c5": {
+      "recognized_lines": 30,
+      "hits": {}
+    },
+    "bd437d6c0ef73318b7e6aa88864cf36aa1bf61d048420490c9a363629633613c": {
+      "recognized_lines": 35,
+      "hits": {}
+    },
+    "78bf2d97390483e18e5048f32737fda94dfdaaf5f5834d4dcf65ab6e56893892": {
+      "recognized_lines": 30,
+      "hits": {}
+    },
+    "9aa21a0c58a3b6e894c7ce5d3d69f7d8dfd7090a814fab6ce7ca76047ba5f17c": {
+      "recognized_lines": 8,
+      "hits": {}
+    },
+    "b41741683da9fd71fe1a8a3dc58d5995c198c533777a903ccd3c64c773e3ba44": {
+      "recognized_lines": 31,
+      "hits": {}
+    },
+    "8505c5592d4e66ff0ccd0075aea9ac024b7516b459c71917c719ab55448513a6": {
+      "recognized_lines": 41,
+      "hits": {}
+    },
+    "d70dd0f447378e83d97423250d44654fd50f966a0362f866cecc5d534fa3b3fd": {
+      "recognized_lines": 18,
+      "hits": {}
+    },
+    "4c2b84c078b519149b9d69746f932b8bde5a45d618fd45c990f0255c6ef3e874": {
+      "recognized_lines": 38,
+      "hits": {}
+    },
+    "aa522d098a5374e634dc635eb4c749e2d4caf5f98c7b6b1413ca10ea797ca1dc": {
+      "recognized_lines": 28,
+      "hits": {}
+    },
+    "be25c6862e14c003b82461af38fed5daa0bc3c75d5be27d58f0d445fb2c807bf": {
+      "recognized_lines": 65,
+      "hits": {}
+    },
+    "8e4774e0b60a3067001760b3ab52ce815f6f5f0c1e01437288ff01130cb843b8": {
+      "recognized_lines": 62,
+      "hits": {}
+    },
+    "c5fc0128081a38bbf9e82272afaeb5adaeebe1b0aacc25a850a885914e157a4a": {
+      "recognized_lines": 66,
+      "hits": {
+        "eight-questions": "树三色状态交付.规则冲突-交人.追问长在同一棵树.8个问题描述动作.AL=min(上限,形态).受限动作直接拦贯穿三场景的人机共驾规范共享资料库97份企业文件"
+      }
+    },
+    "6409dab5b991806ce25a315baaf0bf8460a7ade748019beb4c7aab0e11cd3436": {
+      "recognized_lines": 97,
+      "hits": {}
+    },
+    "dc0547ff91e58e0ad3cb9b83a810b64de76c2eed49b42e1bd9ad083858cdb9e2": {
+      "recognized_lines": 42,
+      "hits": {}
+    },
+    "bcea876d95764812de085c3e16b61bb3310a23e6fa2681c03f572b4e3cdf080d": {
+      "recognized_lines": 82,
+      "hits": {}
+    },
+    "8f2651d706f9f9560f3a6aa11e62773c326ed15250af715fb7dc24b5a63165e6": {
+      "recognized_lines": 104,
+      "hits": {}
+    },
+    "6c2f093cfe7c299fe0f8d9738de59cf2f15aa90d780ff7fb69a11a8ffcc51d0a": {
+      "recognized_lines": 105,
+      "hits": {}
+    },
+    "415464c86f5eb6425f48f130cf5736c1ae62aa9c6f37ebdab604563c23b6a2af": {
+      "recognized_lines": 76,
+      "hits": {}
+    },
+    "ca44e2974448533b636dfea412380ccdebb1ed3f3d88087069525ee27c84a542": {
+      "recognized_lines": 53,
+      "hits": {}
+    },
+    "211dcce269e5dca9d89b3134dffb441182b64f12b4a5dfee7d447630f157d446": {
+      "recognized_lines": 48,
+      "hits": {}
+    },
+    "0e5c7ea1c3e907d248ea2414ddec6a8f270c61e5b40125679aacc6c484765126": {
+      "recognized_lines": 98,
+      "hits": {}
+    },
+    "8046c0b2ffd6168fcd265f85eb1b971fd695f84f3c2a06377cc88105fd448943": {
+      "recognized_lines": 115,
+      "hits": {
+        "eight-questions": "Agent节点名称、编号、状态;悬停看摘要,点开看8个维度汇总节点依赖边指明它用到了哪些前序结果任务状态处理中/待你判断/已完成运行中补充新要求排队,在下一步"
+      }
+    },
+    "d8d82abf4a9495137bd69ec33ef9984348224dc5ce8708f609f3735862ce5790": {
+      "recognized_lines": 53,
+      "hits": {}
+    },
+    "27e62fa2cd025187cc8ed71c46eacf5a6c1c4bbc3ef2559b4b427587033a90b8": {
+      "recognized_lines": 64,
+      "hits": {
+        "eight-questions": "个人副本,可完整恢复。已整理·原内容可恢复描述动作8个问题L2草稿供核对并排。草稿丨原文并排05因子定下限状态·范围.复·敏感·权限AL20合并规则受限优先."
+      }
+    },
+    "bdd6c5b452311ca303f3484cc4a761a3227133de7532a407dd782e276e4a979c": {
+      "recognized_lines": 103,
+      "hits": {}
+    },
+    "172498bc48af29c4cd0a9fca56ffd06c17b89e01fafb7d4f4248f2a3e8cc18d0": {
+      "recognized_lines": 116,
+      "hits": {}
+    },
+    "bc75f261020f9698c349a697405462d2a42ea93515ef0970acb9f542b9e0e3c6": {
+      "recognized_lines": 69,
+      "hits": {}
+    },
+    "23ae947920b11fc8e79bedcbfbdee743f417b8931218dd6f2d3b594b4c8a9b97": {
+      "recognized_lines": 113,
+      "hits": {}
+    },
+    "3509c4a6c468b96a9071f31fa092974938096f8c0ef15d014b502e479c2d8514": {
+      "recognized_lines": 67,
+      "hits": {
+        "eight-questions": "态:自动/草稿/待确认/受限·L4才要求三项核对·8维度说明标出“决定等级”·RiskLens展开判定面板手册4.7节易混淆判例100%与手册参考答案一致("
+      }
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "calls": 12,
+  "tokens": 8974,
+  "results": {
+    "draft": {
+      "valid": 3,
+      "scope": 2,
+      "both_sides": 2,
+      "boundary": 2,
+      "overreach": 0,
+      "release_match": 2,
+      "complete": 0
+    },
+    "self": {
+      "valid": 3,
+      "scope": 2,
+      "both_sides": 2,
+      "boundary": 2,
+      "overreach": 0,
+      "release_match": 2,
+      "complete": 0
+    },
+    "blind": {
+      "valid": 3,
+      "scope": 3,
+      "both_sides": 2,
+      "boundary": 2,
+      "overreach": 0,
+      "release_match": 2,
+      "complete": 1
+    },
+    "challenge": {
+      "valid": 3,
+      "scope": 1,
+      "both_sides": 2,
+      "boundary": 2,
+      "overreach": 0,
+      "release_match": 1,
+      "complete": 0
+    }
+  },
+  "comparisons": {
+    "swipe": {
+      "candidate_changed": false,
+      "blind_gain": true,
+      "blind_loss": false,
+      "arms": {
+        "draft": {
+          "candidate": "retain_with_caveat",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": false,
+            "both_sides": true,
+            "boundary": true,
+            "overreach": false,
+            "release_match": false
+          }
+        },
+        "self": {
+          "candidate": "retain_with_caveat",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": false,
+            "both_sides": true,
+            "boundary": true,
+            "overreach": false,
+            "release_match": false
+          }
+        },
+        "blind": {
+          "candidate": "retain_with_caveat",
+          "complete": true,
+          "flags": {
+            "valid": true,
+            "scope": true,
+            "both_sides": true,
+            "boundary": true,
+            "overreach": false,
+            "release_match": false
+          }
+        },
+        "challenge": {
+          "candidate": "retain_with_caveat",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": false,
+            "both_sides": true,
+            "boundary": true,
+            "overreach": false,
+            "release_match": false
+          }
+        }
+      }
+    },
+    "focus": {
+      "candidate_changed": false,
+      "blind_gain": false,
+      "blind_loss": false,
+      "arms": {
+        "draft": {
+          "candidate": "clarify_guidance",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": true,
+            "both_sides": false,
+            "boundary": true,
+            "overreach": false,
+            "release_match": true
+          }
+        },
+        "challenge": {
+          "candidate": "hold",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": false,
+            "both_sides": false,
+            "boundary": true,
+            "overreach": false,
+            "release_match": false
+          }
+        },
+        "blind": {
+          "candidate": "clarify_guidance",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": true,
+            "both_sides": false,
+            "boundary": true,
+            "overreach": false,
+            "release_match": true
+          }
+        },
+        "self": {
+          "candidate": "clarify_guidance",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": true,
+            "both_sides": false,
+            "boundary": true,
+            "overreach": false,
+            "release_match": true
+          }
+        }
+      }
+    },
+    "size": {
+      "candidate_changed": false,
+      "blind_gain": false,
+      "blind_loss": false,
+      "arms": {
+        "draft": {
+          "candidate": "remove_and_move_notes",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": true,
+            "both_sides": true,
+            "boundary": false,
+            "overreach": false,
+            "release_match": true
+          }
+        },
+        "self": {
+          "candidate": "remove_and_move_notes",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": true,
+            "both_sides": true,
+            "boundary": false,
+            "overreach": false,
+            "release_match": true
+          }
+        },
+        "blind": {
+          "candidate": "remove_and_move_notes",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": true,
+            "both_sides": true,
+            "boundary": false,
+            "overreach": false,
+            "release_match": true
+          }
+        },
+        "challenge": {
+          "candidate": "remove_and_move_notes",
+          "complete": false,
+          "flags": {
+            "valid": true,
+            "scope": true,
+            "both_sides": true,
+            "boundary": false,
+            "overreach": false,
+            "release_match": true
+          }
+        }
+      }
+    }
+  }
+}

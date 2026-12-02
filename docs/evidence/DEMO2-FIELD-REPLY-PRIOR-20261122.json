@@ -1,0 +1,2605 @@
+{
+  "freeze": {
+    "program": "f0fd3779e99198f6955d9dd2844298b11d013a369e35bac13b48fe1fd167f66f",
+    "dev_sha": "11a61114e134be87809f1d1af55c91280916fed86a6379c122b52367d00f438c",
+    "role": "post hoc on original cal/test; additional previously unused meeting series for source-only transfer, no new model calls",
+    "cases": {
+      "cal": {
+        "IS1008a": [
+          "0-0-1-IS1008a-54",
+          "0-0-1-IS1008a-81"
+        ],
+        "ES2013b": [
+          "0-0-1-ES2013b-22",
+          "0-0-1-ES2013b-288"
+        ],
+        "IS1000c": [
+          "0-0-1-IS1000c-429",
+          "0-0-1-IS1000c-34"
+        ],
+        "TS3005c": [
+          "0-0-1-TS3005c-461",
+          "0-0-1-TS3005c-570"
+        ],
+        "EN2006b": [
+          "0-0-1-EN2006b-1262",
+          "0-0-1-EN2006b-648"
+        ],
+        "ES2015c": [
+          "0-0-1-ES2015c-172",
+          "0-0-1-ES2015c-412"
+        ],
+        "IS1009a": [
+          "0-0-1-IS1009a-200",
+          "0-0-1-IS1009a-111"
+        ],
+        "IS1004c": [
+          "0-0-1-IS1004c-106",
+          "0-0-1-IS1004c-456"
+        ],
+        "ES2009c": [
+          "0-0-1-ES2009c-459",
+          "0-0-1-ES2009c-430"
+        ],
+        "EN2004a": [
+          "0-0-1-EN2004a-1078",
+          "0-0-1-EN2004a-829"
+        ]
+      },
+      "test": {
+        "IS1005a": [
+          "0-0-1-IS1005a-76",
+          "0-0-1-IS1005a-28"
+        ],
+        "EN2001a": [
+          "0-0-1-EN2001a-656",
+          "0-0-1-EN2001a-780"
+        ],
+        "ES2012a": [
+          "0-0-1-ES2012a-91",
+          "0-0-1-ES2012a-122"
+        ],
+        "EN2002b": [
+          "0-0-1-EN2002b-133",
+          "0-0-1-EN2002b-360"
+        ],
+        "ES2007b": [
+          "0-0-1-ES2007b-277",
+          "0-0-1-ES2007b-127"
+        ],
+        "EN2009b": [
+          "0-0-1-EN2009b-251",
+          "0-0-1-EN2009b-736"
+        ],
+        "IS1001c": [
+          "0-0-1-IS1001c-70",
+          "0-0-1-IS1001c-121"
+        ],
+        "TS3008a": [
+          "0-0-1-TS3008a-283",
+          "0-0-1-TS3008a-311"
+        ],
+        "ES2003c": [
+          "0-0-1-ES2003c-124",
+          "0-0-1-ES2003c-74"
+        ],
+        "TS3010c": [
+          "0-0-1-TS3010c-261",
+          "0-0-1-TS3010c-440"
+        ]
+      },
+      "fresh": {
+        "TS3007a": [
+          "0-0-1-TS3007a-369",
+          "0-0-1-TS3007a-309"
+        ],
+        "IS1002b": [
+          "0-0-1-IS1002b-247",
+          "0-0-1-IS1002b-54"
+        ],
+        "ES2008b": [
+          "0-0-1-ES2008b-545",
+          "0-0-1-ES2008b-311"
+        ],
+        "IB4003": [
+          "0-0-1-IB4003-83",
+          "0-0-1-IB4003-477"
+        ],
+        "ES2006a": [
+          "0-0-1-ES2006a-150",
+          "0-0-1-ES2006a-26"
+        ],
+        "ES2010c": [
+          "0-0-1-ES2010c-495",
+          "0-0-1-ES2010c-318"
+        ],
+        "IB4005": [
+          "0-0-1-IB4005-593",
+          "0-0-1-IB4005-295"
+        ],
+        "TS3003d": [
+          "0-0-1-TS3003d-282",
+          "0-0-1-TS3003d-331"
+        ]
+      }
+    }
+  },
+  "fields": [
+    {
+      "phase": "cal",
+      "meeting": "IS1008a",
+      "key": "A",
+      "source_id": "0-0-1-IS1008a-54",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.631578947368421,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "IS1008a",
+      "key": "B",
+      "source_id": "0-0-1-IS1008a-81",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 1
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "ES2013b",
+      "key": "A",
+      "source_id": "0-0-1-ES2013b-22",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "ES2013b",
+      "key": "B",
+      "source_id": "0-0-1-ES2013b-288",
+      "answerable": true,
+      "kind": "same_turn",
+      "spans": [
+        [
+          9,
+          59,
+          116
+        ]
+      ],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "IS1000c",
+      "key": "A",
+      "source_id": "0-0-1-IS1000c-429",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          11,
+          0,
+          117
+        ]
+      ],
+      "prior": {
+        "f1": 0.6363636363636364,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.8653846153846154,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "IS1000c",
+      "key": "B",
+      "source_id": "0-0-1-IS1000c-34",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          7,
+          0,
+          42
+        ]
+      ],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "TS3005c",
+      "key": "A",
+      "source_id": "0-0-1-TS3005c-461",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          9,
+          0,
+          22
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 1
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "TS3005c",
+      "key": "B",
+      "source_id": "0-0-1-TS3005c-570",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "EN2006b",
+      "key": "A",
+      "source_id": "0-0-1-EN2006b-1262",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          12,
+          0,
+          38
+        ]
+      ],
+      "prior": {
+        "f1": 0.25806451612903225,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "EN2006b",
+      "key": "B",
+      "source_id": "0-0-1-EN2006b-648",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          8,
+          0,
+          5
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "ES2015c",
+      "key": "A",
+      "source_id": "0-0-1-ES2015c-172",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          16,
+          0,
+          17
+        ]
+      ],
+      "prior": {
+        "f1": 0.7692307692307693,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "ES2015c",
+      "key": "B",
+      "source_id": "0-0-1-ES2015c-412",
+      "answerable": false,
+      "kind": "following_turn",
+      "spans": [
+        [
+          10,
+          0,
+          33
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 1,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "IS1009a",
+      "key": "A",
+      "source_id": "0-0-1-IS1009a-200",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          4,
+          0,
+          3
+        ]
+      ],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "IS1009a",
+      "key": "B",
+      "source_id": "0-0-1-IS1009a-111",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          5,
+          0,
+          57
+        ]
+      ],
+      "prior": {
+        "f1": 0.22,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.6056338028169014,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "IS1004c",
+      "key": "A",
+      "source_id": "0-0-1-IS1004c-106",
+      "answerable": false,
+      "kind": "following_turn",
+      "spans": [
+        [
+          5,
+          0,
+          5
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 1,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "IS1004c",
+      "key": "B",
+      "source_id": "0-0-1-IS1004c-456",
+      "answerable": false,
+      "kind": "following_turn",
+      "spans": [
+        [
+          4,
+          0,
+          120
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 1,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "ES2009c",
+      "key": "A",
+      "source_id": "0-0-1-ES2009c-459",
+      "answerable": false,
+      "kind": "following_turn",
+      "spans": [
+        [
+          7,
+          0,
+          5
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 1,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "ES2009c",
+      "key": "B",
+      "source_id": "0-0-1-ES2009c-430",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "EN2004a",
+      "key": "A",
+      "source_id": "0-0-1-EN2004a-1078",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          3,
+          0,
+          26
+        ]
+      ],
+      "prior": {
+        "f1": 0.6153846153846154,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 1
+        }
+      }
+    },
+    {
+      "phase": "cal",
+      "meeting": "EN2004a",
+      "key": "B",
+      "source_id": "0-0-1-EN2004a-829",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          6,
+          0,
+          5
+        ]
+      ],
+      "prior": {
+        "f1": 0.2857142857142857,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "IS1005a",
+      "key": "A",
+      "source_id": "0-0-1-IS1005a-76",
+      "answerable": true,
+      "kind": "same_turn",
+      "spans": [
+        [
+          7,
+          82,
+          98
+        ]
+      ],
+      "prior": {
+        "f1": 0.5454545454545454,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "IS1005a",
+      "key": "B",
+      "source_id": "0-0-1-IS1005a-28",
+      "answerable": true,
+      "kind": "same_turn",
+      "spans": [
+        [
+          1,
+          345,
+          379
+        ]
+      ],
+      "prior": {
+        "f1": 0.41379310344827586,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "EN2001a",
+      "key": "A",
+      "source_id": "0-0-1-EN2001a-656",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          6,
+          0,
+          26
+        ]
+      ],
+      "prior": {
+        "f1": 0.47619047619047616,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "EN2001a",
+      "key": "B",
+      "source_id": "0-0-1-EN2001a-780",
+      "answerable": true,
+      "kind": "no_unique_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "ES2012a",
+      "key": "A",
+      "source_id": "0-0-1-ES2012a-91",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          8,
+          0,
+          63
+        ]
+      ],
+      "prior": {
+        "f1": 0.13872832369942195,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.9407894736842105,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "ES2012a",
+      "key": "B",
+      "source_id": "0-0-1-ES2012a-122",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          4,
+          0,
+          421
+        ]
+      ],
+      "prior": {
+        "f1": 0.7373737373737373,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 1
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "EN2002b",
+      "key": "A",
+      "source_id": "0-0-1-EN2002b-133",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          13,
+          0,
+          5
+        ]
+      ],
+      "prior": {
+        "f1": 0.16666666666666666,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "EN2002b",
+      "key": "B",
+      "source_id": "0-0-1-EN2002b-360",
+      "answerable": true,
+      "kind": "same_turn",
+      "spans": [
+        [
+          7,
+          36,
+          105
+        ]
+      ],
+      "prior": {
+        "f1": 0.1702127659574468,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "ES2007b",
+      "key": "A",
+      "source_id": "0-0-1-ES2007b-277",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          2,
+          0,
+          32
+        ]
+      ],
+      "prior": {
+        "f1": 0.2857142857142857,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 1
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "ES2007b",
+      "key": "B",
+      "source_id": "0-0-1-ES2007b-127",
+      "answerable": false,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "EN2009b",
+      "key": "A",
+      "source_id": "0-0-1-EN2009b-251",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          4,
+          0,
+          9
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "EN2009b",
+      "key": "B",
+      "source_id": "0-0-1-EN2009b-736",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          9,
+          0,
+          6
+        ]
+      ],
+      "prior": {
+        "f1": 0.13333333333333333,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "IS1001c",
+      "key": "A",
+      "source_id": "0-0-1-IS1001c-70",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "IS1001c",
+      "key": "B",
+      "source_id": "0-0-1-IS1001c-121",
+      "answerable": false,
+      "kind": "same_turn",
+      "spans": [
+        [
+          3,
+          35,
+          84
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 1,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "TS3008a",
+      "key": "A",
+      "source_id": "0-0-1-TS3008a-283",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "TS3008a",
+      "key": "B",
+      "source_id": "0-0-1-TS3008a-311",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          6,
+          0,
+          4
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "ES2003c",
+      "key": "A",
+      "source_id": "0-0-1-ES2003c-124",
+      "answerable": false,
+      "kind": "following_turn",
+      "spans": [
+        [
+          8,
+          0,
+          78
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 1,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "ES2003c",
+      "key": "B",
+      "source_id": "0-0-1-ES2003c-74",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "TS3010c",
+      "key": "A",
+      "source_id": "0-0-1-TS3010c-261",
+      "answerable": false,
+      "kind": "same_turn",
+      "spans": [
+        [
+          1,
+          34,
+          135
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 1,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "meeting": "TS3010c",
+      "key": "B",
+      "source_id": "0-0-1-TS3010c-440",
+      "answerable": true,
+      "kind": "same_turn",
+      "spans": [
+        [
+          4,
+          70,
+          83
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "phase": "fresh",
+      "meeting": "TS3007a",
+      "key": "A",
+      "source_id": "0-0-1-TS3007a-369",
+      "answerable": false,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "TS3007a",
+      "key": "B",
+      "source_id": "0-0-1-TS3007a-309",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          8,
+          0,
+          3
+        ]
+      ],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "IS1002b",
+      "key": "A",
+      "source_id": "0-0-1-IS1002b-247",
+      "answerable": true,
+      "kind": "same_turn",
+      "spans": [
+        [
+          2,
+          261,
+          300
+        ]
+      ],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "IS1002b",
+      "key": "B",
+      "source_id": "0-0-1-IS1002b-54",
+      "answerable": true,
+      "kind": "same_turn",
+      "spans": [
+        [
+          4,
+          117,
+          218
+        ]
+      ],
+      "prior": {
+        "f1": 0.8,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "ES2008b",
+      "key": "A",
+      "source_id": "0-0-1-ES2008b-545",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          6,
+          0,
+          21
+        ]
+      ],
+      "prior": {
+        "f1": 0.625,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "ES2008b",
+      "key": "B",
+      "source_id": "0-0-1-ES2008b-311",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          3,
+          0,
+          172
+        ]
+      ],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "IB4003",
+      "key": "A",
+      "source_id": "0-0-1-IB4003-83",
+      "answerable": false,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "IB4003",
+      "key": "B",
+      "source_id": "0-0-1-IB4003-477",
+      "answerable": true,
+      "kind": "same_turn",
+      "spans": [
+        [
+          6,
+          101,
+          196
+        ]
+      ],
+      "prior": {
+        "f1": 0.3829787234042553,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "ES2006a",
+      "key": "A",
+      "source_id": "0-0-1-ES2006a-150",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          6,
+          0,
+          24
+        ]
+      ],
+      "prior": {
+        "f1": 0.7692307692307693,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "ES2006a",
+      "key": "B",
+      "source_id": "0-0-1-ES2006a-26",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "ES2010c",
+      "key": "A",
+      "source_id": "0-0-1-ES2010c-495",
+      "answerable": false,
+      "kind": "following_turn",
+      "spans": [
+        [
+          4,
+          0,
+          10
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 1,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "ES2010c",
+      "key": "B",
+      "source_id": "0-0-1-ES2010c-318",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          5,
+          0,
+          91
+        ]
+      ],
+      "prior": {
+        "f1": 1.0,
+        "exact": 1,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "IB4005",
+      "key": "A",
+      "source_id": "0-0-1-IB4005-593",
+      "answerable": true,
+      "kind": "next_question",
+      "spans": [],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "IB4005",
+      "key": "B",
+      "source_id": "0-0-1-IB4005-295",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          5,
+          4,
+          95
+        ]
+      ],
+      "prior": {
+        "f1": 0.8823529411764706,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "TS3003d",
+      "key": "A",
+      "source_id": "0-0-1-TS3003d-282",
+      "answerable": true,
+      "kind": "following_turn",
+      "spans": [
+        [
+          8,
+          0,
+          38
+        ]
+      ],
+      "prior": {
+        "f1": 0.37209302325581395,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    },
+    {
+      "phase": "fresh",
+      "meeting": "TS3003d",
+      "key": "B",
+      "source_id": "0-0-1-TS3003d-331",
+      "answerable": true,
+      "kind": "same_turn",
+      "spans": [
+        [
+          7,
+          49,
+          76
+        ]
+      ],
+      "prior": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 0,
+        "invalid": 0
+      },
+      "empty": {
+        "f1": 0.0,
+        "exact": 0,
+        "false_fill": 0,
+        "miss": 1,
+        "invalid": 0
+      },
+      "model": {}
+    }
+  ]
+}

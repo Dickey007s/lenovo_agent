@@ -1,0 +1,9 @@
+# CS-04 v3 protocol correction: 089 transaction boundaries
+
+This is the formal, corrected CS-04 execution. The earlier `runs/v2` is retained as an invalid-scope diagnostic and is not used for official results: its partial mode grouped 089 actions by model-proposed target/anchor and filtered out-of-package IDs. Since both are author-controlled fields, those could hide a shared physical graph dependency or selectively discard a malformed proposal.
+
+For 089, preserve each of the original three CS-02r packages intact. Submit the full frozen action list together with the exact frozen `owned` list to the same v2 native executor. Do not bucket by proposed target/anchor, filter extra IDs, deduplicate, or repair ranges. The executor and independent source/protection/scope/non-regression gate decide whether the entire package commits. In the comparison, partial mode uses the same complete package boundary because chart placements and source bindings are not proven independent; therefore it is expected to be identical to atomic mode on 089, not a per-chart treatment.
+
+The 097/099 results are reused byte-for-byte from v2 because the frozen proposals contain no repeated IDs in any package, and those survey question charts have distinct source row blocks. The v2 per-question partial attempts remain individually checked by the same v2 native executor, protected-source check, independent scope check, and no-regression gate. A repeated ID would be marked ambiguous and rejected, never resolved by choosing one occurrence; preflight verifies the frozen proposal inventory before reuse.
+
+No model/API calls are made. C remains the historical frozen counterfactual, not a real author rerun. No official scores are consulted before execution or used to choose proposals. v3 has a separate pre-execution freeze and output directory; v2 files remain unchanged.

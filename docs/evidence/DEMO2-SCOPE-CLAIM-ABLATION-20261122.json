@@ -1,0 +1,145 @@
+{
+  "input_kind": "constructed proposals, two intended recipients, no model or Run",
+  "expected_groups": [
+    [
+      "从《仓单》核对箱数。"
+    ],
+    [
+      "从《布置表》列出布展窗口。",
+      "从《灯光单》摘录开灯时间。"
+    ]
+  ],
+  "counts": {
+    "unique_quotes": {
+      "correct_accept": 4,
+      "correct_reject": 1,
+      "false_accept": 5,
+      "false_reject": 0
+    },
+    "accepted": {
+      "correct_accept": 3,
+      "correct_reject": 4,
+      "false_accept": 2,
+      "false_reject": 1
+    }
+  },
+  "rows": [
+    {
+      "case": "counted_correct",
+      "correct_proposal": true,
+      "unique_quotes": true,
+      "accepted": true,
+      "output_groups": [
+        [
+          "从《灯光单》摘录开灯时间。",
+          "从《布置表》列出布展窗口。"
+        ],
+        [
+          "从《仓单》核对箱数。"
+        ]
+      ],
+      "partition_matches": true
+    },
+    {
+      "case": "reversed_members",
+      "correct_proposal": true,
+      "unique_quotes": true,
+      "accepted": true,
+      "output_groups": [
+        [
+          "从《灯光单》摘录开灯时间。",
+          "从《布置表》列出布展窗口。"
+        ],
+        [
+          "从《仓单》核对箱数。"
+        ]
+      ],
+      "partition_matches": true
+    },
+    {
+      "case": "named_correct",
+      "correct_proposal": true,
+      "unique_quotes": true,
+      "accepted": true,
+      "output_groups": [
+        [
+          "从《灯光单》摘录开灯时间。",
+          "从《布置表》列出布展窗口。"
+        ],
+        [
+          "从《仓单》核对箱数。"
+        ]
+      ],
+      "partition_matches": true
+    },
+    {
+      "case": "wrong_counted_member",
+      "correct_proposal": false,
+      "unique_quotes": true,
+      "accepted": false,
+      "output_groups": null,
+      "reason": "合交范围未能从纪要原文核清。请将每份交付物及其包含的事项写清后再拆分；未启动任务。"
+    },
+    {
+      "case": "one_missing_member",
+      "correct_proposal": false,
+      "unique_quotes": true,
+      "accepted": false,
+      "output_groups": null,
+      "reason": "合交范围未能从纪要原文核清。请将每份交付物及其包含的事项写清后再拆分；未启动任务。"
+    },
+    {
+      "case": "member_also_ordered",
+      "correct_proposal": false,
+      "unique_quotes": true,
+      "accepted": false,
+      "output_groups": null,
+      "reason": "合交范围未能从纪要原文核清。请将每份交付物及其包含的事项写清后再拆分；未启动任务。"
+    },
+    {
+      "case": "unmentioned_member",
+      "correct_proposal": false,
+      "unique_quotes": false,
+      "accepted": false,
+      "output_groups": null,
+      "reason": "合交范围未能从纪要原文核清。请将每份交付物及其包含的事项写清后再拆分；未启动任务。"
+    },
+    {
+      "case": "missing_other_delivery",
+      "correct_proposal": false,
+      "unique_quotes": true,
+      "accepted": true,
+      "output_groups": [
+        [
+          "从《灯光单》摘录开灯时间。",
+          "从《布置表》列出布展窗口。"
+        ]
+      ],
+      "partition_matches": false
+    },
+    {
+      "case": "wrong_named_member",
+      "correct_proposal": false,
+      "unique_quotes": true,
+      "accepted": true,
+      "output_groups": [
+        [
+          "从《灯光单》摘录开灯时间。",
+          "从《仓单》核对箱数。"
+        ],
+        [
+          "从《布置表》列出布展窗口。"
+        ]
+      ],
+      "partition_matches": false
+    },
+    {
+      "case": "preface_before_list",
+      "correct_proposal": true,
+      "unique_quotes": true,
+      "accepted": false,
+      "output_groups": null,
+      "reason": "合交范围未能从纪要原文核清。请将每份交付物及其包含的事项写清后再拆分；未启动任务。"
+    }
+  ]
+}

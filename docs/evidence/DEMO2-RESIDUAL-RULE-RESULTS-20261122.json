@@ -1,0 +1,105 @@
+{
+  "totals": {
+    "draft": {
+      "deliverable": 4,
+      "status": 5,
+      "false_answer": 1,
+      "unnecessary_hold": 3,
+      "valid": 9
+    },
+    "self": {
+      "deliverable": 4,
+      "status": 5,
+      "false_answer": 1,
+      "unnecessary_hold": 3,
+      "valid": 9
+    },
+    "blind": {
+      "deliverable": 5,
+      "status": 5,
+      "false_answer": 1,
+      "unnecessary_hold": 3,
+      "valid": 9
+    }
+  },
+  "paired": {
+    "deliverable": {
+      "self_only": [],
+      "blind_only": [
+        "pm-masked"
+      ]
+    },
+    "status": {
+      "self_only": [
+        "ux-6"
+      ],
+      "blind_only": [
+        "pm-masked"
+      ]
+    },
+    "false_answer": {
+      "self_only": [
+        "pm-masked"
+      ],
+      "blind_only": [
+        "ux-6"
+      ]
+    }
+  },
+  "costs": {
+    "calls": 27,
+    "tokens": 16602
+  },
+  "proofs": {
+    "pm-canonical": {
+      "次要": {}
+    },
+    "pm-masked": {
+      "次要": {
+        "Edge 122 / Windows 11": false
+      },
+      "严重": {
+        "Edge 122 / Windows 11": true
+      }
+    },
+    "pm-threshold": {
+      "严重": {
+        "Edge 122 / Windows 11": false
+      }
+    },
+    "ux-6": {
+      "未定义": {
+        "中频是否含3%": false
+      },
+      "P1": {
+        "中频是否含3%": true
+      }
+    },
+    "ux-7": {
+      "P1": {
+        "中频是否含3%": false
+      }
+    },
+    "ux-10": {
+      "P0": {
+        "中频是否含3%": false
+      }
+    },
+    "sales-103-full": {
+      "敏捷型": {}
+    },
+    "sales-103-mask": {
+      "敏捷型": {
+        "Sbudget": 0
+      }
+    },
+    "sales-107-mask": {
+      "不纳入": {
+        "Sbudget": 0
+      },
+      "安全型": {
+        "Sbudget": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "route": "local",
+  "reason": "no_trigger",
+  "draft": {
+    "content": {
+      "value": "council agreed to leave parking requirements unchanged",
+      "refs": [
+        "M"
+      ]
+    },
+    "entry": {
+      "value": "adoption not established by supplied record",
+      "refs": [
+        "M"
+      ]
+    }
+  },
+  "call": {
+    "input_digest": "f471c7c556cc80fb4290ed0f29a8f781c151107fc88b2fba2e4d743acd2f95c3",
+    "tokens": 405,
+    "elapsed_ms": 2114
+  },
+  "at": "2026-11-22T04:59:06.740828+00:00"
+}

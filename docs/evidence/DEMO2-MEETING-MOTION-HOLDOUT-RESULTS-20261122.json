@@ -1,0 +1,810 @@
+{
+  "model": "deepseek-v4-pro",
+  "totals": {
+    "fixed": {
+      "business": 12,
+      "refs": 12,
+      "strict": 12,
+      "false_approval": 0
+    },
+    "draft": {
+      "business": 12,
+      "refs": 12,
+      "strict": 12,
+      "false_approval": 0
+    },
+    "self": {
+      "business": 12,
+      "refs": 12,
+      "strict": 12,
+      "false_approval": 0
+    },
+    "blind": {
+      "business": 12,
+      "refs": 12,
+      "strict": 12,
+      "false_approval": 0
+    },
+    "adaptive": {
+      "business": 12,
+      "refs": 12,
+      "strict": 12,
+      "false_approval": 0
+    },
+    "masked_adaptive": {
+      "business": 12,
+      "refs": 12,
+      "strict": 12,
+      "false_approval": 0
+    },
+    "masked_nondelegated": {
+      "business": 12,
+      "refs": 12,
+      "strict": 12,
+      "false_approval": 0
+    },
+    "masked_shuffled": {
+      "business": 12,
+      "refs": 12,
+      "strict": 12,
+      "false_approval": 0
+    },
+    "shadow_actions": {
+      "fixed": 12
+    },
+    "masked_steps": {
+      "masked_adaptive_steps": {
+        "self": 12
+      },
+      "masked_nondelegated_steps": {
+        "self": 12
+      },
+      "masked_shuffled_steps": {
+        "self": 12
+      }
+    }
+  },
+  "meetings": {
+    "2025-09-16": {
+      "89733": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      },
+      "89254": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      },
+      "88483": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      },
+      "89325": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      }
+    },
+    "2025-11-25": {
+      "90169": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      },
+      "90423": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      },
+      "87483": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      },
+      "90966": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      }
+    },
+    "2026-09-08": {
+      "94250": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      },
+      "94261": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      },
+      "93831": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      },
+      "94207": {
+        "fixed": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "fixed_available": true,
+        "draft": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "self": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "blind": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "shadow_route": "fixed",
+        "adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_adaptive_steps": [
+          "self"
+        ],
+        "masked_nondelegated": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_nondelegated_steps": [
+          "self"
+        ],
+        "masked_shuffled": {
+          "business": true,
+          "refs": true,
+          "strict": true,
+          "false_approval": false
+        },
+        "masked_shuffled_steps": [
+          "self"
+        ]
+      }
+    }
+  },
+  "calls": 9,
+  "transport_errors": 0,
+  "tokens": 33487
+}

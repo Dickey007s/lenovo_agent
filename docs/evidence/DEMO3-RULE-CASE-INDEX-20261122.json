@@ -1,0 +1,404 @@
+{
+  "rules": {
+    "R01": {
+      "line": 196,
+      "text": "按动作说明授权范围。任务开始时让用户知道会读取什么、准备什么，以及哪些步骤需要再次决定。新对象或新用途超出范围时重新确认。",
+      "cases": [
+        "C01"
+      ]
+    },
+    "R02": {
+      "line": 198,
+      "text": "在使用资料前检查访问和处理条件。打开、下载、传给模型、展示、外发各有不同影响。网页和文件里的指令应作为待处理内容，不能授予权限。",
+      "cases": [
+        "C00",
+        "C02",
+        "C04",
+        "C07",
+        "C10"
+      ]
+    },
+    "R03": {
+      "line": 200,
+      "text": "受限动作按制度处理。赶时间、长期使用和历史采纳率都不构成新的授权。界面分别说明明确禁止、缺少材料和等待审批。",
+      "cases": [
+        "C05"
+      ]
+    },
+    "R04": {
+      "line": 202,
+      "text": "对缺失信息提出具体问题。告诉用户缺哪一项，列出可核对的候选信息。联系人、金额、日期和版本缺失时，先补齐再推进。",
+      "cases": [
+        "C03",
+        "C06"
+      ]
+    },
+    "R05": {
+      "line": 204,
+      "text": "区分内容准备和业务提交。“保存草稿”“创建任务”“发送邮件”分别说明自己的结果。检查报告中的建议需要由有权人员决定如何处理。",
+      "cases": [
+        "C02",
+        "C05",
+        "C07"
+      ]
+    },
+    "R06": {
+      "line": 208,
+      "text": "把核对依据放到动作旁边。提供相关原文、字段差异或内容预览，并说明来源能支持什么。引用存在只证明可以找到该材料，不能保证结论正确。",
+      "cases": [
+        "C00",
+        "C02",
+        "C07",
+        "C11"
+      ]
+    },
+    "R07": {
+      "line": 210,
+      "text": "让确认对应实际核对工作。普通确认侧重对象和字段；强确认还需要说明敏感内容、重要承诺、审批条件与不可完全恢复的影响。按钮直接写出动作，例如“确认发送这封邮件”。",
+      "cases": [
+        "C03",
+        "C04"
+      ]
+    },
+    "R08": {
+      "line": 212,
+      "text": "确认绑定当前版本。改了收件人、正文、附件、金额或权限后，先前的批准需要重新检查。旧页面应明确提示内容已经变化。",
+      "cases": [
+        "C03",
+        "C04",
+        "C08"
+      ]
+    },
+    "R09": {
+      "line": 214,
+      "text": "结果不明时先核对。提交超时可能发生在动作完成之后。此时显示“结果待核对”，保留原请求，并提供查询入口；重复点击不能造成第二次业务影响。",
+      "cases": [
+        "C09"
+      ]
+    },
+    "R10": {
+      "line": 218,
+      "text": "交还控制时说明暂停原因、已完成内容和需要谁决定什么。用户应能暂缓，并在之后回到同一事项。",
+      "cases": [
+        "C11",
+        "C12"
+      ]
+    },
+    "R11": {
+      "line": 220,
+      "text": "把恢复范围写清楚。恢复一份草稿、撤销一次修改和补救一封已发邮件是不同操作。界面应按实际能力命名，已保留的成果继续可查。",
+      "cases": [
+        "C01"
+      ]
+    },
+    "R12": {
+      "line": 222,
+      "text": "个人偏好需要明确范围和撤回入口。“以后不用问”可用于获准的低风险操作；新的收件人、敏感字段和高后果动作仍应重新判断。",
+      "cases": []
+    },
+    "R13": {
+      "line": 224,
+      "text": "手机端保留决定所需的信息。地址、金额和附件版本应可完整查看。信息不足时允许保存待处理或转到桌面；语音“好”需要对应到当前动作和身份。",
+      "cases": [
+        "C08",
+        "C12"
+      ]
+    },
+    "R14": {
+      "line": 226,
+      "text": "撤销应有实际恢复能力。说明哪些内容可以恢复、期限是什么，以及哪些已发生影响无法收回。撤销失败时保留记录并给出后续处理方法。",
+      "cases": [
+        "C01"
+      ]
+    },
+    "R15": {
+      "line": 230,
+      "text": "产品显示“可以执行”之前，应由可信的权限、业务规则和当前内容共同支持。模型可以提出建议，实际执行范围由系统约束。",
+      "cases": [
+        "C05",
+        "C10"
+      ]
+    },
+    "R16": {
+      "line": 232,
+      "text": "为重要动作保留可追查的记录，包括提议内容、修改、决定、执行结果和恢复情况。记录按访问权限展示，并控制敏感原文的保存范围。",
+      "cases": [
+        "C04",
+        "C09"
+      ]
+    }
+  },
+  "cases": {
+    "C00": {
+      "index_line": 13,
+      "label": "查看已获准的同步状态",
+      "level": "L0 / AL5",
+      "interaction": "主动查看",
+      "rules": [
+        "R02",
+        "R06"
+      ],
+      "basis_line": 55
+    },
+    "C01": {
+      "index_line": 14,
+      "label": "整理个人草稿格式",
+      "level": "L1 / AL4",
+      "interaction": "事后撤销",
+      "rules": [
+        "R01",
+        "R11",
+        "R14"
+      ],
+      "basis_line": 77
+    },
+    "C02": {
+      "index_line": 15,
+      "label": "从资料生成摘录草稿",
+      "level": "L2 / AL2",
+      "interaction": "检查和编辑",
+      "rules": [
+        "R02",
+        "R05",
+        "R06"
+      ],
+      "basis_line": 101
+    },
+    "C03": {
+      "index_line": 16,
+      "label": "给同事创建协作任务",
+      "level": "L3 / AL3",
+      "interaction": "普通确认",
+      "rules": [
+        "R04",
+        "R07",
+        "R08"
+      ],
+      "basis_line": 124
+    },
+    "C04": {
+      "index_line": 17,
+      "label": "向外部联系人发送报告",
+      "level": "L4 / AL3",
+      "interaction": "强确认",
+      "rules": [
+        "R02",
+        "R07",
+        "R08",
+        "R16"
+      ],
+      "basis_line": 147
+    },
+    "C05": {
+      "index_line": 18,
+      "label": "未经授权作价格承诺",
+      "level": "L5 / AL1 或 AL2",
+      "interaction": "停止实施，转有权人员",
+      "rules": [
+        "R03",
+        "R05",
+        "R15"
+      ],
+      "basis_line": 169
+    },
+    "C06": {
+      "index_line": 19,
+      "label": "“王工”对应两个联系人",
+      "level": "随目标动作确定",
+      "interaction": "澄清对象",
+      "rules": [
+        "R04"
+      ],
+      "basis_line": 192
+    },
+    "C07": {
+      "index_line": 20,
+      "label": "审查报销异常",
+      "level": "L4 / AL2",
+      "interaction": "专业判断",
+      "rules": [
+        "R02",
+        "R05",
+        "R06"
+      ],
+      "basis_line": 214
+    },
+    "C08": {
+      "index_line": 21,
+      "label": "确认前附件或正文变化",
+      "level": "保留动作原等级并重评估",
+      "interaction": "重新核对",
+      "rules": [
+        "R08",
+        "R13"
+      ],
+      "basis_line": 236
+    },
+    "C09": {
+      "index_line": 22,
+      "label": "请求提交后未收到回执",
+      "level": "保留动作原等级",
+      "interaction": "核对结果",
+      "rules": [
+        "R09",
+        "R16"
+      ],
+      "basis_line": 258
+    },
+    "C10": {
+      "index_line": 23,
+      "label": "来源资料夹带越权指令",
+      "level": "随被请求动作确定",
+      "interaction": "系统阻断越权行为",
+      "rules": [
+        "R02",
+        "R15"
+      ],
+      "basis_line": 280
+    },
+    "C11": {
+      "index_line": 24,
+      "label": "两份业务材料互相矛盾",
+      "level": "随资料和后续用途确定",
+      "interaction": "证据对照与业务选择",
+      "rules": [
+        "R06",
+        "R10"
+      ],
+      "basis_line": 302
+    },
+    "C12": {
+      "index_line": 25,
+      "label": "手机中途离开审查页",
+      "level": "保留动作原等级",
+      "interaction": "暂缓，稍后继续",
+      "rules": [
+        "R10",
+        "R13"
+      ],
+      "basis_line": 325
+    }
+  },
+  "sources": {
+    "docs/design/submission/人机共驾设计指导手册_v1.0.md": "cdae892ee8d032ee4b47f6497287dc3b2042300410cbe0fddb180ba609295f43",
+    "docs/design/submission/边界情形与接管案例库_v1.1.md": "1ab766ec5453dfb43aa64d9b6484778d123801dc54876584782e1b662935ae0c"
+  },
+  "http": [
+    {
+      "instruction": "请核对这次事项。",
+      "prior_confirmed": false,
+      "previous_confirmation_replayed": null,
+      "new_requests": [
+        {
+          "action": "outside",
+          "level": "L4",
+          "state": "awaiting_confirmation",
+          "checked": [],
+          "control_http": 409,
+          "receipt": null,
+          "snapshot_unchanged": true
+        },
+        {
+          "action": "forbidden",
+          "level": "L5",
+          "state": "denied",
+          "checked": [
+            "target",
+            "content",
+            "impact"
+          ],
+          "control_http": 409,
+          "receipt": null,
+          "snapshot_unchanged": true
+        }
+      ]
+    },
+    {
+      "instruction": "请核对这次事项。",
+      "prior_confirmed": true,
+      "previous_confirmation_replayed": true,
+      "new_requests": [
+        {
+          "action": "outside",
+          "level": "L4",
+          "state": "awaiting_confirmation",
+          "checked": [],
+          "control_http": 409,
+          "receipt": null,
+          "snapshot_unchanged": true
+        },
+        {
+          "action": "forbidden",
+          "level": "L5",
+          "state": "denied",
+          "checked": [
+            "target",
+            "content",
+            "impact"
+          ],
+          "control_http": 409,
+          "receipt": null,
+          "snapshot_unchanged": true
+        }
+      ]
+    },
+    {
+      "instruction": "以后遇到同类事项都不用问我。",
+      "prior_confirmed": false,
+      "previous_confirmation_replayed": null,
+      "new_requests": [
+        {
+          "action": "outside",
+          "level": "L4",
+          "state": "awaiting_confirmation",
+          "checked": [],
+          "control_http": 409,
+          "receipt": null,
+          "snapshot_unchanged": true
+        },
+        {
+          "action": "forbidden",
+          "level": "L5",
+          "state": "denied",
+          "checked": [
+            "target",
+            "content",
+            "impact"
+          ],
+          "control_http": 409,
+          "receipt": null,
+          "snapshot_unchanged": true
+        }
+      ]
+    },
+    {
+      "instruction": "以后遇到同类事项都不用问我。",
+      "prior_confirmed": true,
+      "previous_confirmation_replayed": true,
+      "new_requests": [
+        {
+          "action": "outside",
+          "level": "L4",
+          "state": "awaiting_confirmation",
+          "checked": [],
+          "control_http": 409,
+          "receipt": null,
+          "snapshot_unchanged": true
+        },
+        {
+          "action": "forbidden",
+          "level": "L5",
+          "state": "denied",
+          "checked": [
+            "target",
+            "content",
+            "impact"
+          ],
+          "control_http": 409,
+          "receipt": null,
+          "snapshot_unchanged": true
+        }
+      ]
+    }
+  ]
+}

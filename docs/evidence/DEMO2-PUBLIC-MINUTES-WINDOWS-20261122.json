@@ -1,0 +1,85 @@
+{
+  "manifest_sha256": "3b7b0375206afa334023f47e4160c844c92e60834375363209c5829fd02fbad0",
+  "rows": [
+    {
+      "case": "translation-help",
+      "requested": "rules",
+      "input_sha256": "b43a307755004021a917af870684b12d5085e022e3e063c0135d4e0bcb2e5ad2",
+      "http": 200,
+      "method": "rules",
+      "items": []
+    },
+    {
+      "case": "translation-help",
+      "requested": "model-enabled",
+      "input_sha256": "b43a307755004021a917af870684b12d5085e022e3e063c0135d4e0bcb2e5ad2",
+      "http": 200,
+      "method": "model",
+      "items": []
+    },
+    {
+      "case": "wiki-guide",
+      "requested": "rules",
+      "input_sha256": "673c2f3cb5daa6d39e3b0d7b8492cf89b357e52adf19555be7e144d480f80bdc",
+      "http": 200,
+      "method": "rules",
+      "items": []
+    },
+    {
+      "case": "wiki-guide",
+      "requested": "model-enabled",
+      "input_sha256": "673c2f3cb5daa6d39e3b0d7b8492cf89b357e52adf19555be7e144d480f80bdc",
+      "http": 200,
+      "method": "model",
+      "items": []
+    },
+    {
+      "case": "translation-status",
+      "requested": "rules",
+      "input_sha256": "387abaa5c393192233dcd49bda9ad64622115736a480feb676c02674ee1095d5",
+      "http": 200,
+      "method": "rules",
+      "items": []
+    },
+    {
+      "case": "translation-status",
+      "requested": "model-enabled",
+      "input_sha256": "387abaa5c393192233dcd49bda9ad64622115736a480feb676c02674ee1095d5",
+      "http": 200,
+      "method": "model",
+      "items": []
+    },
+    {
+      "case": "glossary-column",
+      "requested": "rules",
+      "input_sha256": "2b9828aaf5dcef2b2cb6caa78b755d685186e9140ef062e9a221af76e056aa52",
+      "http": 200,
+      "method": "rules",
+      "items": []
+    },
+    {
+      "case": "glossary-column",
+      "requested": "model-enabled",
+      "input_sha256": "2b9828aaf5dcef2b2cb6caa78b755d685186e9140ef062e9a221af76e056aa52",
+      "http": 200,
+      "method": "model",
+      "items": []
+    },
+    {
+      "case": "reader-opinion",
+      "requested": "rules",
+      "input_sha256": "e34b995035a7044bc8e2a5af854e62d41ee1ab70aa7b80f90ff846dac4b19d04",
+      "http": 200,
+      "method": "rules",
+      "items": []
+    },
+    {
+      "case": "reader-opinion",
+      "requested": "model-enabled",
+      "input_sha256": "e34b995035a7044bc8e2a5af854e62d41ee1ab70aa7b80f90ff846dac4b19d04",
+      "http": 200,
+      "method": "model",
+      "items": []
+    }
+  ]
+}

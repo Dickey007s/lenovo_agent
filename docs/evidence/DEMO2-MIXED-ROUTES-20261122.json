@@ -1,0 +1,735 @@
+{
+  "model": "deepseek-v4-pro",
+  "rows": [
+    {
+      "id": "IPG/2015/page_48.pdf-1",
+      "group": "IPG",
+      "stratum": "text",
+      "choice": "main",
+      "reason": "no verified cell expression",
+      "grades": {
+        "direct": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 1593
+        },
+        "main": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4900
+        },
+        "delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4866
+        },
+        "adaptive": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4900
+        },
+        "early_stop_no_delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4900
+        }
+      }
+    },
+    {
+      "id": "ADBE/2018/page_86.pdf-3",
+      "group": "ADBE",
+      "stratum": "table",
+      "choice": "direct",
+      "reason": "cell expression reproduces draft",
+      "grades": {
+        "direct": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 1660
+        },
+        "main": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 5140
+        },
+        "delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 5089
+        },
+        "adaptive": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 1660
+        },
+        "early_stop_no_delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 1660
+        }
+      }
+    },
+    {
+      "id": "CB/2010/page_200.pdf-1",
+      "group": "CB",
+      "stratum": "table",
+      "choice": "direct",
+      "reason": "cell expression reproduces draft",
+      "grades": {
+        "direct": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 1517
+        },
+        "main": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4673
+        },
+        "delegate": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4632
+        },
+        "adaptive": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 1517
+        },
+        "early_stop_no_delegate": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 1517
+        }
+      }
+    },
+    {
+      "id": "CMCSA/2015/page_64.pdf-1",
+      "group": "CMCSA",
+      "stratum": "text",
+      "choice": "main",
+      "reason": "no verified cell expression",
+      "grades": {
+        "direct": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 1544
+        },
+        "main": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4726
+        },
+        "delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4690
+        },
+        "adaptive": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4726
+        },
+        "early_stop_no_delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 4726
+        }
+      }
+    },
+    {
+      "id": "348886b4762db063711ef8b7a10952375fbdcb57",
+      "group": "1906.07701",
+      "stratum": "no",
+      "choice": "direct",
+      "reason": "draft cites top retrieval",
+      "grades": {
+        "direct": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 2998
+        },
+        "main": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 9062
+        },
+        "delegate": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 9038
+        },
+        "adaptive": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 2998
+        },
+        "early_stop_no_delegate": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 2998
+        }
+      }
+    },
+    {
+      "id": "25c1c4a91f5dedd4e06d14121af3b5921db125e9",
+      "group": "2002.02070",
+      "stratum": "no",
+      "choice": "direct",
+      "reason": "draft cites top retrieval",
+      "grades": {
+        "direct": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 2764
+        },
+        "main": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 8408
+        },
+        "delegate": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 8373
+        },
+        "adaptive": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 2764
+        },
+        "early_stop_no_delegate": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 2764
+        }
+      }
+    },
+    {
+      "id": "63c3550c6fb42f41a0c93133e9fca12ac00df9b3",
+      "group": "1804.00720",
+      "stratum": "unknown",
+      "choice": "delegate",
+      "reason": "uncited top retrieval",
+      "grades": {
+        "direct": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 4518
+        },
+        "main": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 13622
+        },
+        "delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 13500
+        },
+        "adaptive": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 13500
+        },
+        "early_stop_no_delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 13622
+        }
+      }
+    },
+    {
+      "id": "92d1a6df3041667dc662376938bc65527a5a1c3c",
+      "group": "1705.01265",
+      "stratum": "yes",
+      "choice": "direct",
+      "reason": "draft cites top retrieval",
+      "grades": {
+        "direct": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 4103
+        },
+        "main": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 12413
+        },
+        "delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 12382
+        },
+        "adaptive": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 4103
+        },
+        "early_stop_no_delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 4103
+        }
+      }
+    },
+    {
+      "id": "bfbd6040cb95b179118557352e8e3899ef25c525",
+      "group": "1912.01852",
+      "stratum": "unknown",
+      "choice": "direct",
+      "reason": "draft cites top retrieval",
+      "grades": {
+        "direct": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 3588
+        },
+        "main": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 10856
+        },
+        "delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 10829
+        },
+        "adaptive": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 3588
+        },
+        "early_stop_no_delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 3588
+        }
+      }
+    },
+    {
+      "id": "007b13f05d234d37966d1aa7d85b5fd78564ff45",
+      "group": "1804.11346",
+      "stratum": "unknown",
+      "choice": "delegate",
+      "reason": "uncited top retrieval",
+      "grades": {
+        "direct": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 3179
+        },
+        "main": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 9586
+        },
+        "delegate": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 9575
+        },
+        "adaptive": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 9575
+        },
+        "early_stop_no_delegate": {
+          "value": true,
+          "delivery": true,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 9586
+        }
+      }
+    },
+    {
+      "id": "27cf16bc9ef71761b9df6217f00f39f21130ce15",
+      "group": "1906.01040",
+      "stratum": "unknown",
+      "choice": "delegate",
+      "reason": "uncited top retrieval",
+      "grades": {
+        "direct": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 4972
+        },
+        "main": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 15006
+        },
+        "delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 14967
+        },
+        "adaptive": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 14967
+        },
+        "early_stop_no_delegate": {
+          "value": false,
+          "delivery": false,
+          "false_answer": true,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 15006
+        }
+      }
+    },
+    {
+      "id": "5aa12b4063d6182a71870c98e4e1815ff3dc8a72",
+      "group": "1909.03135",
+      "stratum": "yes",
+      "choice": "delegate",
+      "reason": "uncited top retrieval",
+      "grades": {
+        "direct": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 1,
+          "tokens": 4739
+        },
+        "main": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 14297
+        },
+        "delegate": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 14274
+        },
+        "adaptive": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 14274
+        },
+        "early_stop_no_delegate": {
+          "value": true,
+          "delivery": false,
+          "false_answer": false,
+          "needless_return": false,
+          "invalid": false,
+          "calls": 3,
+          "tokens": 14297
+        }
+      }
+    }
+  ],
+  "policies": {
+    "direct": {
+      "value": 5,
+      "delivery": 3,
+      "false_answer": 3,
+      "needless_return": 0,
+      "invalid": 0,
+      "calls": 12,
+      "tokens": 37175
+    },
+    "main": {
+      "value": 5,
+      "delivery": 3,
+      "false_answer": 3,
+      "needless_return": 0,
+      "invalid": 0,
+      "calls": 36,
+      "tokens": 112689
+    },
+    "delegate": {
+      "value": 5,
+      "delivery": 3,
+      "false_answer": 3,
+      "needless_return": 0,
+      "invalid": 0,
+      "calls": 36,
+      "tokens": 112215
+    },
+    "adaptive": {
+      "value": 5,
+      "delivery": 3,
+      "false_answer": 3,
+      "needless_return": 0,
+      "invalid": 0,
+      "calls": 24,
+      "tokens": 78572
+    },
+    "early_stop_no_delegate": {
+      "value": 5,
+      "delivery": 3,
+      "false_answer": 3,
+      "needless_return": 0,
+      "invalid": 0,
+      "calls": 24,
+      "tokens": 78767
+    }
+  },
+  "paired": {
+    "direct": {
+      "rescued": 0,
+      "spoiled": 0,
+      "tied": 12
+    },
+    "main": {
+      "rescued": 0,
+      "spoiled": 0,
+      "tied": 12
+    },
+    "delegate": {
+      "rescued": 0,
+      "spoiled": 0,
+      "tied": 12
+    },
+    "adaptive": {
+      "rescued": 0,
+      "spoiled": 0,
+      "tied": 12
+    },
+    "early_stop_no_delegate": {
+      "rescued": 0,
+      "spoiled": 0,
+      "tied": 12
+    }
+  },
+  "choice_counts": {
+    "main": 2,
+    "direct": 6,
+    "delegate": 4
+  },
+  "actual_calls": 60,
+  "with_usage": 60,
+  "actual_tokens": 187729
+}

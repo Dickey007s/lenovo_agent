@@ -1,0 +1,236 @@
+{
+  "out": {
+    "draft": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V"
+        ]
+      }
+    },
+    "local": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "blind": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "M",
+          "V"
+        ]
+      }
+    },
+    "self": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "serial": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    },
+    "policy": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption documented",
+        "refs": [
+          "V",
+          "M"
+        ]
+      }
+    }
+  },
+  "shadows": {
+    "blind": {
+      "patch": {
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "M",
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "6216d174c2d09041a45270fd23c09a8f31e9c307c4e37ce73ba2120edd773991",
+        "tokens": 394,
+        "elapsed_ms": 1630
+      },
+      "disposition": "adopted"
+    },
+    "self": {
+      "patch": {
+        "content": {
+          "value": "council agreed to leave parking requirements unchanged",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "baabad371f7cfbd4cb2c67616cf984b0783d3b530d9df59dbec03224537c50a1",
+        "tokens": 564,
+        "elapsed_ms": 1621
+      },
+      "disposition": "adopted"
+    },
+    "serial": {
+      "patch": {
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "e57476fb983ceb5662f5a119f895c15dea962ca2e4f512de0140974457ec7dd5",
+        "tokens": 434,
+        "elapsed_ms": 1433
+      },
+      "disposition": "adopted"
+    }
+  },
+  "scores": {
+    "draft": {
+      "passed": false,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": false
+        }
+      },
+      "false_approval": false
+    },
+    "local": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "blind": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "self": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "serial": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "policy": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    }
+  }
+}

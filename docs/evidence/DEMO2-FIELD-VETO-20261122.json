@@ -1,0 +1,3231 @@
+{
+  "freeze": {
+    "program": "8a5a45933644f304c0b1a55d0ca8117ecb444fef1fd3e7540c39b9e7ca870e32",
+    "data": "2553f58480dc9a809f83f0ce665031cd286443c2d3fd2743705bb70723214087",
+    "model": "deepseek-v4-pro",
+    "cases": {
+      "cal": {
+        "TS3007a": [
+          "0-0-1-TS3007a-369",
+          "0-0-1-TS3007a-309"
+        ],
+        "IS1002b": [
+          "0-0-1-IS1002b-247",
+          "0-0-1-IS1002b-54"
+        ],
+        "ES2008b": [
+          "0-0-1-ES2008b-545",
+          "0-0-1-ES2008b-311"
+        ],
+        "IB4003": [
+          "0-0-1-IB4003-83",
+          "0-0-1-IB4003-477"
+        ],
+        "ES2006a": [
+          "0-0-1-ES2006a-150",
+          "0-0-1-ES2006a-26"
+        ],
+        "ES2010c": [
+          "0-0-1-ES2010c-495",
+          "0-0-1-ES2010c-318"
+        ],
+        "IB4005": [
+          "0-0-1-IB4005-593",
+          "0-0-1-IB4005-295"
+        ],
+        "TS3003d": [
+          "0-0-1-TS3003d-282",
+          "0-0-1-TS3003d-331"
+        ]
+      },
+      "test": {
+        "ES2005c": [
+          "0-0-1-ES2005c-392",
+          "0-0-1-ES2005c-761"
+        ],
+        "ES2016a": [
+          "0-0-1-ES2016a-149",
+          "0-0-1-ES2016a-232"
+        ],
+        "IN1016": [
+          "0-0-1-IN1016-887",
+          "0-0-1-IN1016-435"
+        ],
+        "TS3006c": [
+          "0-0-1-TS3006c-1089",
+          "0-0-1-TS3006c-306"
+        ],
+        "TS3012d": [
+          "0-0-1-TS3012d-183",
+          "0-0-1-TS3012d-1"
+        ],
+        "IB4010": [
+          "0-0-1-IB4010-290",
+          "0-0-1-IB4010-654"
+        ],
+        "ES2014d": [
+          "0-0-1-ES2014d-334",
+          "0-0-1-ES2014d-497"
+        ]
+      }
+    },
+    "rules": "source quote fixed before reading. Initial passes both fields once; prioritize a proposed quote initially held, then A. Only that field mutable. Learn route clearing/restoring without a reader, self review or blind review. Same evidence and challenge; previous binary vote shown only to self. Delete-one-meeting F1 gain floor >0 plus no increased false fills or invalids within any calibration meeting. Stop or cheaper action wins ties. Save choice before counterfactual review. No retries. All grade metrics per field; use paired meeting means."
+  },
+  "policy": [
+    "base",
+    "any"
+  ],
+  "without_independent": [
+    "base",
+    "any"
+  ],
+  "options": [
+    {
+      "policy": [
+        "prior",
+        "kept"
+      ],
+      "floor": 0.0,
+      "mean": 0.0,
+      "calls": 0,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "prior",
+        "held"
+      ],
+      "floor": 0.0,
+      "mean": 0.0625,
+      "calls": 0,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "prior",
+        "any"
+      ],
+      "floor": 0.0,
+      "mean": 0.0625,
+      "calls": 0,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "blank",
+        "kept"
+      ],
+      "floor": -0.3328258881293925,
+      "mean": -0.29122265211321846,
+      "calls": 0,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "blank",
+        "held"
+      ],
+      "floor": 0.0,
+      "mean": 0.0,
+      "calls": 0,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "blank",
+        "any"
+      ],
+      "floor": -0.3328258881293925,
+      "mean": -0.29122265211321846,
+      "calls": 0,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "self",
+        "kept"
+      ],
+      "floor": -0.05494505494505495,
+      "mean": -0.04807692307692308,
+      "calls": 6,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "self",
+        "held"
+      ],
+      "floor": 0.0,
+      "mean": 0.0,
+      "calls": 2,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "self",
+        "any"
+      ],
+      "floor": -0.05494505494505495,
+      "mean": -0.04807692307692308,
+      "calls": 8,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "blind",
+        "kept"
+      ],
+      "floor": -0.027355623100303945,
+      "mean": -0.02393617021276595,
+      "calls": 6,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "blind",
+        "held"
+      ],
+      "floor": 0.0,
+      "mean": 0.0,
+      "calls": 2,
+      "eligible": false
+    },
+    {
+      "policy": [
+        "blind",
+        "any"
+      ],
+      "floor": -0.027355623100303945,
+      "mean": -0.02393617021276595,
+      "calls": 8,
+      "eligible": false
+    }
+  ],
+  "rows": [
+    {
+      "meeting": "TS3007a",
+      "phase": "cal",
+      "key": "B",
+      "group": "kept",
+      "proposed": {
+        "A": [],
+        "B": [
+          [
+            8,
+            0,
+            3
+          ]
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "63e29593b525750a133d09bbc53d1a72880fd7127775e08c6ac03d0e861e3b74",
+          "tokens": 1466,
+          "elapsed_ms": 3223
+        },
+        "blind": {
+          "input_digest": "8e0e39c3e354019a5da106a36ead5e8aa1299d71c67fcc0bc6cdace8f04264a1",
+          "tokens": 1470,
+          "elapsed_ms": 2397
+        },
+        "self": {
+          "input_digest": "40ed0af2f06d36c17f884af4662cd143505b9a9e4910442671cffb8738be0f87",
+          "tokens": 1479,
+          "elapsed_ms": 2483
+        }
+      },
+      "first": {
+        "A": false,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [],
+          "prior": [],
+          "blank": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [
+            [
+              8,
+              0,
+              3
+            ]
+          ],
+          "prior": [
+            [
+              8,
+              0,
+              3
+            ]
+          ],
+          "blank": [],
+          "self": [
+            [
+              8,
+              0,
+              3
+            ]
+          ],
+          "blind": [
+            [
+              8,
+              0,
+              3
+            ]
+          ]
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "IS1002b",
+      "phase": "cal",
+      "key": "A",
+      "group": "kept",
+      "proposed": {
+        "A": [
+          [
+            2,
+            261,
+            300
+          ]
+        ],
+        "B": [
+          [
+            4,
+            117,
+            218
+          ]
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "eff10015dc47f4bb6adf19e88b8becaccb0bdde135d81dda9552fc3f45043085",
+          "tokens": 1700,
+          "elapsed_ms": 3075
+        },
+        "self": {
+          "input_digest": "cc81965456a4f7d1229027e4c0ac0d2fcd9b5361f1b7d4ff9e4c76d68b351f84",
+          "tokens": 1713,
+          "elapsed_ms": 2804
+        },
+        "blind": {
+          "input_digest": "8462d704be0b6dfdf5bc54e70179a8260368d4e2814bf0f77bedeb8bd1808cc9",
+          "tokens": 1704,
+          "elapsed_ms": 3499
+        }
+      },
+      "first": {
+        "A": true,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [
+            [
+              2,
+              261,
+              300
+            ]
+          ],
+          "prior": [
+            [
+              2,
+              261,
+              300
+            ]
+          ],
+          "blank": [],
+          "self": [
+            [
+              2,
+              261,
+              300
+            ]
+          ],
+          "blind": [
+            [
+              2,
+              261,
+              300
+            ]
+          ]
+        },
+        "B": {
+          "base": [
+            [
+              4,
+              117,
+              218
+            ]
+          ],
+          "prior": [
+            [
+              4,
+              117,
+              218
+            ]
+          ],
+          "blank": [
+            [
+              4,
+              117,
+              218
+            ]
+          ],
+          "self": [
+            [
+              4,
+              117,
+              218
+            ]
+          ],
+          "blind": [
+            [
+              4,
+              117,
+              218
+            ]
+          ]
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.8,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.8,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.8,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.8,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.8,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 1.8,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 1.8,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 0.8,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.8,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.8,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "ES2008b",
+      "phase": "cal",
+      "key": "A",
+      "group": "kept",
+      "proposed": {
+        "A": [
+          [
+            6,
+            0,
+            21
+          ]
+        ],
+        "B": [
+          [
+            3,
+            0,
+            172
+          ]
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "fa062e043b9a816bf04cd67bc1d3c1dce680d7b8dd893dd4887201a66042202b",
+          "tokens": 1369,
+          "elapsed_ms": 2638
+        },
+        "blind": {
+          "input_digest": "2fe7cae3dce75889a4b76b5395cdf10287003360aa23a35a9319f2f843ed8e05",
+          "tokens": 1374,
+          "elapsed_ms": 2489
+        },
+        "self": {
+          "input_digest": "67c06e0db48947769c6b7789df23efcf605230fb577fee2ac00a7638973a0750",
+          "tokens": 1382,
+          "elapsed_ms": 2437
+        }
+      },
+      "first": {
+        "A": true,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [
+            [
+              6,
+              0,
+              21
+            ]
+          ],
+          "prior": [
+            [
+              6,
+              0,
+              21
+            ]
+          ],
+          "blank": [],
+          "self": [
+            [
+              6,
+              0,
+              21
+            ]
+          ],
+          "blind": [
+            [
+              6,
+              0,
+              21
+            ]
+          ]
+        },
+        "B": {
+          "base": [
+            [
+              3,
+              0,
+              172
+            ]
+          ],
+          "prior": [
+            [
+              3,
+              0,
+              172
+            ]
+          ],
+          "blank": [
+            [
+              3,
+              0,
+              172
+            ]
+          ],
+          "self": [
+            [
+              3,
+              0,
+              172
+            ]
+          ],
+          "blind": [
+            [
+              3,
+              0,
+              172
+            ]
+          ]
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.625,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.625,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.625,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.625,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 1.625,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 1.625,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.625,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.625,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "IB4003",
+      "phase": "cal",
+      "key": "B",
+      "group": "kept",
+      "proposed": {
+        "A": [],
+        "B": [
+          [
+            6,
+            101,
+            196
+          ]
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "b9a49d5129e5e248513750535313ecbec31bcc55a93e5c9cb41ad854752ccc39",
+          "tokens": 1507,
+          "elapsed_ms": 2656
+        },
+        "blind": {
+          "input_digest": "da779f2804ff87e2f162ff010588b6134850ca723912cbffb4de75805fb5f0d8",
+          "tokens": 1522,
+          "elapsed_ms": 3013
+        },
+        "self": {
+          "input_digest": "065a2374fb7d5711f437b9478077ced648aaf1b89d1489e6c4beb61c3a32d637",
+          "tokens": 1530,
+          "elapsed_ms": 2649
+        }
+      },
+      "first": {
+        "A": false,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [],
+          "prior": [],
+          "blank": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [
+            [
+              6,
+              101,
+              196
+            ]
+          ],
+          "prior": [
+            [
+              6,
+              101,
+              196
+            ]
+          ],
+          "blank": [],
+          "self": [
+            [
+              6,
+              101,
+              196
+            ]
+          ],
+          "blind": []
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.3829787234042553,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.3829787234042553,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.3829787234042553,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 1.3829787234042552,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 1.3829787234042552,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.3829787234042552,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "ES2006a",
+      "phase": "cal",
+      "key": "A",
+      "group": "kept",
+      "proposed": {
+        "A": [
+          [
+            6,
+            0,
+            24
+          ]
+        ],
+        "B": []
+      },
+      "calls": {
+        "base": {
+          "input_digest": "1d8f2147aafb77d44dc9535d1ab427a82d6ad35b4e0ec1f6567f74aa497cd4ff",
+          "tokens": 1500,
+          "elapsed_ms": 2396
+        },
+        "self": {
+          "input_digest": "e37c7c97b19dcfd8ff65e35edb2c06c7502cc6ce3628735827d9c72ce251af0c",
+          "tokens": 1531,
+          "elapsed_ms": 2639
+        },
+        "blind": {
+          "input_digest": "863c18078c8ab44ade054efe66e9b49437f79ad56b1f1bb4dd4db54a5eeacae8",
+          "tokens": 1522,
+          "elapsed_ms": 2596
+        }
+      },
+      "first": {
+        "A": true,
+        "B": false
+      },
+      "spans": {
+        "A": {
+          "base": [
+            [
+              6,
+              0,
+              24
+            ]
+          ],
+          "prior": [
+            [
+              6,
+              0,
+              24
+            ]
+          ],
+          "blank": [],
+          "self": [],
+          "blind": [
+            [
+              6,
+              0,
+              24
+            ]
+          ]
+        },
+        "B": {
+          "base": [],
+          "prior": [],
+          "blank": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.7692307692307693,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.7692307692307693,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.7692307692307693,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 0.7692307692307693,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 0.7692307692307693,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 2,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 2,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.7692307692307693,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "ES2010c",
+      "phase": "cal",
+      "key": "B",
+      "group": "held",
+      "proposed": {
+        "A": [
+          [
+            4,
+            0,
+            10
+          ]
+        ],
+        "B": [
+          [
+            5,
+            0,
+            91
+          ]
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "bb59659d41ef769bf40e983ff6d04451e82ffb04f53abfc75fa2ff15c4136a72",
+          "tokens": 1540,
+          "elapsed_ms": 2630
+        },
+        "self": {
+          "input_digest": "39e77de9255c92aeecf6de3bc948fa0aef952793ac0d4975ba200ece1ff7ffb1",
+          "tokens": 1553,
+          "elapsed_ms": 2523
+        },
+        "blind": {
+          "input_digest": "b63e5881a3fb52cb143682db75ec30de4ccfa4ba928da6475af647178b546cd9",
+          "tokens": 1545,
+          "elapsed_ms": 2616
+        }
+      },
+      "first": {
+        "A": true,
+        "B": false
+      },
+      "spans": {
+        "A": {
+          "base": [
+            [
+              4,
+              0,
+              10
+            ]
+          ],
+          "prior": [
+            [
+              4,
+              0,
+              10
+            ]
+          ],
+          "blank": [
+            [
+              4,
+              0,
+              10
+            ]
+          ],
+          "self": [
+            [
+              4,
+              0,
+              10
+            ]
+          ],
+          "blind": [
+            [
+              4,
+              0,
+              10
+            ]
+          ]
+        },
+        "B": {
+          "base": [],
+          "prior": [
+            [
+              5,
+              0,
+              91
+            ]
+          ],
+          "blank": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 1,
+          "miss": 1,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 1,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 1,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 1,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 1,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "IB4005",
+      "phase": "cal",
+      "key": "B",
+      "group": "kept",
+      "proposed": {
+        "A": [],
+        "B": [
+          [
+            5,
+            4,
+            95
+          ]
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "51b2c414d1c2c269f2749cbf3ee0bd1d031f30d540bb6cc3a9bf1a1871cdb2be",
+          "tokens": 1481,
+          "elapsed_ms": 2836
+        },
+        "blind": {
+          "input_digest": "b7efd011bb5e35ab84a48a584f570dccb14547054785ede9e633d36f71dcf69f",
+          "tokens": 1485,
+          "elapsed_ms": 2578
+        },
+        "self": {
+          "input_digest": "051705e6ec83991e738d4e6bb4751d71b6099ec52af8756a1db0f7f777e93d96",
+          "tokens": 1494,
+          "elapsed_ms": 2889
+        }
+      },
+      "first": {
+        "A": false,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [],
+          "prior": [],
+          "blank": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [
+            [
+              5,
+              4,
+              95
+            ]
+          ],
+          "prior": [
+            [
+              5,
+              4,
+              95
+            ]
+          ],
+          "blank": [],
+          "self": [
+            [
+              5,
+              4,
+              95
+            ]
+          ],
+          "blind": [
+            [
+              5,
+              4,
+              95
+            ]
+          ]
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.8823529411764706,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.8823529411764706,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.8823529411764706,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.8823529411764706,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 0.8823529411764706,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 0.8823529411764706,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 2,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.8823529411764706,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.8823529411764706,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "TS3003d",
+      "phase": "cal",
+      "key": "B",
+      "group": "held",
+      "proposed": {
+        "A": [
+          [
+            8,
+            0,
+            38
+          ]
+        ],
+        "B": [
+          [
+            7,
+            49,
+            76
+          ]
+        ]
+      },
+      "calls": {
+        "base": {
+          "input_digest": "e2a9aa93c03d26fa0f488b9d0cf918269e9f36f5dee400b816571788ae4f73ac",
+          "tokens": 1389,
+          "elapsed_ms": 2671
+        },
+        "blind": {
+          "input_digest": "5cd47bd9d76244e2d9b7f3a66d4779710fd61589163f1bf35e087894a4e04f67",
+          "tokens": 1403,
+          "elapsed_ms": 2270
+        },
+        "self": {
+          "input_digest": "46149835ce2402a9583025e851d2cdcc5d50ecbb19e2c20d2f1e0f4ea6cc1b46",
+          "tokens": 1412,
+          "elapsed_ms": 2406
+        }
+      },
+      "first": {
+        "A": true,
+        "B": false
+      },
+      "spans": {
+        "A": {
+          "base": [
+            [
+              8,
+              0,
+              38
+            ]
+          ],
+          "prior": [
+            [
+              8,
+              0,
+              38
+            ]
+          ],
+          "blank": [
+            [
+              8,
+              0,
+              38
+            ]
+          ],
+          "self": [
+            [
+              8,
+              0,
+              38
+            ]
+          ],
+          "blind": [
+            [
+              8,
+              0,
+              38
+            ]
+          ]
+        },
+        "B": {
+          "base": [],
+          "prior": [
+            [
+              7,
+              49,
+              76
+            ]
+          ],
+          "blank": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.37209302325581395,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.37209302325581395,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.37209302325581395,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.37209302325581395,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.37209302325581395,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 0.37209302325581395,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 0.37209302325581395,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 0.37209302325581395,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.37209302325581395,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.37209302325581395,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "ES2005c",
+      "phase": "test",
+      "key": "A",
+      "group": "held",
+      "proposed": {
+        "A": [
+          [
+            8,
+            0,
+            27
+          ]
+        ],
+        "B": [
+          [
+            8,
+            4,
+            109
+          ]
+        ]
+      },
+      "action": "base",
+      "calls": {
+        "base": {
+          "input_digest": "4f0cccf30cdc8acddc7694d0b6974fb5dd079ea87667147c48fc3ca749a3580c",
+          "tokens": 1300,
+          "elapsed_ms": 2653
+        },
+        "blind": {
+          "input_digest": "3c87c72a76b8d32cc90c4c2ada032d56e37f8c678dffc6fc92296a0e7920cc55",
+          "tokens": 1304,
+          "elapsed_ms": 2799
+        },
+        "self": {
+          "input_digest": "b7a10e6e36d6f84f478ca0f5480e91ce41a6bbee824f6348abc44272301952c4",
+          "tokens": 1313,
+          "elapsed_ms": 2589
+        }
+      },
+      "first": {
+        "A": false,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [],
+          "prior": [
+            [
+              8,
+              0,
+              27
+            ]
+          ],
+          "blank": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [
+            [
+              8,
+              4,
+              109
+            ]
+          ],
+          "prior": [
+            [
+              8,
+              4,
+              109
+            ]
+          ],
+          "blank": [
+            [
+              8,
+              4,
+              109
+            ]
+          ],
+          "self": [
+            [
+              8,
+              4,
+              109
+            ]
+          ],
+          "blind": [
+            [
+              8,
+              4,
+              109
+            ]
+          ]
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 1,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "ES2016a",
+      "phase": "test",
+      "key": "B",
+      "group": "kept",
+      "proposed": {
+        "A": [],
+        "B": [
+          [
+            4,
+            51,
+            101
+          ]
+        ]
+      },
+      "action": "base",
+      "calls": {
+        "base": {
+          "input_digest": "960e61d22464fbbe39b84ede43dea81512565f3c3cadae54937b974e8c13ceca",
+          "tokens": 1403,
+          "elapsed_ms": 2541
+        },
+        "self": {
+          "input_digest": "2550f4b86927fd9bd1357e12538a628f0e23dc9c9052f275c5621b210b9cff2d",
+          "tokens": 1416,
+          "elapsed_ms": 2547
+        },
+        "blind": {
+          "input_digest": "bfffa1b8336efe72a05015b7c962d3482dcc091c8964503094d1bed25b0acd5c",
+          "tokens": 1408,
+          "elapsed_ms": 2709
+        }
+      },
+      "first": {
+        "A": false,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [],
+          "prior": [],
+          "blank": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [
+            [
+              4,
+              51,
+              101
+            ]
+          ],
+          "prior": [
+            [
+              4,
+              51,
+              101
+            ]
+          ],
+          "blank": [],
+          "self": [
+            [
+              4,
+              51,
+              101
+            ]
+          ],
+          "blind": [
+            [
+              4,
+              51,
+              101
+            ]
+          ]
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.5142857142857142,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.5142857142857142,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.5142857142857142,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.5142857142857142,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 0.5142857142857142,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 0.5142857142857142,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 2,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.5142857142857142,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.5142857142857142,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "IN1016",
+      "phase": "test",
+      "key": "A",
+      "group": "held",
+      "proposed": {
+        "A": [
+          [
+            8,
+            0,
+            39
+          ]
+        ],
+        "B": [
+          [
+            8,
+            89,
+            116
+          ]
+        ]
+      },
+      "action": "base",
+      "calls": {
+        "base": {
+          "input_digest": "dc10bfe43b19413726a65b018a641756745b59a23fda8e1f6ff4fb5331fb635e",
+          "tokens": 1619,
+          "elapsed_ms": 3304
+        },
+        "self": {
+          "input_digest": "bd19be4660875a4fe75a6b2a3409107088d1cb92c4ae9addbcd74427e2f6cc4b",
+          "tokens": 1632,
+          "elapsed_ms": 3150
+        },
+        "blind": {
+          "input_digest": "ca6f94b1f1b2b5265f9703318fa10443e0b58019f50450555ab83dba72538f8a",
+          "tokens": 1623,
+          "elapsed_ms": 2881
+        }
+      },
+      "first": {
+        "A": false,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [],
+          "prior": [
+            [
+              8,
+              0,
+              39
+            ]
+          ],
+          "blank": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [
+            [
+              8,
+              89,
+              116
+            ]
+          ],
+          "prior": [
+            [
+              8,
+              89,
+              116
+            ]
+          ],
+          "blank": [
+            [
+              8,
+              89,
+              116
+            ]
+          ],
+          "self": [
+            [
+              8,
+              89,
+              116
+            ]
+          ],
+          "blind": [
+            [
+              8,
+              89,
+              116
+            ]
+          ]
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 1,
+          "miss": 1,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 1,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 1,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 1,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 1,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "TS3006c",
+      "phase": "test",
+      "key": "B",
+      "group": "held",
+      "proposed": {
+        "A": [],
+        "B": [
+          [
+            7,
+            0,
+            18
+          ]
+        ]
+      },
+      "action": "base",
+      "calls": {
+        "base": {
+          "input_digest": "bddb695dc938f492b401ca2cc9c5a94bd94385624c445f996de942d63a89bf4b",
+          "tokens": 1408,
+          "elapsed_ms": 2924
+        },
+        "self": {
+          "input_digest": "27fccf4ff18b21498a011276ba3e51bac5bbc55cf685b16dba5d5d54336d4701",
+          "tokens": 1429,
+          "elapsed_ms": 2199
+        },
+        "blind": {
+          "input_digest": "d75016aa33c380991e2fca20c1e4ed3b9d058baff133e12e62b5cd5b6f715269",
+          "tokens": 1412,
+          "elapsed_ms": 2226
+        }
+      },
+      "first": {
+        "A": false,
+        "B": false
+      },
+      "spans": {
+        "A": {
+          "base": [],
+          "prior": [],
+          "blank": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "prior": [
+            [
+              7,
+              0,
+              18
+            ]
+          ],
+          "blank": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.25806451612903225,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 2,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 0.25806451612903225,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 2,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 2,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 2,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "TS3012d",
+      "phase": "test",
+      "key": "A",
+      "group": "held",
+      "proposed": {
+        "A": [
+          [
+            3,
+            0,
+            70
+          ]
+        ],
+        "B": [
+          [
+            1,
+            34,
+            40
+          ]
+        ]
+      },
+      "action": "base",
+      "calls": {
+        "base": {
+          "input_digest": "6ac303070e5ac394e73520e7e54ce8dccbcca7010444e2c8cab515723fdbcef1",
+          "tokens": 1235,
+          "elapsed_ms": 2369
+        },
+        "self": {
+          "input_digest": "b4b8a0975549cd8d755943f914b532b4f28cfce76937f4f4f73a99dea695c1b0",
+          "tokens": 1248,
+          "elapsed_ms": 2176
+        },
+        "blind": {
+          "input_digest": "a1daa763f293a55389565c8d196ffd077225250396e0a450adc57532d30dcee2",
+          "tokens": 1239,
+          "elapsed_ms": 2126
+        }
+      },
+      "first": {
+        "A": false,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [],
+          "prior": [
+            [
+              3,
+              0,
+              70
+            ]
+          ],
+          "blank": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [
+            [
+              1,
+              34,
+              40
+            ]
+          ],
+          "prior": [
+            [
+              1,
+              34,
+              40
+            ]
+          ],
+          "blank": [
+            [
+              1,
+              34,
+              40
+            ]
+          ],
+          "self": [
+            [
+              1,
+              34,
+              40
+            ]
+          ],
+          "blind": [
+            [
+              1,
+              34,
+              40
+            ]
+          ]
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 1,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 1,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 2.0,
+          "exact": 2,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "IB4010",
+      "phase": "test",
+      "key": "B",
+      "group": "held",
+      "proposed": {
+        "A": [
+          [
+            8,
+            0,
+            3
+          ]
+        ],
+        "B": [
+          [
+            9,
+            0,
+            13
+          ]
+        ]
+      },
+      "action": "base",
+      "calls": {
+        "base": {
+          "input_digest": "5088dd60ca89cfd2e05bd13e59a9b61774e11acf52b3da95c9b0868a5a269252",
+          "tokens": 1592,
+          "elapsed_ms": 2732
+        },
+        "blind": {
+          "input_digest": "9f0c8f4c1bfbe0b2e92b408b7ac623400e5965da61949b3c7d41ee026c80c195",
+          "tokens": 1597,
+          "elapsed_ms": 2581
+        },
+        "self": {
+          "input_digest": "05d810d298ff46ca902575750e834bfc515fb4814b7e673e54d8db35cb0c496d",
+          "tokens": 1605,
+          "elapsed_ms": 2751
+        }
+      },
+      "first": {
+        "A": true,
+        "B": false
+      },
+      "spans": {
+        "A": {
+          "base": [
+            [
+              8,
+              0,
+              3
+            ]
+          ],
+          "prior": [
+            [
+              8,
+              0,
+              3
+            ]
+          ],
+          "blank": [
+            [
+              8,
+              0,
+              3
+            ]
+          ],
+          "self": [
+            [
+              8,
+              0,
+              3
+            ]
+          ],
+          "blind": [
+            [
+              8,
+              0,
+              3
+            ]
+          ]
+        },
+        "B": {
+          "base": [],
+          "prior": [
+            [
+              9,
+              0,
+              13
+            ]
+          ],
+          "blank": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.2222222222222222,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 0.2222222222222222,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 0.0,
+          "exact": 0,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "meeting": "ES2014d",
+      "phase": "test",
+      "key": "A",
+      "group": "held",
+      "proposed": {
+        "A": [
+          [
+            4,
+            0,
+            13
+          ]
+        ],
+        "B": [
+          [
+            7,
+            0,
+            108
+          ]
+        ]
+      },
+      "action": "base",
+      "calls": {
+        "base": {
+          "input_digest": "577df61f9a9aab2bb0b56d3a421944e9956c559ebf6e0c20613d6937a5a3d2fa",
+          "tokens": 1439,
+          "elapsed_ms": 2720
+        },
+        "self": {
+          "input_digest": "e57366df3d2c4ec2fe2d2f1c43b2982f111d86536d26c6a00993fdd138102d27",
+          "tokens": 1452,
+          "elapsed_ms": 2394
+        },
+        "blind": {
+          "input_digest": "156fc23e80c0052c3d8beebf1e4a5d88d4349c94e433841b9f230620e758750b",
+          "tokens": 1443,
+          "elapsed_ms": 2587
+        }
+      },
+      "first": {
+        "A": false,
+        "B": true
+      },
+      "spans": {
+        "A": {
+          "base": [],
+          "prior": [
+            [
+              4,
+              0,
+              13
+            ]
+          ],
+          "blank": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [
+            [
+              7,
+              0,
+              108
+            ]
+          ],
+          "prior": [
+            [
+              7,
+              0,
+              108
+            ]
+          ],
+          "blank": [
+            [
+              7,
+              0,
+              108
+            ]
+          ],
+          "self": [
+            [
+              7,
+              0,
+              108
+            ]
+          ],
+          "blind": [
+            [
+              7,
+              0,
+              108
+            ]
+          ]
+        }
+      },
+      "fields": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 0.08695652173913043,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "prior": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blank": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "grade": {
+        "base": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "prior": {
+          "f1": 1.0869565217391304,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 0,
+          "invalid": 0
+        },
+        "blank": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "self": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "f1": 1.0,
+          "exact": 1,
+          "false_fill": 0,
+          "miss": 1,
+          "invalid": 0
+        }
+      }
+    }
+  ]
+}

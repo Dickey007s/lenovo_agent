@@ -1,0 +1,2251 @@
+{
+  "freeze": {
+    "data_url": "https://raw.githubusercontent.com/adobe-research/meetingqa/5e3d1fbf4fefb60790d2445ce6721085b274024b/AllData/Dataset/final-AMI-test-meta.json",
+    "sha256": "2c0122073eadd31eae540d8c6c49a3d88ff529a193c819c5611aaa1da9dfc568",
+    "script": "f2303f523c188ce6c31fa2cbdb0010c78f4e53baaa0634ba7e3eb6128d693808",
+    "model": "deepseek-v4-pro",
+    "case_ids": {
+      "cal": {
+        "IS1008a": [
+          "0-0-1-IS1008a-54",
+          "0-0-1-IS1008a-81"
+        ],
+        "ES2013b": [
+          "0-0-1-ES2013b-22",
+          "0-0-1-ES2013b-288"
+        ],
+        "IS1000c": [
+          "0-0-1-IS1000c-429",
+          "0-0-1-IS1000c-34"
+        ],
+        "TS3005c": [
+          "0-0-1-TS3005c-461",
+          "0-0-1-TS3005c-570"
+        ],
+        "EN2006b": [
+          "0-0-1-EN2006b-1262",
+          "0-0-1-EN2006b-648"
+        ],
+        "ES2015c": [
+          "0-0-1-ES2015c-172",
+          "0-0-1-ES2015c-412"
+        ],
+        "IS1009a": [
+          "0-0-1-IS1009a-200",
+          "0-0-1-IS1009a-111"
+        ],
+        "IS1004c": [
+          "0-0-1-IS1004c-106",
+          "0-0-1-IS1004c-456"
+        ],
+        "ES2009c": [
+          "0-0-1-ES2009c-459",
+          "0-0-1-ES2009c-430"
+        ],
+        "EN2004a": [
+          "0-0-1-EN2004a-1078",
+          "0-0-1-EN2004a-829"
+        ]
+      },
+      "test": {
+        "IS1005a": [
+          "0-0-1-IS1005a-76",
+          "0-0-1-IS1005a-28"
+        ],
+        "EN2001a": [
+          "0-0-1-EN2001a-656",
+          "0-0-1-EN2001a-780"
+        ],
+        "ES2012a": [
+          "0-0-1-ES2012a-91",
+          "0-0-1-ES2012a-122"
+        ],
+        "EN2002b": [
+          "0-0-1-EN2002b-133",
+          "0-0-1-EN2002b-360"
+        ],
+        "ES2007b": [
+          "0-0-1-ES2007b-277",
+          "0-0-1-ES2007b-127"
+        ],
+        "EN2009b": [
+          "0-0-1-EN2009b-251",
+          "0-0-1-EN2009b-736"
+        ],
+        "IS1001c": [
+          "0-0-1-IS1001c-70",
+          "0-0-1-IS1001c-121"
+        ],
+        "TS3008a": [
+          "0-0-1-TS3008a-283",
+          "0-0-1-TS3008a-311"
+        ],
+        "ES2003c": [
+          "0-0-1-ES2003c-124",
+          "0-0-1-ES2003c-74"
+        ],
+        "TS3010c": [
+          "0-0-1-TS3010c-261",
+          "0-0-1-TS3010c-440"
+        ]
+      }
+    },
+    "rules": "Up to one field revision per handoff. Unchanged field copied byte-for-byte. Compare self vs blind under identical evidence. Calibration only: maximize worst delete-one paired mean F1 gain with no new per-meeting combined false fills plus invalids; ties favor fewer calls, then self. Invalid initial cannot be reviewed. Invalid review stays invalid. Exact and two-field exact, omissions, false fills and tokens separate. No retries. Official test subdivided by series; not official benchmark scores."
+  },
+  "locked": {
+    "any": [
+      "base",
+      "all"
+    ],
+    "self_only": [
+      "base",
+      "all"
+    ],
+    "blind_only": [
+      "base",
+      "all"
+    ],
+    "options": [
+      {
+        "policy": [
+          "self",
+          "empty"
+        ],
+        "mean": 0.12484817813765181,
+        "drop_one_floor": 0.08316464237516868,
+        "calls": 10,
+        "false_or_invalid_delta": 2,
+        "eligible": false
+      },
+      {
+        "policy": [
+          "self",
+          "one"
+        ],
+        "mean": 0.0,
+        "drop_one_floor": 0.0,
+        "calls": 0,
+        "false_or_invalid_delta": 0,
+        "eligible": false
+      },
+      {
+        "policy": [
+          "self",
+          "many"
+        ],
+        "mean": 0.0,
+        "drop_one_floor": 0.0,
+        "calls": 0,
+        "false_or_invalid_delta": 0,
+        "eligible": false
+      },
+      {
+        "policy": [
+          "self",
+          "all"
+        ],
+        "mean": 0.12484817813765181,
+        "drop_one_floor": 0.08316464237516868,
+        "calls": 10,
+        "false_or_invalid_delta": 2,
+        "eligible": false
+      },
+      {
+        "policy": [
+          "blind",
+          "empty"
+        ],
+        "mean": 0.0,
+        "drop_one_floor": 0.0,
+        "calls": 10,
+        "false_or_invalid_delta": 0,
+        "eligible": false
+      },
+      {
+        "policy": [
+          "blind",
+          "one"
+        ],
+        "mean": 0.0,
+        "drop_one_floor": 0.0,
+        "calls": 0,
+        "false_or_invalid_delta": 0,
+        "eligible": false
+      },
+      {
+        "policy": [
+          "blind",
+          "many"
+        ],
+        "mean": 0.0,
+        "drop_one_floor": 0.0,
+        "calls": 0,
+        "false_or_invalid_delta": 0,
+        "eligible": false
+      },
+      {
+        "policy": [
+          "blind",
+          "all"
+        ],
+        "mean": 0.0,
+        "drop_one_floor": 0.0,
+        "calls": 10,
+        "false_or_invalid_delta": 0,
+        "eligible": false
+      }
+    ]
+  },
+  "rows": [
+    {
+      "meeting": "IS1008a",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [
+            [
+              8,
+              0,
+              149
+            ],
+            [
+              10,
+              0,
+              262
+            ],
+            [
+              16,
+              0,
+              57
+            ],
+            [
+              18,
+              0,
+              433
+            ]
+          ],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": null
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.631578947368421,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 1
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "ca03f53c4ab798f926f9ea7e1fa64f91e84a9e85f311a335fe28d4544f64ba7b",
+          "tokens": 1308,
+          "elapsed_ms": 2058
+        },
+        "A_self": {
+          "input_digest": "91d76ac639ddaa093c2af67be36b669a3befc0ae941afd0a882ace8161194d3a",
+          "tokens": 1516,
+          "elapsed_ms": 3071
+        },
+        "B_blind": {
+          "input_digest": "9a6572bf62893a860fc9dff3e97ce8bba0d743639ce082d1b12c4d31a7772a49",
+          "tokens": 1310,
+          "elapsed_ms": 1841
+        },
+        "B_self": {
+          "input_digest": "ed4aa99c27b798b2672af8a5da8190d6b8e279f4c5b908d7ee0c0ca5c26486d6",
+          "tokens": 1327,
+          "elapsed_ms": 1722
+        },
+        "A_blind": {
+          "input_digest": "30b67059598d75275dad0768916c6b75e1b85bece4caeb2258972fa23a407c7b",
+          "tokens": 1310,
+          "elapsed_ms": 1605
+        }
+      }
+    },
+    {
+      "meeting": "ES2013b",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "blind": [],
+          "self": []
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "967bfce4fa44bae6b034a3a4a816ef56fb0b5fb9a142e96920c6d69f4befe712",
+          "tokens": 1721,
+          "elapsed_ms": 1610
+        },
+        "A_blind": {
+          "input_digest": "40f9fb25182c6852a29bdb970a09ffbf058708d94172172be53478bdaec488b5",
+          "tokens": 1723,
+          "elapsed_ms": 2305
+        },
+        "B_blind": {
+          "input_digest": "09e8aedf352ba6f2671ea3cedea69c779374a4ea1615b28e824940d3ce0fccca",
+          "tokens": 1723,
+          "elapsed_ms": 1830
+        },
+        "B_self": {
+          "input_digest": "a89413e361a14c77175a77efaf9ea6f3302cf0999c21656cedc4f7cab795c616",
+          "tokens": 1719,
+          "elapsed_ms": 2285
+        },
+        "A_self": {
+          "input_digest": "eb6a2730f5bfea39b2a7a8347ddd90069d6e616d7170f853bc5f7ac591bc438f",
+          "tokens": 1719,
+          "elapsed_ms": 1341
+        }
+      }
+    },
+    {
+      "meeting": "IS1000c",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [
+            [
+              11,
+              0,
+              117
+            ],
+            [
+              12,
+              0,
+              149
+            ],
+            [
+              14,
+              0,
+              78
+            ]
+          ],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.8653846153846154,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "caa7bd45b6d4c29e039f47dabe28991160ecf8bbc00a4a7f65df667fe9e9e71d",
+          "tokens": 1398,
+          "elapsed_ms": 1562
+        },
+        "A_self": {
+          "input_digest": "0d2943ec802679ccf93eb0f4276b3a46e42fb1d3e9407c5b37fe656157236a4e",
+          "tokens": 1482,
+          "elapsed_ms": 2727
+        },
+        "A_blind": {
+          "input_digest": "bf5d60e0fbada5d420a34f856852f2d027c149774ccad39be36208735dc9b71a",
+          "tokens": 1400,
+          "elapsed_ms": 2023
+        },
+        "B_blind": {
+          "input_digest": "b3301185f59f3c58e2f612c65473bc3474224a50725c66ec168682ed6582a804",
+          "tokens": 1400,
+          "elapsed_ms": 2026
+        },
+        "B_self": {
+          "input_digest": "46bdf2cf4c08c2a9bcd17b5e5b0d9faadedabce3454e647da6f4abb67665471d",
+          "tokens": 1396,
+          "elapsed_ms": 1435
+        }
+      }
+    },
+    {
+      "meeting": "TS3005c",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": null,
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 1
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "9538cde742d3ea62ffcfe31a7f938a2398a18fa63f82467495faff1d5ae0b40c",
+          "tokens": 1440,
+          "elapsed_ms": 1782
+        },
+        "B_self": {
+          "input_digest": "a08b91947fea223e5db0cb45ad5608ef23e9b724bf443788d868d3987c4b3822",
+          "tokens": 1438,
+          "elapsed_ms": 1252
+        },
+        "A_self": {
+          "input_digest": "174ca76b0c02d18190dd1a1b64c25f25f0837eef1138f9c7c9296ed79005c120",
+          "tokens": 1678,
+          "elapsed_ms": 4278
+        },
+        "B_blind": {
+          "input_digest": "d09967520515c061b63c363f675c92d02c1eb216bc1564b4323ac1dfc4d16a7c",
+          "tokens": 1442,
+          "elapsed_ms": 1490
+        },
+        "A_blind": {
+          "input_digest": "d867e0b1e4788ac3c183a9334f7651d3725672f85bc457ccbec36e450ee1238a",
+          "tokens": 1442,
+          "elapsed_ms": 1658
+        }
+      }
+    },
+    {
+      "meeting": "EN2006b",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "blind": [],
+          "self": []
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "ca7b79fa50be44c3d6d69ea21e7f2d0d7ad558becb2b1d9c840140689ab0cb4b",
+          "tokens": 1570,
+          "elapsed_ms": 1522
+        },
+        "A_blind": {
+          "input_digest": "7782b37b91e23dfe04cea0c888c677adcbf4ea7c5eb3d1c70a3250f6677a28ec",
+          "tokens": 1572,
+          "elapsed_ms": 1330
+        },
+        "A_self": {
+          "input_digest": "d7b22847e52cb42c45fd43cbe767fce7c38717bee79e57bd1c66a6ba351f2cc0",
+          "tokens": 1568,
+          "elapsed_ms": 1278
+        },
+        "B_blind": {
+          "input_digest": "98e57dbc795e1edc63730c4d585891c7a077f9a0546278c90ab50bc3e9b617dc",
+          "tokens": 1572,
+          "elapsed_ms": 1391
+        },
+        "B_self": {
+          "input_digest": "e2c2a665d3b299639af0d3dd897ac1f5eb07be3f7380d2455fc40ff223420934",
+          "tokens": 1568,
+          "elapsed_ms": 1328
+        }
+      }
+    },
+    {
+      "meeting": "ES2015c",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "blind": [],
+          "self": [
+            [
+              16,
+              0,
+              31
+            ]
+          ]
+        },
+        "B": {
+          "base": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "5a73b8c5f388d85b17567bf2a8ee315075f34d10ec5a7585df82ab4ba8d2b732",
+          "tokens": 1820,
+          "elapsed_ms": 1570
+        },
+        "A_blind": {
+          "input_digest": "230dbe0351c90b404577d49bb2fe77f46cd6c2707e6f2c1cb27f593dae7486ee",
+          "tokens": 1822,
+          "elapsed_ms": 1334
+        },
+        "B_self": {
+          "input_digest": "594a0b3431abaa7c2898dd473f88cffc7ca971e020e7710d03686c565ab3efe1",
+          "tokens": 1818,
+          "elapsed_ms": 1241
+        },
+        "B_blind": {
+          "input_digest": "df87f3677e62c960f61a93db63fb47d2741f6cc952e4a2a08ba5ef943ad836f3",
+          "tokens": 1820,
+          "elapsed_ms": 1593
+        },
+        "A_self": {
+          "input_digest": "67a23e2c09c4f6d15d6a523f2733a3add0538b01e39c05081ccfd519eddaa65f",
+          "tokens": 1831,
+          "elapsed_ms": 1563
+        }
+      }
+    },
+    {
+      "meeting": "IS1009a",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "self": [
+            [
+              5,
+              0,
+              57
+            ],
+            [
+              8,
+              0,
+              48
+            ],
+            [
+              10,
+              0,
+              218
+            ],
+            [
+              13,
+              0,
+              99
+            ],
+            [
+              23,
+              0,
+              109
+            ],
+            [
+              24,
+              0,
+              104
+            ],
+            [
+              28,
+              0,
+              84
+            ],
+            [
+              29,
+              0,
+              65
+            ],
+            [
+              30,
+              0,
+              34
+            ],
+            [
+              31,
+              0,
+              50
+            ],
+            [
+              32,
+              0,
+              26
+            ],
+            [
+              34,
+              0,
+              69
+            ],
+            [
+              37,
+              0,
+              38
+            ],
+            [
+              39,
+              0,
+              139
+            ]
+          ],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.6056338028169014,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "cbdbccc4ce0efa098a3b9bf94c58527bff05467a5d7e974cb69aab36ae8a6856",
+          "tokens": 1483,
+          "elapsed_ms": 1708
+        },
+        "A_self": {
+          "input_digest": "548111224a6c7bb894ae5bf84bf4939c4f5cec241eb4cf6e08d6c5912c3d4565",
+          "tokens": 1481,
+          "elapsed_ms": 1259
+        },
+        "A_blind": {
+          "input_digest": "29093d43890bcbe58bfdad163efc3bd9673743b5a73d34222284f0ac2174ed0a",
+          "tokens": 1485,
+          "elapsed_ms": 1476
+        },
+        "B_self": {
+          "input_digest": "7b99bb4a997dcde79d9c8b04b0565085170d1b6fc6bba2ada7437c83928ffcbf",
+          "tokens": 1762,
+          "elapsed_ms": 3870
+        },
+        "B_blind": {
+          "input_digest": "0398c54c1e778928d73dbe3f1cb0c24232d7cdbbd439fc137601fb322518dc90",
+          "tokens": 1485,
+          "elapsed_ms": 1614
+        }
+      }
+    },
+    {
+      "meeting": "IS1004c",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "4985fb79f36801e3f075cba1dc2ba18370e7424620cb9e17b7faa32f5e607e26",
+          "tokens": 1380,
+          "elapsed_ms": 1513
+        },
+        "B_self": {
+          "input_digest": "221c32841082331abfdbc67b35a8298d79bea2d53c5cd863ecd9545cee922c26",
+          "tokens": 1378,
+          "elapsed_ms": 1334
+        },
+        "A_self": {
+          "input_digest": "4009e6b2e73baf7106772301f502dba3856f632199002475a49427056bc232ff",
+          "tokens": 1385,
+          "elapsed_ms": 1203
+        },
+        "B_blind": {
+          "input_digest": "33f26205d29489107a353c63bfdba6b935825f7eff99f70fafc4d06f7b6fc64e",
+          "tokens": 1382,
+          "elapsed_ms": 1432
+        },
+        "A_blind": {
+          "input_digest": "8b53521e871580805a9a026bc61c38aa87771006de3101314f16ea61f018ee6a",
+          "tokens": 1382,
+          "elapsed_ms": 1413
+        }
+      }
+    },
+    {
+      "meeting": "ES2009c",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "66513df149a2791a4f805f23036b10fae52cf7a02fcce1917f93a99fcbe80262",
+          "tokens": 1429,
+          "elapsed_ms": 1331
+        },
+        "A_self": {
+          "input_digest": "d9246e3c01bea06f084a717dadcaa003e54d832d55756713d97531012d0e55af",
+          "tokens": 1427,
+          "elapsed_ms": 1254
+        },
+        "B_blind": {
+          "input_digest": "3957d970191a581552f6a545052e707471b214a3306d85ff8f9fcba939ba3599",
+          "tokens": 1431,
+          "elapsed_ms": 1494
+        },
+        "B_self": {
+          "input_digest": "6da05692fdb97fad41894d3d1dcee448fdb09c058548c480f481bf47d14cfd28",
+          "tokens": 1427,
+          "elapsed_ms": 1429
+        },
+        "A_blind": {
+          "input_digest": "8fe2cb4bc86589b91584edf4adf96da93d6e33fa85b6a9f299fc66f25566db3e",
+          "tokens": 1431,
+          "elapsed_ms": 1692
+        }
+      }
+    },
+    {
+      "meeting": "EN2004a",
+      "phase": "cal",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "blind": [],
+          "self": null
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 1
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "57f703e372d1f1ecf84e59f12bf9b6526765054e76f29980166a1a53937e4228",
+          "tokens": 1430,
+          "elapsed_ms": 1677
+        },
+        "B_blind": {
+          "input_digest": "d80b574b92433073fb96acdb397fe03c429c2f7e571d7f02aa76072bb992693d",
+          "tokens": 1432,
+          "elapsed_ms": 1476
+        },
+        "A_blind": {
+          "input_digest": "de73171c958d02b1b40738d2de3f73f0e590b277bc4cf7d1f8a48a880836f573",
+          "tokens": 1432,
+          "elapsed_ms": 1479
+        },
+        "A_self": {
+          "input_digest": "656db860c2844b880c2503a7238a8741d8b77fec73f7ef38d0340392ee689b1a",
+          "tokens": 1482,
+          "elapsed_ms": 2232
+        },
+        "B_self": {
+          "input_digest": "a1dc521e9eec78be3763953dcccc3730c0bc3aca50aa3f830d2f2e7382fbd2f8",
+          "tokens": 1428,
+          "elapsed_ms": 1296
+        }
+      }
+    },
+    {
+      "meeting": "IS1005a",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "blind": [],
+          "self": []
+        },
+        "B": {
+          "base": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "03a1ff10b7b8f1866fde20c413389a6af01c5c9c55f58d26e22d3d98e4fedcc7",
+          "tokens": 1430,
+          "elapsed_ms": 1871
+        },
+        "A_blind": {
+          "input_digest": "05e169de07e94586dcec4245d2dcbc2ca310ab6220f895792751aecd419d2910",
+          "tokens": 1432,
+          "elapsed_ms": 1792
+        },
+        "A_self": {
+          "input_digest": "77bd4bfa73e0f639acb607486028694c0a1bd4e08c7945f0dd77917a53826269",
+          "tokens": 1428,
+          "elapsed_ms": 1565
+        },
+        "B_self": {
+          "input_digest": "fa13523e8717b089924e3879e229ccbc0cdb6c2b436392303f15ee81d7a707b8",
+          "tokens": 1428,
+          "elapsed_ms": 1234
+        },
+        "B_blind": {
+          "input_digest": "a20b8d3098468d29c7b855dc75c0b1332ea19bbf51b35d1000043fe31278df06",
+          "tokens": 1432,
+          "elapsed_ms": 1926
+        }
+      }
+    },
+    {
+      "meeting": "EN2001a",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "fafd2ab0d4a1b0d03eaf747a87646104fddc609c0602710c902e57cea8b169d8",
+          "tokens": 1382,
+          "elapsed_ms": 1508
+        },
+        "A_self": {
+          "input_digest": "d97444f1762c6cfbf6768b64aff966ff252dd360dfd1f802fc52dbcbe4f97573",
+          "tokens": 1389,
+          "elapsed_ms": 1356
+        },
+        "B_blind": {
+          "input_digest": "26eb7b1daa488ccde026b54e785629a19fc43ee811d7decc98b7c4f95b6737ae",
+          "tokens": 1384,
+          "elapsed_ms": 1479
+        },
+        "A_blind": {
+          "input_digest": "aec45d7712ee0d6cba73eaf6f82b2888cc432210149511fb33eb51a80ece7b98",
+          "tokens": 1384,
+          "elapsed_ms": 1565
+        },
+        "B_self": {
+          "input_digest": "4ad92dbf32af2f1ab1b30fd86c810018fc795a400d77d1488a4f316108742fb0",
+          "tokens": 1381,
+          "elapsed_ms": 1760
+        }
+      }
+    },
+    {
+      "meeting": "ES2012a",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [
+            [
+              8,
+              96,
+              664
+            ],
+            [
+              11,
+              0,
+              143
+            ],
+            [
+              13,
+              0,
+              70
+            ]
+          ],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": null
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.9407894736842105,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 1
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "5cd0d8d49202fdb0de3b34c266f1714d24290cdde86aeb724301023b6bbacaa6",
+          "tokens": 1292,
+          "elapsed_ms": 2047
+        },
+        "A_self": {
+          "input_digest": "6b75c87a3ecdc1b6e9e4653dad5a7ba73a6535ffe637ab3f67d03df6078f4899",
+          "tokens": 1471,
+          "elapsed_ms": 3002
+        },
+        "A_blind": {
+          "input_digest": "fcd2a525634744fd42c41f04f9da80fbdfc45f0917d33f618d4e04035d11bc1e",
+          "tokens": 1294,
+          "elapsed_ms": 1877
+        },
+        "B_blind": {
+          "input_digest": "682f8c610079a72d1c1c8610f4787cd5e52500f4d19a5ca8195e33c16eb8c33c",
+          "tokens": 1294,
+          "elapsed_ms": 1528
+        },
+        "B_self": {
+          "input_digest": "fdd4dcbd1da3c9bedcf1e748e184739e552393fe50171cbf286c82b544cbd6c1",
+          "tokens": 1449,
+          "elapsed_ms": 2689
+        }
+      }
+    },
+    {
+      "meeting": "EN2002b",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "3471e4ec55b320d65d7a2d6952bf38a6125ebcb4223f122c6f4fb0bb995c807d",
+          "tokens": 1441,
+          "elapsed_ms": 1479
+        },
+        "B_blind": {
+          "input_digest": "82eb16af235e6ea38d566df65d67d23f6fae595b97825346f28c722b30e14b6d",
+          "tokens": 1441,
+          "elapsed_ms": 1593
+        },
+        "B_self": {
+          "input_digest": "11a39e96d8b52b11df5e1f5f2b74c59b44781c8cd4bcdfec198b0ad717c8469d",
+          "tokens": 1440,
+          "elapsed_ms": 1829
+        },
+        "A_self": {
+          "input_digest": "17a100cbd05e801130dd06d1b94d84189e474203212f68563b7f952dfafd85fe",
+          "tokens": 1439,
+          "elapsed_ms": 1547
+        },
+        "A_blind": {
+          "input_digest": "af8fce9feb2a5585bd25f35d21f37edbb9238e0676906030d73410e02ecd5c42",
+          "tokens": 1443,
+          "elapsed_ms": 1744
+        }
+      }
+    },
+    {
+      "meeting": "ES2007b",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "blind": [],
+          "self": null
+        },
+        "B": {
+          "base": [],
+          "blind": [],
+          "self": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 1
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "29e7bafb3090fae1f55bbecf18bafce970baa1631b4b438c937c77bbfe075e4c",
+          "tokens": 1306,
+          "elapsed_ms": 1300
+        },
+        "B_blind": {
+          "input_digest": "1c62bee0b9c01f1342f204cc505d9cb0b85247a1310992b814c5978d714130f9",
+          "tokens": 1306,
+          "elapsed_ms": 1797
+        },
+        "A_blind": {
+          "input_digest": "a17186dd780d35ed9c5390e54e62c39446ee1c80a588bf59aae8d0540ed6dfeb",
+          "tokens": 1308,
+          "elapsed_ms": 1356
+        },
+        "B_self": {
+          "input_digest": "1501dd449d6536ef3d7a33d430c7b11d89852db65837db5336656c06c0143e74",
+          "tokens": 1305,
+          "elapsed_ms": 1330
+        },
+        "A_self": {
+          "input_digest": "1a6226b5cdee69caa0457d91e8de8a28d956930d9df52ebc387ebea4f1e69fe0",
+          "tokens": 1415,
+          "elapsed_ms": 2233
+        }
+      }
+    },
+    {
+      "meeting": "EN2009b",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "8334d4a836fe181b4f4cf0d59afc5c79dd84111037891a43f4b5d2f65aa08e36",
+          "tokens": 1364,
+          "elapsed_ms": 1320
+        },
+        "A_self": {
+          "input_digest": "8cad7d4e3a18f55cbbb425c9ad326ade829716caa12dd93a6bb21e5d175948b4",
+          "tokens": 1362,
+          "elapsed_ms": 1595
+        },
+        "A_blind": {
+          "input_digest": "a5a4e4d28005c0b5855dd968ea4216cec6ee803d249e084200a38e2ef91e1f8a",
+          "tokens": 1366,
+          "elapsed_ms": 1296
+        },
+        "B_self": {
+          "input_digest": "6d8db640cda0cb12054f4aa5579f7635eb5383d288faa1f0d990217d19c4243b",
+          "tokens": 1362,
+          "elapsed_ms": 1330
+        },
+        "B_blind": {
+          "input_digest": "0a98b90abdaf1a947b8428239a6765d7533f2d5c02d0aa9d62d59cbd2097a5c6",
+          "tokens": 1366,
+          "elapsed_ms": 1543
+        }
+      }
+    },
+    {
+      "meeting": "IS1001c",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "a929e8d32dd30f4e5ebe6478823d756ea82c12094baf7c4ca175b8fb01c7d6c0",
+          "tokens": 1326,
+          "elapsed_ms": 1417
+        },
+        "A_self": {
+          "input_digest": "88423a7d607e423b5ab50013d2b2f1955665b4292afaacb7f76f78126ac8b5ca",
+          "tokens": 1325,
+          "elapsed_ms": 1945
+        },
+        "A_blind": {
+          "input_digest": "086b46d9678b33569f98664fe60d81e8615e9b95c5da8e25c2032c7c0672f0d6",
+          "tokens": 1328,
+          "elapsed_ms": 1420
+        },
+        "B_self": {
+          "input_digest": "b7a88ece494efdca2418a9982c86fc3db12dc2463326745346819598982cd970",
+          "tokens": 1324,
+          "elapsed_ms": 1383
+        },
+        "B_blind": {
+          "input_digest": "957efe8d040cad001fd392d42ea5dae55ac8e691e07f4b5905852595c56679b4",
+          "tokens": 1326,
+          "elapsed_ms": 1318
+        }
+      }
+    },
+    {
+      "meeting": "TS3008a",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "448ca4341e8afbc0d7413243332722adbde110dd3ef15e6df2ec01426b3c233f",
+          "tokens": 1411,
+          "elapsed_ms": 1591
+        },
+        "A_self": {
+          "input_digest": "89e14aa7bcdbdd73299c1594aec81b08eab5f8d646b570677242288f0b111e4f",
+          "tokens": 1409,
+          "elapsed_ms": 1213
+        },
+        "B_self": {
+          "input_digest": "64a73ce08bbe9eab0f022d0424a5bfd62dd2a9e52c9d1650c9c31b4eb39115b2",
+          "tokens": 1416,
+          "elapsed_ms": 1245
+        },
+        "A_blind": {
+          "input_digest": "78c3e50253b49d1b557dc2386ff60250ec303c079141850ac090c018e9e0aa27",
+          "tokens": 1413,
+          "elapsed_ms": 1608
+        },
+        "B_blind": {
+          "input_digest": "8b0339e5280791399cb3302c56459db12f462026f706cf446b6802423737ad1b",
+          "tokens": 1411,
+          "elapsed_ms": 3386
+        }
+      }
+    },
+    {
+      "meeting": "ES2003c",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "blind": [],
+          "self": []
+        },
+        "B": {
+          "base": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "571a1b80adf6a2494d7fada7d6ad790b46e43736ddfd9398559c872564c1335e",
+          "tokens": 1428,
+          "elapsed_ms": 2167
+        },
+        "A_blind": {
+          "input_digest": "e1b12dd9a4568e06f23f781ab0e888cfd448f997878ab59c6fdcf3e468e89fe0",
+          "tokens": 1430,
+          "elapsed_ms": 1893
+        },
+        "A_self": {
+          "input_digest": "682497df4e3c9edc0b74b8f5968a7da90107e31a96775759b01ab4580dc5984e",
+          "tokens": 1427,
+          "elapsed_ms": 1503
+        },
+        "B_self": {
+          "input_digest": "10922a4ccac7c01b1c8fc60fd67bcda8ac1ee2aa65d4a0db5846ea91832d06ab",
+          "tokens": 1435,
+          "elapsed_ms": 1603
+        },
+        "B_blind": {
+          "input_digest": "37244a7bc7b6ad966109d80bbfc3bee1902c5e1aa607449761211cc8adfb9a83",
+          "tokens": 1430,
+          "elapsed_ms": 1525
+        }
+      }
+    },
+    {
+      "meeting": "TS3010c",
+      "phase": "test",
+      "state": {
+        "A": "empty",
+        "B": "empty"
+      },
+      "policy_action": null,
+      "spans": {
+        "A": {
+          "base": [],
+          "self": [],
+          "blind": []
+        },
+        "B": {
+          "base": [],
+          "self": [],
+          "blind": []
+        }
+      },
+      "grade": {
+        "A": {
+          "base": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 1.0,
+            "exact": 1,
+            "false_fill": 0,
+            "miss": 0,
+            "invalid": 0
+          }
+        },
+        "B": {
+          "base": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "self": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          },
+          "blind": {
+            "f1": 0.0,
+            "exact": 0,
+            "false_fill": 0,
+            "miss": 1,
+            "invalid": 0
+          }
+        }
+      },
+      "calls": {
+        "base": {
+          "input_digest": "398c3e41b7235ae1c363485d181d505f646ceaef048e2672027087e47140da54",
+          "tokens": 1497,
+          "elapsed_ms": 1782
+        },
+        "B_self": {
+          "input_digest": "5e6868d33b279b953d80d86fd33c4d1a866ae67a263465b9e94976e8b73ae959",
+          "tokens": 1495,
+          "elapsed_ms": 2130
+        },
+        "A_self": {
+          "input_digest": "64193b361608bb1b1895a9eed48e1a8bd24037aa7d184ff8e749f75bf3c1a95a",
+          "tokens": 1495,
+          "elapsed_ms": 1520
+        },
+        "A_blind": {
+          "input_digest": "829decef45dd6c5a5e240211005fd6e0cf4b8d04d2f309c83bba828859134de2",
+          "tokens": 1499,
+          "elapsed_ms": 1355
+        },
+        "B_blind": {
+          "input_digest": "8467b4fa064ddd7c751707521f7ced0aa1ac980d1db36e0df971491944488862",
+          "tokens": 1497,
+          "elapsed_ms": 1460
+        }
+      }
+    }
+  ]
+}

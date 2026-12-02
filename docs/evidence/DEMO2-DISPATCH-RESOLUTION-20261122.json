@@ -1,0 +1,236 @@
+{
+  "first": {
+    "source": "DEMO2-ALL-ROUTE-OPTIONS-20261122.json",
+    "sha256": "c3b5e9409d418171238fcc3ca81204d4aa0c7dd35d58f48f03f1c71bc2e90ae5",
+    "tasks": 6,
+    "without": {
+      "fixed": 5,
+      "family": 5,
+      "per_family": {
+        "archive": 2,
+        "labels": 1,
+        "loan": 2
+      },
+      "individual": 5
+    },
+    "with_arm": {
+      "fixed": 5,
+      "family": 5,
+      "per_family": {
+        "archive": 2,
+        "labels": 1,
+        "loan": 2
+      },
+      "individual": 5
+    },
+    "sibling_readout": [
+      {
+        "order": [
+          "full_history",
+          "serial",
+          "isolated"
+        ],
+        "without": {
+          "passed": 5,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 5,
+          "isolated": 0
+        }
+      },
+      {
+        "order": [
+          "full_history",
+          "isolated",
+          "serial"
+        ],
+        "without": {
+          "passed": 5,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 5,
+          "isolated": 0
+        }
+      },
+      {
+        "order": [
+          "serial",
+          "full_history",
+          "isolated"
+        ],
+        "without": {
+          "passed": 4,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 4,
+          "isolated": 0
+        }
+      },
+      {
+        "order": [
+          "serial",
+          "isolated",
+          "full_history"
+        ],
+        "without": {
+          "passed": 4,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 4,
+          "isolated": 0
+        }
+      },
+      {
+        "order": [
+          "isolated",
+          "full_history",
+          "serial"
+        ],
+        "without": {
+          "passed": 5,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 3,
+          "isolated": 4
+        }
+      },
+      {
+        "order": [
+          "isolated",
+          "serial",
+          "full_history"
+        ],
+        "without": {
+          "passed": 4,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 3,
+          "isolated": 4
+        }
+      }
+    ]
+  },
+  "second": {
+    "source": "DEMO2-BATCH-BUDGET-CHECKED-20261122.json",
+    "sha256": "1539b27e4628856fe3e7be48d86b71b2c0164c7b9aa0513d1bbd6438e875dc1e",
+    "tasks": 6,
+    "without": {
+      "fixed": 5,
+      "family": 5,
+      "per_family": {
+        "locker": 2,
+        "proof": 2,
+        "showroom": 1
+      },
+      "individual": 6
+    },
+    "with_arm": {
+      "fixed": 5,
+      "family": 6,
+      "per_family": {
+        "locker": 2,
+        "proof": 2,
+        "showroom": 2
+      },
+      "individual": 6
+    },
+    "sibling_readout": [
+      {
+        "order": [
+          "full_history",
+          "serial",
+          "isolated"
+        ],
+        "without": {
+          "passed": 3,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 3,
+          "isolated": 0
+        }
+      },
+      {
+        "order": [
+          "full_history",
+          "isolated",
+          "serial"
+        ],
+        "without": {
+          "passed": 3,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 4,
+          "isolated": 2
+        }
+      },
+      {
+        "order": [
+          "serial",
+          "full_history",
+          "isolated"
+        ],
+        "without": {
+          "passed": 4,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 4,
+          "isolated": 0
+        }
+      },
+      {
+        "order": [
+          "serial",
+          "isolated",
+          "full_history"
+        ],
+        "without": {
+          "passed": 4,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 5,
+          "isolated": 1
+        }
+      },
+      {
+        "order": [
+          "isolated",
+          "full_history",
+          "serial"
+        ],
+        "without": {
+          "passed": 3,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 5,
+          "isolated": 5
+        }
+      },
+      {
+        "order": [
+          "isolated",
+          "serial",
+          "full_history"
+        ],
+        "without": {
+          "passed": 4,
+          "isolated": 0
+        },
+        "with_arm": {
+          "passed": 5,
+          "isolated": 5
+        }
+      }
+    ]
+  }
+}

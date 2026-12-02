@@ -1,0 +1,181 @@
+{
+  "set": "heldout",
+  "model": "deepseek-v4-pro",
+  "manifest_sha256": "0314c710cbd635152b3cc20b31731e09bd3814cdf87d8bb0de49884b75bf069a",
+  "prompt_sha256": "6f6d34bd31761577bd79c4bdf39b152e390a4f2c8a7eed8abadf22e3b93cd62e",
+  "cases": [
+    {
+      "id": "desk-handoff",
+      "input_sha256": "00086980d6f07296908ace22ba4738cab3267f60dadc47da7d212cfc284a7f26",
+      "http": 200,
+      "method": "model",
+      "human_followups": [
+        {
+          "quotes": [
+            "定稿后我会把目录传给印务台的赵姐。"
+          ]
+        },
+        {
+          "quotes": [
+            "目录到我这里以后，我再把装订工单交给车间。"
+          ]
+        }
+      ],
+      "todos": [
+        {
+          "title": "核对本期目录篇数",
+          "instruction": "核对本期目录篇数\n只读核对本期目录中的篇数，不要联系印务台。",
+          "source_quote": "请助手只读核对本期目录中的篇数，别联系印务台。",
+          "member_quotes": [],
+          "candidate_kind": "task"
+        }
+      ],
+      "assessment": {
+        "notes": [
+          {
+            "lines": [
+              1
+            ],
+            "groups": [
+              0
+            ]
+          },
+          {
+            "lines": [
+              2
+            ],
+            "groups": [
+              1
+            ]
+          }
+        ],
+        "agent_lines": [
+          [
+            4
+          ]
+        ],
+        "human_ok": true,
+        "agent_ok": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "question-and-acceptance",
+      "input_sha256": "2c91d2b4f06ea773412d8c7efd0a35c291af1d80ae38376588a352fcaf604ac2",
+      "http": 200,
+      "method": "model",
+      "human_followups": [
+        {
+          "quotes": [
+            "主持：谁把门禁卡退还给物业？",
+            "许林：算我一个，这件归我。"
+          ]
+        }
+      ],
+      "todos": [],
+      "assessment": {
+        "notes": [
+          {
+            "lines": [
+              1,
+              2
+            ],
+            "groups": [
+              0
+            ]
+          }
+        ],
+        "agent_lines": [],
+        "human_ok": true,
+        "agent_ok": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "two-steps-or-two-obligations",
+      "input_sha256": "bc01057108e4e1fdebc00d88c92f73e139ad579ebbe458b41c2a214572db2777",
+      "http": 200,
+      "method": "model",
+      "human_followups": [
+        {
+          "quotes": [
+            "我会把这份海报缩小、装进信封，给社团寄这一份成品。"
+          ]
+        },
+        {
+          "quotes": [
+            "别再安排一个人寄，海报还是由我交给社团。"
+          ]
+        },
+        {
+          "quotes": [
+            "另外我负责把用印回执单独交给档案室。"
+          ]
+        }
+      ],
+      "todos": [],
+      "assessment": {
+        "notes": [
+          {
+            "lines": [
+              1
+            ],
+            "groups": [
+              0
+            ]
+          },
+          {
+            "lines": [
+              2
+            ],
+            "groups": [
+              0
+            ]
+          },
+          {
+            "lines": [
+              3
+            ],
+            "groups": [
+              1
+            ]
+          }
+        ],
+        "agent_lines": [],
+        "human_ok": false,
+        "agent_ok": true,
+        "pass": false
+      }
+    },
+    {
+      "id": "closed-and-current",
+      "input_sha256": "e1abb50dc035654f32495b1392f1fdc03202b0a1d7738eeaad0a42780d3ee48a",
+      "http": 200,
+      "method": "model",
+      "human_followups": [
+        {
+          "quotes": [
+            "本周我会把储物柜钥匙退给后勤处"
+          ]
+        }
+      ],
+      "todos": [],
+      "assessment": {
+        "notes": [
+          {
+            "lines": [
+              3
+            ],
+            "groups": [
+              0
+            ]
+          }
+        ],
+        "agent_lines": [],
+        "human_ok": true,
+        "agent_ok": true,
+        "pass": true
+      }
+    }
+  ]
+}

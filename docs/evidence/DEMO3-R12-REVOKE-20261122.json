@@ -1,0 +1,18 @@
+{
+  "fixture": "  第一项 \n\n 第二项  ",
+  "beforeRevocation": "第一项\n第二项",
+  "afterRevocation": "第一项\n\n第二项",
+  "send": {
+    "status": "awaiting_confirmation",
+    "checks": [
+      "target",
+      "content",
+      "impact"
+    ],
+    "receipt": null
+  },
+  "savePosts": 0,
+  "revokePosts": 0,
+  "external": "none",
+  "modelCalled": false
+}

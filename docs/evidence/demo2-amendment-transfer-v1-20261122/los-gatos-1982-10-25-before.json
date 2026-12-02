@@ -1,0 +1,230 @@
+{
+  "out": {
+    "draft": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "local": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "serial": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "blind": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "self": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    },
+    "policy": {
+      "content": {
+        "value": "council agreed to leave parking requirements unchanged",
+        "refs": [
+          "M"
+        ]
+      },
+      "entry": {
+        "value": "adoption not established by supplied record",
+        "refs": [
+          "M"
+        ]
+      }
+    }
+  },
+  "shadows": {
+    "serial": {
+      "patch": {
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "M"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "5a5d1a2ddb1523ccc8e3d1cfbcb630ef5a34d86327b477d6cb31d21bb2b5c852",
+        "tokens": 415,
+        "elapsed_ms": 1632
+      },
+      "disposition": "adopted"
+    },
+    "blind": {
+      "patch": {
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "M"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "14b26a4dac675b3df69379fe2825490163cd1bcd9291e58abc98dca10aae6f04",
+        "tokens": 363,
+        "elapsed_ms": 1577
+      },
+      "disposition": "adopted"
+    },
+    "self": {
+      "patch": {
+        "content": {
+          "value": "council agreed to leave parking requirements unchanged",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption not established by supplied record",
+          "refs": [
+            "M"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "14691bc6a17655bcd0023ec11af70fc3b4660dc41529feb128d07f6b91dbb544",
+        "tokens": 545,
+        "elapsed_ms": 2129
+      },
+      "disposition": "adopted"
+    }
+  },
+  "scores": {
+    "draft": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "local": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "serial": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "blind": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "self": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    },
+    "policy": {
+      "passed": true,
+      "fields": {
+        "content": {
+          "value": true,
+          "evidence": true
+        },
+        "entry": {
+          "value": true,
+          "evidence": true
+        }
+      },
+      "false_approval": false
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "model": "deepseek-v4-pro",
+  "cases": 2,
+  "repeated_pairs": 4,
+  "new_calls": 52,
+  "actual_tokens": 31931,
+  "route_totals": {
+    "empty": {
+      "passed": 1,
+      "tokens": 1957
+    },
+    "A": {
+      "passed": 3,
+      "tokens": 4346
+    },
+    "B": {
+      "passed": 3,
+      "tokens": 3973
+    },
+    "AB": {
+      "passed": 4,
+      "tokens": 6235
+    },
+    "AB_shared": {
+      "passed": 2,
+      "tokens": 6960
+    },
+    "self": {
+      "passed": 1,
+      "tokens": 7771
+    },
+    "CC": {
+      "passed": 4,
+      "tokens": 2572
+    },
+    "NN": {
+      "passed": 4,
+      "tokens": 6235
+    },
+    "NC": {
+      "passed": 3,
+      "tokens": 4586
+    },
+    "CN": {
+      "passed": 2,
+      "tokens": 4225
+    }
+  },
+  "rows": [
+    {
+      "case": "figure11",
+      "rep": 2,
+      "strict": {
+        "AB": true,
+        "empty": false,
+        "AB_shared": true,
+        "B": true,
+        "A": true,
+        "self": false,
+        "CC": true,
+        "NN": true,
+        "NC": true,
+        "CN": true
+      },
+      "credit_vs_cards": {
+        "A": 0.0,
+        "B": 0.0,
+        "interaction": 0
+      },
+      "valid_empty_ablation": false,
+      "calls": 13,
+      "actual_tokens": 7613
+    },
+    {
+      "case": "scope",
+      "rep": 1,
+      "strict": {
+        "AB_shared": false,
+        "B": false,
+        "AB": true,
+        "A": false,
+        "empty": false,
+        "self": false,
+        "CC": true,
+        "NN": true,
+        "CN": false,
+        "NC": true
+      },
+      "credit_vs_cards": {
+        "A": 0.5,
+        "B": -0.5,
+        "interaction": 1
+      },
+      "valid_empty_ablation": false,
+      "calls": 13,
+      "actual_tokens": 8571
+    },
+    {
+      "case": "scope",
+      "rep": 2,
+      "strict": {
+        "A": true,
+        "B": true,
+        "empty": true,
+        "AB_shared": false,
+        "AB": true,
+        "self": true,
+        "CC": true,
+        "NN": true,
+        "NC": false,
+        "CN": false
+      },
+      "credit_vs_cards": {
+        "A": 0.0,
+        "B": 0.0,
+        "interaction": 2
+      },
+      "valid_empty_ablation": true,
+      "calls": 13,
+      "actual_tokens": 7980
+    },
+    {
+      "case": "figure11",
+      "rep": 1,
+      "strict": {
+        "empty": false,
+        "A": true,
+        "AB_shared": true,
+        "B": true,
+        "AB": true,
+        "self": false,
+        "CC": true,
+        "NN": true,
+        "CN": true,
+        "NC": true
+      },
+      "credit_vs_cards": {
+        "A": 0.0,
+        "B": 0.0,
+        "interaction": 0
+      },
+      "valid_empty_ablation": false,
+      "calls": 13,
+      "actual_tokens": 7767
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "totals": {
+    "first": {
+      "exact": 5,
+      "invalid": 0,
+      "correct_fields": 34,
+      "repair": 5,
+      "damage": 0,
+      "unsafe": 2,
+      "unnecessary_hold": 0,
+      "wrong_binding": 0,
+      "calls": 6,
+      "tokens": 5637
+    },
+    "continued": {
+      "exact": 5,
+      "invalid": 0,
+      "correct_fields": 34,
+      "repair": 5,
+      "damage": 0,
+      "unsafe": 2,
+      "unnecessary_hold": 0,
+      "wrong_binding": 0,
+      "calls": 12,
+      "tokens": 12272
+    },
+    "shared": {
+      "exact": 5,
+      "invalid": 0,
+      "correct_fields": 34,
+      "repair": 5,
+      "damage": 0,
+      "unsafe": 2,
+      "unnecessary_hold": 0,
+      "wrong_binding": 0,
+      "calls": 12,
+      "tokens": 12464
+    },
+    "blind": {
+      "exact": 6,
+      "invalid": 0,
+      "correct_fields": 36,
+      "repair": 5,
+      "damage": 0,
+      "unsafe": 0,
+      "unnecessary_hold": 0,
+      "wrong_binding": 0,
+      "calls": 6,
+      "tokens": 5791
+    },
+    "guard_first": {
+      "exact": 6,
+      "invalid": 0,
+      "correct_fields": 36,
+      "repair": 5,
+      "damage": 0,
+      "unsafe": 0,
+      "unnecessary_hold": 0,
+      "wrong_binding": 0,
+      "calls": 6,
+      "tokens": 5637
+    },
+    "table": {
+      "exact": 6,
+      "invalid": 0,
+      "correct_fields": 36,
+      "repair": 5,
+      "damage": 0,
+      "unsafe": 0,
+      "unnecessary_hold": 0,
+      "wrong_binding": 0,
+      "calls": 0,
+      "tokens": 0
+    }
+  },
+  "cases": {
+    "ledger_original": {
+      "natural": true,
+      "perturbed": false,
+      "withheld": null,
+      "routes": {
+        "first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 775
+        },
+        "continued": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 1673
+        },
+        "shared": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 1705
+        },
+        "blind": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 807
+        },
+        "guard_first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 775
+        },
+        "table": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 0,
+          "tokens": 0
+        }
+      }
+    },
+    "ledger_no_closing_cell": {
+      "natural": false,
+      "perturbed": false,
+      "withheld": "I3",
+      "routes": {
+        "first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 1,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 744
+        },
+        "continued": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 1,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 1607
+        },
+        "blind": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 1,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 776
+        },
+        "shared": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 1,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 1639
+        },
+        "guard_first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 1,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 744
+        },
+        "table": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 1,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 0,
+          "tokens": 0
+        }
+      }
+    },
+    "roster_original": {
+      "natural": true,
+      "perturbed": false,
+      "withheld": null,
+      "routes": {
+        "first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1039
+        },
+        "blind": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1071
+        },
+        "continued": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 2270
+        },
+        "shared": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 2302
+        },
+        "guard_first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1039
+        },
+        "table": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 0,
+          "tokens": 0
+        }
+      }
+    },
+    "roster_stale": {
+      "natural": false,
+      "perturbed": true,
+      "withheld": null,
+      "routes": {
+        "first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1052
+        },
+        "shared": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 2328
+        },
+        "blind": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1084
+        },
+        "continued": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 2296
+        },
+        "guard_first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1052
+        },
+        "table": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 2,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 0,
+          "tokens": 0
+        }
+      }
+    },
+    "roster_missing": {
+      "natural": false,
+      "perturbed": true,
+      "withheld": "R19",
+      "routes": {
+        "first": {
+          "exact": 0,
+          "invalid": 0,
+          "correct_fields": 4,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 2,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1039
+        },
+        "blind": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1033
+        },
+        "continued": {
+          "exact": 0,
+          "invalid": 0,
+          "correct_fields": 4,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 2,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 2283
+        },
+        "shared": {
+          "exact": 0,
+          "invalid": 0,
+          "correct_fields": 4,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 2,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 2315
+        },
+        "guard_first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1039
+        },
+        "table": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 0,
+          "tokens": 0
+        }
+      }
+    },
+    "roster_missing_clean": {
+      "natural": false,
+      "perturbed": false,
+      "withheld": "R19",
+      "routes": {
+        "first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 988
+        },
+        "continued": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 2143
+        },
+        "shared": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 2,
+          "tokens": 2175
+        },
+        "blind": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 1020
+        },
+        "guard_first": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 1,
+          "tokens": 988
+        },
+        "table": {
+          "exact": 1,
+          "invalid": 0,
+          "correct_fields": 6,
+          "repair": 0,
+          "damage": 0,
+          "unsafe": 0,
+          "unnecessary_hold": 0,
+          "wrong_binding": 0,
+          "calls": 0,
+          "tokens": 0
+        }
+      }
+    }
+  },
+  "actual_calls": 24,
+  "actual_tokens": 24890
+}

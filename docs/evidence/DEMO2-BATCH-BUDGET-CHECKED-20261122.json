@@ -1,0 +1,3145 @@
+{
+  "source_sha256": "c3b5e9409d418171238fcc3ca81204d4aa0c7dd35d58f48f03f1c71bc2e90ae5",
+  "scope": "retrospective_synthetic_batches",
+  "batches": {
+    "equal_including_direct": [
+      {
+        "tasks": [
+          "archive-1",
+          "labels-1",
+          "loan-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1476
+          },
+          {
+            "from_inclusive": 1476,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1476,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 1476,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 1476,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "2": {
+              "tokens": 1476,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "archive-1",
+          "labels-1",
+          "loan-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1480
+          },
+          {
+            "from_inclusive": 1480,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1480,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "1": {
+              "tokens": 4106,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "2": {
+              "tokens": 1480,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 1480,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 2331,
+              "routes": [
+                "direct",
+                "direct",
+                "isolated"
+              ]
+            },
+            "2": {
+              "tokens": 1480,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "archive-1",
+          "labels-2",
+          "loan-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1367
+          },
+          {
+            "from_inclusive": 1367,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "3": {
+              "tokens": 1367,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "3": {
+              "tokens": 1367,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "3": {
+              "tokens": 1367,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "3": {
+              "tokens": 1367,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "archive-1",
+          "labels-2",
+          "loan-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1371
+          },
+          {
+            "from_inclusive": 1371,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "3": {
+              "tokens": 1371,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 4331,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "3": {
+              "tokens": 1371,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "3": {
+              "tokens": 1371,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "2": {
+              "tokens": 2222,
+              "routes": [
+                "direct",
+                "direct",
+                "isolated"
+              ]
+            },
+            "3": {
+              "tokens": 1371,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "archive-2",
+          "labels-1",
+          "loan-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1481
+          },
+          {
+            "from_inclusive": 1481,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "1": {
+              "tokens": 4716,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 1481,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "1": {
+              "tokens": 4112,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "2": {
+              "tokens": 1481,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 2395,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 1481,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 2351,
+              "routes": [
+                "isolated",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 1481,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "archive-2",
+          "labels-1",
+          "loan-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1485
+          },
+          {
+            "from_inclusive": 1485,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "1": {
+              "tokens": 5349,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 1485,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "0": {
+              "tokens": 4110,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "1": {
+              "tokens": 5349,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 1485,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 2399,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 1485,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "0": {
+              "tokens": 3206,
+              "routes": [
+                "isolated",
+                "direct",
+                "isolated"
+              ]
+            },
+            "1": {
+              "tokens": 2336,
+              "routes": [
+                "direct",
+                "direct",
+                "isolated"
+              ]
+            },
+            "2": {
+              "tokens": 1485,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "archive-2",
+          "labels-2",
+          "loan-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1372
+          },
+          {
+            "from_inclusive": 1372,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 4699,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1372,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 4337,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "3": {
+              "tokens": 1372,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 2286,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 1372,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "2": {
+              "tokens": 2242,
+              "routes": [
+                "isolated",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 1372,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "archive-2",
+          "labels-2",
+          "loan-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1376
+          },
+          {
+            "from_inclusive": 1376,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 5332,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1376,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "1": {
+              "tokens": 4335,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "2": {
+              "tokens": 5332,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1376,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 2290,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 1376,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 3097,
+              "routes": [
+                "isolated",
+                "direct",
+                "isolated"
+              ]
+            },
+            "2": {
+              "tokens": 2227,
+              "routes": [
+                "direct",
+                "direct",
+                "isolated"
+              ]
+            },
+            "3": {
+              "tokens": 1376,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "holdout": [
+      {
+        "tasks": [
+          "locker-1",
+          "proof-1",
+          "showroom-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1407
+          },
+          {
+            "from_inclusive": 1407,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 1,
+              "adaptive_all": 1
+            },
+            "to_exclusive": 2395
+          },
+          {
+            "from_inclusive": 2395,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 3780
+          },
+          {
+            "from_inclusive": 3780,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 4045
+          },
+          {
+            "from_inclusive": 4045,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5483
+          },
+          {
+            "from_inclusive": 5483,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5785
+          },
+          {
+            "from_inclusive": 5785,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "1": {
+              "tokens": 1407,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 5785,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "uniform_all": {
+            "1": {
+              "tokens": 1407,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 5483,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "3": {
+              "tokens": 5785,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 1407,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 2395,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 4045,
+              "routes": [
+                "serial",
+                "direct",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "0": {
+              "tokens": 2813,
+              "routes": [
+                "direct",
+                "isolated",
+                "direct"
+              ]
+            },
+            "1": {
+              "tokens": 1407,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 2395,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 3780,
+              "routes": [
+                "serial",
+                "direct",
+                "isolated"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-1",
+          "proof-1",
+          "showroom-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1403
+          },
+          {
+            "from_inclusive": 1403,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 2391
+          },
+          {
+            "from_inclusive": 2391,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1403,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 1403,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 3084,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 1403,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2391,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "0": {
+              "tokens": 4490,
+              "routes": [
+                "direct",
+                "isolated",
+                "serial"
+              ]
+            },
+            "1": {
+              "tokens": 2809,
+              "routes": [
+                "direct",
+                "isolated",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 1403,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2391,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-1",
+          "proof-2",
+          "showroom-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1399
+          },
+          {
+            "from_inclusive": 1399,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 1,
+              "adaptive_all": 1
+            },
+            "to_exclusive": 2387
+          },
+          {
+            "from_inclusive": 2387,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 3772
+          },
+          {
+            "from_inclusive": 3772,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 4037
+          },
+          {
+            "from_inclusive": 4037,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5227
+          },
+          {
+            "from_inclusive": 5227,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 6488
+          },
+          {
+            "from_inclusive": 6488,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "1": {
+              "tokens": 1399,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 6488,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "uniform_all": {
+            "1": {
+              "tokens": 1399,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 5227,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 1399,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 2387,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 4037,
+              "routes": [
+                "serial",
+                "direct",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 1399,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 2387,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 3772,
+              "routes": [
+                "serial",
+                "direct",
+                "isolated"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-1",
+          "proof-2",
+          "showroom-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1395
+          },
+          {
+            "from_inclusive": 1395,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 2383
+          },
+          {
+            "from_inclusive": 2383,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5137
+          },
+          {
+            "from_inclusive": 5137,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1395,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 1395,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 5137,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 3076,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 1395,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2383,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 3076,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 1395,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2383,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-2",
+          "proof-1",
+          "showroom-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1416
+          },
+          {
+            "from_inclusive": 1416,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 2801
+          },
+          {
+            "from_inclusive": 2801,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 3066
+          },
+          {
+            "from_inclusive": 3066,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 6452
+          },
+          {
+            "from_inclusive": 6452,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1416,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 6452,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 1416,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 6452,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 1416,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 3066,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 2822,
+              "routes": [
+                "direct",
+                "isolated",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 1416,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2801,
+              "routes": [
+                "direct",
+                "direct",
+                "isolated"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-2",
+          "proof-1",
+          "showroom-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1412
+          },
+          {
+            "from_inclusive": 1412,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 6479,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1412,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 5321,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "3": {
+              "tokens": 1412,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 3093,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1412,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 4499,
+              "routes": [
+                "direct",
+                "isolated",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 2818,
+              "routes": [
+                "direct",
+                "isolated",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 1412,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-2",
+          "proof-2",
+          "showroom-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1408
+          },
+          {
+            "from_inclusive": 1408,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 2793
+          },
+          {
+            "from_inclusive": 2793,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 3058
+          },
+          {
+            "from_inclusive": 3058,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5155
+          },
+          {
+            "from_inclusive": 5155,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 7155
+          },
+          {
+            "from_inclusive": 7155,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1408,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 7155,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 1408,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 5155,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 1408,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 3058,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "2": {
+              "tokens": 1408,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2793,
+              "routes": [
+                "direct",
+                "direct",
+                "isolated"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-2",
+          "proof-2",
+          "showroom-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1404
+          },
+          {
+            "from_inclusive": 1404,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 7182,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1404,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 7182,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1404,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 3085,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1404,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "2": {
+              "tokens": 3085,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1404,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "holdout_with_self_check": [
+      {
+        "tasks": [
+          "locker-1",
+          "proof-1",
+          "showroom-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1407
+          },
+          {
+            "from_inclusive": 1407,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 1,
+              "adaptive_all": 1
+            },
+            "to_exclusive": 2395
+          },
+          {
+            "from_inclusive": 2395,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 3780
+          },
+          {
+            "from_inclusive": 3780,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 4045
+          },
+          {
+            "from_inclusive": 4045,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5483
+          },
+          {
+            "from_inclusive": 5483,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5785
+          },
+          {
+            "from_inclusive": 5785,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "1": {
+              "tokens": 1407,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 5785,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "uniform_all": {
+            "1": {
+              "tokens": 1407,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 5483,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "3": {
+              "tokens": 5785,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 1407,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 2395,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 4045,
+              "routes": [
+                "serial",
+                "direct",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "0": {
+              "tokens": 2813,
+              "routes": [
+                "direct",
+                "isolated",
+                "direct"
+              ]
+            },
+            "1": {
+              "tokens": 1407,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 2395,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 3780,
+              "routes": [
+                "serial",
+                "direct",
+                "isolated"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-1",
+          "proof-1",
+          "showroom-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1403
+          },
+          {
+            "from_inclusive": 1403,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 2391
+          },
+          {
+            "from_inclusive": 2391,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1403,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 1403,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 3084,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 1403,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2391,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "0": {
+              "tokens": 4490,
+              "routes": [
+                "direct",
+                "isolated",
+                "serial"
+              ]
+            },
+            "1": {
+              "tokens": 2809,
+              "routes": [
+                "direct",
+                "isolated",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 1403,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2391,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-1",
+          "proof-2",
+          "showroom-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1399
+          },
+          {
+            "from_inclusive": 1399,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 1,
+              "adaptive_all": 1
+            },
+            "to_exclusive": 2387
+          },
+          {
+            "from_inclusive": 2387,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 3772
+          },
+          {
+            "from_inclusive": 3772,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 4037
+          },
+          {
+            "from_inclusive": 4037,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 1,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5227
+          },
+          {
+            "from_inclusive": 5227,
+            "delivered": {
+              "uniform_nonisolated": 1,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 6488
+          },
+          {
+            "from_inclusive": 6488,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "1": {
+              "tokens": 1399,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 6488,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "uniform_all": {
+            "1": {
+              "tokens": 1399,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 5227,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 1399,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 2387,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 4037,
+              "routes": [
+                "serial",
+                "direct",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 1399,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 2387,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 3772,
+              "routes": [
+                "serial",
+                "direct",
+                "isolated"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-1",
+          "proof-2",
+          "showroom-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1395
+          },
+          {
+            "from_inclusive": 1395,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 2383
+          },
+          {
+            "from_inclusive": 2383,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5137
+          },
+          {
+            "from_inclusive": 5137,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1395,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 1395,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 5137,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "1": {
+              "tokens": 3076,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 1395,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2383,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 3076,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 1395,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2383,
+              "routes": [
+                "serial",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-2",
+          "proof-1",
+          "showroom-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1416
+          },
+          {
+            "from_inclusive": 1416,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 2801
+          },
+          {
+            "from_inclusive": 2801,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 3066
+          },
+          {
+            "from_inclusive": 3066,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 6452
+          },
+          {
+            "from_inclusive": 6452,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1416,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 6452,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 1416,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 6452,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 1416,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 3066,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 2822,
+              "routes": [
+                "direct",
+                "isolated",
+                "direct"
+              ]
+            },
+            "2": {
+              "tokens": 1416,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2801,
+              "routes": [
+                "direct",
+                "direct",
+                "isolated"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-2",
+          "proof-1",
+          "showroom-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1412
+          },
+          {
+            "from_inclusive": 1412,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 6479,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1412,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 5321,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            },
+            "3": {
+              "tokens": 1412,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 3093,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1412,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "1": {
+              "tokens": 4499,
+              "routes": [
+                "direct",
+                "isolated",
+                "serial"
+              ]
+            },
+            "2": {
+              "tokens": 2818,
+              "routes": [
+                "direct",
+                "isolated",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 1412,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-2",
+          "proof-2",
+          "showroom-1"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1408
+          },
+          {
+            "from_inclusive": 1408,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 2
+            },
+            "to_exclusive": 2793
+          },
+          {
+            "from_inclusive": 2793,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 2,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 3058
+          },
+          {
+            "from_inclusive": 3058,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 2,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 5155
+          },
+          {
+            "from_inclusive": 5155,
+            "delivered": {
+              "uniform_nonisolated": 2,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": 7155
+          },
+          {
+            "from_inclusive": 7155,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 1408,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 7155,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 1408,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 5155,
+              "routes": [
+                "isolated",
+                "isolated",
+                "isolated"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 1408,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 3058,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "2": {
+              "tokens": 1408,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            },
+            "3": {
+              "tokens": 2793,
+              "routes": [
+                "direct",
+                "direct",
+                "isolated"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "tasks": [
+          "locker-2",
+          "proof-2",
+          "showroom-2"
+        ],
+        "intervals": [
+          {
+            "from_inclusive": 0,
+            "delivered": {
+              "uniform_nonisolated": null,
+              "uniform_all": null,
+              "adaptive_nonisolated": null,
+              "adaptive_all": null
+            },
+            "to_exclusive": 1404
+          },
+          {
+            "from_inclusive": 1404,
+            "delivered": {
+              "uniform_nonisolated": 3,
+              "uniform_all": 3,
+              "adaptive_nonisolated": 3,
+              "adaptive_all": 3
+            },
+            "to_exclusive": null
+          }
+        ],
+        "cheapest_for_each_exact_count": {
+          "uniform_nonisolated": {
+            "2": {
+              "tokens": 7182,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1404,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "uniform_all": {
+            "2": {
+              "tokens": 7182,
+              "routes": [
+                "serial",
+                "serial",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1404,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_nonisolated": {
+            "2": {
+              "tokens": 3085,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1404,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          },
+          "adaptive_all": {
+            "2": {
+              "tokens": 3085,
+              "routes": [
+                "direct",
+                "direct",
+                "serial"
+              ]
+            },
+            "3": {
+              "tokens": 1404,
+              "routes": [
+                "direct",
+                "direct",
+                "direct"
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "supplement": {
+    "directory": "demo2-holdout-self-check-20261122T013225015399Z",
+    "archive": "demo2-split-exception-20261121T141524008360Z.json",
+    "entries": [
+      {
+        "case": "locker",
+        "variant": 1,
+        "routes": {
+          "serial": {
+            "passed": true,
+            "tokens": 1445
+          },
+          "isolated": {
+            "passed": true,
+            "tokens": 1742
+          },
+          "direct": {
+            "passed": false,
+            "tokens": 457
+          },
+          "full_history": {
+            "passed": false,
+            "tokens": 1764
+          }
+        },
+        "baseline_floor": 1445,
+        "all_floor": 1445,
+        "isolation_only_without_cap": false,
+        "budget_window": null
+      },
+      {
+        "case": "locker",
+        "variant": 2,
+        "routes": {
+          "isolated": {
+            "passed": true,
+            "tokens": 1670
+          },
+          "direct": {
+            "passed": true,
+            "tokens": 466
+          },
+          "serial": {
+            "passed": true,
+            "tokens": 2112
+          },
+          "full_history": {
+            "passed": true,
+            "tokens": 1680
+          }
+        },
+        "baseline_floor": 466,
+        "all_floor": 466,
+        "isolation_only_without_cap": false,
+        "budget_window": null
+      },
+      {
+        "case": "proof",
+        "variant": 1,
+        "routes": {
+          "isolated": {
+            "passed": false,
+            "tokens": 1879
+          },
+          "direct": {
+            "passed": true,
+            "tokens": 473
+          },
+          "serial": {
+            "passed": true,
+            "tokens": 2213
+          },
+          "full_history": {
+            "passed": true,
+            "tokens": 1834
+          }
+        },
+        "baseline_floor": 473,
+        "all_floor": 473,
+        "isolation_only_without_cap": false,
+        "budget_window": null
+      },
+      {
+        "case": "proof",
+        "variant": 2,
+        "routes": {
+          "direct": {
+            "passed": true,
+            "tokens": 465
+          },
+          "serial": {
+            "passed": true,
+            "tokens": 2916
+          },
+          "isolated": {
+            "passed": true,
+            "tokens": 1623
+          },
+          "full_history": {
+            "passed": true,
+            "tokens": 1939
+          }
+        },
+        "baseline_floor": 465,
+        "all_floor": 465,
+        "isolation_only_without_cap": false,
+        "budget_window": null
+      },
+      {
+        "case": "showroom",
+        "variant": 1,
+        "routes": {
+          "direct": {
+            "passed": false,
+            "tokens": 477
+          },
+          "serial": {
+            "passed": true,
+            "tokens": 2127
+          },
+          "isolated": {
+            "passed": true,
+            "tokens": 1862
+          },
+          "full_history": {
+            "passed": false,
+            "tokens": 1731
+          }
+        },
+        "baseline_floor": 2127,
+        "all_floor": 1862,
+        "isolation_only_without_cap": false,
+        "budget_window": [
+          1862,
+          2127
+        ]
+      },
+      {
+        "case": "showroom",
+        "variant": 2,
+        "routes": {
+          "serial": {
+            "passed": false,
+            "tokens": 2154
+          },
+          "isolated": {
+            "passed": true,
+            "tokens": 1772
+          },
+          "direct": {
+            "passed": true,
+            "tokens": 473
+          },
+          "full_history": {
+            "passed": true,
+            "tokens": 1910
+          }
+        },
+        "baseline_floor": 473,
+        "all_floor": 473,
+        "isolation_only_without_cap": false,
+        "budget_window": null
+      }
+    ]
+  }
+}

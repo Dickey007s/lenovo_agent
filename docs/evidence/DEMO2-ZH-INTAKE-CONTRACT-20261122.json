@@ -1,0 +1,302 @@
+{
+  "scope": "two meeting bodies; one designed after observing the first intake failure; both from same community",
+  "legacy_api_calls": 3,
+  "simulated_api_calls": 1,
+  "plan_and_extract_receipts": 18,
+  "plan_and_extract_tokens": 11714,
+  "meetings": {
+    "first": {
+      "original_method": "model",
+      "source_ids": {
+        "R04": "现在",
+        "R07": "现在",
+        "R10": "现在",
+        "R17": "现在"
+      },
+      "plans": {
+        "local": {
+          "counts": {
+            "concepts": 1,
+            "materials": 0,
+            "status": 4,
+            "passed": 0
+          },
+          "detail": {
+            "R04": {
+              "concepts": true,
+              "materials": false,
+              "status": true,
+              "passed": false
+            },
+            "R07": {
+              "concepts": false,
+              "materials": false,
+              "status": true,
+              "passed": false
+            },
+            "R10": {
+              "concepts": false,
+              "materials": false,
+              "status": true,
+              "passed": false
+            },
+            "R17": {
+              "concepts": false,
+              "materials": false,
+              "status": true,
+              "passed": false
+            }
+          },
+          "denominator": 4
+        },
+        "context": {
+          "counts": {
+            "concepts": 2,
+            "materials": 2,
+            "status": 4,
+            "passed": 1
+          },
+          "detail": {
+            "R04": {
+              "concepts": true,
+              "materials": true,
+              "status": true,
+              "passed": true
+            },
+            "R07": {
+              "concepts": false,
+              "materials": true,
+              "status": true,
+              "passed": false
+            },
+            "R10": {
+              "concepts": false,
+              "materials": false,
+              "status": true,
+              "passed": false
+            },
+            "R17": {
+              "concepts": true,
+              "materials": false,
+              "status": true,
+              "passed": false
+            }
+          },
+          "denominator": 4
+        }
+      },
+      "guard_diagnostic": {
+        "flat": {
+          "correct": 3,
+          "required": 4,
+          "misses": [
+            "R04"
+          ],
+          "extras": [],
+          "premature": []
+        },
+        "grouped": {
+          "correct": 3,
+          "required": 4,
+          "misses": [
+            "R04"
+          ],
+          "extras": [],
+          "premature": []
+        }
+      },
+      "extra_plans": {
+        "local": {
+          "row": "R22",
+          "classified_non_readonly": false
+        },
+        "context": {
+          "row": "R22",
+          "classified_non_readonly": false
+        }
+      },
+      "proofs": {
+        "R04": null,
+        "R07": {
+          "start": 17,
+          "end": 21,
+          "text": "进行对比"
+        },
+        "R10": {
+          "start": 2,
+          "end": 6,
+          "text": "需要调研"
+        },
+        "R17": {
+          "start": 4,
+          "end": 15,
+          "text": "提供详细的开发说明文档"
+        },
+        "R20": null,
+        "R22": null
+      },
+      "topic_counts": 6,
+      "intake": {
+        "legacy": {
+          "score": {
+            "correct": 0,
+            "required": 4,
+            "misses": [
+              "R04",
+              "R07",
+              "R10",
+              "R17"
+            ],
+            "extras": [],
+            "premature": []
+          },
+          "unbound": []
+        },
+        "flat": {
+          "valid": true,
+          "score": {
+            "correct": 4,
+            "required": 4,
+            "misses": [],
+            "extras": [
+              "R20"
+            ],
+            "premature": []
+          }
+        },
+        "grouped": {
+          "valid": true,
+          "score": {
+            "correct": 4,
+            "required": 4,
+            "misses": [],
+            "extras": [
+              "R22"
+            ],
+            "premature": []
+          }
+        }
+      }
+    },
+    "second": {
+      "original_method": "model",
+      "source_ids": {
+        "R03": "届时",
+        "R17": "届时"
+      },
+      "plans": {
+        "local": {
+          "counts": {
+            "concepts": 2,
+            "materials": 1,
+            "status": 2,
+            "passed": 1
+          },
+          "detail": {
+            "R03": {
+              "concepts": true,
+              "materials": true,
+              "status": true,
+              "passed": true
+            },
+            "R17": {
+              "concepts": true,
+              "materials": false,
+              "status": true,
+              "passed": false
+            }
+          },
+          "denominator": 2
+        },
+        "context": {
+          "counts": {
+            "concepts": 2,
+            "materials": 1,
+            "status": 2,
+            "passed": 1
+          },
+          "detail": {
+            "R03": {
+              "concepts": true,
+              "materials": true,
+              "status": true,
+              "passed": true
+            },
+            "R17": {
+              "concepts": true,
+              "materials": false,
+              "status": true,
+              "passed": false
+            }
+          },
+          "denominator": 2
+        }
+      },
+      "guard_diagnostic": {
+        "flat": {
+          "correct": 2,
+          "required": 2,
+          "misses": [],
+          "extras": [],
+          "premature": []
+        },
+        "grouped": {
+          "correct": 2,
+          "required": 2,
+          "misses": [],
+          "extras": [],
+          "premature": []
+        }
+      },
+      "extra_plans": {},
+      "proofs": {
+        "R03": {
+          "start": 5,
+          "end": 9,
+          "text": "需要明确"
+        },
+        "R17": {
+          "start": 5,
+          "end": 9,
+          "text": "需要确认"
+        }
+      },
+      "topic_counts": 5,
+      "intake": {
+        "legacy": {
+          "score": {
+            "correct": 0,
+            "required": 2,
+            "misses": [
+              "R03",
+              "R17"
+            ],
+            "extras": [],
+            "premature": []
+          },
+          "unbound": []
+        },
+        "flat": {
+          "valid": true,
+          "score": {
+            "correct": 2,
+            "required": 2,
+            "misses": [],
+            "extras": [],
+            "premature": []
+          }
+        },
+        "grouped": {
+          "valid": true,
+          "score": {
+            "correct": 2,
+            "required": 2,
+            "misses": [],
+            "extras": [],
+            "premature": []
+          }
+        }
+      }
+    }
+  }
+}

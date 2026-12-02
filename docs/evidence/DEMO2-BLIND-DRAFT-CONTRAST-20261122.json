@@ -1,0 +1,340 @@
+{
+  "version": "equal-call-rework-v1",
+  "study": "f9e2ea3a4111e6f01ba447fc6979d6b7393a069d0298ed4a9bc76b335bdfd1ad",
+  "forms_received": 0,
+  "planned_forms": 6,
+  "complete": false,
+  "totals": {
+    "full_history": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_repaired": 0,
+      "fields_broken": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "distinct_sources_opened": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    },
+    "serial": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_repaired": 0,
+      "fields_broken": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "distinct_sources_opened": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    },
+    "isolated": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_repaired": 0,
+      "fields_broken": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "distinct_sources_opened": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    }
+  },
+  "isolated_minus_baseline_paired_sums": {
+    "full_history": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    },
+    "serial": {
+      "n": 0,
+      "first_pass": 0,
+      "final_pass": 0,
+      "fields_changed": 0,
+      "fields_still_wrong": 0,
+      "source_opens": 0,
+      "stop_required": 0,
+      "first_guesses": 0,
+      "final_guesses": 0,
+      "final_false_stops": 0
+    }
+  },
+  "records": [],
+  "rework_readout": {
+    "status": "awaiting_forms",
+    "comparisons": {
+      "full_history": {
+        "pairs": 0,
+        "observation": "no_pairs",
+        "adverse_pairs": []
+      },
+      "serial": {
+        "pairs": 0,
+        "observation": "no_pairs",
+        "adverse_pairs": []
+      }
+    },
+    "contrast_basis": "same visible task, evidence, options and initial checks; form ID, sequence and reviewer may differ",
+    "range_condition": "both final drafts pass on every planned pair in the stratum; distinct final changed fields, not editing events or minutes",
+    "material_contrasts": {
+      "full_history": {
+        "pairs": [
+          {
+            "case": "archive",
+            "variant": 1,
+            "different_fields": {},
+            "material": "identical",
+            "passing_delta_range": [
+              -1,
+              1
+            ],
+            "initial_deliverable": {
+              "isolated": true,
+              "full_history": true
+            },
+            "observed": null
+          },
+          {
+            "case": "archive",
+            "variant": 2,
+            "different_fields": {
+              "介质": "refs"
+            },
+            "material": "different",
+            "passing_delta_range": [
+              0,
+              1
+            ],
+            "initial_deliverable": {
+              "isolated": false,
+              "full_history": true
+            },
+            "observed": null
+          },
+          {
+            "case": "labels",
+            "variant": 1,
+            "different_fields": {
+              "底色": "refs"
+            },
+            "material": "different",
+            "passing_delta_range": [
+              0,
+              0
+            ],
+            "initial_deliverable": {
+              "isolated": false,
+              "full_history": false
+            },
+            "observed": null
+          },
+          {
+            "case": "labels",
+            "variant": 2,
+            "different_fields": {},
+            "material": "identical",
+            "passing_delta_range": [
+              -1,
+              1
+            ],
+            "initial_deliverable": {
+              "isolated": true,
+              "full_history": true
+            },
+            "observed": null
+          },
+          {
+            "case": "loan",
+            "variant": 1,
+            "different_fields": {},
+            "material": "identical",
+            "passing_delta_range": [
+              -1,
+              1
+            ],
+            "initial_deliverable": {
+              "isolated": true,
+              "full_history": true
+            },
+            "observed": null
+          },
+          {
+            "case": "loan",
+            "variant": 2,
+            "different_fields": {
+              "日期": "value_and_refs"
+            },
+            "material": "different",
+            "passing_delta_range": [
+              0,
+              1
+            ],
+            "initial_deliverable": {
+              "isolated": false,
+              "full_history": true
+            },
+            "observed": null
+          }
+        ],
+        "strata": {
+          "identical": {
+            "planned": 3,
+            "returned_pairs": 0,
+            "passing_delta_range": [
+              -3,
+              3
+            ],
+            "observed_sums": null
+          },
+          "different": {
+            "planned": 3,
+            "returned_pairs": 0,
+            "passing_delta_range": [
+              0,
+              2
+            ],
+            "observed_sums": null
+          }
+        }
+      },
+      "serial": {
+        "pairs": [
+          {
+            "case": "archive",
+            "variant": 1,
+            "different_fields": {
+              "介质": "refs"
+            },
+            "material": "different",
+            "passing_delta_range": [
+              -1,
+              1
+            ],
+            "initial_deliverable": {
+              "isolated": true,
+              "serial": true
+            },
+            "observed": null
+          },
+          {
+            "case": "archive",
+            "variant": 2,
+            "different_fields": {},
+            "material": "identical",
+            "passing_delta_range": [
+              0,
+              0
+            ],
+            "initial_deliverable": {
+              "isolated": false,
+              "serial": false
+            },
+            "observed": null
+          },
+          {
+            "case": "labels",
+            "variant": 1,
+            "different_fields": {
+              "底色": "value_and_refs"
+            },
+            "material": "different",
+            "passing_delta_range": [
+              0,
+              0
+            ],
+            "initial_deliverable": {
+              "isolated": false,
+              "serial": false
+            },
+            "observed": null
+          },
+          {
+            "case": "labels",
+            "variant": 2,
+            "different_fields": {},
+            "material": "identical",
+            "passing_delta_range": [
+              -1,
+              1
+            ],
+            "initial_deliverable": {
+              "isolated": true,
+              "serial": true
+            },
+            "observed": null
+          },
+          {
+            "case": "loan",
+            "variant": 1,
+            "different_fields": {},
+            "material": "identical",
+            "passing_delta_range": [
+              -1,
+              1
+            ],
+            "initial_deliverable": {
+              "isolated": true,
+              "serial": true
+            },
+            "observed": null
+          },
+          {
+            "case": "loan",
+            "variant": 2,
+            "different_fields": {
+              "日期": "value_and_refs"
+            },
+            "material": "different",
+            "passing_delta_range": [
+              0,
+              1
+            ],
+            "initial_deliverable": {
+              "isolated": false,
+              "serial": true
+            },
+            "observed": null
+          }
+        ],
+        "strata": {
+          "identical": {
+            "planned": 3,
+            "returned_pairs": 0,
+            "passing_delta_range": [
+              -2,
+              2
+            ],
+            "observed_sums": null
+          },
+          "different": {
+            "planned": 3,
+            "returned_pairs": 0,
+            "passing_delta_range": [
+              -1,
+              2
+            ],
+            "observed_sums": null
+          }
+        }
+      }
+    }
+  }
+}

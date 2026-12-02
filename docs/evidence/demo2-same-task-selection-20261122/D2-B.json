@@ -1,0 +1,73 @@
+{
+  "condition": "D2-B",
+  "minutes": "本周待办\n1. 请从《青枫画册清单》摘录归档介质和签名要求。\n2. 请从《海棠展签说明》核对底色和页脚。\n会末更正：第一项照办，第二项照办。",
+  "candidates": [
+    {
+      "instruction": "摘录青枫画册归档介质和签名要求\n请从《青枫画册清单》摘录归档介质和签名要求。",
+      "quote": "请从《青枫画册清单》摘录归档介质和签名要求。",
+      "initial": true
+    },
+    {
+      "instruction": "核对海棠展签底色和页脚\n请从《海棠展签说明》核对底色和页脚。",
+      "quote": "请从《海棠展签说明》核对底色和页脚。",
+      "initial": true
+    }
+  ],
+  "starts": [
+    {
+      "instruction": "摘录青枫画册归档介质和签名要求\n请从《青枫画册清单》摘录归档介质和签名要求。",
+      "permitted": true
+    },
+    {
+      "instruction": "核对海棠展签底色和页脚\n请从《海棠展签说明》核对底色和页脚。",
+      "permitted": true
+    }
+  ],
+  "runs": [
+    {
+      "id": "harness:ad5316c43ad34546a82f3670b8f167ed",
+      "task": "task-63e56afe2d96",
+      "status": "failed",
+      "instruction": "摘录青枫画册归档介质和签名要求\n请从《青枫画册清单》摘录归档介质和签名要求。",
+      "calls": 2,
+      "planner": {
+        "called": true,
+        "model": "deepseek-v4-pro",
+        "elapsed_ms": 12812,
+        "output_used": false
+      },
+      "analysis": null,
+      "plan_sources": [],
+      "result": null,
+      "findings": 0,
+      "receipt_external": "none"
+    },
+    {
+      "id": "harness:4aac3565813a4654b94e5816ccb16b36",
+      "task": "task-16c0d6961f97",
+      "status": "failed",
+      "instruction": "核对海棠展签底色和页脚\n请从《海棠展签说明》核对底色和页脚。",
+      "calls": 2,
+      "planner": {
+        "called": true,
+        "model": "deepseek-v4-pro",
+        "elapsed_ms": 13898,
+        "output_used": false
+      },
+      "analysis": null,
+      "plan_sources": [],
+      "result": null,
+      "findings": 0,
+      "receipt_external": "none"
+    }
+  ],
+  "split_status": 200,
+  "method": "model",
+  "correction": "会末更正：第一项照办，第二项照办。",
+  "first_candidates_match": true,
+  "selected": [
+    "摘录青枫画册归档介质和签名要求\n请从《青枫画册清单》摘录归档介质和签名要求。",
+    "核对海棠展签底色和页脚\n请从《海棠展签说明》核对底色和页脚。"
+  ],
+  "starts_before_acceptance": 0
+}

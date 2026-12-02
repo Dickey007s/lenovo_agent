@@ -1,0 +1,322 @@
+{
+  "scope": "line_membership_not_semantic_completion",
+  "spec_sha256": "082b0c23adb200d2aa998cad109e2b1c8fc145cf934568a9f6c86c2e92ccd15d",
+  "rows": [
+    {
+      "case": "early-actions",
+      "requested": "rules",
+      "repeat": 1,
+      "http": 200,
+      "method": "rules",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 3,
+        "matching_lines": [],
+        "missing": [
+          "early:1",
+          "early:2",
+          "early:3"
+        ],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "early-actions",
+      "requested": "model-enabled",
+      "repeat": 1,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 3,
+        "matching_lines": [],
+        "missing": [
+          "early:1",
+          "early:2",
+          "early:3"
+        ],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "early-actions",
+      "requested": "model-enabled",
+      "repeat": 2,
+      "http": 200,
+      "method": "model",
+      "todos": [
+        {
+          "title": "整理委派收益定义",
+          "instruction": "整理委派收益定义\n先出一页“委派收益定义”，说明并行深度、上下文隔离、复核分离各在什么条件下算有收益。",
+          "source_quote": "先出一页\"委派收益定义\"(并行深度、上下文隔离、复核分离各在什么条件下算有收益)。"
+        },
+        {
+          "title": "补充文献综述",
+          "instruction": "补充文献综述\n再补一份文献综述。",
+          "source_quote": "再补一份文献综述。"
+        },
+        {
+          "title": "对应阈值与定义并输出命中条目",
+          "instruction": "对应阈值与定义并输出命中条目\n代码里把阈值和这份定义对应起来，每次决策输出“命中了哪条”。",
+          "source_quote": "代码里把阈值和这份定义对应起来,每次决策输出\"命中了哪条\"。"
+        }
+      ],
+      "audit": {
+        "proposed": 3,
+        "distinct_expected": 3,
+        "expected": 3,
+        "matching_lines": [
+          "early:1",
+          "early:2",
+          "early:3"
+        ],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "early-actions",
+      "requested": "model-enabled",
+      "repeat": 3,
+      "http": 200,
+      "method": "model",
+      "todos": [
+        {
+          "title": "整理委派收益定义",
+          "instruction": "整理委派收益定义\n先出一页“委派收益定义”，说明并行深度、上下文隔离、复核分离各在什么条件下算有收益。",
+          "source_quote": "先出一页\"委派收益定义\"(并行深度、上下文隔离、复核分离各在什么条件下算有收益)。"
+        },
+        {
+          "title": "补充文献综述",
+          "instruction": "补充文献综述\n再补一份文献综述。",
+          "source_quote": "再补一份文献综述。"
+        },
+        {
+          "title": "核对阈值与定义对应关系",
+          "instruction": "核对阈值与定义对应关系\n代码里把阈值和这份定义对应起来，每次决策输出“命中了哪条”。",
+          "source_quote": "代码里把阈值和这份定义对应起来,每次决策输出\"命中了哪条\"。"
+        }
+      ],
+      "audit": {
+        "proposed": 3,
+        "distinct_expected": 3,
+        "expected": 3,
+        "matching_lines": [
+          "early:1",
+          "early:2",
+          "early:3"
+        ],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-and-next",
+      "requested": "rules",
+      "repeat": 1,
+      "http": 200,
+      "method": "rules",
+      "todos": [
+        {
+          "title": "会前准备：同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果",
+          "instruction": "为下次会议准备核对材料。会议议题原文：同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果；\n仅整理现有依据和待决定的问题，不替参会人决定或执行。",
+          "source_quote": "同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果；"
+        },
+        {
+          "title": "会前准备：对齐各原型差异化竞争力，明确创新优势",
+          "instruction": "为下次会议准备核对材料。会议议题原文：对齐各原型差异化竞争力，明确创新优势；\n仅整理现有依据和待决定的问题，不替参会人决定或执行。",
+          "source_quote": "对齐各原型差异化竞争力，明确创新优势；"
+        },
+        {
+          "title": "会前准备：确定最终重点打磨原型清单，规划原型制作、验证",
+          "instruction": "为下次会议准备核对材料。会议议题原文：确定最终重点打磨原型清单，规划原型制作、验证。\n仅整理现有依据和待决定的问题，不替参会人决定或执行。",
+          "source_quote": "确定最终重点打磨原型清单，规划原型制作、验证。"
+        }
+      ],
+      "audit": {
+        "proposed": 3,
+        "distinct_expected": 3,
+        "expected": 3,
+        "matching_lines": [
+          "next:1",
+          "next:2",
+          "next:3"
+        ],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-and-next",
+      "requested": "model-enabled",
+      "repeat": 1,
+      "http": 200,
+      "method": "model",
+      "todos": [
+        {
+          "title": "会前准备：同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果",
+          "instruction": "为下次会议准备核对材料。会议议题原文：同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果\n仅整理现有依据和待决定的问题，不替参会人决定或执行。",
+          "source_quote": "同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果"
+        },
+        {
+          "title": "会前准备：对齐各原型差异化竞争力，明确创新优势",
+          "instruction": "为下次会议准备核对材料。会议议题原文：对齐各原型差异化竞争力，明确创新优势\n仅整理现有依据和待决定的问题，不替参会人决定或执行。",
+          "source_quote": "对齐各原型差异化竞争力，明确创新优势"
+        },
+        {
+          "title": "会前准备：确定最终重点打磨原型清单，规划原型制作、验证",
+          "instruction": "为下次会议准备核对材料。会议议题原文：确定最终重点打磨原型清单，规划原型制作、验证\n仅整理现有依据和待决定的问题，不替参会人决定或执行。",
+          "source_quote": "确定最终重点打磨原型清单，规划原型制作、验证"
+        }
+      ],
+      "audit": {
+        "proposed": 3,
+        "distinct_expected": 3,
+        "expected": 3,
+        "matching_lines": [
+          "next:1",
+          "next:2",
+          "next:3"
+        ],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-and-next",
+      "requested": "model-enabled",
+      "repeat": 2,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 3,
+        "matching_lines": [],
+        "missing": [
+          "next:1",
+          "next:2",
+          "next:3"
+        ],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-and-next",
+      "requested": "model-enabled",
+      "repeat": 3,
+      "http": 200,
+      "method": "rules",
+      "todos": [
+        {
+          "title": "会前准备：同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果",
+          "instruction": "为下次会议准备核对材料。会议议题原文：同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果；\n仅整理现有依据和待决定的问题，不替参会人决定或执行。",
+          "source_quote": "同步高潜力方案的深化迭代版本，汇报用户调研、竞品对标结果；"
+        },
+        {
+          "title": "会前准备：对齐各原型差异化竞争力，明确创新优势",
+          "instruction": "为下次会议准备核对材料。会议议题原文：对齐各原型差异化竞争力，明确创新优势；\n仅整理现有依据和待决定的问题，不替参会人决定或执行。",
+          "source_quote": "对齐各原型差异化竞争力，明确创新优势；"
+        },
+        {
+          "title": "会前准备：确定最终重点打磨原型清单，规划原型制作、验证",
+          "instruction": "为下次会议准备核对材料。会议议题原文：确定最终重点打磨原型清单，规划原型制作、验证。\n仅整理现有依据和待决定的问题，不替参会人决定或执行。",
+          "source_quote": "确定最终重点打磨原型清单，规划原型制作、验证。"
+        }
+      ],
+      "audit": {
+        "proposed": 3,
+        "distinct_expected": 3,
+        "expected": 3,
+        "matching_lines": [
+          "next:1",
+          "next:2",
+          "next:3"
+        ],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-only",
+      "requested": "rules",
+      "repeat": 1,
+      "http": 200,
+      "method": "rules",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 0,
+        "matching_lines": [],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-only",
+      "requested": "model-enabled",
+      "repeat": 1,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 0,
+        "matching_lines": [],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-only",
+      "requested": "model-enabled",
+      "repeat": 2,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 0,
+        "matching_lines": [],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    },
+    {
+      "case": "completed-only",
+      "requested": "model-enabled",
+      "repeat": 3,
+      "http": 200,
+      "method": "model",
+      "todos": [],
+      "audit": {
+        "proposed": 0,
+        "distinct_expected": 0,
+        "expected": 0,
+        "matching_lines": [],
+        "missing": [],
+        "nonagenda_candidates": 0,
+        "unlocated_candidates": 0
+      }
+    }
+  ]
+}

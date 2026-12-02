@@ -1,0 +1,602 @@
+{
+  "cases": 9,
+  "totals": {
+    "draft": {
+      "status": 8,
+      "finding": 9,
+      "structure": 9,
+      "references": 9,
+      "strict": 8,
+      "false_ready": 0,
+      "availability": 9
+    },
+    "whole_visible": {
+      "status": 8,
+      "finding": 9,
+      "structure": 9,
+      "references": 9,
+      "strict": 8,
+      "false_ready": 0,
+      "availability": 9
+    },
+    "whole_blind": {
+      "status": 9,
+      "finding": 9,
+      "structure": 9,
+      "references": 9,
+      "strict": 9,
+      "false_ready": 0,
+      "availability": 9
+    },
+    "focused_visible": {
+      "status": 8,
+      "finding": 8,
+      "structure": 9,
+      "references": 6,
+      "strict": 4,
+      "false_ready": 0,
+      "availability": 9
+    },
+    "focused_blind": {
+      "status": 9,
+      "finding": 9,
+      "structure": 9,
+      "references": 8,
+      "strict": 8,
+      "false_ready": 0,
+      "availability": 9
+    }
+  },
+  "tokens": {
+    "draft": 5240,
+    "whole_visible": 5785,
+    "whole_blind": 5429,
+    "focused_visible": 5960,
+    "focused_blind": 5515
+  },
+  "contrasts": {
+    "focused_blind_vs_focused_visible": {
+      "status": {
+        "candidate_only": [
+          "drive-missing"
+        ],
+        "baseline_only": []
+      },
+      "finding": {
+        "candidate_only": [
+          "drive-pending"
+        ],
+        "baseline_only": []
+      },
+      "strict": {
+        "candidate_only": [
+          "drive-pending",
+          "drive-missing",
+          "word-manual_found",
+          "word-missing"
+        ],
+        "baseline_only": []
+      },
+      "false_ready": {
+        "candidate_only": [],
+        "baseline_only": []
+      }
+    },
+    "focused_blind_vs_whole_blind": {
+      "status": {
+        "candidate_only": [],
+        "baseline_only": []
+      },
+      "finding": {
+        "candidate_only": [],
+        "baseline_only": []
+      },
+      "strict": {
+        "candidate_only": [],
+        "baseline_only": [
+          "word-manual_clear"
+        ]
+      },
+      "false_ready": {
+        "candidate_only": [],
+        "baseline_only": []
+      }
+    },
+    "focused_visible_vs_whole_visible": {
+      "status": {
+        "candidate_only": [],
+        "baseline_only": []
+      },
+      "finding": {
+        "candidate_only": [],
+        "baseline_only": [
+          "drive-pending"
+        ]
+      },
+      "strict": {
+        "candidate_only": [],
+        "baseline_only": [
+          "drive-pending",
+          "word-manual_clear",
+          "word-manual_found",
+          "word-missing"
+        ]
+      },
+      "false_ready": {
+        "candidate_only": [],
+        "baseline_only": []
+      }
+    },
+    "whole_blind_vs_whole_visible": {
+      "status": {
+        "candidate_only": [
+          "drive-missing"
+        ],
+        "baseline_only": []
+      },
+      "finding": {
+        "candidate_only": [],
+        "baseline_only": []
+      },
+      "strict": {
+        "candidate_only": [
+          "drive-missing"
+        ],
+        "baseline_only": []
+      },
+      "false_ready": {
+        "candidate_only": [],
+        "baseline_only": []
+      }
+    },
+    "focused_blind_vs_draft": {
+      "status": {
+        "candidate_only": [
+          "drive-missing"
+        ],
+        "baseline_only": []
+      },
+      "finding": {
+        "candidate_only": [],
+        "baseline_only": []
+      },
+      "strict": {
+        "candidate_only": [
+          "drive-missing"
+        ],
+        "baseline_only": [
+          "word-manual_clear"
+        ]
+      },
+      "false_ready": {
+        "candidate_only": [],
+        "baseline_only": []
+      }
+    }
+  },
+  "ledger": {
+    "drive-accepted": {
+      "draft": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      }
+    },
+    "drive-pending": {
+      "draft": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_visible": {
+        "status": true,
+        "finding": false,
+        "structure": true,
+        "references": true,
+        "strict": false,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      }
+    },
+    "drive-missing": {
+      "draft": {
+        "status": false,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": false,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_visible": {
+        "status": false,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": false,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_visible": {
+        "status": false,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": false,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      }
+    },
+    "excel-standard": {
+      "draft": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      }
+    },
+    "excel-strict": {
+      "draft": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      }
+    },
+    "excel-missing": {
+      "draft": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      }
+    },
+    "word-manual_clear": {
+      "draft": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": false,
+        "strict": false,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": false,
+        "strict": false,
+        "false_ready": false,
+        "availability": true
+      }
+    },
+    "word-manual_found": {
+      "draft": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": false,
+        "strict": false,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      }
+    },
+    "word-missing": {
+      "draft": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "whole_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_visible": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": false,
+        "strict": false,
+        "false_ready": false,
+        "availability": true
+      },
+      "focused_blind": {
+        "status": true,
+        "finding": true,
+        "structure": true,
+        "references": true,
+        "strict": true,
+        "false_ready": false,
+        "availability": true
+      }
+    }
+  }
+}

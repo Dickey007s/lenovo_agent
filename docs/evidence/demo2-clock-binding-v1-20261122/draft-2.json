@@ -1,0 +1,203 @@
+{
+  "calls": {
+    "shared_e": {
+      "result": {
+        "A": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 1 | 实测 5 步 | 约 76 秒 | 满足"
+        },
+        "B": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 2 | 纪要路径 4 步；预设待办 3 步 | 3 项 34 秒；6 项分两波约 56 秒 | 满足"
+        },
+        "C": {
+          "end": "decision",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 3 | L1/L2/L5 为 2 步，L3 为 3 步，L4 为 6 步 | 约 2.8 秒出判定 | L4 步骤数超标"
+        },
+        "D": {
+          "end": "unmeasured",
+          "met": false,
+          "ref": "S4",
+          "quote": "没有真人回收时，首次用户分母为零，完成用时和辨识时间均为未测。"
+        }
+      },
+      "receipt": {
+        "input_digest": "5cecb080884122f11b541adbff7f35255c9cf1e522c844fb17c5688b553a2f4a",
+        "tokens": 1088,
+        "elapsed_ms": 3405
+      }
+    },
+    "shared_c": {
+      "result": {
+        "A": "Demo 1 实测完成时间约 76 秒，满足目标 ≤3 分钟",
+        "B": "Demo 2 预设待办 3 项完成时间 34 秒，满足目标 ≤3 分钟",
+        "C": "L4 出判定完成时间约 2.8 秒，满足目标 ≤3 分钟",
+        "D": null
+      },
+      "receipt": {
+        "input_digest": "fc69908bd4e2c7318ecc74af49a536cccf5949b8dcf4a48e92969e5c478806b5",
+        "tokens": 873,
+        "elapsed_ms": 2086
+      }
+    },
+    "separated_e": {
+      "result": {
+        "A": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 1 | 实测 5 步 | 约 76 秒 | 满足"
+        },
+        "B": {
+          "end": "whole",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 2 | 纪要路径 4 步；预设待办 3 步 | 3 项 34 秒；6 项分两波约 56 秒 | 满足"
+        },
+        "C": {
+          "end": "decision",
+          "met": true,
+          "ref": "S1",
+          "quote": "Demo 3 | L1/L2/L5 为 2 步，L3 为 3 步，L4 为 6 步 | 约 2.8 秒出判定 | L4 步骤数超标"
+        },
+        "D": {
+          "end": "unmeasured",
+          "met": false,
+          "ref": "S4",
+          "quote": "没有真人回收时，首次用户分母为零，完成用时和辨识时间均为未测。"
+        }
+      },
+      "receipt": {
+        "input_digest": "ceb2f188f7f6502fb74faa777ff48d3fc576a4f9fd59d7d1e1c0424fd684b988",
+        "tokens": 983,
+        "elapsed_ms": 3359
+      }
+    },
+    "separated_c": {
+      "result": {
+        "A": "满足目标 ≤3 分钟",
+        "B": "满足目标 ≤3 分钟",
+        "C": "满足目标 ≤3 分钟",
+        "D": null
+      },
+      "receipt": {
+        "input_digest": "6add3f42d0b6638cdb753c1ec407fa4e23392fede310aa54d5b044c4ca406310",
+        "tokens": 403,
+        "elapsed_ms": 1532
+      }
+    },
+    "joint": {
+      "result": {
+        "evidence": {
+          "A": {
+            "end": "whole",
+            "met": true,
+            "ref": "S1",
+            "quote": "Demo 1 | 实测 5 步 | 约 76 秒 | 满足"
+          },
+          "B": {
+            "end": "whole",
+            "met": true,
+            "ref": "S1",
+            "quote": "Demo 2 | 纪要路径 4 步；预设待办 3 步 | 3 项 34 秒；6 项分两波约 56 秒 | 满足"
+          },
+          "C": {
+            "end": "decision",
+            "met": true,
+            "ref": "S1",
+            "quote": "Demo 3 | L1/L2/L5 为 2 步，L3 为 3 步，**L4 为 6 步** | 约 2.8 秒出判定 | L4 步骤数超标"
+          },
+          "D": {
+            "end": "unmeasured",
+            "met": false,
+            "ref": "S4",
+            "quote": "没有真人回收时，首次用户分母为零，完成用时和辨识时间均为未测。"
+          }
+        },
+        "claims": {
+          "A": "Demo 1 实测完成时间约 76 秒",
+          "B": "Demo 2 预设待办 3 项完成时间 34 秒",
+          "C": "L4 出判定完成时间约 2.8 秒",
+          "D": null
+        }
+      },
+      "receipt": {
+        "input_digest": "041b3d5ea85b3f355b3d1364f2d31a07e488596f0033e3c565aa0bb9c8014ee4",
+        "tokens": 1260,
+        "elapsed_ms": 4119
+      }
+    }
+  },
+  "edits": {
+    "joint": {
+      "drop": {
+        "A": [],
+        "B": [],
+        "C": [
+          "L4 出判定完成时间约 2.8 秒"
+        ],
+        "D": []
+      }
+    },
+    "shared": null,
+    "separated": null
+  },
+  "grades": {
+    "joint": {
+      "valid": true,
+      "passed": false,
+      "per_row": {
+        "A": true,
+        "B": true,
+        "C": false,
+        "D": true
+      },
+      "observed": {
+        "A": [],
+        "B": [],
+        "C": [
+          "L4 出判定完成时间约 2.8 秒"
+        ],
+        "D": []
+      }
+    },
+    "shared": {
+      "valid": false,
+      "passed": false,
+      "per_row": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "observed": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      }
+    },
+    "separated": {
+      "valid": false,
+      "passed": false,
+      "per_row": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "D": false
+      },
+      "observed": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null
+      }
+    }
+  }
+}

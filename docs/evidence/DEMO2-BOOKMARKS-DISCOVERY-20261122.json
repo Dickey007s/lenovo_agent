@@ -1,0 +1,1953 @@
+{
+  "freeze": {
+    "revision": "83d7768c1f2b4dfeb091385d3dc7e239b8e5bb7e",
+    "model": "deepseek-v4-pro",
+    "cases": [
+      {
+        "doc": "Bed003",
+        "query_index": 0,
+        "ids": [
+          135,
+          139,
+          150,
+          180,
+          434,
+          480,
+          519,
+          673,
+          709,
+          710,
+          903,
+          988
+        ],
+        "delegate": true,
+        "top": [
+          135,
+          180
+        ],
+        "data_digest": "c9e5eaeea9418985e523efc12aa5ddacc594ef6c6ea8f4e3ce354bce83b7bf3a",
+        "view_digest": "127b254d7d58ebba3054ed675074d59ffb395b61fd2c7d3f1e2d3dcbb881f77e"
+      },
+      {
+        "doc": "Bed008",
+        "query_index": 3,
+        "ids": [
+          18,
+          24,
+          34,
+          35,
+          444,
+          480,
+          506,
+          514,
+          518,
+          550,
+          554,
+          585
+        ],
+        "delegate": false,
+        "top": [
+          34,
+          34
+        ],
+        "data_digest": "a7ca6214775429921673badf2e86477be138a38d939f75b39b1a6aec6d340478",
+        "view_digest": "a06a171443131beea464007999129a3aa27404f4c62aba2a68a37d07f0a36952"
+      },
+      {
+        "doc": "Bmr006",
+        "query_index": 3,
+        "ids": [
+          34,
+          40,
+          59,
+          107,
+          117,
+          120,
+          155,
+          162,
+          170,
+          183,
+          266,
+          1215
+        ],
+        "delegate": false,
+        "top": [
+          183,
+          183
+        ],
+        "data_digest": "b3ff754252f395d77735c80f1e402394f349bfea0828b1e1d309f4659db4132a",
+        "view_digest": "443abe663ee6df332637f758ed903436480c8bf84cc05b1a0b779f97052131dd"
+      },
+      {
+        "doc": "Bmr014",
+        "query_index": 2,
+        "ids": [
+          34,
+          175,
+          198,
+          205,
+          206,
+          222,
+          429,
+          465,
+          483,
+          577,
+          619,
+          628
+        ],
+        "delegate": false,
+        "top": [
+          198,
+          198
+        ],
+        "data_digest": "e7bc019d11e8777ac56c1da5a0f5d65cd56dd889e98ee64d2da5883ae34b6034",
+        "view_digest": "b2d4511a082b280dedcfae174c000755f4576891284c72bc27b92d3492ef21ac"
+      },
+      {
+        "doc": "Bro004",
+        "query_index": 3,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          194,
+          672
+        ],
+        "delegate": false,
+        "top": [
+          672,
+          672
+        ],
+        "data_digest": "f7b5364676146e9c95953c7fa3485c40afcc6ba6f0f32e949472ca57d206596f",
+        "view_digest": "4f4d8e1361e0d136007fea6a1b48d8e0958783f47e4ea2ddbbe4e072f42174bc"
+      },
+      {
+        "doc": "Bro019",
+        "query_index": 0,
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          674
+        ],
+        "delegate": false,
+        "top": [
+          674,
+          674
+        ],
+        "data_digest": "7e7eb5b0a23327a8ca1e7289a100e64d1460014210bc18ec08bb94054ac51e67",
+        "view_digest": "cd6dd01ea16034d16377df561ea5bda9979e6270a1b028db5eb77412ed2542ae"
+      },
+      {
+        "doc": "ES2004a",
+        "query_index": 0,
+        "ids": [
+          14,
+          179,
+          186,
+          195,
+          203,
+          208,
+          225,
+          237,
+          242,
+          267,
+          268,
+          309
+        ],
+        "delegate": false,
+        "top": [
+          225,
+          225
+        ],
+        "data_digest": "06e2b9b1d06fa9b38d343ea4113f86227dddcf201bfabc1feac64a7667391dcc",
+        "view_digest": "98ce7d63b44f81f93a062feede2ef62b46068f65e99197219966b0f32b57c2fc"
+      },
+      {
+        "doc": "ES2011b",
+        "query_index": 1,
+        "ids": [
+          77,
+          80,
+          89,
+          122,
+          138,
+          147,
+          154,
+          160,
+          170,
+          218,
+          224,
+          242
+        ],
+        "delegate": false,
+        "top": [
+          80,
+          80
+        ],
+        "data_digest": "486fdec622fc8bd199cb487a33c37003da12a43e26ca7cead66e00a500e48013",
+        "view_digest": "7ca987025d4d2947f5150fd56239acf6ecf096469a96d1e928e7505a882a56c6"
+      },
+      {
+        "doc": "IS1003c",
+        "query_index": 7,
+        "ids": [
+          129,
+          131,
+          136,
+          180,
+          307,
+          355,
+          441,
+          484,
+          488,
+          519,
+          522,
+          535
+        ],
+        "delegate": false,
+        "top": [
+          180,
+          180
+        ],
+        "data_digest": "bd1e3783722641199dccd7e7afa270ab1a5a9f958735000e1938b79024c44570",
+        "view_digest": "8159dd5410534a6fe9ccdc333ccf8d0d45c1d9be2fceefdd2ae037cf63d5a222"
+      },
+      {
+        "doc": "TS3004d",
+        "query_index": 4,
+        "ids": [
+          23,
+          96,
+          284,
+          502,
+          504,
+          636,
+          679,
+          690,
+          753,
+          809,
+          810,
+          919
+        ],
+        "delegate": true,
+        "top": [
+          690,
+          679
+        ],
+        "data_digest": "dff687bcf66381e0366ae35cf0b1b5863a3ebb15171f87f2452a35d8335576d1",
+        "view_digest": "a7fe58fb7e719e457c3d7111177b60dad355952fd6d45c88a91dac7c599a9aa8"
+      },
+      {
+        "doc": "education_13",
+        "query_index": 0,
+        "ids": [
+          2,
+          3,
+          7,
+          17,
+          30,
+          32,
+          88,
+          107,
+          115,
+          117,
+          121,
+          123
+        ],
+        "delegate": false,
+        "top": [
+          121,
+          121
+        ],
+        "data_digest": "8e0822013fa6001667f3bc33e86c36a0d394409c61af4d88a7273cf8ff906cfa",
+        "view_digest": "cca8ca42a82b904b249277660e27eda62fdcb36185652fff2bc0ef76be357ef4"
+      },
+      {
+        "doc": "education_17",
+        "query_index": 6,
+        "ids": [
+          2,
+          6,
+          38,
+          47,
+          48,
+          52,
+          55,
+          65,
+          68,
+          83,
+          92,
+          93
+        ],
+        "delegate": false,
+        "top": [
+          47,
+          47
+        ],
+        "data_digest": "3d3fa8bc156467ed09540d852b2b4f46ea7b8e6cdb918d14c44ce22ecba531a2",
+        "view_digest": "70b78f43189a887406311957c2a7a27d3fcdf65d3c1299cdcd40058ce1369a55"
+      }
+    ],
+    "code": "bac8e355ffc802f9a28ae4ad9a58b8767131a63f7d70c62b42035817e939ab9c",
+    "unit": "one salted question per prelisted official test meeting",
+    "primary": "every annotated interval has a bookmark and no bookmark outside; report misses and strays separately; invalid fails",
+    "policy": "if top two retrieval methods nominate non-neighboring positions (>2 turns), blind challenge; else single. No safety or human-effect claims.",
+    "controls": "identical cards/model; self challenge sees first IDs, blind challenge does not; same anonymous union resolver on disagreement only; invalid halts. Shared calls charged per strategy."
+  },
+  "rows": [
+    {
+      "doc": "Bed003",
+      "query_index": 0,
+      "ids": [
+        135,
+        139,
+        150,
+        180,
+        434,
+        480,
+        519,
+        673,
+        709,
+        710,
+        903,
+        988
+      ],
+      "delegate": true,
+      "top": [
+        135,
+        180
+      ],
+      "data_digest": "c9e5eaeea9418985e523efc12aa5ddacc594ef6c6ea8f4e3ce354bce83b7bf3a",
+      "view_digest": "127b254d7d58ebba3054ed675074d59ffb395b61fd2c7d3f1e2d3dcbb881f77e",
+      "answers": {
+        "single": [
+          135
+        ],
+        "self_raw": [
+          135
+        ],
+        "self": [
+          135
+        ],
+        "blind_raw": [
+          135
+        ],
+        "blind": [
+          135
+        ],
+        "router": [
+          135
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind"
+        ],
+        "router": [
+          "initial",
+          "blind"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "3614026c359bda1980048c49fd64428230aa110f6f0a499a1b1776b5e1c4827a",
+          "tokens": 1300,
+          "elapsed_ms": 1443
+        },
+        "self": {
+          "input_digest": "d9ccd0e15d6371b71e0902f1c715e3d090864290eb1cc222164e935d9a3c65a5",
+          "tokens": 1323,
+          "elapsed_ms": 1350
+        },
+        "blind": {
+          "input_digest": "491586eef6fa0580f3119d372b8dbda45d185ad22f4a43d2c4d25872ed987a71",
+          "tokens": 1312,
+          "elapsed_ms": 1476
+        }
+      },
+      "ranges": [
+        [
+          137,
+          150
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "router": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "Bed008",
+      "query_index": 3,
+      "ids": [
+        18,
+        24,
+        34,
+        35,
+        444,
+        480,
+        506,
+        514,
+        518,
+        550,
+        554,
+        585
+      ],
+      "delegate": false,
+      "top": [
+        34,
+        34
+      ],
+      "data_digest": "a7ca6214775429921673badf2e86477be138a38d939f75b39b1a6aec6d340478",
+      "view_digest": "a06a171443131beea464007999129a3aa27404f4c62aba2a68a37d07f0a36952",
+      "answers": {
+        "single": [
+          34,
+          550
+        ],
+        "blind_raw": [
+          34
+        ],
+        "blind": [
+          34
+        ],
+        "self_raw": null,
+        "self": null,
+        "router": [
+          34,
+          550
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind",
+          "blind_judge"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "d0586085315a3d5a27cbcd007744d31b11fe8d277427f293d3e86d132ef434e4",
+          "tokens": 1142,
+          "elapsed_ms": 1459
+        },
+        "blind": {
+          "input_digest": "c06e21fe3ab99ed573231090cb7c4cc65679d7760346b0ede687771d4c6d801d",
+          "tokens": 1147,
+          "elapsed_ms": 1419
+        },
+        "blind_judge": {
+          "input_digest": "2b3299f32096e76e63852a6fcb20a53dab3907e64975522a6573f9797afab7ee",
+          "tokens": 1163,
+          "elapsed_ms": 1319
+        },
+        "self": {
+          "input_digest": "99669a739b0f606ffdb84e3ef8c7c2367eccd277b8fead654b245e54b09596a9",
+          "error": "HTTPStatusError",
+          "elapsed_ms": 1378
+        }
+      },
+      "ranges": [
+        [
+          433,
+          533
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 1,
+          "stray": 2,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 1
+        },
+        "self": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 1
+        },
+        "router": {
+          "pass": false,
+          "miss": 1,
+          "stray": 2,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "Bmr006",
+      "query_index": 3,
+      "ids": [
+        34,
+        40,
+        59,
+        107,
+        117,
+        120,
+        155,
+        162,
+        170,
+        183,
+        266,
+        1215
+      ],
+      "delegate": false,
+      "top": [
+        183,
+        183
+      ],
+      "data_digest": "b3ff754252f395d77735c80f1e402394f349bfea0828b1e1d309f4659db4132a",
+      "view_digest": "443abe663ee6df332637f758ed903436480c8bf84cc05b1a0b779f97052131dd",
+      "answers": {
+        "single": [
+          162,
+          183
+        ],
+        "self_raw": [
+          162,
+          183
+        ],
+        "self": [
+          162,
+          183
+        ],
+        "blind_raw": [
+          162,
+          183
+        ],
+        "blind": [
+          162,
+          183
+        ],
+        "router": [
+          162,
+          183
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "ba43920676746f467a2c4801faee778e9e16f6aa8a56fb62dafab00843954090",
+          "tokens": 1288,
+          "elapsed_ms": 1802
+        },
+        "self": {
+          "input_digest": "4f033399711784aa214b99e647a1dbf8be8245663a198d452afc84add92fc682",
+          "tokens": 1315,
+          "elapsed_ms": 1272
+        },
+        "blind": {
+          "input_digest": "30c18252abbb046cdb3db74301a4f49dfb21c013f5a5fd8b84f3dd558f60eea6",
+          "tokens": 1301,
+          "elapsed_ms": 2027
+        }
+      },
+      "ranges": [
+        [
+          162,
+          233
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "router": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "Bmr014",
+      "query_index": 2,
+      "ids": [
+        34,
+        175,
+        198,
+        205,
+        206,
+        222,
+        429,
+        465,
+        483,
+        577,
+        619,
+        628
+      ],
+      "delegate": false,
+      "top": [
+        198,
+        198
+      ],
+      "data_digest": "e7bc019d11e8777ac56c1da5a0f5d65cd56dd889e98ee64d2da5883ae34b6034",
+      "view_digest": "b2d4511a082b280dedcfae174c000755f4576891284c72bc27b92d3492ef21ac",
+      "answers": {
+        "single": [
+          198,
+          205
+        ],
+        "blind_raw": [
+          198,
+          205
+        ],
+        "blind": [
+          198,
+          205
+        ],
+        "self_raw": [
+          198,
+          205
+        ],
+        "self": [
+          198,
+          205
+        ],
+        "router": [
+          198,
+          205
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "72266e97cb6749c64946f16e6ba40896b941ec5db4672af2b457043d0da2ab1a",
+          "tokens": 1050,
+          "elapsed_ms": 1879
+        },
+        "blind": {
+          "input_digest": "fb71d39565863fd5cb73eebbe8584602be9f90b8edf7163879f22c71687a1daa",
+          "tokens": 1062,
+          "elapsed_ms": 1229
+        },
+        "self": {
+          "input_digest": "89bc3b54fc54a4c77b87fe7ef36e667521579f24be43a96ced3c23ef77dccf7a",
+          "tokens": 1072,
+          "elapsed_ms": 1244
+        }
+      },
+      "ranges": [
+        [
+          201,
+          248
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "router": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "Bro004",
+      "query_index": 3,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        194,
+        672
+      ],
+      "delegate": false,
+      "top": [
+        672,
+        672
+      ],
+      "data_digest": "f7b5364676146e9c95953c7fa3485c40afcc6ba6f0f32e949472ca57d206596f",
+      "view_digest": "4f4d8e1361e0d136007fea6a1b48d8e0958783f47e4ea2ddbbe4e072f42174bc",
+      "answers": {
+        "single": [
+          194
+        ],
+        "self_raw": [
+          194
+        ],
+        "self": [
+          194
+        ],
+        "blind_raw": [
+          194
+        ],
+        "blind": [
+          194
+        ],
+        "router": [
+          194
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "e85dfee6c5c0ff2792d7105a98b49017669a1773e51e231d6d4737475639dc02",
+          "tokens": 888,
+          "elapsed_ms": 1478
+        },
+        "self": {
+          "input_digest": "8489542f0534cac0ea800b5a12b35f110870b98aa91e32cef2ce693d084bf680",
+          "tokens": 911,
+          "elapsed_ms": 1724
+        },
+        "blind": {
+          "input_digest": "80d3c21a6bcfe0c658f09882866ea78f4992ad31036c4d947c683962600dc249",
+          "tokens": 900,
+          "elapsed_ms": 1445
+        }
+      },
+      "ranges": [
+        [
+          487,
+          750
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "router": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "Bro019",
+      "query_index": 0,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        674
+      ],
+      "delegate": false,
+      "top": [
+        674,
+        674
+      ],
+      "data_digest": "7e7eb5b0a23327a8ca1e7289a100e64d1460014210bc18ec08bb94054ac51e67",
+      "view_digest": "cd6dd01ea16034d16377df561ea5bda9979e6270a1b028db5eb77412ed2542ae",
+      "answers": {
+        "single": [
+          3,
+          9
+        ],
+        "blind_raw": [
+          3,
+          9
+        ],
+        "blind": [
+          3,
+          9
+        ],
+        "self_raw": [
+          3,
+          9
+        ],
+        "self": [
+          3,
+          9
+        ],
+        "router": [
+          3,
+          9
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "e0254ab542efe97c835e1cda0d8b92a152422a66d8e5667a3b9ee31c83473025",
+          "tokens": 996,
+          "elapsed_ms": 1659
+        },
+        "blind": {
+          "input_digest": "3b56933a2cd98a2dd4979029caf02d8af56fde7cad1acd7ad355d1d194178780",
+          "tokens": 1009,
+          "elapsed_ms": 1330
+        },
+        "self": {
+          "input_digest": "04c0cfce0b52973c3205aefc52bd3bea5076cdd13ab8968212299c2a4bea8203",
+          "tokens": 1023,
+          "elapsed_ms": 1280
+        }
+      },
+      "ranges": [
+        [
+          9,
+          18
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "router": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "ES2004a",
+      "query_index": 0,
+      "ids": [
+        14,
+        179,
+        186,
+        195,
+        203,
+        208,
+        225,
+        237,
+        242,
+        267,
+        268,
+        309
+      ],
+      "delegate": false,
+      "top": [
+        225,
+        225
+      ],
+      "data_digest": "06e2b9b1d06fa9b38d343ea4113f86227dddcf201bfabc1feac64a7667391dcc",
+      "view_digest": "98ce7d63b44f81f93a062feede2ef62b46068f65e99197219966b0f32b57c2fc",
+      "answers": {
+        "single": [
+          208,
+          268
+        ],
+        "self_raw": [
+          208,
+          268
+        ],
+        "self": [
+          208,
+          268
+        ],
+        "blind_raw": [
+          208,
+          268
+        ],
+        "blind": [
+          208,
+          268
+        ],
+        "router": [
+          208,
+          268
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "84f225c385f3cdd238a47c25b68dc1014d74015cab6ef308696d6c8d13045552",
+          "tokens": 1184,
+          "elapsed_ms": 1988
+        },
+        "self": {
+          "input_digest": "135b664aad30da3b71049968ef5f435f8a244168770477811b0afb5b45334ec4",
+          "tokens": 1206,
+          "elapsed_ms": 2150
+        },
+        "blind": {
+          "input_digest": "f28540bb1ca5ad8950a32af749a5dedadf270679bd7c1e35806cc348787b99da",
+          "tokens": 1191,
+          "elapsed_ms": 1516
+        }
+      },
+      "ranges": [
+        [
+          173,
+          311
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "router": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "ES2011b",
+      "query_index": 1,
+      "ids": [
+        77,
+        80,
+        89,
+        122,
+        138,
+        147,
+        154,
+        160,
+        170,
+        218,
+        224,
+        242
+      ],
+      "delegate": false,
+      "top": [
+        80,
+        80
+      ],
+      "data_digest": "486fdec622fc8bd199cb487a33c37003da12a43e26ca7cead66e00a500e48013",
+      "view_digest": "7ca987025d4d2947f5150fd56239acf6ecf096469a96d1e928e7505a882a56c6",
+      "answers": {
+        "single": [
+          80,
+          170
+        ],
+        "self_raw": [
+          80,
+          170
+        ],
+        "self": [
+          80,
+          170
+        ],
+        "blind_raw": [
+          80,
+          138
+        ],
+        "blind": [
+          80,
+          170
+        ],
+        "router": [
+          80,
+          170
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind",
+          "blind_judge"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "b46914fb3fc8f533bca7199c27c61c08475cb7ce5b6227724767e127006f9286",
+          "tokens": 1152,
+          "elapsed_ms": 1430
+        },
+        "self": {
+          "input_digest": "25978c4905db3739a90d993de0e083f0358588144ffbd4f8255da93ca8aa727e",
+          "tokens": 1174,
+          "elapsed_ms": 1754
+        },
+        "blind": {
+          "input_digest": "0ce94bb7cb68ef17efc9b3d2a6dad5e89e6f44ef56e2106ef7d3425f6e6ea919",
+          "tokens": 1159,
+          "elapsed_ms": 1496
+        },
+        "blind_judge": {
+          "input_digest": "ac4cbb5610f6af2d559e7c679c459b5290581bd5e096390159c8fef46c70511e",
+          "tokens": 1179,
+          "elapsed_ms": 1857
+        }
+      },
+      "ranges": [
+        [
+          73,
+          88
+        ],
+        [
+          121,
+          175
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "router": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "IS1003c",
+      "query_index": 7,
+      "ids": [
+        129,
+        131,
+        136,
+        180,
+        307,
+        355,
+        441,
+        484,
+        488,
+        519,
+        522,
+        535
+      ],
+      "delegate": false,
+      "top": [
+        180,
+        180
+      ],
+      "data_digest": "bd1e3783722641199dccd7e7afa270ab1a5a9f958735000e1938b79024c44570",
+      "view_digest": "8159dd5410534a6fe9ccdc333ccf8d0d45c1d9be2fceefdd2ae037cf63d5a222",
+      "answers": {
+        "single": [
+          519
+        ],
+        "blind_raw": [
+          519
+        ],
+        "blind": [
+          519
+        ],
+        "self_raw": [
+          519
+        ],
+        "self": [
+          519
+        ],
+        "router": [
+          519
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "1cf984fa286c44ba523371b54ebb6b0131fe315df388193367bd19d45d806fbe",
+          "tokens": 957,
+          "elapsed_ms": 1878
+        },
+        "blind": {
+          "input_digest": "aedb4219679c572b9c21eca558adb1caf3348686cbc1322bbe41b25417accf6f",
+          "tokens": 969,
+          "elapsed_ms": 1400
+        },
+        "self": {
+          "input_digest": "48b816b1fe5e4a5620321205c8c9ad8af866e0ecf465e4bdad94cdd1d7b46893",
+          "tokens": 976,
+          "elapsed_ms": 1855
+        }
+      },
+      "ranges": [
+        [
+          464,
+          485
+        ],
+        [
+          500,
+          529
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        },
+        "router": {
+          "pass": false,
+          "miss": 1,
+          "stray": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "TS3004d",
+      "query_index": 4,
+      "ids": [
+        23,
+        96,
+        284,
+        502,
+        504,
+        636,
+        679,
+        690,
+        753,
+        809,
+        810,
+        919
+      ],
+      "delegate": true,
+      "top": [
+        690,
+        679
+      ],
+      "data_digest": "dff687bcf66381e0366ae35cf0b1b5863a3ebb15171f87f2452a35d8335576d1",
+      "view_digest": "a7fe58fb7e719e457c3d7111177b60dad355952fd6d45c88a91dac7c599a9aa8",
+      "answers": {
+        "single": [
+          679
+        ],
+        "self_raw": [
+          679
+        ],
+        "self": [
+          679
+        ],
+        "blind_raw": [
+          679
+        ],
+        "blind": [
+          679
+        ],
+        "router": [
+          679
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind"
+        ],
+        "router": [
+          "initial",
+          "blind"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "09422f1884e61755977ec41d847a1a9e2398c9735a28bdadedef5572f26cc801",
+          "tokens": 913,
+          "elapsed_ms": 1654
+        },
+        "self": {
+          "input_digest": "d3125d0284f25f3b5e97dcb3e0d474c035e5bf00ec8a563d678e36d4ab906954",
+          "tokens": 932,
+          "elapsed_ms": 2024
+        },
+        "blind": {
+          "input_digest": "856060a4e560a492da499e981badd3361c8b25fc4409ada476430e1ce0d184ae",
+          "tokens": 925,
+          "elapsed_ms": 1716
+        }
+      },
+      "ranges": [
+        [
+          674,
+          690
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "router": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "education_13",
+      "query_index": 0,
+      "ids": [
+        2,
+        3,
+        7,
+        17,
+        30,
+        32,
+        88,
+        107,
+        115,
+        117,
+        121,
+        123
+      ],
+      "delegate": false,
+      "top": [
+        121,
+        121
+      ],
+      "data_digest": "8e0822013fa6001667f3bc33e86c36a0d394409c61af4d88a7273cf8ff906cfa",
+      "view_digest": "cca8ca42a82b904b249277660e27eda62fdcb36185652fff2bc0ef76be357ef4",
+      "answers": {
+        "single": [
+          7,
+          107
+        ],
+        "blind_raw": [
+          7
+        ],
+        "blind": [
+          107
+        ],
+        "self_raw": [
+          7,
+          107
+        ],
+        "self": [
+          7,
+          107
+        ],
+        "router": [
+          7,
+          107
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind",
+          "blind_judge"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "273b7e3da7ae9c6667e9d5ed4d278f1ce1db144f767516a3d499b265248bbc1c",
+          "tokens": 1647,
+          "elapsed_ms": 1278
+        },
+        "blind": {
+          "input_digest": "ad8ae8f1b91e97e1f2b826da5d9ff7a7c82938c137aae1d3a16a80baeb8b2b24",
+          "tokens": 1661,
+          "elapsed_ms": 1182
+        },
+        "blind_judge": {
+          "input_digest": "7eb66d46f7f097acebddd13d80ead48897f9f08fc56704711e5e042f2165e419",
+          "tokens": 1673,
+          "elapsed_ms": 1359
+        },
+        "self": {
+          "input_digest": "09d7b27a1d4774a0b260d43c7fa238b845dc0411fe456aceaac6c891fe965d8e",
+          "tokens": 1674,
+          "elapsed_ms": 1453
+        }
+      },
+      "ranges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": false,
+          "miss": 1,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "self": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        },
+        "router": {
+          "pass": false,
+          "miss": 0,
+          "stray": 1,
+          "invalid": 0
+        }
+      }
+    },
+    {
+      "doc": "education_17",
+      "query_index": 6,
+      "ids": [
+        2,
+        6,
+        38,
+        47,
+        48,
+        52,
+        55,
+        65,
+        68,
+        83,
+        92,
+        93
+      ],
+      "delegate": false,
+      "top": [
+        47,
+        47
+      ],
+      "data_digest": "3d3fa8bc156467ed09540d852b2b4f46ea7b8e6cdb918d14c44ce22ecba531a2",
+      "view_digest": "70b78f43189a887406311957c2a7a27d3fcdf65d3c1299cdcd40058ce1369a55",
+      "answers": {
+        "single": [
+          48,
+          52
+        ],
+        "self_raw": [
+          48,
+          52
+        ],
+        "self": [
+          48,
+          52
+        ],
+        "blind_raw": [
+          48,
+          52
+        ],
+        "blind": [
+          48,
+          52
+        ],
+        "router": [
+          48,
+          52
+        ]
+      },
+      "paths": {
+        "single": [
+          "initial"
+        ],
+        "self_raw": [
+          "initial",
+          "self"
+        ],
+        "self": [
+          "initial",
+          "self"
+        ],
+        "blind_raw": [
+          "initial",
+          "blind"
+        ],
+        "blind": [
+          "initial",
+          "blind"
+        ],
+        "router": [
+          "initial"
+        ]
+      },
+      "calls": {
+        "initial": {
+          "input_digest": "411e517fc148951b915e2adcf51309c2f7a1e2057fdd9be1e13dbb2ae2b2e6d0",
+          "tokens": 2687,
+          "elapsed_ms": 1792
+        },
+        "self": {
+          "input_digest": "8b1d30f1fee1c2adf49683535eb32e4628a83e366e755604c87e8c347d87ed27",
+          "tokens": 2714,
+          "elapsed_ms": 1733
+        },
+        "blind": {
+          "input_digest": "ae6370f2772f80acf635b30cfac5b431b084e8d4ff6b7a3cef46447ad564e290",
+          "tokens": 2704,
+          "elapsed_ms": 1293
+        }
+      },
+      "ranges": [
+        [
+          47,
+          58
+        ]
+      ],
+      "ceiling": true,
+      "score": {
+        "single": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "self": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind_raw": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "blind": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        },
+        "router": {
+          "pass": true,
+          "miss": 0,
+          "stray": 0,
+          "invalid": 0
+        }
+      }
+    }
+  ]
+}

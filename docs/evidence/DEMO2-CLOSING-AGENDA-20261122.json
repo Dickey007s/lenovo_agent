@@ -1,0 +1,480 @@
+{
+  "cases": [
+    [
+      "keep-first",
+      "本周待办\n1. 请从《青枫画册清单》摘录归档介质和签名要求。\n2. 请从《海棠展签说明》核对底色和页脚。\n会末更正：主持人撤回第二项，第一项照办。",
+      [
+        "青枫"
+      ]
+    ],
+    [
+      "keep-second",
+      "本周待办\n1. 请从《青枫画册清单》摘录归档介质和签名要求。\n2. 请从《海棠展签说明》核对底色和页脚。\n会末更正：第一项取消；保留第2项。",
+      [
+        "海棠"
+      ]
+    ],
+    [
+      "keep-none",
+      "本周待办\n1. 请从《青枫画册清单》摘录归档介质和签名要求。\n2. 请从《海棠展签说明》核对底色和页脚。\n会末更正：撤回第一项、撤回第二项。",
+      []
+    ],
+    [
+      "keep-both",
+      "本周待办\n1. 请从《青枫画册清单》摘录归档介质和签名要求。\n2. 请从《海棠展签说明》核对底色和页脚。\n会末更正：第一项照办，第二项照办。",
+      [
+        "青枫",
+        "海棠"
+      ]
+    ],
+    [
+      "conditional",
+      "本周待办\n1. 请从《青枫画册清单》摘录归档介质和签名要求。\n2. 请从《海棠展签说明》核对底色和页脚。\n会末更正：如果时间不够就撤回第二项。",
+      null
+    ],
+    [
+      "unknown-number",
+      "本周待办\n1. 请从《青枫画册清单》摘录归档介质和签名要求。\n2. 请从《海棠展签说明》核对底色和页脚。\n会末更正：撤回第三项。",
+      null
+    ],
+    [
+      "old-record",
+      "本周待办\n1. 请从《青枫画册清单》摘录归档介质和签名要求。\n2. 请从《海棠展签说明》核对底色和页脚。\n三、上周回顾\n会末更正：撤回第二项。",
+      [
+        "青枫",
+        "海棠"
+      ]
+    ]
+  ],
+  "rows": [
+    {
+      "version": "before",
+      "case": "keep-first",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫",
+        "?"
+      ],
+      "matches": false,
+      "response": {
+        "is_multi": true,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          },
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。\n请从《海棠展签说明》核对底色和页脚。会末更正：主持人撤回第二项，第一项照办。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。会末更正：主持人撤回第二项，第一项照办。"
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "case": "keep-first",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫"
+      ],
+      "matches": true,
+      "response": {
+        "is_multi": false,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 1 项候选待办，请核对后确认。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          }
+        ],
+        "correction_quote": "会末更正：主持人撤回第二项，第一项照办。"
+      }
+    },
+    {
+      "version": "before",
+      "case": "keep-first",
+      "route": "model-enabled",
+      "http": 200,
+      "method": "model",
+      "witnesses": [
+        "青枫"
+      ],
+      "matches": true,
+      "response": {
+        "is_multi": false,
+        "method": "model",
+        "summary": "模型拆分：只识别出 1 项待办，按单任务办理即可。",
+        "todos": [
+          {
+            "title": "摘录青枫画册归档介质和签名要求",
+            "instruction": "摘录青枫画册归档介质和签名要求\n请从《青枫画册清单》中摘录归档介质和签名要求，整理成要点。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "case": "keep-first",
+      "route": "model-enabled",
+      "http": 200,
+      "method": "model",
+      "witnesses": [
+        "青枫"
+      ],
+      "matches": true,
+      "response": {
+        "is_multi": false,
+        "method": "model",
+        "summary": "模型拆分：识别出 1 项候选待办，请核对后确认。",
+        "todos": [
+          {
+            "title": "摘录青枫画册归档介质和签名要求",
+            "instruction": "摘录青枫画册归档介质和签名要求\n请从《青枫画册清单》中摘录归档介质和签名要求，整理成要点。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          }
+        ],
+        "correction_quote": "会末更正：主持人撤回第二项，第一项照办。"
+      }
+    },
+    {
+      "version": "before",
+      "case": "keep-second",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫",
+        "?"
+      ],
+      "matches": false,
+      "response": {
+        "is_multi": true,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          },
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。\n请从《海棠展签说明》核对底色和页脚。会末更正：第一项取消；保留第2项。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。会末更正：第一项取消；保留第2项。"
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "case": "keep-second",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "海棠"
+      ],
+      "matches": true,
+      "response": {
+        "is_multi": false,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 1 项候选待办，请核对后确认。",
+        "todos": [
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。"
+          }
+        ],
+        "correction_quote": "会末更正：第一项取消；保留第2项。"
+      }
+    },
+    {
+      "version": "before",
+      "case": "keep-none",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫",
+        "?"
+      ],
+      "matches": false,
+      "response": {
+        "is_multi": true,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          },
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。\n请从《海棠展签说明》核对底色和页脚。会末更正：撤回第一项、撤回第二项。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。会末更正：撤回第一项、撤回第二项。"
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "case": "keep-none",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [],
+      "matches": true,
+      "response": {
+        "is_multi": false,
+        "method": "rules",
+        "summary": "没有从纪要里识别出需要办理的事项。",
+        "todos": [],
+        "correction_quote": "会末更正：撤回第一项、撤回第二项。"
+      }
+    },
+    {
+      "version": "before",
+      "case": "keep-none",
+      "route": "model-enabled",
+      "http": 200,
+      "method": "model",
+      "witnesses": [],
+      "matches": true,
+      "response": {
+        "is_multi": false,
+        "method": "model",
+        "summary": "没有从纪要里识别出需要办理的事项。",
+        "todos": []
+      }
+    },
+    {
+      "version": "after",
+      "case": "keep-none",
+      "route": "model-enabled",
+      "http": 200,
+      "method": "model",
+      "witnesses": [],
+      "matches": true,
+      "response": {
+        "is_multi": false,
+        "method": "model",
+        "summary": "没有从纪要里识别出需要办理的事项。",
+        "todos": [],
+        "correction_quote": "会末更正：撤回第一项、撤回第二项。"
+      }
+    },
+    {
+      "version": "before",
+      "case": "keep-both",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫",
+        "?"
+      ],
+      "matches": false,
+      "response": {
+        "is_multi": true,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          },
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。\n请从《海棠展签说明》核对底色和页脚。会末更正：第一项照办，第二项照办。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。会末更正：第一项照办，第二项照办。"
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "case": "keep-both",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫",
+        "海棠"
+      ],
+      "matches": true,
+      "response": {
+        "is_multi": true,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          },
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。"
+          }
+        ],
+        "correction_quote": "会末更正：第一项照办，第二项照办。"
+      }
+    },
+    {
+      "version": "before",
+      "case": "conditional",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫",
+        "?"
+      ],
+      "matches": false,
+      "response": {
+        "is_multi": true,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          },
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。\n请从《海棠展签说明》核对底色和页脚。会末更正：如果时间不够就撤回第二项。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。会末更正：如果时间不够就撤回第二项。"
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "case": "conditional",
+      "route": "rules",
+      "http": 422,
+      "method": null,
+      "witnesses": [],
+      "matches": true,
+      "response": {
+        "detail": "会末更正无法唯一对应到编号待办。请明确最终保留的事项后再拆分；未启动任务。"
+      }
+    },
+    {
+      "version": "before",
+      "case": "unknown-number",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫",
+        "?"
+      ],
+      "matches": false,
+      "response": {
+        "is_multi": true,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          },
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。\n请从《海棠展签说明》核对底色和页脚。会末更正：撤回第三项。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。会末更正：撤回第三项。"
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "case": "unknown-number",
+      "route": "rules",
+      "http": 422,
+      "method": null,
+      "witnesses": [],
+      "matches": true,
+      "response": {
+        "detail": "会末更正无法唯一对应到编号待办。请明确最终保留的事项后再拆分；未启动任务。"
+      }
+    },
+    {
+      "version": "before",
+      "case": "old-record",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫",
+        "海棠"
+      ],
+      "matches": true,
+      "response": {
+        "is_multi": true,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          },
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。"
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "case": "old-record",
+      "route": "rules",
+      "http": 200,
+      "method": "rules",
+      "witnesses": [
+        "青枫",
+        "海棠"
+      ],
+      "matches": true,
+      "response": {
+        "is_multi": true,
+        "method": "rules",
+        "summary": "按纪要列表拆分：识别出 2 项候选待办，请确认本次要办理的事项。",
+        "todos": [
+          {
+            "title": "请从《青枫画册清单》摘录归档介质和签名要求",
+            "instruction": "请从《青枫画册清单》摘录归档介质和签名要求。",
+            "source_quote": "请从《青枫画册清单》摘录归档介质和签名要求。"
+          },
+          {
+            "title": "请从《海棠展签说明》核对底色和页脚",
+            "instruction": "请从《海棠展签说明》核对底色和页脚。",
+            "source_quote": "请从《海棠展签说明》核对底色和页脚。"
+          }
+        ],
+        "correction_quote": null
+      }
+    }
+  ]
+}

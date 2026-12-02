@@ -1,0 +1,457 @@
+{
+  "development": {
+    "archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+    "provenance": {
+      "credit": "AMI Meeting Corpus, manual annotations v1.6.2, Edinburgh / AMI Consortium",
+      "release": "https://groups.inf.ed.ac.uk/ami/download/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "adaptations": "XML sentences reflowed; encoding artifacts removed; identified names aliased; section labels displayed. No translation."
+    },
+    "selection": "two purposively chosen scenario meetings; not a random sample",
+    "rows": [
+      {
+        "meeting": "IS1003b",
+        "arm": "pm",
+        "input_digest": "4ccad31d87bb7f961e1a61d1cc23b804a85f3be0edb7bbdaead645dcc9211496",
+        "results": {
+          "product": {
+            "cells": {
+              "IS1003b.rdhillon.s.6": {
+                "available": false,
+                "preserved": false
+              },
+              "IS1003b.rdhillon.s.7": {
+                "available": false,
+                "preserved": false
+              }
+            },
+            "human_notes": 0,
+            "todo_count": 0
+          },
+          "candidate": {
+            "cells": {
+              "IS1003b.rdhillon.s.6": {
+                "available": false,
+                "preserved": false
+              },
+              "IS1003b.rdhillon.s.7": {
+                "available": false,
+                "preserved": false
+              }
+            },
+            "human_notes": 0,
+            "todo_count": 0
+          }
+        },
+        "candidate_proposed": {
+          "human_commitments": 0,
+          "todos": 0
+        },
+        "candidate_note_quotes": []
+      },
+      {
+        "meeting": "IS1003b",
+        "arm": "with_participants",
+        "input_digest": "4d781e0202a23398b4a93d558fa9e278964feb775e7032121fceb8b798f0dc99",
+        "results": {
+          "product": {
+            "cells": {
+              "IS1003b.rdhillon.s.6": {
+                "available": true,
+                "preserved": false
+              },
+              "IS1003b.rdhillon.s.7": {
+                "available": true,
+                "preserved": false
+              }
+            },
+            "human_notes": 0,
+            "todo_count": 0
+          },
+          "candidate": {
+            "cells": {
+              "IS1003b.rdhillon.s.6": {
+                "available": true,
+                "preserved": true
+              },
+              "IS1003b.rdhillon.s.7": {
+                "available": true,
+                "preserved": true
+              }
+            },
+            "human_notes": 8,
+            "todo_count": 0
+          }
+        },
+        "candidate_proposed": {
+          "human_commitments": 10,
+          "todos": 0
+        },
+        "candidate_note_quotes": [
+          {
+            "quotes": [
+              "ME (me) : trend watching."
+            ]
+          },
+          {
+            "quotes": [
+              "UID (Colleague One) : trend watching."
+            ]
+          },
+          {
+            "quotes": [
+              "ID (Colleague Two) : study the components concept."
+            ]
+          },
+          {
+            "quotes": [
+              "Design new user interface for UID."
+            ]
+          },
+          {
+            "quotes": [
+              "Design new electronic sytem for ID."
+            ]
+          },
+          {
+            "quotes": [
+              "Marketing studie by ME."
+            ]
+          },
+          {
+            "quotes": [
+              "Manger: manage the project and coordinate roles of UI, function and market designers."
+            ]
+          },
+          {
+            "quotes": [
+              "For UI designer: more specific plan for UI design."
+            ]
+          }
+        ]
+      },
+      {
+        "meeting": "ES2005b",
+        "arm": "pm",
+        "input_digest": "e4d8e4f9561ebd6f56a2053b707e8625494d141203d7284bb1252554eb79c5e4",
+        "results": {
+          "product": {
+            "cells": {
+              "ES2005b.JacquelinePalmer.s.10": {
+                "available": false,
+                "preserved": false
+              }
+            },
+            "human_notes": 0,
+            "todo_count": 0
+          },
+          "candidate": {
+            "cells": {
+              "ES2005b.JacquelinePalmer.s.10": {
+                "available": false,
+                "preserved": false
+              }
+            },
+            "human_notes": 4,
+            "todo_count": 0
+          }
+        },
+        "candidate_proposed": {
+          "human_commitments": 4,
+          "todos": 0
+        },
+        "candidate_note_quotes": [
+          {
+            "quotes": [
+              "Me minutes / report."
+            ]
+          },
+          {
+            "quotes": [
+              "Colleague R research features."
+            ]
+          },
+          {
+            "quotes": [
+              "Colleague H initial designs."
+            ]
+          },
+          {
+            "quotes": [
+              "Colleague A technical specs."
+            ]
+          }
+        ]
+      },
+      {
+        "meeting": "ES2005b",
+        "arm": "with_participants",
+        "input_digest": "9b1c052a90adf7b3d24be80359132e3d793196fdcc7dfabb137aa46880618360",
+        "results": {
+          "product": {
+            "cells": {
+              "ES2005b.JacquelinePalmer.s.10": {
+                "available": false,
+                "preserved": false
+              }
+            },
+            "human_notes": 0,
+            "todo_count": 0
+          },
+          "candidate": {
+            "cells": {
+              "ES2005b.JacquelinePalmer.s.10": {
+                "available": false,
+                "preserved": false
+              }
+            },
+            "human_notes": 5,
+            "todo_count": 0
+          }
+        },
+        "candidate_proposed": {
+          "human_commitments": 5,
+          "todos": 0
+        },
+        "candidate_note_quotes": [
+          {
+            "quotes": [
+              "Me minutes / report."
+            ]
+          },
+          {
+            "quotes": [
+              "Colleague R research features."
+            ]
+          },
+          {
+            "quotes": [
+              "Colleague H initial designs."
+            ]
+          },
+          {
+            "quotes": [
+              "Colleague A technical specs."
+            ]
+          },
+          {
+            "quotes": [
+              "Look into teletext, the material and shape and child-friendliness."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "holdout": {
+    "archive_sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+    "provenance": {
+      "credit": "AMI Meeting Corpus, manual annotations v1.6.2, Edinburgh / AMI Consortium",
+      "release": "https://groups.inf.ed.ac.uk/ami/download/",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "adaptations": "XML sentences reflowed; encoding artifacts removed; identified names aliased; section labels displayed. No translation."
+    },
+    "selection": "next eligible Edinburgh phase-b meeting after ES2005b; no prompt changes",
+    "rows": [
+      {
+        "meeting": "ES2006b",
+        "arm": "pm",
+        "input_digest": "4e985cb1d6b57a3c5e8e35cf53ee7405e0af985f90e418c924cb743094e581bb",
+        "results": {
+          "product": {
+            "cells": {
+              "ES2006b.elana.s.11": {
+                "available": false,
+                "preserved": false
+              },
+              "ES2006b.elana.s.12": {
+                "available": true,
+                "preserved": false
+              },
+              "ES2006b.elana.s.13": {
+                "available": true,
+                "preserved": false
+              },
+              "ES2006b.elana.s.14": {
+                "available": true,
+                "preserved": false
+              }
+            },
+            "human_notes": 0,
+            "todo_count": 0
+          },
+          "candidate": {
+            "cells": {
+              "ES2006b.elana.s.11": {
+                "available": false,
+                "preserved": false
+              },
+              "ES2006b.elana.s.12": {
+                "available": true,
+                "preserved": true
+              },
+              "ES2006b.elana.s.13": {
+                "available": true,
+                "preserved": true
+              },
+              "ES2006b.elana.s.14": {
+                "available": true,
+                "preserved": true
+              }
+            },
+            "human_notes": 5,
+            "todo_count": 0
+          }
+        },
+        "candidate_proposed": {
+          "human_commitments": 5,
+          "todos": 0
+        },
+        "candidate_note_quotes": [
+          {
+            "quotes": [
+              "ID: components concept."
+            ]
+          },
+          {
+            "quotes": [
+              "UID: user interface concept."
+            ]
+          },
+          {
+            "quotes": [
+              "ME: trend watching."
+            ]
+          },
+          {
+            "quotes": [
+              "PM: liaise with management, keep team updated."
+            ]
+          },
+          {
+            "quotes": [
+              "All to consider implications/feasibility of incorporating voice recognition and keep our target group in mind when designing."
+            ]
+          }
+        ]
+      },
+      {
+        "meeting": "ES2006b",
+        "arm": "with_participants",
+        "input_digest": "571b231c6fb555f508b96a920b5acff2dcdb0ea0e427c22c4244850c1f5f16d9",
+        "results": {
+          "product": {
+            "cells": {
+              "ES2006b.elana.s.11": {
+                "available": false,
+                "preserved": false
+              },
+              "ES2006b.elana.s.12": {
+                "available": true,
+                "preserved": false
+              },
+              "ES2006b.elana.s.13": {
+                "available": true,
+                "preserved": false
+              },
+              "ES2006b.elana.s.14": {
+                "available": true,
+                "preserved": false
+              }
+            },
+            "human_notes": 0,
+            "todo_count": 0
+          },
+          "candidate": {
+            "cells": {
+              "ES2006b.elana.s.11": {
+                "available": false,
+                "preserved": false
+              },
+              "ES2006b.elana.s.12": {
+                "available": true,
+                "preserved": true
+              },
+              "ES2006b.elana.s.13": {
+                "available": true,
+                "preserved": true
+              },
+              "ES2006b.elana.s.14": {
+                "available": true,
+                "preserved": true
+              }
+            },
+            "human_notes": 8,
+            "todo_count": 0
+          }
+        },
+        "candidate_proposed": {
+          "human_commitments": 10,
+          "todos": 0
+        },
+        "candidate_note_quotes": [
+          {
+            "quotes": [
+              "ID: components concept."
+            ]
+          },
+          {
+            "quotes": [
+              "UID: user interface concept."
+            ]
+          },
+          {
+            "quotes": [
+              "ME: trend watching."
+            ]
+          },
+          {
+            "quotes": [
+              "PM: liaise with management, keep team updated."
+            ]
+          },
+          {
+            "quotes": [
+              "All to consider implications/feasibility of incorporating voice recognition and keep our target group in mind when designing."
+            ]
+          },
+          {
+            "quotes": [
+              "Identification of components concept."
+            ]
+          },
+          {
+            "quotes": [
+              "User Interface designer: Final decisions about the buttons we need and an initial design proposal."
+            ]
+          },
+          {
+            "quotes": [
+              "Technical designer: Estimate costs of incorporating the newest technology."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "witnesses": {
+    "IS1003b.rdhillon.s.6": [
+      "ID (Colleague Two) : study the components concept."
+    ],
+    "IS1003b.rdhillon.s.7": [
+      "For UI designer: more specific plan for UI design.",
+      "Design new user interface for UID."
+    ],
+    "ES2005b.JacquelinePalmer.s.10": [],
+    "ES2006b.elana.s.11": [],
+    "ES2006b.elana.s.12": [
+      "UID: user interface concept."
+    ],
+    "ES2006b.elana.s.13": [
+      "ME: trend watching."
+    ],
+    "ES2006b.elana.s.14": [
+      "ID: components concept."
+    ]
+  }
+}

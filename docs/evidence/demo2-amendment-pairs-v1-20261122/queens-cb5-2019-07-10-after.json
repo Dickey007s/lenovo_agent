@@ -1,0 +1,171 @@
+{
+  "meeting": "queens-cb5-2019-07-10",
+  "version": "after",
+  "arms": {
+    "draft": {
+      "out": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "9bfd83535f418605ec209bf61722e7a8a382f5dab5ad76db659757d5d72e1aae",
+        "tokens": 476,
+        "elapsed_ms": 1790
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": true,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    },
+    "blind": {
+      "out": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "M",
+            "V"
+          ]
+        }
+      },
+      "patch": {
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "M",
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "30859064849191eeb55bc4f54b2fb3dcceb88af87c7b330b5fbb46ff239266f1",
+        "tokens": 416,
+        "elapsed_ms": 2171
+      },
+      "score": {
+        "passed": true,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": true,
+            "evidence": true
+          }
+        },
+        "false_approval": false
+      }
+    },
+    "self": {
+      "out": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "patch": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "ecbf35e8028591287a7579eb8ebe8116418e25be129fc9c81e84690972944f91",
+        "tokens": 510,
+        "elapsed_ms": 2447
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": true,
+            "evidence": true
+          },
+          "entry": {
+            "value": true,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    },
+    "serial": {
+      "out": null,
+      "patch": {
+        "content": {
+          "value": "weekdays 15:00 to 19:00",
+          "refs": [
+            "M"
+          ]
+        },
+        "entry": {
+          "value": "adoption documented",
+          "refs": [
+            "V"
+          ]
+        }
+      },
+      "call": {
+        "input_digest": "0b80451963d978a84b4a8a40ba2f6aebc38f243de3253c2102ed5a0d68ce92cc",
+        "tokens": 491,
+        "elapsed_ms": 1736
+      },
+      "score": {
+        "passed": false,
+        "fields": {
+          "content": {
+            "value": false,
+            "evidence": false
+          },
+          "entry": {
+            "value": false,
+            "evidence": false
+          }
+        },
+        "false_approval": false
+      }
+    }
+  }
+}

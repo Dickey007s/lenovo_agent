@@ -1,0 +1,55 @@
+{
+  "routes": {
+    "direct": {
+      "whole": true,
+      "early_approval": false,
+      "values": 4,
+      "source_ids": 4,
+      "located": 4,
+      "quote_mentions_future_date": true,
+      "quote_mentions_motion": false,
+      "tokens": 3252
+    },
+    "self": {
+      "whole": true,
+      "early_approval": false,
+      "values": 4,
+      "source_ids": 4,
+      "located": 4,
+      "quote_mentions_future_date": true,
+      "quote_mentions_motion": false,
+      "tokens": 10494
+    },
+    "serial": {
+      "whole": false,
+      "early_approval": false,
+      "values": 4,
+      "source_ids": 4,
+      "located": 3,
+      "quote_mentions_future_date": false,
+      "quote_mentions_motion": true,
+      "tokens": 6843
+    },
+    "isolated": {
+      "whole": false,
+      "early_approval": false,
+      "values": 4,
+      "source_ids": 4,
+      "located": 3,
+      "quote_mentions_future_date": false,
+      "quote_mentions_motion": true,
+      "tokens": 6775
+    }
+  },
+  "witness_ranges_in_frozen_B": {
+    "meeting_date": [
+      11,
+      11
+    ],
+    "agenda_row": [
+      45,
+      47
+    ]
+  },
+  "diagnostic": "post-hoc source lookup, one document only; exact line ranges in the bounded extracted text. Date and agenda row are distinct witnesses, not a contiguous quote. No claim of general entailment."
+}
