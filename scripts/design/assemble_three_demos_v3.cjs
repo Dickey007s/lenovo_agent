@@ -33,7 +33,7 @@ const DEMOS = {
     cardTitle: "场景二 · 自适应执行与 C-MAV v2.1 核心算法",
     cardSub: "零参数不变量升级门控 · 异构双路协同 · Diff-Guided 视觉仲裁",
     cardMeta: "Full-100 实测 42.41 (+3.23 @ 0.66× Token) / C-MAV 42.83 (+3.65) · 2026年12月",
-    closingLine: "默认单路快路径（69%），客观不变量违背（31%）才升级",
+    closingLine: "默认单路快路径，客观不变量违背才动态升级",
   },
   demo3: {
     key: "demo3",

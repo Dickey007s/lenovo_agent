@@ -30,27 +30,30 @@ async function main() {
       { file: "f06_demo2_tech_v3.html", out: "f06_demo2_tech_v3.png", height: 760 },
     ];
     for (const d of diagrams) {
+      const htmlPath = path.join(SRC_DIR, d.file);
+      if (!fs.existsSync(htmlPath)) continue;
       const ctx = await browser.newContext({
         viewport: { width: 1600, height: d.height },
         deviceScaleFactor: 2,
       });
       const page = await ctx.newPage();
-      await page.goto(pathToFileURL(path.join(SRC_DIR, d.file)).href, { waitUntil: "networkidle" });
+      await page.goto(pathToFileURL(htmlPath).href, { waitUntil: "networkidle" });
       await page.waitForTimeout(300);
       await page.screenshot({ path: path.join(OUT_DIR, d.out) });
       await ctx.close();
       console.log("Rendered diagram:", d.out);
     }
 
-    // 2. Capture live Demo 2 v3 UI screenshots
+    // 2. Capture live Demo 2 v3 UI screenshots (redesigned unified diagram-first UI + meeting minutes split)
     const ctx = await browser.newContext({
       viewport: { width: 1440, height: 960 },
       deviceScaleFactor: 2,
       locale: "zh-CN",
     });
     const page = await ctx.newPage();
-    page.setDefaultTimeout(20000);
-    await page.goto(WEB_URL, { waitUntil: "networkidle" });
+    page.setDefaultTimeout(25000);
+    await page.goto(WEB_URL, { waitUntil: "domcontentloaded" });
+    await page.locator(".unified-workbench").waitFor({ state: "visible" });
     await page.waitForTimeout(800);
 
     // Click 新建任务 if needed, then Demo 2 workspace
@@ -69,34 +72,62 @@ async function main() {
       await page.waitForTimeout(1000);
     }
 
-    // Select escalate_multi_agent persisted run pill ("多 Agent") and scroll to C-MAV visualizer
-    const escalatePill = page.locator("button").filter({ hasText: /PPT 第4页图文比例重排.*多 Agent/ }).first();
+    // Select escalate_multi_agent persisted run pill ("多 Agent") and frame C-MAV topology
+    const escalatePill = page.locator(".ov-run-tab").filter({ hasText: /多 Agent/ }).first();
     await escalatePill.click();
     await page.waitForTimeout(800);
-    await page.locator(".cmav-visualizer, .cmav-card, [class*='cmav']").first().scrollIntoViewIfNeeded();
+    await page.locator(".cmav-shell").first().scrollIntoViewIfNeeded();
     await page.waitForTimeout(400);
     await page.screenshot({ path: path.join(OUT_DIR, "d2_v3_cmav_escalate.png") });
     console.log("Captured d2_v3_cmav_escalate.png");
 
-    // Select single_fast_path persisted run pill ("单 Agent 放行") and scroll to C-MAV visualizer
-    const fastPill = page.locator("button").filter({ hasText: /PPT 第4页图文比例重排.*单 Agent 放行/ }).first();
+    // Also refresh PPT asset topology & delivery screenshots if folder exists
+    if (fs.existsSync(PPT_ASSETS)) {
+      fs.copyFileSync(
+        path.join(OUT_DIR, "d2_v3_cmav_escalate.png"),
+        path.join(PPT_ASSETS, "demo2_fixed_topology.png")
+      );
+      await page.evaluate(() => {
+        const el = document.querySelector(".unified-main-scroll");
+        if (el) el.scrollTo({ top: el.scrollHeight, behavior: "instant" });
+      });
+      await page.waitForTimeout(400);
+      await page.screenshot({ path: path.join(PPT_ASSETS, "demo2_fixed_delivery.png") });
+      console.log("Refreshed PPT assets: demo2_fixed_topology.png & demo2_fixed_delivery.png");
+    }
+
+    // Select single_fast_path persisted run pill ("单 Agent 放行") and frame C-MAV topology
+    const fastPill = page.locator(".ov-run-tab").filter({ hasText: /单 Agent 放行/ }).first();
     await fastPill.click();
     await page.waitForTimeout(800);
-    await page.locator(".cmav-visualizer, .cmav-card, [class*='cmav']").first().scrollIntoViewIfNeeded();
+    await page.locator(".cmav-shell").first().scrollIntoViewIfNeeded();
     await page.waitForTimeout(400);
     await page.screenshot({ path: path.join(OUT_DIR, "d2_v3_cmav_fastpath.png") });
     console.log("Captured d2_v3_cmav_fastpath.png");
 
-    // Switch to 会议待办 tab and capture split minutes + todos
+    // Switch to 会议待办 tab -> load & split meeting minutes example -> capture d2_v3_minutes_gate.png
+    await page.evaluate(() => {
+      const el = document.querySelector(".unified-main-scroll");
+      if (el) el.scrollTo({ top: 0, behavior: "instant" });
+    });
     const todosTab = page.getByRole("tab", { name: /会议待办/ });
     if (await todosTab.count()) {
       await todosTab.click();
       await page.waitForTimeout(500);
     }
-    const fillBtn = page.getByRole("button", { name: /填入示例|载入示例/ }).first();
-    if (await fillBtn.count()) {
-      await fillBtn.click();
-      await page.waitForTimeout(500);
+    const minutesSummary = page.locator("details.minutes-intake > summary").first();
+    if (await minutesSummary.count()) {
+      await minutesSummary.click();
+      await page.waitForTimeout(300);
+      await page.getByRole("button", { name: "载入示例纪要", exact: true }).click();
+      await page.waitForTimeout(400);
+      const splitResp = page.waitForResponse(
+        (r) => r.request().method() === "POST" && r.url().includes("/minutes/split"),
+        { timeout: 60000 }
+      );
+      await page.getByRole("button", { name: /拆分待办/ }).first().click();
+      await splitResp;
+      await page.waitForTimeout(900);
     }
     await page.screenshot({ path: path.join(OUT_DIR, "d2_v3_minutes_gate.png") });
     console.log("Captured d2_v3_minutes_gate.png");
