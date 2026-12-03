@@ -1371,7 +1371,7 @@ const NEW_TASK_DRAFT_SESSION_KEY = "office-agent:forte-public-office:new-task-dr
 const NAMED_EVENTS = [
   "office_action_prepared", "office_action_confirm", "office_action_revise",
   "office_action_defer", "office_action_cancel", "office_action_undo",
-  "office_action_edit_draft", "office_action_record_decision",
+  "office_action_edit_draft", "office_action_accept_draft", "office_action_record_decision",
   "workspace_index",
   "checkpoint_recovered",
   "round_started",
@@ -2286,6 +2286,7 @@ function activityItem(event: HarnessServerEvent): HarnessActivityItem {
     office_action_cancel: "本次事项已取消",
     office_action_undo: "文本副本已恢复",
     office_action_edit_draft: "内部草稿修改已保存",
+    office_action_accept_draft: "草稿已核对并采用",
     office_action_record_decision: "人工判断已记录，原材料未修改",
     workspace_index: "已建立整个资料库索引",
     checkpoint_recovered: "已从服务端检查点恢复",

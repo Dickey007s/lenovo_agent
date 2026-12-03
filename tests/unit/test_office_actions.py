@@ -404,6 +404,37 @@ async def test_draft_edit_preserves_source_and_each_content_version(runtime):
     assert replay.run.office_action.revision == 2
 
 
+async def test_draft_waits_for_acceptance_and_can_be_completed(runtime):
+    run = await start(runtime, data("extract_excerpt", source_ref=REF_TWO))
+    assert run.office_action.status == "draft_ready"
+    assert run.status == "waiting_input"
+    edited = await runtime.office_action_control("alice", run.run_id, command(
+        run, "edit_draft", edited_content="人工修订内容，不冒充逐字原文",
+    ))
+    assert edited.run.office_action.status == "draft_ready"
+    assert edited.run.status == "waiting_input"
+    accepted = await runtime.office_action_control("alice", run.run_id, command(edited.run, "accept_draft"))
+    action = accepted.run.office_action
+    assert (action.status, accepted.run.status) == ("executed", "completed")
+    assert action.preview == action.receipt.content == "人工修订内容，不冒充逐字原文"
+    assert action.source_excerpt == run.office_action.source_excerpt
+    assert "人工修订草稿" in action.result_message
+    workflow = runtime.public_snapshot(accepted.run).workflow
+    assert workflow.state.status == "done"
+    assert workflow.nodes[0].status_label == "草稿已采用"
+    for request in [command(accepted.run, "accept_draft"),
+                    command(accepted.run, "edit_draft", edited_content="采用后再改")]:
+        with pytest.raises(HarnessConflictError):
+            await runtime.office_action_control("alice", run.run_id, request)
+
+
+@pytest.mark.parametrize("operation", ["format_text", "create_task", "send_message", "restricted_action"])
+async def test_accept_draft_only_applies_to_excerpt_drafts(runtime, operation):
+    run = await start(runtime, data(operation))
+    with pytest.raises(HarnessConflictError):
+        await runtime.office_action_control("alice", run.run_id, command(run, "accept_draft"))
+
+
 @pytest.mark.parametrize("operation", ["format_text", "create_task", "send_message", "restricted_action"])
 async def test_new_commands_do_not_expand_other_operations(runtime, operation):
     run = await start(runtime, data(operation))

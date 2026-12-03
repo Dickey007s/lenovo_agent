@@ -553,7 +553,7 @@ def build_control_loop_workflow(
 _ACTION_STATUS: dict[str, tuple[NodeStatus, str, Actor]] = {
     "executed": ("done", "已办理", "system"),
     "decided": ("done", "已记录判断", "system"),
-    "draft_ready": ("waiting_human", "草稿待你核对", "human"),
+    "draft_ready": ("waiting_human", "草稿待你确认", "human"),
     "awaiting_confirmation": ("waiting_human", "等你确认", "human"),
     "awaiting_decision": ("waiting_human", "等你判断", "human"),
     "needs_input": ("waiting_human", "缺信息，等你补充", "human"),
@@ -568,6 +568,8 @@ _ACTION_STATUS: dict[str, tuple[NodeStatus, str, Actor]] = {
 def build_office_action_workflow(action: Any, *, source_label: str | None = None) -> WorkflowGraph:
     node_status, node_label, actor = _ACTION_STATUS.get(action.status, ("pending", "未开始", "system"))
     data = action.input
+    if data.operation == "extract_excerpt" and action.status == "executed":
+        node_label = "草稿已采用"
     assessment = assess_office_action(
         data.operation,
         target_label=action.target_label if data.target else "",

@@ -111,7 +111,9 @@ class OfficeAction(BaseModel):
 class OfficeActionControl(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    command: Literal["confirm", "revise", "defer", "cancel", "undo", "edit_draft", "record_decision"]
+    command: Literal[
+        "confirm", "revise", "defer", "cancel", "undo", "edit_draft", "accept_draft", "record_decision"
+    ]
     expected_version: int = Field(ge=1)
     action_revision: int = Field(ge=1)
     idempotency_key: str = Field(min_length=8, max_length=160)

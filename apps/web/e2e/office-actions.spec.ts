@@ -205,6 +205,12 @@ test("real API: edit a draft in place while preserving the source and history", 
   await page.screenshot({ path: "../../outputs/unified-ui-20261023/draft-edit.png", fullPage: true });
   await page.reload();
   await expect(section.locator(".office-action-preview pre")).toHaveText(action.receipt.content);
+
+  // A prepared draft is a real stopping point: it must be acceptable, not wait forever.
+  await section.getByRole("button", { name: "确认采用这份草稿" }).click();
+  await expect(section.locator(".office-action-state")).toContainText("结果已记录");
+  await expect(section.getByRole("button", { name: "确认采用这份草稿" })).toHaveCount(0);
+  await expect(section.getByRole("button", { name: "编辑这份草稿" })).toHaveCount(0);
 });
 
 test("real API: human judgment survives defer, another task and re-opening", async ({ page }) => {

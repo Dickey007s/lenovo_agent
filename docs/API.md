@@ -326,10 +326,13 @@ A receipt is a Snapshot test record, not a verified Artifact or Connector result
 `POST /runs/{run_id}/action-controls` accepts `command`, `expected_version`,
 `action_revision`, `idempotency_key`; `revise` requires `replacement` of the same
 operation. `confirm` supplies `reviewed_fields`: empty for L3, exactly
-`target/content/impact` for L4. Commands are `confirm/revise/defer/cancel/undo/edit_draft/record_decision`.
+`target/content/impact` for L4. Commands are `confirm/revise/defer/cancel/undo/edit_draft/accept_draft/record_decision`.
 `edit_draft` requires nonblank `edited_content` (max 5000) and only applies to
 extract_excerpt/draft_ready. It increments action revision, preserves source_excerpt
-and records content_snapshot on history. `record_decision` requires selected_option
+and records content_snapshot on history. `accept_draft` takes no extra field, only for
+extract_excerpt/draft_ready, and closes the item as executed so a draft is not left waiting
+for a person forever; the source excerpt is untouched and nothing leaves the workspace.
+`record_decision` requires selected_option
 first/second and nonblank rationale (max 1000), only for complete compare_materials
 in awaiting_decision/deferred. It saves decision and a decision_note receipt,
 without changing either input or starting a follow-up. Irrelevant fields on other
@@ -343,9 +346,9 @@ personal formatting supports undo. Denied/cancelled actions cannot confirm.
 
 Events are `office_action_prepared`, `office_action_revise`, `office_action_confirm`,
 `office_action_defer`, `office_action_cancel`, `office_action_undo`,
-`office_action_edit_draft`, `office_action_record_decision`. They use the
-existing sequence and Snapshot projection. Action waiting states map to Run
-`waiting_input`; denied/cancelled to `stopped`; draft/executed/undone/decided to `completed`. Awaiting_decision is a waiting state;
+`office_action_edit_draft`, `office_action_accept_draft`, `office_action_record_decision`. They use the
+existing sequence and Snapshot projection. Action waiting states (including draft_ready) map to Run
+`waiting_input`; denied/cancelled to `stopped`; executed/undone/decided to `completed`. Awaiting_decision is a waiting state;
 completed for decided means only that the human decision note was stored.
 Identical replay returns the original receipt; changed payload with the same key
 is rejected. Store failure does not publish the new in-memory state. This is a
