@@ -24,7 +24,7 @@ export function runSpace(run: HarnessRun): WorkbenchSpace {
 
 function taskStatus(run: HarnessRun) {
   const action = run.office_action;
-  if (action) return ({ needs_input: "待补信息", awaiting_confirmation: "待你确认", awaiting_decision: "待你判断", deferred: "已暂缓", draft_ready: "草稿已保存", executed: "结果已记录", decided: "判断已记录", denied: "受限未执行", cancelled: "已取消", undone: "已撤销", stale: "需重新核对" } as Record<string, string>)[action.status] ?? "状态待核对";
+  if (action) return ({ needs_input: "待补信息", awaiting_confirmation: "待你确认", awaiting_decision: "待你判断", deferred: "已暂缓", draft_ready: "草稿待确认", executed: "结果已记录", decided: "判断已记录", denied: "受限未执行", cancelled: "已取消", undone: "已撤销", stale: "需重新核对" } as Record<string, string>)[action.status] ?? "状态待核对";
   if (run.status === "completed") {
     const division = projectTaskResponsibility(run);
     if (division.businessBlocked) return "业务条件未通过";

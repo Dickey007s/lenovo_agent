@@ -4255,7 +4255,7 @@ class HarnessRuntime:
     def _office_action_run_status(action: OfficeAction) -> str:
         if action.status in {"denied", "cancelled"}:
             return "stopped"
-        if action.status in {"executed", "draft_ready", "undone", "decided"}:
+        if action.status in {"executed", "undone", "decided"}:
             return "completed"
         return "waiting_input"
 

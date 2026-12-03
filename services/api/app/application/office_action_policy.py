@@ -260,6 +260,18 @@ def control_action(action: OfficeAction, request: OfficeActionControl) -> Office
         updated.mode = "人工修订草稿"
         updated.reason = "当前内容包含人工修改，请与保留的原文分别核对。"
         updated.result_message = "你的修改已保存为内部草稿；原始来源保留，未外发或修改源文件。"
+    elif request.command == "accept_draft":
+        if (action.input.operation != "extract_excerpt" or action.status != "draft_ready"
+                or action.receipt is None):
+            raise ValueError("只有已准备的摘录草稿可以确认采用")
+        edited = any(item.event == "edit_draft" for item in action.history)
+        updated.status = "executed"
+        updated.mode = "草稿已采用"
+        updated.result_message = (
+            "你已核对并采用这份人工修订草稿；原始来源保留，未外发或修改源文件。" if edited else
+            "你已核对并采用这份摘录草稿；原始来源保留，未外发或修改源文件。"
+        )
+        updated.reason = updated.result_message
     elif request.command == "record_decision":
         if (action.input.operation != "compare_materials"
                 or action.status not in {"awaiting_decision", "deferred"}

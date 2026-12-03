@@ -87,6 +87,8 @@ function MessageCheckFacts({ action, checks, onToggle }: {
   })}</div>;
 }
 const OPEN = new Set(["needs_input", "awaiting_confirmation", "deferred", "stale", "awaiting_decision"]);
+// A draft is not blocking (another item can be opened) but still waits for the person to accept it.
+const PENDING = new Set([...OPEN, "draft_ready"]);
 type FormatStyle = "spaced" | "compact";
 const formatLabels: Record<FormatStyle, string> = { spaced: "段落间空一行", compact: "紧凑排列" };
 function readFormatPreference(key: string): FormatStyle | null {
@@ -218,8 +220,8 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
   const toggleCheck = (item: string, checked: boolean) => setChecks(current =>
     checked ? [...new Set([...current, item])] : current.filter(value => value !== item));
   const canLeave = !open || shown?.status === "deferred";
-  const pendingCount = recent.filter(item => OPEN.has(item.action.status)).length;
-  const visibleRecent = recentFilter === "pending" ? recent.filter(item => OPEN.has(item.action.status)) : recent;
+  const pendingCount = recent.filter(item => PENDING.has(item.action.status)).length;
+  const visibleRecent = recentFilter === "pending" ? recent.filter(item => PENDING.has(item.action.status)) : recent;
   const earlier = shown ? [...shown.history].reverse().find(item => item.revision < shown.revision) : null;
   const revisedDraft = shown?.status === "draft_ready" && shown.history.some(item => item.event === "edit_draft");
   const changes = shown && earlier ? [
@@ -435,7 +437,7 @@ export function OfficeActionWorkbench({ run, files, apiBase, headers, onSnapshot
           {restoreFrom !== null && <p role="status">尚未恢复。保存后形成第 {shown.revision + 1} 版，当前版本和原文仍保留；不会外发。</p>}
           <p>保存只更新内部草稿。原文继续保留在下方，修改后的内容不再称为逐字摘录。</p>
           <div className="office-action-buttons"><button type="submit" className="primary" disabled={!editedText.trim()}>{restoreFrom === null ? "保存草稿修改" : "保存为新的草稿版本"}</button><button type="button" onClick={() => { setDraftEditing(false); setRestoreFrom(null); setEditedText(shown.preview); }}>放弃草稿修改</button></div></fieldset>
-        </form> : <button disabled={busy || unknown} onClick={() => { setRestoreFrom(null); setEditedText(shown.preview); setDraftEditing(true); }}>编辑这份草稿</button>}
+        </form> : <div className="office-action-buttons"><button type="button" className="primary" disabled={busy || unknown} onClick={() => control("accept_draft")}>确认采用这份草稿</button><button disabled={busy || unknown} onClick={() => { setRestoreFrom(null); setEditedText(shown.preview); setDraftEditing(true); }}>编辑这份草稿</button></div>}
       </div>}
       {shown.input.operation === "format_text" && <details><summary>查看整理前的内容</summary><pre>{shown.before}</pre></details>}
       {!inlineMessageChecks && riskLens}
