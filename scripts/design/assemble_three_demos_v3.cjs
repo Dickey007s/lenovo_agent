@@ -56,19 +56,20 @@ function probe(file) {
 
 function synthWav(text, wavPath) {
   const txtPath = wavPath.replace(/\.wav$/, ".tts.txt");
+  const mp3Path = wavPath.replace(/\.wav$/, ".mp3");
+  const voice = process.env.TTS_VOICE || "zh-CN-XiaoxiaoNeural";
+  const rate = process.env.TTS_RATE || "+4%";
   fs.writeFileSync(txtPath, text, "utf8");
-  const psScript = `
-Add-Type -AssemblyName System.Speech
-$s = New-Object System.Speech.Synthesis.SpeechSynthesizer
-try { $s.SelectVoice("Microsoft Huihui Desktop") } catch {}
-$s.Rate = 1
-$s.Volume = 100
-$s.SetOutputToWaveFile('${wavPath.replace(/'/g, "''")}')
-$t = Get-Content -LiteralPath '${txtPath.replace(/'/g, "''")}' -Raw -Encoding UTF8
-$s.Speak($t)
-$s.Dispose()
-`;
-  execFileSync("powershell", ["-NoProfile", "-Command", psScript], { stdio: "pipe" });
+  execFileSync(
+    "uv",
+    ["run", "--with", "edge-tts", "edge-tts", "--voice", voice, "--rate", rate, "--file", txtPath, "--write-media", mp3Path],
+    { stdio: "pipe" }
+  );
+  execFileSync(
+    "ffmpeg",
+    ["-hide_banner", "-loglevel", "error", "-y", "-i", mp3Path, "-ar", "48000", "-ac", "2", wavPath],
+    { stdio: "pipe" }
+  );
 }
 
 function wrapText(text, maxChars = 46) {

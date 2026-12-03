@@ -553,7 +553,7 @@ async function recordDemo3(browser) {
   page.on("pageerror", (e) => errors.push(e.message));
 
   const origin = Date.now();
-  const { now, smoothClick, scrollMainTop } = createHelpers(page, origin);
+  const { now, smoothClick, point, scrollMainTop } = createHelpers(page, origin);
   const scenes = [];
   const srcFile = path.join(OUT, "demo3.webm");
   const mobileSrc = path.join(OUT, "demo3-mobile.webm");
@@ -652,17 +652,37 @@ async function recordDemo3(browser) {
       }
     );
 
+    // Pre-navigate to Demo 3 entry before recording d3_05 so L5 selection + red-card denial fill the entire scene!
+    await scrollMainTop();
+    await smoothClick(page.getByRole("button", { name: "新建任务", exact: true }));
+    await smoothClick(page.getByRole("button", { name: "Demo 3 · 人机共驾", exact: true }));
+    await page.waitForTimeout(400);
+
     await scene(
       "d3_05",
       "L5 越权红牌拦截：确认也不能放行",
-      "L5 含越权承诺（最低价、无须审批）：服务端直接红牌拒绝，不提供确认按钮，仅可下载人工处理说明。",
-      "最高档 L5 级动作包含越权薪资承诺与无须审批字样，直接命中制度红线。服务端当场红牌阻断，页面不提供任何确认按钮，仅支持下载人工处理说明转交有权人员审批。",
+      "L5 含越权承诺（最低价、无须审批）：服务端直接红牌拒绝，不提供任何确认按钮，仅可下载人工处理说明。",
+      "最高档 L5 级动作包含越权薪资承诺与无须审批字样，直接命中制度红线。选中 L5 并启动后，服务端当场红牌阻断，显示受限未执行与五因子无权依据，页面不提供任何确认按钮，仅支持下载人工处理说明转交有权人员审批。",
       "实机录屏 · L5 受限红牌拦截 (AL2)",
       async () => {
+        await smoothClick(wb.getByRole("button", { name: /^L5/ }).first());
+        await page.waitForTimeout(900);
+        await smoothClick(wb.getByRole("button", { name: "启动 Control Loop", exact: true }));
+        const stateBox = wb.locator(".office-action-state").first();
+        await expect(stateBox).toContainText("受限未执行");
         await scrollMainTop();
-        await openDemo3Level(page, wb, smoothClick, /^L5/);
-        await expect(wb.locator(".office-action-state")).toContainText("受限未执行");
-        await page.waitForTimeout(1000);
+        await page.waitForTimeout(500);
+        await point(stateBox);
+        await page.waitForTimeout(1400);
+        const handoffBtn = wb.getByRole("button", { name: "下载人工处理说明", exact: true });
+        if (await handoffBtn.count()) {
+          await handoffBtn.scrollIntoViewIfNeeded();
+          await page.waitForTimeout(600);
+          await point(handoffBtn);
+          await page.waitForTimeout(2600);
+        } else {
+          await page.waitForTimeout(2600);
+        }
       }
     );
 
