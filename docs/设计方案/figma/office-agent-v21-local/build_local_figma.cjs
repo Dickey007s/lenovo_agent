@@ -879,15 +879,15 @@ function generateFigmaPluginCode(s) {
   const SPEC = ${safeSpec};
   const created = [];
   const palette = {
-    "color/bg/canvas": "#F4F6FB",
+    "color/bg/canvas": "#F5F7FA",
     "color/bg/paper": "#FFFFFF",
-    "color/bg/rail": "#F8FAFD",
-    "color/text/ink": "#0F172A",
-    "color/text/secondary": "#475569",
-    "color/text/muted": "#64748B",
-    "color/border/subtle": "#E2E8F0",
-    "color/brand/blue": "#2563EB",
-    "color/brand/indigo": "#4338CA",
+    "color/bg/rail": "#F8FAFC",
+    "color/text/ink": "#111827",
+    "color/text/secondary": "#4B5563",
+    "color/text/muted": "#6B7280",
+    "color/border/subtle": "#E5E8EE",
+    "color/brand/blue": "#2460ED",
+    "color/brand/indigo": "#3B5BDB",
     "color/brand/blue-soft": "#EEF4FF",
     "color/semantic/violet": "#7C3AED",
     "color/semantic/violet-soft": "#F5F3FF",
@@ -948,21 +948,45 @@ function generateFigmaPluginCode(s) {
     const fontBold = { family, style: styles.find(x => ["Bold", "SemiBold", "Semi Bold", "Medium"].includes(x)) || "Regular" };
     await Promise.all([figma.loadFontAsync(fontReg), figma.loadFontAsync(fontBold)]);
 
-    const coll = figma.variables.createVariableCollection("Office Agent Flagship Tokens v4");
-    const modeId = coll.modes[0].modeId;
-    coll.renameMode(modeId, "Default");
     const vars = {};
-    for (const [k, hex] of Object.entries(palette)) {
-      if (k === "color/white") continue;
-      const v = figma.variables.createVariable(k, coll, "COLOR");
-      const rgb = hexRgb(hex);
-      v.setValueForMode(modeId, { r: rgb.r, g: rgb.g, b: rgb.b, a: 1 });
-      v.scopes = k.includes("text") ? ["TEXT_FILL"] : k.includes("border") ? ["STROKE_COLOR"] : ["FRAME_FILL", "SHAPE_FILL"];
-      vars[k] = v;
-    }
-    const bound = key => vars[key]
-      ? [figma.variables.setBoundVariableForPaint({ type: "SOLID", color: { r: 0, g: 0, b: 0 } }, "color", vars[key])]
-      : solid(palette[key] || "#FFFFFF");
+    try {
+      const existingColls = figma.variables && figma.variables.getLocalVariableCollectionsAsync
+        ? await figma.variables.getLocalVariableCollectionsAsync()
+        : [];
+      let coll = existingColls.find(c => c.name === "Office Agent Flagship Tokens v4");
+      if (!coll) {
+        coll = figma.variables.createVariableCollection("Office Agent Flagship Tokens v4");
+        coll.renameMode(coll.modes[0].modeId, "Default");
+      }
+      const modeId = coll.modes[0].modeId;
+      const existingByName = new Map();
+      if (coll.variableIds && figma.variables.getVariableByIdAsync) {
+        for (const vid of coll.variableIds) {
+          try {
+            const ev = await figma.variables.getVariableByIdAsync(vid);
+            if (ev) existingByName.set(ev.name, ev);
+          } catch {}
+        }
+      }
+      for (const [k, hex] of Object.entries(palette)) {
+        if (k === "color/white") continue;
+        try {
+          const v = existingByName.get(k) || figma.variables.createVariable(k, coll, "COLOR");
+          const rgb = hexRgb(hex);
+          v.setValueForMode(modeId, { r: rgb.r, g: rgb.g, b: rgb.b, a: 1 });
+          v.scopes = k.includes("text") ? ["TEXT_FILL"] : k.includes("border") ? ["STROKE_COLOR"] : ["FRAME_FILL", "SHAPE_FILL"];
+          vars[k] = v;
+        } catch {}
+      }
+    } catch {}
+    const bound = key => {
+      if (vars[key]) {
+        try {
+          return [figma.variables.setBoundVariableForPaint({ type: "SOLID", color: hexRgb(palette[key] || "#FFFFFF") }, "color", vars[key])];
+        } catch {}
+      }
+      return solid(palette[key] || "#FFFFFF");
+    };
 
     function autoFrame(parent, dir, name, spacing, padX, padY) {
       const f = figma.createFrame();
@@ -1045,7 +1069,7 @@ function generateFigmaPluginCode(s) {
       c.paddingLeft = c.paddingRight = 15;
       c.paddingTop = c.paddingBottom = 9;
       c.cornerRadius = 9;
-      c.fills = variant === "primary" ? grad2("#2563EB", "#4338CA") : bound(bgK);
+      c.fills = bound(bgK);
       if (stK) { c.strokes = bound(stK); c.strokeWeight = 1; }
       addText(c, "Label", "按钮", 13, fgK, true);
       btnVariants.push(c);
@@ -1130,13 +1154,24 @@ function generateFigmaPluginCode(s) {
 
     const frameMap = new Map();
     const pendingReactions = [];
+    const getOwnerPage = n => {
+      let cur = n;
+      while (cur && cur.type !== "PAGE") cur = cur.parent;
+      return cur || null;
+    };
     let pagesCreated = [page1];
     let canMultiPage = true;
+    const existingPages = (figma.root && figma.root.children) ? [...figma.root.children] : [page1];
     for (let pi = 1; pi < SPEC.pages.length; pi++) {
       try {
-        const np = figma.createPage();
-        np.name = SPEC.pages[pi].name;
-        pagesCreated.push(np);
+        const match = existingPages.find(p => p !== page1 && p.name === SPEC.pages[pi].name);
+        if (match) {
+          pagesCreated.push(match);
+        } else {
+          const np = figma.createPage();
+          np.name = SPEC.pages[pi].name;
+          pagesCreated.push(np);
+        }
       } catch {
         canMultiPage = false;
         break;
@@ -1367,7 +1402,7 @@ function generateFigmaPluginCode(s) {
             const isAct = lv.startsWith(sc.riskSpectrum);
             const seg = autoFrame(specBar, "HORIZONTAL", lv, 0, 8, 7);
             seg.resize(sw, 32); seg.layoutSizingHorizontal = "FIXED"; seg.cornerRadius = 8;
-            seg.fills = isAct ? (sc.riskSpectrum === "L4" ? grad2("#D97706", "#B45309") : grad2("#2563EB", "#4338CA")) : bound("color/bg/canvas");
+            seg.fills = isAct ? bound(sc.riskSpectrum === "L4" ? "color/semantic/amber" : "color/brand/blue") : bound("color/bg/canvas");
             addText(seg, "Lbl", lv, 11, isAct ? "color/white" : "color/text/muted", true);
           }
         }
@@ -1413,22 +1448,18 @@ function generateFigmaPluginCode(s) {
           const pbRow = autoFrame(pb, "HORIZONTAL", "Parallel3Agents", 12, 0, 0);
           const bw = Math.floor((innerW - 84) / 3);
           const colA = autoFrame(pbRow, "VERTICAL", "ParallelWorkers", 8, 0, 0);
-          const wA = mkCard(colA, "Agent1_YA", bw, "color/brand/blue", null);
-          if (isEsc) wA.fills = grad2("#2563EB", "#3B82F6"); else wA.fills = bound("color/bg/paper");
-          addWrap(wA, "WA", "Agent 1 候补稿 · Y_A（保真方案）", 12, isEsc ? "color/white" : "color/text/ink", true, bw - 28);
-          const wB = mkCard(colA, "Agent2_YB", bw, "color/semantic/violet", null);
-          if (isEsc) wB.fills = grad2("#7C3AED", "#6D28D9"); else wB.fills = bound("color/bg/paper");
-          addWrap(wB, "WB", "Agent 2 完整优先 · Worker B（独立重解 Y_B）", 12, isEsc ? "color/white" : "color/text/ink", true, bw - 28);
+          const wA = mkCard(colA, "Agent1_YA", bw, isEsc ? "color/brand/blue-soft" : "color/bg/paper", isEsc ? "color/brand/blue" : "color/border/subtle", false);
+          addWrap(wA, "WA", "Agent 1 候补稿 · Y_A（保真方案）", 12, isEsc ? "color/brand/blue" : "color/text/ink", true, bw - 28);
+          const wB = mkCard(colA, "Agent2_YB", bw, isEsc ? "color/semantic/violet-soft" : "color/bg/paper", isEsc ? "color/semantic/violet" : "color/border/subtle", false);
+          addWrap(wB, "WB", "Agent 2 完整优先 · Worker B（独立重解 Y_B）", 12, isEsc ? "color/semantic/violet" : "color/text/ink", true, bw - 28);
 
-          const colD = mkCard(pbRow, "SemanticDiff", bw, "color/semantic/cyan", null);
-          if (isEsc) colD.fills = grad2("#0891B2", "#0D9488"); else colD.fills = bound("color/bg/paper");
-          addWrap(colD, "DT", "Zero-LLM 取证 · Deep OOXML 差异引擎", 12, isEsc ? "color/white" : "color/text/ink", true, bw - 28);
-          addWrap(colD, "DD", "+2 页修复 · 公式保真 100%", 11, isEsc ? "color/white" : "color/text/secondary", false, bw - 28);
+          const colD = mkCard(pbRow, "SemanticDiff", bw, "color/bg/paper", isEsc ? "color/semantic/cyan" : "color/border/subtle", false);
+          addWrap(colD, "DT", "Zero-LLM 取证 · Deep OOXML 差异引擎", 12, isEsc ? "color/semantic/cyan" : "color/text/ink", true, bw - 28);
+          addWrap(colD, "DD", "+2 页修复 · 公式保真 100%", 11, "color/text/secondary", false, bw - 28);
 
-          const colJ = mkCard(pbRow, "VisualJudge", bw, "color/semantic/amber", null);
-          if (isEsc) colJ.fills = grad2("#D97706", "#B45309"); else colJ.fills = bound("color/bg/paper");
-          addWrap(colJ, "JT", "Agent 3 · Diff-Guided 视觉仲裁 → Y*", 12, isEsc ? "color/white" : "color/text/ink", true, bw - 28);
-          addWrap(colJ, "JD", isEsc ? "★ 采纳 Candidate B · 单调保障" : "已跳过（节省算力）", 11, isEsc ? "color/white" : "color/text/secondary", true, bw - 28);
+          const colJ = mkCard(pbRow, "VisualJudge", bw, isEsc ? "color/semantic/amber-soft" : "color/bg/paper", isEsc ? "color/semantic/amber" : "color/border/subtle", false);
+          addWrap(colJ, "JT", "Agent 3 · Diff-Guided 视觉仲裁 → Y*", 12, isEsc ? "color/semantic/amber-dark" : "color/text/ink", true, bw - 28);
+          addWrap(colJ, "JD", isEsc ? "★ 采纳 Candidate B · 单调保障" : "已跳过（节省算力）", 11, isEsc ? "color/semantic/amber-dark" : "color/text/secondary", true, bw - 28);
 
           const insp = mkCard(cbox, "ModuleInspector", innerW - 30, "color/bg/canvas", "color/border/subtle", false);
           addWrap(insp, "IT", cm.inspectorTitle, 12, "color/text/ink", true, innerW - 60);
@@ -1490,14 +1521,17 @@ function generateFigmaPluginCode(s) {
           }
         }
         if (sc.cases) {
-          for (const cs of sc.cases) {
-            const cc = mkCard(body, cs.title, innerW, cs.to ? "color/semantic/amber-soft" : "color/bg/paper", cs.to ? "color/semantic/amber" : "color/border/subtle");
-            const ch = autoFrame(cc, "HORIZONTAL", "Head", 10, 0, 0);
-            mkBadge(ch, cs.tone, cs.badge);
-            addText(ch, "Title", cs.title, 14, "color/text/ink", true);
-            addWrap(cc, "Why", "为什么是这一档：" + cs.why, 12, "color/text/secondary", false, innerW - 30);
+          const casesRow1 = autoFrame(body, "HORIZONTAL", "CasesGridRow1", 12, 0, 0);
+          const casesRow2 = autoFrame(body, "HORIZONTAL", "CasesGridRow2", 12, 0, 0);
+          const caseW = Math.floor((innerW - 24) / 3);
+          sc.cases.forEach((cs, idx) => {
+            const targetRow = idx < 3 ? casesRow1 : casesRow2;
+            const cc = mkCard(targetRow, cs.title, caseW, cs.to ? "color/semantic/amber-soft" : "color/bg/paper", cs.to ? "color/semantic/amber" : "color/border/subtle", false);
+            mkBadge(cc, cs.tone, cs.badge);
+            addWrap(cc, "Title", cs.title, 13, "color/text/ink", true, caseW - 30);
+            addWrap(cc, "Why", cs.why, 12, "color/text/secondary", false, caseW - 30);
             if (cs.to) pendingReactions.push([cc, cs.to]);
-          }
+          });
         }
         if (sc.factors) {
           const ft = mkCard(body, "FiveFactorTable", innerW, "color/bg/paper", "color/border/subtle");
@@ -1554,20 +1588,38 @@ function generateFigmaPluginCode(s) {
       }
 
       if (canMultiPage) {
-        const starts = pSpec.flowStarts || [pSpec.flowStart];
-        targetPage.flowStartingPoints = starts.map(st => ({ nodeId: frameMap.get(st).id, name: frameMap.get(st).name }));
+        try {
+          const starts = pSpec.flowStarts || [pSpec.flowStart];
+          targetPage.flowStartingPoints = starts.map(st => ({ nodeId: frameMap.get(st).id, name: frameMap.get(st).name }));
+        } catch {}
       }
     }
 
     for (const [btn, destId] of pendingReactions) {
       const dest = frameMap.get(destId);
-      if (dest) {
-        await btn.setReactionsAsync([{ trigger: { type: "ON_CLICK" }, actions: [{ type: "NODE", destinationId: dest.id, navigation: "NAVIGATE", transition: null }] }]);
+      if (!dest) continue;
+      const srcPage = getOwnerPage(btn);
+      const destPage = getOwnerPage(dest);
+      if (srcPage && destPage && srcPage === destPage) {
+        try {
+          if (canMultiPage && figma.currentPage !== srcPage) await figma.setCurrentPageAsync(srcPage);
+          await btn.setReactionsAsync([{ trigger: { type: "ON_CLICK" }, actions: [{ type: "NODE", destinationId: dest.id, navigation: "NAVIGATE", transition: null }] }]);
+        } catch {}
       }
     }
     if (!canMultiPage) {
-      page1.flowStartingPoints = SPEC.pages.map(p => ({ nodeId: frameMap.get(p.flowStart).id, name: p.flowName }));
+      try {
+        page1.flowStartingPoints = SPEC.pages.map(p => ({ nodeId: frameMap.get(p.flowStart).id, name: p.flowName }));
+      } catch {}
     }
+    if (canMultiPage && figma.currentPage !== pagesCreated[0]) {
+      await figma.setCurrentPageAsync(pagesCreated[0]);
+    }
+    try {
+      if (figma.viewport && figma.viewport.scrollAndZoomIntoView && pagesCreated[0].children.length) {
+        figma.viewport.scrollAndZoomIntoView(pagesCreated[0].children);
+      }
+    } catch {}
     figma.closePlugin("已生成 v4.0 旗舰高保真三场景原型：" + frameMap.size + " 个画板，可在右上角 Present 直接播放。");
   } catch (err) {
     for (const n of created.reverse()) if (!n.removed) n.remove();
@@ -1580,6 +1632,12 @@ function generateFigmaPluginCode(s) {
 function runVerify(codeJs, allScreens) {
   let idSeq = 0;
   const msgs = [];
+  const nodeById = new Map();
+  const findPage = node => {
+    let cur = node;
+    while (cur && cur.type !== "PAGE") cur = cur.parent;
+    return cur || null;
+  };
   class MockNode {
     constructor(type) {
       this.type = type;
@@ -1589,6 +1647,7 @@ function runVerify(codeJs, allScreens) {
       this.x = 0; this.y = 0; this.width = 100; this.height = 40;
       this.removed = false;
       this.componentProperties = {};
+      nodeById.set(this.id, this);
     }
     appendChild(c) { if (c.parent) c.parent.children = c.parent.children.filter(x => x !== c); c.parent = this; this.children.push(c); }
     resize(w, h) { this.width = w; this.height = h; }
@@ -1612,7 +1671,24 @@ function runVerify(codeJs, allScreens) {
       return inst;
     }
     setProperties(p) { this.componentProperties = { ...this.componentProperties, ...p }; }
-    async setReactionsAsync(r) { this.reactions = r; }
+    async setReactionsAsync(r) {
+      const srcPage = findPage(this);
+      if (srcPage && srcPage !== figma.currentPage) {
+        throw new Error(`setReactionsAsync called on non-current page (${srcPage.name} !== ${figma.currentPage.name})`);
+      }
+      for (const rx of r || []) {
+        for (const act of rx.actions || []) {
+          if (act.type === "NODE" && act.navigation === "NAVIGATE" && act.destinationId) {
+            const dest = nodeById.get(act.destinationId);
+            const destPage = findPage(dest);
+            if (!dest || !destPage || destPage !== srcPage) {
+              throw new Error(`Cross-page NAVIGATE forbidden in Figma (${srcPage && srcPage.name} -> ${destPage && destPage.name})`);
+            }
+          }
+        }
+      }
+      this.reactions = r;
+    }
     remove() { if (this.parent) this.parent.children = this.parent.children.filter(x => x !== this); this.removed = true; }
   }
   const page1 = new MockNode("PAGE");
@@ -1620,6 +1696,7 @@ function runVerify(codeJs, allScreens) {
   const figma = {
     currentPage: page1,
     root: { children: pages },
+    viewport: { scrollAndZoomIntoView() {} },
     createPage() { const p = new MockNode("PAGE"); pages.push(p); return p; },
     async setCurrentPageAsync(p) { this.currentPage = p; },
     createFrame: () => new MockNode("FRAME"),
@@ -1633,7 +1710,9 @@ function runVerify(codeJs, allScreens) {
       return cs;
     },
     variables: {
-      createVariableCollection() { return { modes: [{ modeId: "m1" }], renameMode() {} }; },
+      getLocalVariableCollectionsAsync: async () => [],
+      getVariableByIdAsync: async () => null,
+      createVariableCollection() { return { modes: [{ modeId: "m1" }], variableIds: [], renameMode() {} }; },
       createVariable() { return { setValueForMode() {}, scopes: [] }; },
       setBoundVariableForPaint(p) { return p; },
     },
